@@ -1056,11 +1056,12 @@ function meters(){
   $("#meters").innerHTML = SEC("msScore", "Scoreboard", TNOW(S.stamp), "b") + SEC("msWin", "Win Probability", TNOW(S.stamp), "a");   /* Nov 9 11:00 AM (Dom): Scoreboard on top */
   fitNames();
   const ACCT = (() => { const g = ((M && M.acc) || {}).graded; const m = g && /(\d+:\d+ [AP]M)/.exec(g); const n = nextUpdate(); return (m ? m[1] : "–") + (n ? " · Next " + n.replace(/ (AM|PM)$/, "") : ""); })();
-  $("#meters2").innerHTML = (() => { try { return battleChart(); } catch(e){ console.error("battleChart", e); return ""; } })() + SEC("msExp", "Experts &amp; Sources", esc(ACCT), "c"); { const xs = $("#msExp"); if (xs){  const NMX = {ratcliffe: "Ratcliffe", drroto: "Dr. Roto", draftsharks: "Draft Sharks", koerner: "Koerner", clay: "Clay", vegas: "Vegas", rotoballer: "RotoBaller", yahoo: "Yahoo", gotham: "Gotham"}, oc = ourCheck(), pc = ourCheckPO();
+  $("#meters2").innerHTML = (() => { try { return battleChart(); } catch(e){ console.error("battleChart", e); return ""; } })() + /* Nov 28 (Dom: "get rid of experts and sources, and just move the report card up ... it's kind of redundancy"): the per-league
+       expert dials repeated the win-probability dials, so they're gone; the report card leads, then who decides and who checks */
+    `<section class="frame msec" id="msExp"><span class="lab">Expert Report Card</span><span class="lsub">${esc(ACCT)}</span></section>`; { const xs = $("#msExp"); if (xs){ try { xs.insertAdjacentHTML("beforeend", gradeCard()); } catch(e){ console.error("gradeCard", e); }  const NMX = {ratcliffe: "Ratcliffe", drroto: "Dr. Roto", draftsharks: "Draft Sharks", koerner: "Koerner", clay: "Clay", vegas: "Vegas", rotoballer: "RotoBaller", yahoo: "Yahoo", gotham: "Gotham"}, oc = ourCheck(), pc = ourCheckPO();
       /* Nov 12 4:10 PM (Dom: "put the check marks so I know which ones we're actually using"): the two lists, always in view */
-      if (oc.length || pc.length) xs.insertAdjacentHTML("beforeend", `<div class="cklg">${oc.length ? `<p><b>Order</b> = most accurate on top (from the report card below). A small <b>17/19</b> = that expert posted his own number on 17 of the 19 starters in your game; Ratcliffe's number fills the rest. <b>The number in each circle</b> = that expert\'s chance you win THIS WEEK\'s game, right now.</p><p><i class="okb okn">&#10003;1</i><b>Lineups:</b> ${NMX[oc[0]]} decides who starts. ${oc.slice(1).map((id, i) => "&#10003;" + (i + 2) + " " + (NMX[id] || id)).join(", ")} double-check him - if one of them is 2+ points off him on a player, we stop and talk.</p>` : ""}${pc.length ? `<p><i class="okb okp">P&#10003;1</i><b>Pickups, drops &amp; playoffs:</b> ${NMX[pc[0]]}'s rest of season decides. ${pc.slice(1).map((id, i) => "P&#10003;" + (i + 2) + " " + (NMX[id] || id)).join(", ")} double-checks him on rest of season and Weeks 15-17 - 2+ points apart = stop and talk. Talk list: anyone ONE expert likes (Ratcliffe, Clay, Draft Sharks or Vegas) goes on it, with who flagged him.</p>` : ""}${(() => { const x0 = Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.ds_read || x.ranks_read) || {}; return `<p><i class="okb okp">+</i><b>Look-ahead &amp; flags:</b> Draft Sharks (free; lineup check 2 this week in Koerner's place, and Weeks ahead through 18 beside Clay) read ${esc(x0.ds_read || "not yet")} · Orginski (FTN ranks, flag when off Ratcliffe by 4+ at QB/TE, 6+ RB, 8+ WR) read ${esc(x0.ranks_read || "not yet")}.</p><p><i class="okb ${Object.values(M && M.leagues || {}).some(l => (l.xp || {}).gm_read) ? "okn" : "okp"}">${Object.values(M && M.leagues || {}).some(l => (l.xp || {}).gm_read) ? "&#10003;" : "&#8230;"}</i><b>QB &amp; kicker check:</b> Chris Gimino (FantasyLabs, in your subscription; FantasyPros 2026 #4 at QB, #8 at kicker) - his number shows beside Ratcliffe's on quarterbacks and kickers; 2+ points apart = &#9873; talk it through. Read ${esc((Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.gm_read) || {}).gm_read || "not yet - comes with the next FantasyLabs read")}.</p>`; })()}</div>`); }
-    if (xs) { try { xs.insertAdjacentHTML("beforeend", gradeCard()); } catch(e){ console.error("gradeCard", e); } }
-    if (xs) xs.insertAdjacentHTML("beforeend", accTable().replace('<details class="fold accf"', `<details class="fold accf"${ACCSHOW ? "" : " hidden"}`)); fitNames(); }   /* Nov 8 (Dom): Win probability above Experts; section called just "Experts" */
+      if (oc.length || pc.length) xs.insertAdjacentHTML("beforeend", `<div class="cklg">${oc.length ? `<p><i class="okb okn">&#10003;1</i><b>Lineups:</b> ${NMX[oc[0]]} decides who starts. ${oc.slice(1).map((id, i) => "&#10003;" + (i + 2) + " " + (NMX[id] || id)).join(", ")} double-check him - if one of them is 2+ points off him on a player, we stop and talk.</p>` : ""}${pc.length ? `<p><i class="okb okp">P&#10003;1</i><b>Pickups, drops &amp; playoffs:</b> ${NMX[pc[0]]}'s rest of season decides. ${pc.slice(1).map((id, i) => "P&#10003;" + (i + 2) + " " + (NMX[id] || id)).join(", ")} double-checks him on rest of season and Weeks 15-17 - 2+ points apart = stop and talk. Talk list: anyone ONE expert likes (Ratcliffe, Clay, Draft Sharks or Vegas) goes on it, with who flagged him.</p>` : ""}${(() => { const x0 = Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.ds_read || x.ranks_read) || {}; return `<p><i class="okb okp">+</i><b>Look-ahead &amp; flags:</b> Draft Sharks (free; lineup check 2 this week in Koerner's place, and Weeks ahead through 18 beside Clay) read ${esc(x0.ds_read || "not yet")} · Orginski (FTN ranks, flag when off Ratcliffe by 4+ at QB/TE, 6+ RB, 8+ WR) read ${esc(x0.ranks_read || "not yet")}.</p><p><i class="okb ${Object.values(M && M.leagues || {}).some(l => (l.xp || {}).gm_read) ? "okn" : "okp"}">${Object.values(M && M.leagues || {}).some(l => (l.xp || {}).gm_read) ? "&#10003;" : "&#8230;"}</i><b>QB &amp; kicker check:</b> Chris Gimino (FantasyLabs, in your subscription; FantasyPros 2026 #4 at QB, #8 at kicker) - his number shows beside Ratcliffe's on quarterbacks and kickers; 2+ points apart = &#9873; talk it through. Read ${esc((Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.gm_read) || {}).gm_read || "not yet - comes with the next FantasyLabs read")}.</p>`; })()}</div>`); }
+    fitNames(); }   /* Nov 28: "How far off they were" (last week only) dropped - the report card covers it over five weeks */   /* Nov 8 (Dom): Win probability above Experts; section called just "Experts" */
   const kick = nextKick();
   $("#sch").innerHTML = KEYS.map(k => { const L = lgS(k); if (!L) return ""; const y = chance(L, "y"), pv = prev && prev.lg[k] ? prev.lg[k].y : null;
     const mv = pv === null || pv === undefined ? "" : y === pv ? "" : `<span class="${y > pv ? "up" : "dn"}">${y > pv ? "▲" : "▼"}${Math.abs(y - pv)}</span>`;
@@ -1115,13 +1116,13 @@ const SRCID = {r: "ratcliffe", o: "drroto", k: "koerner", c: "clay", v: "vegas",
    nice and slow ... redo that every five minutes or something ... or stagger them"): the mountains start hidden (no flash of the finished
    chart), then each league builds left to right over 4 s, one league after another (DK1, then DK2 ...), and the whole range rebuilds
    the same way every 5 minutes. Re-renders from data syncs no longer restart the animation, which is what made it flicker. */
-window.bmPlay = function(){ if (document.documentElement.classList.contains("calm")) { document.querySelectorAll(".bmall .pre").forEach(el => el.classList.remove("pre")); window.__bmPlayed = true; return; }
+window.bmPlay = function(){ if (document.documentElement.classList.contains("calm") || document.documentElement.classList.contains("settled")) { document.querySelectorAll(".bmall .pre").forEach(el => el.classList.remove("pre")); window.__bmPlayed = true; return; }
   const els = document.querySelectorAll(".bmall .bmg, .bmall .bmfin"); if (!els.length) return;
   els.forEach(el => { el.classList.remove("sw"); el.classList.remove("pre"); el.classList.add("pre"); }); void document.body.offsetWidth;
   els.forEach(el => { el.classList.remove("pre"); el.classList.add("sw"); }); window.__bmPlayed = true; };
 /* Nov 26 6:52 PM (Dom: "too much animation ... keep the bubbles going ... refill the beakers every minute or so"): the beakers sit still
    (no rolling surface, no refill on every re-render); once a minute they drain and refill together, gently */
-window.tbPlay = function(){ if (document.documentElement.classList.contains("calm")) return; document.querySelectorAll("svg.tball").forEach(el => { el.classList.remove("fill"); void el.getBoundingClientRect(); el.classList.add("fill"); }); };
+window.tbPlay = function(){ if (document.documentElement.classList.contains("calm") || document.documentElement.classList.contains("settled")) return; document.querySelectorAll("svg.tball").forEach(el => { el.classList.remove("fill"); void el.getBoundingClientRect(); el.classList.add("fill"); }); };
 if (!window.__tbTimer){ window.__tbTimer = setInterval(() => { if (!document.hidden) window.tbPlay(); }, 60000); setTimeout(() => window.tbPlay(), 1500); }
 if (!window.__bmTimer){ window.__bmTimer = setInterval(() => { if (!document.hidden) window.bmPlay(); }, 300000); setTimeout(() => window.bmPlay(), 1200); }
 function battleChart(){
@@ -2408,7 +2409,7 @@ document.addEventListener("click", async (e) => {
    to the Scoreboard. Each area moves about every 75 seconds, so something is always alive without everything moving at once.
    Paused while the page is in the background. (The numbers themselves change when a new build syncs - about hourly, every 10-15
    minutes during games.) */
-window.wgReplay = function(sel){ if (document.documentElement.classList.contains("calm")) return; const ns = document.querySelectorAll(sel || ".wgd .wgN, .sgauge .sgF, .btlw .btA, .btlw .btG"); if (!ns.length) return;
+window.wgReplay = function(sel){ if (document.documentElement.classList.contains("calm") || document.documentElement.classList.contains("settled")) return; const ns = document.querySelectorAll(sel || ".wgd .wgN, .sgauge .sgF, .btlw .btA, .btlw .btG"); if (!ns.length) return;
   ns.forEach(el => el.classList.remove("sw")); void document.body.offsetWidth; ns.forEach(el => el.classList.add("sw")); };
 (() => { const STOPS = [".sgauge .sgF", ".wgd .wgN", ".btlw .btA, .btlw .btG"]; let i = 0;
   setInterval(() => { if (document.hidden) return; window.wgReplay(STOPS[i % STOPS.length]); i++; }, 30000); })();
@@ -2437,7 +2438,7 @@ try { new IntersectionObserver(([en]) => { $("#sticky").hidden = en.isIntersecti
 let REDRAW_SIG = "", REDRAW_AT = 0;
 setInterval(() => { renderStatus(); if (!S) return;
   let sig = ""; try { sig = [S.stamp, M && (M.built_pt || M.built), A && (A.generated || A.built || A.news_checked), Object.keys(MK || {}).length, JSON.stringify(MK || {}).length, typeof nextUpdate === "function" ? nextUpdate() : ""].join("|"); } catch(_){ sig = String(Date.now()); }
-  if (sig !== REDRAW_SIG || Date.now() - REDRAW_AT > 600000){ REDRAW_SIG = sig; REDRAW_AT = Date.now(); meters(); }
+  if (sig !== REDRAW_SIG || Date.now() - REDRAW_AT > 600000){ const nw = sig !== REDRAW_SIG; REDRAW_SIG = sig; REDRAW_AT = Date.now(); meters(); if (nw && window.__wake) window.__wake(); }
   needs(); }, 60000);
 
 /* ---------- data ---------- */
@@ -2546,3 +2547,14 @@ function openSheet(slug){ const k = KEYOF[slug], L = lgS(k); if (!L) return; con
   set(store.get("calm", false));
   document.addEventListener("click", (e) => { const b = e.target.closest && e.target.closest("#calmBtn"); if (!b) return; const on = !document.documentElement.classList.contains("calm"); store.set("calm", on); set(on); });
 })();
+
+/* Nov 28 (Dom: "it seems like it's using a lot of my battery"): the page has ~90 looping glows and pulses. They now play for
+   20 seconds after the page opens or after you tap / scroll / a new reading lands, then freeze in place (colors stay, the
+   motion stops) - the page looks the same, but the phone isn't redrawing it 60 times a second while it sits there. */
+(function(){ let t = null; const H = document.documentElement;
+  const smil = (on) => document.querySelectorAll("svg").forEach(v => { try { on ? v.unpauseAnimations() : v.pauseAnimations(); } catch(_){} });
+  const wake = () => { H.classList.remove("settled"); smil(true); clearTimeout(t); t = setTimeout(() => { H.classList.add("settled"); smil(false); }, 20000); };
+  ["pointerdown", "keydown"].forEach(ev => addEventListener(ev, wake, {passive: true}));
+  let sc = 0; addEventListener("scroll", () => { if (Date.now() - sc > 3000){ sc = Date.now(); wake(); } }, {passive: true});
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) wake(); });
+  window.__wake = wake; wake(); })();
