@@ -95,7 +95,7 @@ const isOut = (p) => /^(O|IR|IR-R|NA|SUSP|PUP|COV)$/i.test((p.status || "").trim
 const pts = (p) => (p.actual === null || p.actual === undefined) ? 0 : +p.actual;
 const started = (p) => (isDone(p) && !/^(Bye|No game)/i.test((p.when || "").trim())) || isLive(p);   /* Nov 11 (Dom): a man on bye has not "started" - it was flipping DK4 to LIVE 0.0 TIED before kickoff */
 /* each source's projected final for one man: Yahoo's live projection, or the expert's number (pm: [Ratcliffe, Clay, Koerner, Vegas]) */
-const SRCI = {r: 0, c: 1, k: 2, v: 3, b: 4, d: 5, o: 6};   /* Nov 24 PM (Dom): o = Dr. Roto, pillar 2 beside Ratcliffe */   /* Nov 24 (Dom): d = Draft Sharks, lineup check 2 in Koerner's place */   /* Nov 8: b = RotoBaller (testing) */   /* Nov 7 (Dom): v = Vegas props */
+const SRCI = {r: 0, c: 1, k: 2, v: 3, b: 4, d: 5, o: 6, x: 7};   /* Nov 24 PM (Dom): o = Dr. Roto, pillar 2 beside Ratcliffe */   /* Nov 24 (Dom): d = Draft Sharks, lineup check 2 in Koerner's place */   /* Nov 8: b = RotoBaller (testing) */   /* Nov 7 (Dom): v = Vegas props */
 function manFinal(p, src, pm){
   if (isDone(p)) return pts(p);
   if (isOut(p)) return pts(p);
@@ -115,7 +115,30 @@ function pj0Of(name){ const g = M && M.pj0 && S && M.pj0.w === S.week && M.pj0.l
   for (const k in g){ const v = g[k][name]; if (v !== undefined) return +v; } return 0; }
 const phi = (z) => { const t = 1 / (1 + 0.2316419 * Math.abs(z)), d = 0.3989423 * Math.exp(-z * z / 2);
   const q = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - q : q; };
+/* Nov 28 (Dom: "the main meter ... should say best experts ... if two or three are the greatest at QB, average them; if only one
+   is really great, just use his numbers ... it needs to go through this process every single week"): BEST EXPERTS. Each player's
+   number = the average of the experts graded best at HIS position on the report card (every expert that qualifies there and is
+   within 0.10 points a player of the best one; one clear leader = his number alone). Only an expert's OWN numbers count; if none of
+   the best posted one for a player, Ratcliffe's stands in. Kickers and defenses (not graded yet) use Ratcliffe. Regraded with the
+   report card, so the picks move by themselves every week. */
+const BXI = {Ratcliffe: 0, Clay: 1, Koerner: 2, Vegas: 3, RotoBaller: 4, "Dr. Roto": 6};
+function bestPicks(){ const P = (M && M.grades && M.grades.positions) || {}, out = {};
+  for (const [pos, v] of Object.entries(P)){ const ok = (v.experts || []).filter(r => r.ok && r.vs_r !== null && BXI[r.name] !== undefined);
+    if (!ok.length) continue; const best = Math.min(...ok.map(r => r.vs_r)); out[pos] = ok.filter(r => r.vs_r <= best + 0.10).map(r => r.name); }
+  return out; }
+function posOf(L, p){ const s = String(p.pos || "").toUpperCase(); if (["QB", "RB", "WR", "TE", "K", "DEF"].includes(s)) return s;
+  const x = ((lgM(L.key).xp || {}).players || {})[p.name]; if (x && x.pos) return String(x.pos).toUpperCase().replace("DST", "DEF");
+  const sl = String(p.slot || "").toUpperCase(); return ["QB", "RB", "WR", "TE", "K", "DEF"].includes(sl) ? sl : ""; }
+function bestModel(L){ const pm = (M && M.pm && M.pm[L.key]) || {}, PO = (M && M.pmown && M.pmown[L.key]) || {}, BP = bestPicks();
+  if (!Object.keys(BP).length) return null; const pmx = {};
+  for (const p of [...L.players, ...L.oppPlayers]){ const k = norm(p.name), a = pm[k]; if (!a) continue;
+    const names = BP[posOf(L, p)] || ["Ratcliffe"], own = PO[k] || 0;
+    const vals = names.map(n => BXI[n]).filter(i => (own & (1 << i)) && a[i] !== null && a[i] !== undefined).map(i => +a[i]);
+    const v = vals.length ? vals.reduce((x, y) => x + y, 0) / vals.length : a[0];
+    pmx[k] = a.slice(0, 7).concat([v]); }
+  return liveModel(L, "x", pmx); }
 function chance(L, src){
+  if (src === "x") return bestModel(L);
   if (src === "d") return null;   /* Nov 28 (Dom: "let's just get rid of it"): Draft Sharks dropped */
   const pm = (M && M.pm && M.pm[L.key]) || {};
   const anyStarted = [...L.players, ...L.oppPlayers].some(p => isLive(p) || /^(Fin|Final)/i.test((p.when || "").trim()));   /* Nov 11: a man on BYE is not a started game - it flipped DK4 to the as-set read (opponent's empty kicker) and showed 84% instead of 70% */
@@ -131,8 +154,8 @@ function chance(L, src){
   return liveModel(L, src);
 }
 /* the same spread model run on one source's projected finals; for "y" it gives the chance Yahoo's own projections imply */
-function liveModel(L, src){
-  const pm = (M && M.pm && M.pm[L.key]) || {};
+function liveModel(L, src, pmo){
+  const pm = pmo || (M && M.pm && M.pm[L.key]) || {};
   const me = L.players.reduce((a, p) => a + manFinal(p, src, pm), 0), op = L.oppPlayers.reduce((a, p) => a + manFinal(p, src, pm), 0);
   const remain = [...L.players, ...L.oppPlayers].reduce((a, p) => a + (isDone(p) || isOut(p) ? 0 : Math.max(0, manFinal(p, src, pm) - pts(p))), 0);
   const full = [...L.players, ...L.oppPlayers].reduce((a, p) => a + Math.max(1, manFinal(p, src, pm)), 0) || 1;
@@ -588,11 +611,11 @@ function winDial(o){
      the week = a small triangle just outside the rim in his color (blue Ratcliffe, white Dr. Roto) - no tick marks across the needles.
      Yahoo stays on the gauge as a GOLD DIAMOND on the band (Dom: "Yahoo is really our main system"), tied to the gold-topped Yahoo box. */
   const {k, X, y, ZF, off, F, imp} = o;
-  const NM = {r: "Ratcliffe", o: "Dr. Roto", d: "Draft Sharks", k: "Koerner", c: "Clay", v: "Vegas", b: "RotoBaller", y: "Yahoo", g: "Gotham"}, SH = {r: "RATCLIFFE", o: "DR. ROTO", d: "DRAFTSHRK", k: "KOERNER", c: "CLAY", v: "VEGAS", b: "ROTO", y: "YAHOO", g: "GOTHAM"};
-  const XID = {r: "ratcliffe", o: "drroto", d: "draftsharks", k: "koerner", c: "clay", v: "vegas", b: "rotoballer", y: "yahoo", g: "gotham"};
+  const NM = {x: "Best Experts", r: "Ratcliffe", o: "Dr. Roto", d: "Draft Sharks", k: "Koerner", c: "Clay", v: "Vegas", b: "RotoBaller", y: "Yahoo", g: "Gotham"}, SH = {x: "BEST EXPERTS", r: "RATCLIFFE", o: "DR. ROTO", d: "DRAFTSHRK", k: "KOERNER", c: "CLAY", v: "VEGAS", b: "ROTO", y: "YAHOO", g: "GOTHAM"};
+  const XID = {x: "ratcliffe", r: "ratcliffe", o: "drroto", d: "draftsharks", k: "koerner", c: "clay", v: "vegas", b: "rotoballer", y: "yahoo", g: "gotham"};
   const ok = (v) => v !== null && v !== undefined && !isNaN(v), cl = (v) => Math.max(0, Math.min(100, +v));
-  const NC = {r: "#43B8FF", o: "#F4F6FA"}, GOLD = "#F2C230";
-  const lead = ok(X.r) ? X.r : ok(X.o) ? X.o : y, z = ZF(lead), ZC = {win: "#3DDC84", mid: "#F7B32B", lose: "#FF4D57"}, g = "wg" + SLUG[k];
+  const NC = {r: "#43B8FF", o: "#F4F6FA", x: "#F4F6FA"}, GOLD = "#F2C230";
+  const lead = ok(X.x) ? X.x : ok(X.r) ? X.r : y, z = ZF(lead), ZC = {win: "#3DDC84", mid: "#F7B32B", lose: "#FF4D57"}, g = "wg" + SLUG[k];
   const cx = 100, cy = 98, R = 72, BW = 13, TH = (q) => (225 - 2.7 * q) * Math.PI / 180, P = (q, rr) => [cx + rr * Math.cos(TH(q)), cy - rr * Math.sin(TH(q))], f = (n) => n.toFixed(1);
   const arc = (p0, p1, rr) => { const [x0, y0] = P(p0, rr), [x1, y1] = P(p1, rr); return `M${f(x0)} ${f(y0)} A${rr} ${rr} 0 ${(p1 - p0) * 2.7 > 180 ? 1 : 0} 1 ${f(x1)} ${f(y1)}`; };
   const band = `<path d="${arc(0, 100, R)}" stroke="#0A0F1C" stroke-width="${BW + 3}" fill="none" stroke-linecap="butt"/><path d="${arc(0, 100, R)}" stroke="url(#${g}sc)" stroke-width="${BW}" fill="none" opacity=".3"/>` +
@@ -626,7 +649,7 @@ function winDial(o){
     <linearGradient id="${g}gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".15"/><stop offset=".42" stop-color="#fff" stop-opacity=".03"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <linearGradient id="${g}bz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A5470"/><stop offset=".22" stop-color="#E9EDF5"/><stop offset=".5" stop-color="#7C88A2"/><stop offset=".78" stop-color="#F4F6FA"/><stop offset="1" stop-color="#4A5470"/></linearGradient>
     <linearGradient id="${g}nr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FD6FF"/><stop offset="1" stop-color="#1478D4"/></linearGradient>
-    <linearGradient id="${g}no" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B9C2D4"/></linearGradient>
+    <linearGradient id="${g}no" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B9C2D4"/></linearGradient><linearGradient id="${g}nx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B9C2D4"/></linearGradient>
     <radialGradient id="${g}hub" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#9AA5BC"/><stop offset="1" stop-color="#2E3852"/></radialGradient>
     <filter id="${g}gw" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.8"/></filter>
     <filter id="${g}sh" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.2" flood-color="#000" flood-opacity=".75"/></filter></defs>
@@ -636,25 +659,25 @@ function winDial(o){
     <g class="wgkey"><path d="M${cx - 21} ${cy + 39.5} l3.6 -4.4 l3.6 4.4 l-3.6 4.4 Z" fill="${GOLD}" stroke="#050912" stroke-width=".7"/><text x="${cx - 13}" y="${cy + 42.6}">YAHOO</text>
       <path d="M${cx - 27} ${cy + 47.5} l7 0 l-3.5 5.6 Z" fill="${NC.r}" stroke="#050912" stroke-width=".6"/><path d="M${cx - 19} ${cy + 47.5} l7 0 l-3.5 5.6 Z" fill="${NC.o}" stroke="#050912" stroke-width=".6"/><text x="${cx - 9}" y="${cy + 53.2}">STARTED</text></g>
     ${/* Nov 26 1:03 PM (Dom: "Get rid of the phone."): the red phone is off the dials in every league - kept here switched off */ false && talk ? `<g class="wgphb tap${(() => { /* Nov 25 (Dom): the phone pulses when the split is new or changed in the last 24 h */ try { const all0 = store.get("phsig", {}), sig = String(Math.abs(split)), cur = all0[k]; if (!cur || cur.sig !== sig){ all0[k] = {sig, at: Date.now()}; store.set("phsig", all0); return " phnew"; } return Date.now() - cur.at < 864e5 ? " phnew" : ""; } catch(_){ return ""; } })()}" data-xal="${SLUG[k]}" data-xe="${XID.o}" role="button" tabindex="0" aria-label="${esc(`Ratcliffe ${Math.round(X.r)}% vs Dr. Roto ${Math.round(X.o)}% - ${Math.abs(split)} points apart. Talk it through.`)}"><title>${esc(`Ratcliffe ${Math.round(X.r)}% vs Dr. Roto ${Math.round(X.o)}% - ${Math.abs(split)} points apart. Time to talk it through. Tap for both experts' numbers side by side.`)}</title><g transform="translate(140 111) scale(.66) translate(-177.7 -20.3)"><circle cx="177.7" cy="20.3" r="18.2" fill="#FF4D57" stroke="#0A1020" stroke-width="2.2"/><g transform="translate(167.2 9.8) scale(.875)"><path fill="#0A1020" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></g><circle cx="191.3" cy="8.4" r="7.9" fill="#0A1020" stroke="#FF4D57" stroke-width="1.9"/><text x="191.3" y="12.6" text-anchor="middle" class="wgphn">${Math.abs(split)}</text></g></g>` : ""}
-    ${st("o")}${st("r")}${yd}${nd("o", R + 1, 8, true)}${nd("r", R + 1, 8)}
+    ${st("r")}${yd}${nd("x", R + 1, 8, true)}${nd("r", R + 1, 8)}
     <circle cx="${cx}" cy="${cy}" r="14" fill="${ZC[z]}" opacity=".45" filter="url(#${g}gw)"/><circle cx="${cx}" cy="${cy}" r="11.5" fill="none" stroke="${ZC[z]}" stroke-width="1.8"/><circle cx="${cx}" cy="${cy}" r="10" fill="url(#${g}hub)" stroke="#0A0F1C" stroke-width="1"/><circle cx="${cx}" cy="${cy}" r="3" fill="#0A0F1C"/></svg>`;
   /* Nov 25 3:45 AM (Dom: "I was trying to remove the Talk 9 ... do something cool ... a phone ... in red ... above the gauge"):
      no words - a red, lit phone badge centered above the gauge. Steady glow, no blinking (Dom, Nov 22: "stop everything from blinking").
      Tapping it opens Dr. Roto's sheet: his number beside Ratcliffe's for every starter, so the split is right there. */
   const tag = false && talk ? `<span class="wgph" data-xal="${SLUG[k]}" data-xe="${XID.o}" role="button" tabindex="0" title="${esc(`Ratcliffe ${Math.round(X.r)}% vs Dr. Roto ${Math.round(X.o)}% - ${Math.abs(split)} points apart. Time to talk it through. Tap for both experts' numbers side by side.`)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>` : "";
-  const key = `<div class="wgk"><span><i class="kd"></i>Yahoo</span><span><i class="kt" style="border-top-color:${NC.r}"></i><i class="kt" style="border-top-color:${NC.o}"></i>where each started</span></div>`;
+  const key = `<div class="wgk"><span><i class="kd"></i>Yahoo</span><span><i class="kt" style="border-top-color:${NC.r}"></i>where Ratcliffe started</span></div>`;
   /* Nov 25 ~4 AM (Dom: "Dr. Roto ... his number should blink" - "only [when] he breaks, that brings to our attention"): Dr. Roto's big
      number gets the same soft fade as the six boxes (class wgsb), ONLY when he breaks from Ratcliffe by 8+ points - the same gap that
      lights the red phone. When the two agree it sits still. Ratcliffe's own number never blinks - he is the line Roto is measured against. */
-  const num = (s3) => { const has = ok(X[s3]), brk = s3 === "o" && talk, tip = has ? `${NM[s3]}${s3 === "r" ? " (check 1 - decides, blue needle)" : " (pillar 2, white needle - when he and Ratcliffe split, we talk)"}: ${Math.round(X[s3])}% chance to win this week.${brk ? ` ${Math.abs(split)} points ${split > 0 ? "above" : "below"} Ratcliffe's ${Math.round(X.r)}% - he breaks from Ratcliffe, talk it through.` : ""} Tap for ${NM[s3]}'s numbers.` : `${NM[s3]}: this week's numbers not posted yet.`;
+  const num = (s3) => { const has = ok(X[s3]), brk = s3 === "o" && talk, tip = has ? `${NM[s3]}${s3 === "r" ? " (blue needle)" : s3 === "x" ? " (white needle - each player projected by the experts graded best at his position on the report card)" : " (pillar 2, white needle - when he and Ratcliffe split, we talk)"}: ${Math.round(X[s3])}% chance to win this week.${brk ? ` ${Math.abs(split)} points ${split > 0 ? "above" : "below"} Ratcliffe's ${Math.round(X.r)}% - he breaks from Ratcliffe, talk it through.` : ""} Tap for ${NM[s3]}'s numbers.` : `${NM[s3]}: this week's numbers not posted yet.`;
     return `<div class="wgn wgn-${s3}${brk ? " wgsb" : ""}" data-xal="${SLUG[k]}" data-xe="${XID[s3]}" role="button" tabindex="0" title="${esc(tip)}"><b class="z-${has ? ZF(X[s3]) : "mid"}">${has ? wp2(X[s3]) + "<small>%</small>" : "–"}</b><span><i style="background:${NC[s3]}"></i>${SH[s3]}</span></div>`; };
-  const nums = `<div class="wgr">${num("r")}${num("o")}</div>`;
+  const nums = `<div class="wgr">${num("x")}${num("r")}</div>`;   /* Nov 28 (Dom): the main number is BEST EXPERTS; Ratcliffe beside it; Dr. Roto moves to the chips */
   const LAB = {YAHOO: "YAHOO", DRAFTSHRK: "DSHRK", KOERNER: "KOERN", RATCLIFFE: "RATCL", ROTO: "ROTO", VEGAS: "VEGAS", CLAY: "CLAY", GOTHAM: "GOTHM"};
   /* Nov 25 3:56 AM (Dom: "not enough room in there ... just blink the number ... soft blink"): any of the six boxes 8+ points off
      Ratcliffe (the same gap that lights the big phone) gets class wxph - its number softly fades in and out. Something to talk through. */
   const xoff = (s3) => ok(X[s3]) && ok(X.r) ? Math.round(X[s3] - X.r) : 0;
   const chip = (s3, lab, tipT) => ok(X[s3]) ? `<div class="wxk${s3 === "y" ? " wxy" : ""}${Math.abs(xoff(s3)) >= 8 ? " wxph" : ""}" data-xal="${SLUG[k]}" data-xe="${XID[s3]}" role="button" tabindex="0" title="${esc(tipT)}${Math.abs(xoff(s3)) >= 8 ? ` ${Math.abs(xoff(s3))} points ${xoff(s3) > 0 ? "above" : "below"} Ratcliffe's ${Math.round(X.r)}% - worth talking through.` : ""} Tap for ${esc(NM[s3])}'s numbers."><span><i class="lf">${s3 === "y" ? '<em class="yd">◆</em>' : ""}${lab}</i><i class="ls">${s3 === "y" ? '<em class="yd">◆</em>' : ""}${LAB[lab] || lab}</i></span><b class="z-${ZF(X[s3])}">${wp2(X[s3])}<small>%</small></b></div>` : `<div class="wxk wxn" title="${esc(NM[s3] || lab)}: Week ${S ? S.week : ""} numbers not posted yet - left out until they are"><span><i class="lf">${lab}</i><i class="ls">${LAB[lab] || lab}</i></span><b>–</b><em>NOT<br>POSTED</em></div>`;
-  const chk = ["c", "b", "v", "k"].filter(s3 => X[s3] !== undefined);
+  const chk = ["c", "b", "v", "k", "o"].filter(s3 => X[s3] !== undefined);
   const yTip = `Yahoo's chance to win this week: ${Math.round(y)}% (the gold diamond on the gauge)${off ? ` · CHECK: Yahoo's own projections (${f1(F.me)} vs ${f1(F.op)}) work out to about ${imp}%` : ""}.`;
   const chips = chip("y", "YAHOO", yTip) + chk.map(s3 => chip(s3, SH[s3], `${NM[s3]}: ${Math.round(X[s3])}% chance to win this week.`)).join("");
   const say = `${ok(X.r) ? "Ratcliffe " + Math.round(X.r) + "%" : "Ratcliffe not posted"}, ${ok(X.o) ? "Dr. Roto " + Math.round(X.o) + "%" : "Dr. Roto not posted"}, Yahoo ${Math.round(y)}% chance to win this week${talk ? " - Ratcliffe and Dr. Roto split by " + Math.abs(split) + " points: talk it through" : ""}`;
@@ -998,7 +1021,7 @@ function meters(){
   const TILES = KEYS.map(k => { const L = lgS(k); if (!L) return null;
     const m = lgM(k), y = chance(L, "y"), live = aFor(k, aLive);
     const nA = {red: live.filter(x => x.color === "red").length, gold: live.filter(x => x.color === "gold").length}; nA.grey = live.length - nA.red - nA.gold;
-    const X = {v: chance(L, "v"), r: chance(L, "r"), o: chance(L, "o"), d: chance(L, "d"), c: chance(L, "c"), b: chance(L, "b"), g: chance(L, "g"), y: chance(L, "y"), k: chance(L, "k")};
+    const X = {x: chance(L, "x"), v: chance(L, "v"), r: chance(L, "r"), o: chance(L, "o"), d: chance(L, "d"), c: chance(L, "c"), b: chance(L, "b"), g: chance(L, "g"), y: chance(L, "y"), k: chance(L, "k")};
     const xs = Object.entries(X).filter(([s3]) => !["b", "g", "y"].includes(s3)).map(([, v]) => v).filter(v => v !== null && !isNaN(v)).sort((a, b) => a - b), xmid = xs.length ? (xs[(xs.length - 1) >> 1] + xs[xs.length >> 1]) / 2 : null;
     const mid5 = [y, ...xs].sort((a, b) => a - b)[2];
     const F = finals(L), imp = liveModel(L, "y"), off = Math.abs(y - imp) >= 20;
