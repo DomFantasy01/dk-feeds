@@ -935,11 +935,11 @@ try:
                 _nr += 1; _nsr += 1
             elif f["kind"] == "faller":
                 add(id=slug("snapdn", W, lg, name), color="gold" if f.get("slot") not in ("BN", "IR") else "grey", lg=lg, who=name, kind="snaps",
-                    title=f"Role shrinking: your {name} ({f['pos']}, {f['tm']}) - snap share down {abs(f.get('d_s') or 0)} points, {f.get('last')}% last game",
-                    what=f"Snaps: {f.get('snaps')} · target share: {f.get('tshare')}",
+                    title=f"Role shrinking: your {name} ({f['pos']}, {f['tm']}) - snap share down {abs(f.get('d_s') or 0)} points, {f.get('last')}% last game" + (f" - {f['took'].split(' (')[0]} taking the work" if f.get("took") else " - nobody on his team picked it up (check injury/game script)"),
+                    what=(f"Taking the work: {f['took']}. " if f.get("took") else "") + f"Snaps: {f.get('snaps')} · carries/targets: {f.get('touches')} · target share: {f.get('tshare')}",
                     tie=("He's in your lineup - a shrinking role shows up in the snaps before the points." if f.get("slot") not in ("BN", "IR") else "A bench man losing his role."),
                     fix="Nothing to do yet: watch next game's snaps; if it holds, line up his replacement.",
-                    ba=None, receipts=[f"Snaps: {f.get('snaps')}", f"Target share: {f.get('tshare')}", f"Ratcliffe rest of season: {f1(f.get('ratcliffe_ros'))} a game"],
+                    ba=None, receipts=[f"Snaps: {f.get('snaps')}", f"Carries/targets: {f.get('touches')}", f"Taking the work: {f.get('took') or 'nobody flagged'}", f"Target share: {f.get('tshare')}", f"Ratcliffe rest of season: {f1(f.get('ratcliffe_ros'))} a game"],
                     by=None, src=f"the snap watch (through Week {_sw.get('through_week')}, built {_sw.get('built')})")
                 _nsf += 1
     SNAP_NOTE = f"snaps: {_nsr} risers, {_nsf} fallers (through Week {_sw.get('through_week')})" if _sw else "snaps: no snap watch file"

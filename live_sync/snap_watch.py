@@ -116,6 +116,28 @@ def f1(x):
     try: return None if x is None or x != x else round(float(x), 1)
     except Exception: return None
 
+# Nov 28 1:26 PM (Dom: "You didn't mention one thing about Corey Kiner"): every faller names WHO is taking the work and the touches
+# behind it - same team, same position, last 2 games vs the 2 before (a man back from injury counts: 0 before, playing now).
+def gained_by(p):
+    pl = [x for x in p["sr"] if x[2] > 0]; ws = [x[0] for x in pl[-2:]]; wb = [x[0] for x in pl[-4:-2]]
+    def tch(q, w): return q[4] + q[5]
+    mine_last = avg([x[4] + x[5] for x in pl[-2:]])
+    out = []
+    for k2, q in P.items():
+        if q is p or q["tm"] != p["tm"] or q["pos"] != p["pos"] or "sr" not in q: continue
+        qs = {x[0]: x for x in q["sr"]}
+        a = [qs[w] for w in ws if w in qs]; b = [qs[w] for w in wb if w in qs]
+        if not a: continue
+        s_up = avg([x[1] for x in a]) - avg([x[1] for x in b] or [0])
+        t_now = avg([x[4] + x[5] for x in a]); t_up = t_now - avg([x[4] + x[5] for x in b] or [0])
+        back = b and all(x[2] == 0 for x in b) and all(x[2] > 0 for x in a)
+        if back or s_up >= 10 or t_up >= 3 or (t_now >= 6 and t_now >= mine_last * .8):
+            lw = a[-1]
+            out.append((t_now, f"{q['n']} ({'back from injury, ' if back else ''}{lw[1]}% of snaps, {lw[5]} carries, {lw[4]} targets in W{lw[0]}; "
+                                f"{p['n'].split()[-1]} had {pl[-1][5]} carries, {pl[-1][4]} targets)"))
+    out.sort(reverse=True)
+    return "; ".join(x[1] for x in out[:2]) or None
+
 FLAGS = {}
 for n_, (lab, me) in LG.items():
     o, wv = OWN[lab]; out = []
@@ -139,7 +161,8 @@ for n_, (lab, me) in LG.items():
     for k in fall:
         if o.get(k, ("",))[0] != "mine": continue
         p = P[k]; rp = RAT.get((str(n_), k))
-        mine.append(dict(kind="faller", name=p["n"], pos=p["pos"], tm=p["tm"], slot=o[k][1], snaps=fmt(p["sr"]), tshare=tfmt(p["sr"]),
+        mine.append(dict(kind="faller", name=p["n"], pos=p["pos"], tm=p["tm"], slot=o[k][1], snaps=fmt(p["sr"]), tshare=tfmt(p["sr"]), took=gained_by(p),
+                         touches=" · ".join(f"W{w} {c}c/{tg}t" for w, sp, sn, tsh, tg, c in p["sr"][-4:]),
                          last=p["sr"][-1][1], d_s=p.get("f_s", p["d_s"]), d_t=p["d_t"], ratcliffe_ros=f1(rp[1]) if rp else None))
     FLAGS[lab] = out[:6] + mine
 
@@ -160,4 +183,4 @@ J = dict(built=NOW.astimezone(PT).strftime("%a %b %-d %Y %-I:%M %p PT"), through
 json.dump(J, open(os.path.join(REPO, "dispatch_out/snap_watch.json"), "w"), indent=1)
 print(f"SNAP WATCH through week {THRU}: " + " | ".join(f"{lab} {sum(1 for x in v if x['kind']=='riser')} risers, {sum(1 for x in v if x['kind']=='faller')} fallers" for lab, v in FLAGS.items()))
 for lab, v in FLAGS.items():
-    for x in v: print(f"  {lab} {x['kind']:6} {x['name']:22} {x['pos']} {x['tm']:3} {x['snaps']} | tgt {x['tshare']}" + (f" | took from {x['took']}" if x.get("took") else ""))
+    for x in v: print(f"  {lab} {x['kind']:6} {x['name']:22} {x['pos']} {x['tm']:3} {x['snaps']} | tgt {x['tshare']}" + (f" | {'took from' if x['kind']=='riser' else 'taking his work:'} {x['took']}" if x.get("took") else ""))
