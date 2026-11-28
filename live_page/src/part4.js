@@ -157,7 +157,12 @@ const mk = (id) => MK[id] || {};
 function alertsAll(){ return (A && A.items) || []; }
 function aLive(x){ const m = mk(x.id); if (m.deleted || m.cleared) return false;
   /* Nov 16 (Dom): news-sweep cards stay until he deletes or separates them */
-  if (x.kind !== "sweep" && Date.now() - new Date(x.first_seen).getTime() > WEEK) return false; return x.active !== false || x.color === "green"; }
+  if (x.kind !== "sweep" && Date.now() - new Date(x.first_seen).getTime() > WEEK) return false;
+  /* Nov 28 (Dom: "do both of those things"): a red card does NOT disappear just because he's seen it - red means something is still
+     waiting on him, so it stays (marked opened) until he deletes or separates it or the system marks it handled. What DOES drop it:
+     its deadline has passed (lock / waivers) - after that, acting on it is no longer possible, so it leaves the live list an hour later. */
+  if (x.color === "red" && x.deadline_utc && Date.now() - new Date(x.deadline_utc).getTime() > 36e5) return false;
+  return x.active !== false || x.color === "green"; }
 /* Nov 22 (Dom): separated alerts are kept 2 days (was 7) */
 const SEPKEEP = 2 * 864e5;
 function aSep(x){ const m = mk(x.id); return !m.deleted && m.cleared && Date.now() - new Date(m.cleared).getTime() <= SEPKEEP; }
