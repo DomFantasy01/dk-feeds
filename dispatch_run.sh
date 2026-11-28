@@ -149,6 +149,11 @@ python3 "$REPO/live_sync/line_moves.py" "$REPO" "$ROOT/dksys/data/latest/games.c
 # Nov 28 (Dom: "regrade everybody based on the top 250 ... it needs to be updated every week on our chart"): the expert report
 # card, regraded at most every 6 hours (new games only land a few times a week). Needs the experts' file history, so the shallow
 # build clone is deepened back to Week 8 first.
+# Nov 28 (Dom: "we're going to make sure that we're saving all these numbers"): every expert's full list - this week, rest of
+# season and every week ahead - is kept for good in dispatch_out/archive/<Pacific date>/<expert>_scored.csv.gz (the day's last
+# read; earlier days were backfilled from the repo history back to Oct 29). The grading reads history from here and from git.
+AD="$REPO/dispatch_out/archive/$(TZ=America/Los_Angeles date +%Y-%m-%d)"; mkdir -p "$AD"
+for f in ftn clay koerner vegas rotoballer draftsharks drroto gimino; do [ -f "$REPO/dispatch_out/${f}_scored.csv" ] && gzip -c "$REPO/dispatch_out/${f}_scored.csv" > "$AD/${f}_scored.csv.gz"; done
 GR="$REPO/dispatch_out/expert_grades.json"
 if [ ! -f "$GR" ] || [ $(( $(date +%s) - $(stat -c %Y "$GR") )) -gt 21600 ] || ! grep -q '"pool"' "$GR"; then
   git -C "$REPO" fetch -q --shallow-since=2026-10-25 origin main 2>/dev/null || git -C "$REPO" fetch -q --unshallow origin main 2>/dev/null || true
