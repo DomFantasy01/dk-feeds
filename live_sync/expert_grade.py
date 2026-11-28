@@ -39,14 +39,18 @@ cut = {}
 for r in g.itertuples():
     for t in (r.home_team, r.away_team): cut[(int(r.week), t)] = f"{r.gameday}T13:00Z"
 s = pd.read_csv(STATS, low_memory=False)
-s = s[(s.season_type == "REG") & (s.week >= FIRST) & s.position.isin(["QB", "RB", "WR", "TE"]) & s.player_display_name.notna()].fillna(0)
+s = s[(s.season_type == "REG") & s.position.isin(["QB", "RB", "WR", "TE"]) & s.player_display_name.notna()].fillna(0).copy()
 s["key"] = s.player_display_name.map(norm)
 rows = []
 for lg, p in SC.items():
-    pts = price(s, p)
-    for r, a in zip(s.itertuples(), pts):
-        c = cut.get((int(r.week), r.team))
-        if c: rows.append(dict(lg=lg, week=int(r.week), key=r.key, cut=c, act=float(a)))
+    pts = price(s, p).values
+    hist = {}
+    for r, a in sorted(zip(s.itertuples(), pts), key=lambda z: int(z[0].week)):
+        prev = hist.setdefault(r.key, [])
+        c = cut.get((int(r.week), r.team)) if int(r.week) >= FIRST else None
+        # the simple-guess bar (Dom: "use the facts"): his own average over his last 4 games, if he has 2+
+        if c: rows.append(dict(lg=lg, week=int(r.week), key=r.key, pos=r.position, cut=c, act=float(a), Naive=(sum(prev[-4:]) / len(prev[-4:]) if len(prev) >= 2 else np.nan)))
+        prev.append(float(a))
 A = pd.DataFrame(rows)
 for ex, f in EX.items():
     path = f"dispatch_out/{f}_scored.csv"; vals = []
@@ -72,12 +76,43 @@ for ex in NM:
                     byweek={str(w): round(float((x[ex] - x.act).abs().mean()), 2) for w, x in d.groupby("week")}, small=n < 200))
 out.sort(key=lambda x: x["vs_r"])
 for i, x in enumerate(out): x["rank"] = i + 1
+# BY POSITION (Nov 28, Dom: "deploy the experts where they're the best at ... plug the top two or three in to actually be our
+# checks against pickups, drops and future games, including playoffs"). At each position an expert QUALIFIES when he has 50+
+# graded games there, beats the simple guess (the player's own last-4-game average), is no more than 0.30 points a player worse
+# than Ratcliffe on the same players, and doesn't run more than 1.5 points high or low on average. Ratcliffe still decides;
+#   lineup checks   = the best 3 qualifiers besides Ratcliffe (any expert - this week's number is what a lineup needs)
+#   pickup checks   = the qualifiers that post numbers for the weeks ahead (Clay, Draft Sharks - Ratcliffe decides with his rest
+#                     of season); none qualifying = "thin", and the best forward expert stays on as the check with a warning.
+FWD = ("Clay", "Draft Sharks")
+POS = {}
+for ps in ("QB", "RB", "WR", "TE"):
+    d = P[P.pos == ps]; L = []
+    for ex in NM:
+        x = d[d[ex].notna()]
+        if not len(x): continue
+        y = x[x.Naive.notna()]; z = x[x.Ratcliffe.notna()]
+        vs_n = float(((y[ex] - y.act).abs() - (y.Naive - y.act).abs()).mean()) if len(y) else None
+        vs_r = 0.0 if ex == "Ratcliffe" else (float(((z[ex] - z.act).abs() - (z.Ratcliffe - z.act).abs()).mean()) if len(z) else None)
+        n = int(round(len(x) / len(SC))); bias = float((x[ex] - x.act).mean())
+        why = [w for w, bad in (("under 50 games", n < 50), ("doesn't beat the simple guess", vs_n is None or vs_n >= 0),
+                                ("0.30+ worse than Ratcliffe", vs_r is None or vs_r > .30), (f"runs {abs(bias):.1f} {'high' if bias > 0 else 'low'}", abs(bias) > 1.5)) if bad]
+        L.append(dict(name=ex, n=n, miss=round(float((x[ex] - x.act).abs().mean()), 2), vs_r=round(vs_r, 2) if vs_r is not None else None,
+                      vs_naive=round(vs_n, 2) if vs_n is not None else None, bias=round(bias, 2), ok=not why, why=why))
+    L.sort(key=lambda r: (not r["ok"], r["vs_r"] if r["vs_r"] is not None else 9))
+    q = [r["name"] for r in L if r["ok"] and r["name"] != "Ratcliffe"]
+    fq = [r for r in q if r in FWD]
+    fb = next((r["name"] for r in L if r["name"] in FWD), None)
+    POS[ps] = dict(experts=L, lineup_checks=q[:3], pickup_checks=fq[:2] or ([fb] if fb else []), pickup_thin=not fq,
+                   naive_miss=round(float((d.Naive - d.act).abs().mean()), 2) if d.Naive.notna().any() else None, games=int(round(len(d) / len(SC))))
 W = sorted(int(w) for w in P.week.unique()); last = W[-1]
 partial = g[g.week == last].shape[0] < pd.read_csv(GAMES, low_memory=False).query("season == 2026 and week == @last").shape[0]
 J = dict(built=dt.datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%a %b %-d %Y %-I:%M %p PT"),
          weeks=f"Weeks {W[0]}-{last}" + (f" (Week {last}: games played so far)" if partial else ""), pool=f"top {TOP} QB/RB/WR/TE each week",
          scoring="your leagues' scoring (DK1-DK3 share one, DK4 its own - both counted)",
          method=f"Top {TOP} QB/RB/WR/TE each week by the experts' average pregame number; actual points from the NFL stat lines in your scoring; ranked by points missed per player compared with Ratcliffe on the same players.",
-         experts=out)
+         experts=out, positions=POS,
+         position_rule="An expert counts at a position with 50+ graded games there, beating the simple guess (the player's own last-4-game average), no more than 0.30 points a player worse than Ratcliffe, and not running more than 1.5 points high or low. Ratcliffe decides; the best 3 others are the lineup checks; Clay or Draft Sharks, if they qualify, are the pickup/playoff checks (they're the only others with numbers for the weeks ahead).",
+         kd_note="Kickers and defenses: no graded results yet - Ratcliffe decides, Clay checks.")
 json.dump(J, open(os.path.join(REPO, "dispatch_out/expert_grades.json"), "w"), indent=1)
+for ps, v in POS.items(): print(f"  {ps}: lineup checks {', '.join(v['lineup_checks']) or '-'} | pickup checks {', '.join(v['pickup_checks']) or '-'}{' (thin)' if v['pickup_thin'] else ''} | out: " + ", ".join(f"{r['name']} ({'; '.join(r['why'])})" for r in v['experts'] if not r['ok']))
 print(f"EXPERT GRADES {J['weeks']}, {J['pool']}: " + " | ".join(f"{x['rank']} {x['name']} {x['vs_r']:+.2f} ({x['n']})" for x in out))

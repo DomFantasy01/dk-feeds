@@ -44,6 +44,26 @@ WEEKS_BACK, SIZE = 4, 3
 # Either list: a check 2+ points off Ratcliffe = stop and talk, never a filter. RotoBaller stays on the page as a test source.
 ROLES = ("ratcliffe", "drroto", "draftsharks", "vegas")     # lineups: check 1, 2, 3, 4 - Nov 24 PM (Dom: "Ratcliffe and Dr. Roto as the top pillars ... when they disagree, we're going to talk about it"): Dr. Roto = check 2 - Nov 24 (Dom: "Get rid of Koerner"): Draft Sharks (Smola) replaces Koerner as check 2
 PO_ROLES = ("ratcliffe", "clay")                  # pickups and playoffs: check 1 (rest of season), check 2 (Clay Weeks 15-17)
+# Nov 28 2026 (Dom: "deploy the experts where they're the best at ... plug the top two or three in to actually be our checks
+# against pickups, drops and future games, including playoffs"): the checks now come from the expert report card's POSITION
+# grades (dispatch_out/expert_grades.json, live_sync/expert_grade.py - top 250 players a week, regraded as games are played).
+# Ratcliffe still decides. Lineup checks = the best 3 qualifiers at that position; pickup/playoff checks = Clay / Draft Sharks
+# where they qualify. Kickers and defenses (not graded yet) and any missing file fall back to the fixed lists above.
+_ID = {v: k for k, v in NAME.items()}
+POS_LINEUP, POS_PO, POS_THIN = {}, {}, set()
+try:
+    _G = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dispatch_out", "expert_grades.json")))
+    for _ps, _v in (_G.get("positions") or {}).items():
+        POS_LINEUP[_ps] = ("ratcliffe",) + tuple(_ID[n] for n in _v.get("lineup_checks", []) if n in _ID)
+        POS_PO[_ps] = ("ratcliffe",) + tuple(_ID[n] for n in _v.get("pickup_checks", []) if n in _ID)
+        if _v.get("pickup_thin"): POS_THIN.add(_ps)
+except Exception: pass
+if POS_LINEUP:   # the across-the-board lineup list = Ratcliffe + the checks used at the most positions
+    from collections import Counter as _C
+    _c = _C(x for v in POS_LINEUP.values() for x in v[1:])
+    ROLES = ("ratcliffe",) + tuple(x for x, _ in _c.most_common(3))
+def lineup_roles(pos): return POS_LINEUP.get(str(pos).upper(), ROLES)
+def po_roles(pos): return POS_PO.get(str(pos).upper(), PO_ROLES)
 FWD_FALLBACK = ("ratcliffe", "yahoo", "clay", "gotham")   # who stands in for a rest-of-season number when Ratcliffe has none
 TEAMNAME = {"ARI": "Cardinals", "ATL": "Falcons", "BAL": "Ravens", "BUF": "Bills", "CAR": "Panthers", "CHI": "Bears", "CIN": "Bengals",
     "CLE": "Browns", "DAL": "Cowboys", "DEN": "Broncos", "DET": "Lions", "GB": "Packers", "HOU": "Texans", "IND": "Colts", "JAX": "Jaguars",

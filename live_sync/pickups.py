@@ -224,7 +224,7 @@ for fn, ex, rd in (("koerner_scored.csv", "Koerner", "read_pt"), ("vegas_scored.
         if f(r["wk"]) > 0: d[ex] = f(r["wk"])
         READ[ex] = r.get(rd, "")
 # Nov 9 8:07 AM (Dom): every pickup is priced on the TOP 3 by accuracy (last graded week), not Ratcliffe alone - live_sync/panel.py.
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from panel import Panel, NAME as PNAME, ROLES, PO_ROLES
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from panel import Panel, NAME as PNAME, ROLES, PO_ROLES, lineup_roles, po_roles, POS_LINEUP, POS_PO, POS_THIN
 PAN = Panel(ROOT)
 START = PAN.start                                  # first week still ahead
 try: SHARP = (json.load(open(os.path.join(ROOT, "dispatch_out", "sharp_totals.json"))) or {}).get("teams", {})
@@ -395,7 +395,8 @@ def grade(n, key, d, MY, NEED):
     used = PAN.compare(n, key, rep["key"])[2] if rep else list(got)
     for ex in EXPERTS:
         cv = xval(n, key, ex); rv = xval(n, rep["key"], ex) if rep else None
-        base = dict(ex=XNAME[ex], rank=xrank(ex), check=ex in ROLES, role=(ROLES.index(ex) + 1 if ex in ROLES else None), read=XREAD.get(ex, ""))   # Nov 12 (Dom): ✓1 Ratcliffe, ✓2 RotoBaller, ✓3 Vegas
+        _R, _P = lineup_roles(pos), po_roles(pos)   # Nov 28 (Dom): checks by position, from the report card's position grades
+        base = dict(ex=XNAME[ex], rank=xrank(ex), check=ex in _R or ex in _P, role=(_R.index(ex) + 1 if ex in _R else None), po=(_P.index(ex) + 1 if ex in _P else None), read=XREAD.get(ex, ""))   # Nov 12 (Dom): ✓1 Ratcliffe, ✓2 RotoBaller, ✓3 Vegas
         if cv is None: xc.append(dict(base, txt="no number for him", ok=None)); continue
         if rv:
             had += 1; up = cv > rv; agree += up
@@ -457,7 +458,7 @@ def grade(n, key, d, MY, NEED):
                 build=build, po=po, flags=flags, check_stop=chk_flag, week_stop=wk_flag, teamctx=TB)
 
 out = {"built": datetime.datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%a %b %-d %Y %-I:%M %p PT"),
-       "panel": {"order": [PNAME[s] for s in PAN.ranked], "check": [PNAME[s] for s in PAN.members], "check_po": [PNAME.get(s, s.title()) for s in PO_ROLES], "miss": {PNAME[s]: v for s, v in PAN.grades["miss"].items()},
+       "panel": {"order": [PNAME[s] for s in PAN.ranked], "check": [PNAME[s] for s in PAN.members], "check_po": [PNAME.get(s, s.title()) for s in PO_ROLES], "by_pos": {ps: {"lineup": [PNAME[x] for x in POS_LINEUP[ps]], "pickups": [PNAME[x] for x in POS_PO.get(ps, ())], "thin": ps in POS_THIN} for ps in POS_LINEUP}, "miss": {PNAME[s]: v for s, v in PAN.grades["miss"].items()},
                  "waiting": {PNAME[s]: w for s, w in PAN.waiting.items()}, "bias": {PNAME[s]: v for s, v in (PAN.grades.get("bias") or {}).items()}, "pct": {PNAME[s]: v for s, v in (PAN.grades.get("pct") or {}).items()}, "basis": PAN.grades.get("basis", ""), "ungraded": [PNAME[s] for s in PAN.order if s not in PAN.ranked],
                  "week": ("-".join(map(str, [PAN.grades["weeks"][0], PAN.grades["weeks"][-1]])) if PAN.grades["weeks"] else None), "players": PAN.grades["players"], "weeks_ahead": f"{START}-17", "notes": PAN.notes,
                  "others": [dict(name=XNAME[s], miss=WKG[s][0] if WKG[s][1] else None, week=WKG[s][1]) for s in WKO],
