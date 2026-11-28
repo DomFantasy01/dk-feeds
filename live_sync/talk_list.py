@@ -53,7 +53,7 @@ def scored(fn):
             out[(r["lg"], nk(r["name"]))] = r
     except Exception: pass
     return out
-RAT, KOE = scored("ftn_scored.csv"), scored("draftsharks_scored.csv")   # Nov 24 (Dom: "Get rid of Koerner"): Draft Sharks this week in his place
+RAT, KOE = scored("ftn_scored.csv"), scored("koerner_scored.csv")   # Nov 28 (Dom): Draft Sharks dropped - Koerner (best graded) back in this slot
 # Nov 14 (Dom: "shouldn't we automatically just discuss anytime any of these experts come in line"): every expert gets a vote -
 # a free agent goes on the talk list when ANY ONE of Ratcliffe (rest of season), Clay (rest of season), Koerner (this week) or
 # Vegas (this week) has him 15%+ and 2+ points ahead of the starter he'd replace, in this league's scoring. The row says who flagged him.

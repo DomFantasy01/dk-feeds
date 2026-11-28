@@ -33,7 +33,7 @@ for lab, k in KEY.items():
         if s.get('clay') is not None: g = s['clay']
         if rc is None and g is None: continue
         ko = s.get('koerner') if s.get('koerner_src') == 'flabs' else None
-        ds = s.get('draftsharks') if s.get('draftsharks_src') == 'draftsharks' else (rc if rc is not None else g)   # Nov 24 (Dom): Draft Sharks = lineup check 2 (slot 5)   # Oct 29 (Dom): Koerner (FantasyLabs) is slot 2
+        ds = None   # Nov 28 (Dom: "let's just get rid of it"): Draft Sharks dropped - slot 5 stays empty   # Nov 24 (Dom): Draft Sharks = lineup check 2 (slot 5)   # Oct 29 (Dom): Koerner (FantasyLabs) is slot 2
         # Nov 24 (Dom: "how do we know his numbers aren't being used?"): no FantasyLabs number = an empty slot, never Ratcliffe's
         # (or Yahoo's) number shown under Koerner's name - the page then marks Koerner NOT POSTED and leaves him out
         vg = s.get('vegas') if s.get('vegas_src') == 'props' else None   # Nov 7 (Dom): Vegas props are slot 3 (Ratcliffe where no prop)

@@ -116,6 +116,7 @@ function pj0Of(name){ const g = M && M.pj0 && S && M.pj0.w === S.week && M.pj0.l
 const phi = (z) => { const t = 1 / (1 + 0.2316419 * Math.abs(z)), d = 0.3989423 * Math.exp(-z * z / 2);
   const q = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - q : q; };
 function chance(L, src){
+  if (src === "d") return null;   /* Nov 28 (Dom: "let's just get rid of it"): Draft Sharks dropped */
   const pm = (M && M.pm && M.pm[L.key]) || {};
   const anyStarted = [...L.players, ...L.oppPlayers].some(p => isLive(p) || /^(Fin|Final)/i.test((p.when || "").trim()));   /* Nov 11: a man on BYE is not a started game - it flipped DK4 to the as-set read (opponent's empty kicker) and showed 84% instead of 70% */
   if (!anyStarted && src !== "y"){
@@ -653,7 +654,7 @@ function winDial(o){
      Ratcliffe (the same gap that lights the big phone) gets class wxph - its number softly fades in and out. Something to talk through. */
   const xoff = (s3) => ok(X[s3]) && ok(X.r) ? Math.round(X[s3] - X.r) : 0;
   const chip = (s3, lab, tipT) => ok(X[s3]) ? `<div class="wxk${s3 === "y" ? " wxy" : ""}${Math.abs(xoff(s3)) >= 8 ? " wxph" : ""}" data-xal="${SLUG[k]}" data-xe="${XID[s3]}" role="button" tabindex="0" title="${esc(tipT)}${Math.abs(xoff(s3)) >= 8 ? ` ${Math.abs(xoff(s3))} points ${xoff(s3) > 0 ? "above" : "below"} Ratcliffe's ${Math.round(X.r)}% - worth talking through.` : ""} Tap for ${esc(NM[s3])}'s numbers."><span><i class="lf">${s3 === "y" ? '<em class="yd">◆</em>' : ""}${lab}</i><i class="ls">${s3 === "y" ? '<em class="yd">◆</em>' : ""}${LAB[lab] || lab}</i></span><b class="z-${ZF(X[s3])}">${wp2(X[s3])}<small>%</small></b></div>` : `<div class="wxk wxn" title="${esc(NM[s3] || lab)}: Week ${S ? S.week : ""} numbers not posted yet - left out until they are"><span><i class="lf">${lab}</i><i class="ls">${LAB[lab] || lab}</i></span><b>–</b><em>NOT<br>POSTED</em></div>`;
-  const chk = ["d", "c", "b", "v", "k"].filter(s3 => X[s3] !== undefined);
+  const chk = ["c", "b", "v", "k"].filter(s3 => X[s3] !== undefined);
   const yTip = `Yahoo's chance to win this week: ${Math.round(y)}% (the gold diamond on the gauge)${off ? ` · CHECK: Yahoo's own projections (${f1(F.me)} vs ${f1(F.op)}) work out to about ${imp}%` : ""}.`;
   const chips = chip("y", "YAHOO", yTip) + chk.map(s3 => chip(s3, SH[s3], `${NM[s3]}: ${Math.round(X[s3])}% chance to win this week.`)).join("");
   const say = `${ok(X.r) ? "Ratcliffe " + Math.round(X.r) + "%" : "Ratcliffe not posted"}, ${ok(X.o) ? "Dr. Roto " + Math.round(X.o) + "%" : "Dr. Roto not posted"}, Yahoo ${Math.round(y)}% chance to win this week${talk ? " - Ratcliffe and Dr. Roto split by " + Math.abs(split) + " points: talk it through" : ""}`;
@@ -987,7 +988,7 @@ function meters(){
   const prev = prevEntry(), ORK = ourRanks(), OMISS = ourMiss(), OCK = ourCheck(), PCK = ourCheckPO(), OBIAS = ourBias(), OPCT = ourPct();
   /* Nov 9 9:56 AM (Dom): every league's Experts box lists the sources in accuracy order - #1 on top down to #7 - with a green check on the
      top three and nothing under the names; tap the box for the detail (How far off they were) */
-  const OLAB = {g: "GOTHAM", v: "VEGAS", r: "RATCLIFFE", o: "DR. ROTO", d: "DRAFT SHARKS", y: "YAHOO", c: "CLAY", b: "ROTOBALLER"};   /* Nov 24 (Dom: "Get rid of Koerner"): Draft Sharks in his place */
+  const OLAB = {g: "GOTHAM", v: "VEGAS", r: "RATCLIFFE", o: "DR. ROTO", y: "YAHOO", c: "CLAY", b: "ROTOBALLER"};   /* Nov 24 (Dom: "Get rid of Koerner"): Draft Sharks in his place */
   /* Nov 12 4:10 PM (Dom): by role - lineups ✓1 Ratcliffe (decides), ✓2 Koerner, ✓3 Vegas (checks); pickups/playoffs P✓1 Ratcliffe, P✓2 Clay; then the rest by accuracy */
   const CKI = (s2) => { const i = OCK.indexOf(SRCID[s2]); if (i >= 0) return i; const j = PCK.indexOf(SRCID[s2]); return j < 0 ? 99 : 10 + j; };
   /* Nov 28 (Dom: "rearrange all these experts in order of how accurate they are ... the worse accuracy goes to the back"):
@@ -1061,7 +1062,7 @@ function meters(){
     `<section class="frame msec" id="msExp"><span class="lab">Expert Report Card</span><span class="lsub">${esc(ACCT)}</span></section>`; { const xs = $("#msExp"); if (xs){ try { xs.insertAdjacentHTML("beforeend", gradeCard()); } catch(e){ console.error("gradeCard", e); } try { xs.insertAdjacentHTML("beforeend", callsCard()); } catch(e){ console.error("callsCard", e); }  const NMX = {ratcliffe: "Ratcliffe", drroto: "Dr. Roto", draftsharks: "Draft Sharks", koerner: "Koerner", clay: "Clay", vegas: "Vegas", rotoballer: "RotoBaller", yahoo: "Yahoo", gotham: "Gotham"}, oc = ourCheck(), pc = ourCheckPO();
       /* Nov 12 4:10 PM (Dom: "put the check marks so I know which ones we're actually using"): the two lists, always in view */
       { const PG = (M && M.grades && M.grades.positions) || null;
-        xs.insertAdjacentHTML("beforeend", `<div class="cklg">${PG ? `<p><i class="okb okn">&#10003;</i><b>Who checks what (Nov 28):</b> Ratcliffe decides everywhere. Lineup checks by position - ${["QB", "RB", "WR", "TE"].filter(p => PG[p]).map(p => `<b>${p}</b> ${PG[p].lineup_checks.join(", ")}`).join(" · ")}. Pickups, drops and playoffs: Clay checks Ratcliffe's rest of season${["QB", "RB", "WR", "TE"].some(p => PG[p] && PG[p].pickup_thin) ? " (thin where marked)" : ""}. Kickers and defenses: Ratcliffe decides, Clay checks (not graded yet). A check 2+ points off Ratcliffe = stop and talk. The lists move by themselves as the grades update.</p>` : ""}${(() => { const x0 = Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.ds_read || x.ranks_read) || {}; return `<p><i class="okb okp">+</i><b>Reads:</b> Draft Sharks (weeks ahead, reference only) read ${esc(x0.ds_read || "not yet")} · Orginski (FTN ranks, flag when off Ratcliffe by 4+ at QB/TE, 6+ RB, 8+ WR) read ${esc(x0.ranks_read || "not yet")} · Gimino (QB and kicker check) read ${esc((Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.gm_read) || {}).gm_read || "not yet")}.</p>`; })()}</div>`); } }
+        xs.insertAdjacentHTML("beforeend", `<div class="cklg">${PG ? `<p><i class="okb okn">&#10003;</i><b>Who checks what (Nov 28):</b> Ratcliffe decides everywhere. Lineup checks by position - ${["QB", "RB", "WR", "TE"].filter(p => PG[p]).map(p => `<b>${p}</b> ${PG[p].lineup_checks.join(", ")}`).join(" · ")}. Pickups, drops and playoffs: Clay checks Ratcliffe's rest of season${["QB", "RB", "WR", "TE"].some(p => PG[p] && PG[p].pickup_thin) ? " (thin where marked)" : ""}. Kickers and defenses: Ratcliffe decides, Clay checks (not graded yet). A check 2+ points off Ratcliffe = stop and talk. The lists move by themselves as the grades update.</p>` : ""}${(() => { const x0 = Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.ds_read || x.ranks_read) || {}; return `<p><i class="okb okp">+</i><b>Reads:</b> Orginski (FTN ranks, flag when off Ratcliffe by 4+ at QB/TE, 6+ RB, 8+ WR) read ${esc(x0.ranks_read || "not yet")} · Gimino (QB and kicker check) read ${esc((Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.gm_read) || {}).gm_read || "not yet")}.</p>`; })()}</div>`); } }
     fitNames(); }   /* Nov 28: "How far off they were" (last week only) dropped - the report card covers it over five weeks */   /* Nov 8 (Dom): Win probability above Experts; section called just "Experts" */
   const kick = nextKick();
   $("#sch").innerHTML = KEYS.map(k => { const L = lgS(k); if (!L) return ""; const y = chance(L, "y"), pv = prev && prev.lg[k] ? prev.lg[k].y : null;
@@ -1550,7 +1551,7 @@ function ridgeChart(){
      week, with the 50% coin-flip line glowing gold across the floor. Every expert adds a hill at his number; tall narrow peak = they
      agree, low wide ridge = they're split. Gold pin + % = where most experts land (the top of the mountain, not an average); blue line =
      Ratcliffe's own hill; gold diamond = Yahoo. The ranges rise up back to front and replay on the page's motion tour. */
-  const EX = [["r", "Ratcliffe"], ["o", "Dr. Roto"], ["d", "Draft Sharks"], ["c", "Clay"], ["v", "Vegas"], ["b", "RotoBaller"]];
+  const EX = [["r", "Ratcliffe"], ["o", "Dr. Roto"], ["c", "Clay"], ["v", "Vegas"], ["b", "RotoBaller"]];
   const ok = (v) => v !== null && v !== undefined && !isNaN(v), SG = 6.5, hill = (c, q) => Math.exp(-((q - c) ** 2) / (2 * SG * SG));
   const rows = KEYS.map(k => { const L = lgS(k); if (!L) return null; const X = Object.fromEntries(EX.map(([s3]) => [s3, chance(L, s3)]));
     const have = EX.filter(([s3]) => ok(X[s3])); if (have.length < 2) return null; return {k, X, have, y: chance(L, "y")}; }).filter(Boolean);
@@ -1595,7 +1596,7 @@ function ridgeChart(){
 function xChart(){
   const Q = panelQ(), A = (M && M.acc) || {}; if (!Q) return "";
   const ID = {Ratcliffe: "ratcliffe", "Dr. Roto": "drroto", "Draft Sharks": "draftsharks", Clay: "clay", Vegas: "vegas", RotoBaller: "rotoballer", Yahoo: "yahoo", Gotham: "gotham"};
-  const ranked = (Q.order || []).filter(n => ID[n] && Q.miss[n] !== undefined), wait = ["Dr. Roto", "Draft Sharks"].filter(n => !ranked.includes(n));
+  const ranked = (Q.order || []).filter(n => ID[n] && Q.miss[n] !== undefined), wait = ["Dr. Roto"].filter(n => !ranked.includes(n));
   if (!ranked.length) return "";
   const mv = ranked.map(n => Q.miss[n]), lo = Math.min(...mv), hi = Math.max(...mv), base = Math.max(0, Math.floor((lo - .6) * 2) / 2), span = Math.max(.5, hi - base);
   const W = (v) => (14 + 86 * (v - base) / span).toFixed(1);
@@ -1797,25 +1798,25 @@ function expertBars(L, m, k){
   const xp = (m.xp && m.xp.players) || {}, rows = [];
   const PMk = (M && M.pm && M.pm[L.key]) || {}, POk = (M && M.pmown && M.pmown[L.key]) || {};
   const ownOf = (p, i) => { const a = PMk[norm(p.name)]; return a && ((POk[norm(p.name)] || 0) & (1 << i)) && a[i] !== null && a[i] !== undefined ? +a[i] : null; };
-  for (const p of L.players){ const v = xp[p.name] || {}; const vals = {y: +p.proj || null, r: v.r ?? null, k: v.d ?? null, c: v.c ?? null, v: v.v ?? null, o: ownOf(p, 6), b: ownOf(p, 4)};   /* Nov 28 (Dom): Dr. Roto and RotoBaller added - their own numbers only */   /* Nov 24: the k bar is Draft Sharks now (Koerner removed) */
+  for (const p of L.players){ const v = xp[p.name] || {}; const vals = {y: +p.proj || null, r: v.r ?? null, k: null,   /* Nov 28 (Dom): Draft Sharks dropped */ c: v.c ?? null, v: v.v ?? null, o: ownOf(p, 6), b: ownOf(p, 4)};   /* Nov 28 (Dom): Dr. Roto and RotoBaller added - their own numbers only */   /* Nov 24: the k bar is Draft Sharks now (Koerner removed) */
     if ([vals.r, vals.k, vals.c].every(x => x === null)) continue; const ns = [vals.y, vals.r, vals.k, vals.c].filter(x => x !== null); rows.push({n: p.name, slot: p.slot, ...vals, sp: Math.max(...ns) - Math.min(...ns)}); }
   if (!rows.length) return "";
   const mx = Math.max(...rows.flatMap(r => [r.y, r.r, r.k, r.c, r.v, r.o, r.b]).filter(x => x !== null), 5), W = 340, rh = 64, nl = 104, bx = nl + 4, bwid = W - bx - 34;
-  const S4 = [["y", "#EEF1F6", "Y"], ["r", HEX[k], "R"], ["o", "#4FD08A", "DR"], ["k", HEX[k] + "AA", "DS"], ["c", "#8A93A6", "C"], ["v", "#E0A84A", "V"], ["b", "#B48CFF", "RB"]];
+  const S4 = [["y", "#EEF1F6", "Y"], ["r", HEX[k], "R"], ["o", "#4FD08A", "DR"], ["c", "#8A93A6", "C"], ["v", "#E0A84A", "V"], ["b", "#B48CFF", "RB"]];
   let g = "";
   rows.forEach((r, i) => { const y0 = 4 + i * rh;
     if (i % 2 === 0) g += `<rect x="0" y="${y0 - 2}" width="${W}" height="${rh}" fill="#ffffff" opacity=".025" rx="4"/>`;
     g += `<text x="4" y="${y0 + 11}" font-size="9.5" fill="#fff" font-family="Poppins,sans-serif" font-weight="600">${esc(r.n.length > 17 ? r.n.slice(0, 16) + "…" : r.n)}</text><text x="4" y="${y0 + 22}" font-size="7.5" fill="#8A93A6" font-family="Poppins,sans-serif">${esc(r.slot || "")}${r.sp >= 3 ? ' · <tspan fill="#EFD23E" font-weight="700">SPLIT ' + r.sp.toFixed(1) + "</tspan>" : ""}</text>`;
     S4.forEach(([s, col], j) => { const v = r[s]; if (v === null) return; const y = y0 + 1 + j * 8.6, w = Math.max(1.5, bwid * v / mx);
       g += `<rect x="${bx}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="5.6" rx="2.8" fill="${col}"/><text x="${(bx + w + 3).toFixed(1)}" y="${(y + 5.6).toFixed(1)}" font-size="7.4" fill="#C9CFDB" font-family="IBM Plex Mono,monospace">${v.toFixed(1)}</text>`; }); });
-  return `<svg viewBox="0 0 ${W} ${rows.length * rh + 6}" role="img">${g}</svg><div class="key"><span><i style="border-color:#EEF1F6"></i>Yahoo</span><span><i style="border-color:${HEX[k]}"></i>Ratcliffe (leads)</span><span><i style="border-color:${HEX[k]}AA"></i>Draft Sharks</span><span><i style="border-color:#8A93A6"></i>Clay</span><span><i style="border-color:#E0A84A"></i>Vegas</span><span><i style="border-color:#4FD08A"></i>Dr. Roto</span><span><i style="border-color:#B48CFF"></i>RotoBaller</span></div>`;
+  return `<svg viewBox="0 0 ${W} ${rows.length * rh + 6}" role="img">${g}</svg><div class="key"><span><i style="border-color:#EEF1F6"></i>Yahoo</span><span><i style="border-color:${HEX[k]}"></i>Ratcliffe (leads)</span><span><i style="border-color:#8A93A6"></i>Clay</span><span><i style="border-color:#E0A84A"></i>Vegas</span><span><i style="border-color:#4FD08A"></i>Dr. Roto</span><span><i style="border-color:#B48CFF"></i>RotoBaller</span></div>`;
 }
 /* Nov 7 (Dom: "wherever there's a discrepancy maybe we should automatically list the players so we know what the hell is really
    going on"; trigger 5 points): when any source's chance to win this week sits 5+ points from the middle of the five, name the
    men behind it - each man's number from that source against the middle of the other sources, both sides, the biggest first. */
 function whyDiffer(L, k){
   if (settled(L)) return "";
-  const pm = (M && M.pm && M.pm[L.key]) || {}, S5 = [["y", "Yahoo"], ["v", "Vegas"], ["r", "Ratcliffe"], ["d", "Draft Sharks"], ["c", "Clay"]];
+  const pm = (M && M.pm && M.pm[L.key]) || {}, S5 = [["y", "Yahoo"], ["v", "Vegas"], ["r", "Ratcliffe"], ["c", "Clay"]];
   const ch = Object.fromEntries(S5.map(([s]) => [s, chance(L, s)])), med = (a) => { const b = a.filter(x => x !== null && !isNaN(x)).sort((x, y) => x - y); return b.length ? (b.length % 2 ? b[(b.length - 1) / 2] : (b[b.length / 2 - 1] + b[b.length / 2]) / 2) : null; };
   const mid = med(Object.values(ch)), out = [];
   for (const [s, nm] of S5){
@@ -1951,7 +1952,7 @@ function card(k){
   const seats = emptySeats(L);
   const seatHtml = seats.length ? `<div class="seat"><div class="h">EMPTY SEAT</div>${seats.map(p => `<div><b>${esc(p.slot)} ${esc(p.name)}</b> ${p.status ? `<span class="chip r">${esc(p.status)}</span>` : ""} · Yahoo ${f1(p.proj)} · locks ${esc(p.when || "?")}</div>`).join("")}</div>` : "";
   /* the four needles with their move since the last read */
-  const xr = [["y", "YAHOO"], ["v", "VEGAS"], ["r", "RATCLIFFE"], ["d", "DRAFT SHARKS"], ["c", "CLAY"]].map(([s, lab]) => { const v = chance(L, s), p0 = pv ? pv[s] : null;
+  const xr = [["y", "YAHOO"], ["v", "VEGAS"], ["r", "RATCLIFFE"], ["c", "CLAY"]].map(([s, lab]) => { const v = chance(L, s), p0 = pv ? pv[s] : null;
     const mv = p0 === null || p0 === undefined || p0 === v ? "" : `<em class="${v > p0 ? "up" : "dn"}">${v > p0 ? "▲" : "▼"}${Math.abs(v - p0)}</em>`; return v === null ? `<div><b>–</b><span>${lab}</span> <em class="z">not posted</em></div>` : `<div><b>${wp2(v)}%</b><span>${lab}</span> ${mv}</div>`; }).join("");
   const ys = [chance(L, "y"), chance(L, "r"), chance(L, "d"), chance(L, "c")].filter(v => v !== null && !isNaN(v)), yv = chance(L, "v"), split = Math.max(...ys) - Math.min(...ys);
   const anyStart = [...L.players, ...L.oppPlayers].some(started);

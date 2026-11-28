@@ -33,7 +33,7 @@ def snap(path, before):
             except Exception: PARSED[sha] = None
         out = (PARSED[sha], when)
     RL[(path, before)] = out; return out
-EX = {"Ratcliffe": "ftn", "Clay": "clay", "Koerner": "koerner", "Vegas": "vegas", "RotoBaller": "rotoballer", "Draft Sharks": "draftsharks", "Dr. Roto": "drroto"}
+EX = {"Ratcliffe": "ftn", "Clay": "clay", "Koerner": "koerner", "Vegas": "vegas", "RotoBaller": "rotoballer", "Dr. Roto": "drroto"}   # Nov 28: Draft Sharks dropped (Dom)
 g = pd.read_csv(GAMES, low_memory=False); g = g[(g.season == 2026) & (g.game_type == "REG") & (g.week >= FIRST) & g.result.notna()]
 cut = {}
 for r in g.itertuples():
@@ -83,7 +83,7 @@ for i, x in enumerate(out): x["rank"] = i + 1
 #   lineup checks   = the best 3 qualifiers besides Ratcliffe (any expert - this week's number is what a lineup needs)
 #   pickup checks   = the qualifiers that post numbers for the weeks ahead (Clay, Draft Sharks - Ratcliffe decides with his rest
 #                     of season); none qualifying = "thin", and the best forward expert stays on as the check with a warning.
-FWD = ("Clay", "Draft Sharks")
+FWD = ("Clay",)
 POS = {}
 for ps in ("QB", "RB", "WR", "TE"):
     d = P[P.pos == ps]; L = []

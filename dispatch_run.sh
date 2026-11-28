@@ -59,7 +59,7 @@ WB=$(ls "$ROOT"/dksys/data/latest/meter/meter_wk*.json | sed 's/.*_wk\([0-9]*\)\
 python3 "$REPO/live_sync/clay_points.py" "$REPO" "$WB" "$ROOT/dksys/data/latest/meter/meter_wk$WB.json" || echo "!! CLAY skipped - Gotham keeps the third slot"   # Oct 31 2:50 PM (Dom): Mike Clay (ESPN) is the numbers check
 python3 "$REPO/live_sync/vegas_points.py" "$REPO" "$WB" "$ROOT/dksys/data/latest/meter/meter_wk$WB.json" || echo "!! VEGAS skipped - the meters print without the Vegas needle"   # Nov 7 (Dom): the Vegas needle - prop stat lines scored in each league's rules
 python3 "$REPO/live_sync/rotoballer_points.py" "$REPO" "$WB" "$ROOT/dksys/data/latest/meter/meter_wk$WB.json" || echo "!! ROTOBALLER skipped - the meters print without the RotoBaller needle"   # Nov 8 (Dom): RotoBaller on trial ("use it and evaluate later")
-python3 "$REPO/live_sync/ds_meter.py" "$REPO" "$ROOT/dksys/data/latest/meter/meter_wk$WB.json" || echo "!! DRAFT SHARKS needle skipped"   # Nov 24 (Dom): Draft Sharks replaces Koerner as lineup check 2
+# Nov 28 (Dom: "let's just get rid of it"): Draft Sharks dropped - was: "$REPO/live_sync/ds_meter.py" "$REPO" "$ROOT/dksys/data/latest/meter/meter_wk$WB.json"   # Nov 24 (Dom): Draft Sharks replaces Koerner as lineup check 2
 python3 "$REPO/live_sync/drroto_points.py" "$REPO" "$ROOT/dksys/data/latest/meter/meter_wk$WB.json" || echo "!! DR. ROTO needle skipped"   # Nov 24 (Dom): Dr. Roto = pillar 2 beside Ratcliffe on the big dial
 # Nov 4: Brenton removed (Dom) - python3 "$REPO/live_sync/brenton_points.py" "$REPO" "$ROOT/dksys/data/latest/meter/meter_wk$WB.json" "$ROOT/dksys/data/latest/ftn_scored.csv" || echo "!! BRENTON ranking check skipped"   # Brenton: ranking check only
 echo "== 4b expert moves (Oct 25, Dom): who the named experts moved up or down since the last pull and since last week"
@@ -153,7 +153,7 @@ python3 "$REPO/live_sync/line_moves.py" "$REPO" "$ROOT/dksys/data/latest/games.c
 # season and every week ahead - is kept for good in dispatch_out/archive/<Pacific date>/<expert>_scored.csv.gz (the day's last
 # read; earlier days were backfilled from the repo history back to Oct 29). The grading reads history from here and from git.
 AD="$REPO/dispatch_out/archive/$(TZ=America/Los_Angeles date +%Y-%m-%d)"; mkdir -p "$AD"
-for f in ftn clay koerner vegas rotoballer draftsharks drroto gimino; do [ -f "$REPO/dispatch_out/${f}_scored.csv" ] && gzip -c "$REPO/dispatch_out/${f}_scored.csv" > "$AD/${f}_scored.csv.gz"; done
+for f in ftn clay koerner vegas rotoballer drroto gimino; do [ -f "$REPO/dispatch_out/${f}_scored.csv" ] && gzip -c "$REPO/dispatch_out/${f}_scored.csv" > "$AD/${f}_scored.csv.gz"; done
 GR="$REPO/dispatch_out/expert_grades.json"
 if [ ! -f "$GR" ] || [ $(( $(date +%s) - $(stat -c %Y "$GR") )) -gt 21600 ] || ! grep -q '"pool"' "$GR"; then
   git -C "$REPO" fetch -q --shallow-since=2026-10-25 origin main 2>/dev/null || git -C "$REPO" fetch -q --unshallow origin main 2>/dev/null || true
@@ -188,7 +188,7 @@ python3 "$REPO/live_sync/brief_prekick.py" "$REPO/dispatch_out/alerts_build.json
 python3 "$REPO/live_sync/clay_points.py" "$REPO" "$W" "$REPO/dispatch_out/meter_wk$W.json" --no-read || echo "!! CLAY (Live copy) skipped"
 python3 "$REPO/live_sync/vegas_points.py" "$REPO" "$W" "$REPO/dispatch_out/meter_wk$W.json" --no-read || echo "!! VEGAS (Live copy) skipped"
 python3 "$REPO/live_sync/rotoballer_points.py" "$REPO" "$W" "$REPO/dispatch_out/meter_wk$W.json" --no-read || echo "!! ROTOBALLER (Live copy) skipped"
-python3 "$REPO/live_sync/ds_meter.py" "$REPO" "$REPO/dispatch_out/meter_wk$W.json" || echo "!! DRAFT SHARKS (Live copy) skipped"
+# Nov 28 (Dom: "let's just get rid of it"): Draft Sharks dropped - was: "$REPO/live_sync/ds_meter.py" "$REPO" "$REPO/dispatch_out/meter_wk$W.json"
 python3 "$REPO/live_sync/drroto_points.py" "$REPO" "$REPO/dispatch_out/meter_wk$W.json" || echo "!! DR. ROTO (Live copy) skipped"
 # Nov 4: Brenton removed (Dom) - python3 "$REPO/live_sync/brenton_points.py" "$REPO" || echo "!! BRENTON ranking check skipped"
 python3 "$REPO/live_sync/talk_list.py" "$REPO" --brief || echo "!! PLAYERS TO TALK ABOUT section skipped"   # Oct 31 (Dom): pickups, watch list, holes, blocks - first thing in the brief and on Live
