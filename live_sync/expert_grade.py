@@ -33,7 +33,25 @@ def snap(path, before):
             except Exception: PARSED[(path, sha)] = None
         out = (PARSED[(path, sha)], when)
     RL[(path, before)] = out; return out
-EX = {"Ratcliffe": "ftn", "Clay": "clay", "Koerner": "koerner", "Vegas": "vegas", "RotoBaller": "rotoballer", "Dr. Roto": "drroto"}   # Nov 28: Draft Sharks dropped (Dom)
+EX = {"Ratcliffe": "ftn", "Clay": "clay", "Koerner": "koerner", "Vegas": "vegas", "RotoBaller": "rotoballer", "Dr. Roto": "drroto",
+      "Yahoo": "yahoo", "Gotham": "gotham"}   # Nov 28: Draft Sharks dropped (Dom); Nov 28 ~1:55 PM (Dom): Yahoo and Gotham graded too
+# Yahoo's weekly projections live in yahoo_drop/scout/yproj_dk<N>.txt (week|name|team|pos|proj|own, every read committed since
+# Oct 25; Dom's matchup players and the free agents Yahoo lists - not a full top 250, so Yahoo is graded on the players it has).
+# Gotham (the engine) is saved each build to dispatch_out/gotham_scored.csv from Nov 28 on - graded once a week of history builds up.
+YP = {1: "yahoo_drop/scout/yproj_dk1.txt", 4: "yahoo_drop/scout/yproj_dk4.txt"}
+def ysnap(lg, week, before):
+    sha = git("rev-list", "-1", "--before=" + before, REF, "--", YP[lg]).strip()
+    if not sha: return None, None
+    if ("y", sha) not in PARSED:
+        m = {}
+        for ln in git("show", f"{sha}:{YP[lg]}").splitlines():
+            if ln.startswith("#"): continue
+            f = ln.split("|")
+            if len(f) < 5: continue
+            try: m[(int(f[0]), norm(f[1]))] = float(f[4])
+            except ValueError: pass
+        PARSED[("y", sha)] = m
+    return PARSED[("y", sha)], git("show", "-s", "--format=%cI", sha).strip()
 g = pd.read_csv(GAMES, low_memory=False); g = g[(g.season == 2026) & (g.game_type == "REG") & (g.week >= FIRST) & g.result.notna()]
 cut = {}
 for r in g.itertuples():
@@ -55,12 +73,18 @@ A = pd.DataFrame(rows)
 for ex, f in EX.items():
     path = f"dispatch_out/{f}_scored.csv"; vals = []
     for r in A.itertuples():
+        if ex == "Yahoo":
+            m, when = ysnap(r.lg, r.week, r.cut)
+            ok = m is not None and (pd.Timestamp(r.cut) - pd.Timestamp(when)).total_seconds() <= 6 * 86400
+            vals.append(m.get((r.week, r.key), np.nan) if ok else np.nan); continue
         m, when = snap(path, r.cut)
         ok = m is not None and (pd.Timestamp(r.cut) - pd.Timestamp(when)).total_seconds() <= 6 * 86400   # must be that week's read
         vals.append(m.get((r.lg, r.key), np.nan) if ok else np.nan)
     A[ex] = vals
 NM = list(EX)
-A["avg"] = A[NM].mean(axis=1); A = A[A.avg.notna()].copy()
+PART = ("Yahoo", "Gotham")   # partial lists - graded head to head on the players they have, never allowed to shrink the shared pool
+CORE = [x for x in NM if x not in PART]
+A["avg"] = A[CORE].mean(axis=1); A = A[A.avg.notna()].copy()
 A["rk"] = A.groupby(["lg", "week"]).avg.rank(ascending=False, method="first")
 P = A[A.rk <= TOP]
 out = []
@@ -76,12 +100,16 @@ for ex in NM:
                     byweek={str(w): round(float((x[ex] - x.act).abs().mean()), 2) for w, x in d.groupby("week")}, small=n < 200))
 # Nov 28 9:51 AM (Dom): "we weren't going to measure against Ratcliffe ... against the facts." Every expert is scored on the SAME
 # players - the ones every regular expert (200+ games) projected - by points missed vs what actually happened. No baseline expert.
-REG = [x["name"] for x in out if not x["small"]]
+REG = [x["name"] for x in out if not x["small"] and x["name"] not in PART]
 C = P.dropna(subset=REG)
 for x in out:
     c = C[C[x["name"]].notna()] if x["name"] in REG else P[P[x["name"]].notna()].dropna(subset=REG)
     x["fact"] = round(float((c[x["name"]] - c.act).abs().mean()), 2) if len(c) else None
     x["fact_n"] = int(round(len(c) / len(SC)))
+    if x["name"] in PART and len(c):   # head to head: his miss minus the best regular expert's miss on exactly his players
+        gap = float((c[x["name"]] - c.act).abs().mean()) - min(float((c[e] - c.act).abs().mean()) for e in REG)
+        x["gap"] = round(gap, 2); x["fact"] = round(min(y["fact"] for y in out if y["name"] in REG and y.get("fact") is not None) + gap, 2)
+        x["small"] = x["fact_n"] < 200
 out.sort(key=lambda x: (x["small"], x["fact"] if x["fact"] is not None else 99))
 for i, x in enumerate(out): x["rank"] = i + 1
 # BY POSITION (Nov 28, Dom: "deploy the experts where they're the best at ... plug the top two or three in to actually be our
@@ -106,21 +134,31 @@ for ps in ("QB", "RB", "WR", "TE"):
                                 ("0.30+ worse than Ratcliffe", vs_r is None or vs_r > .30), (f"runs {abs(bias):.1f} {'high' if bias > 0 else 'low'}", abs(bias) > 1.5)) if bad]
         L.append(dict(name=ex, n=n, miss=round(float((x[ex] - x.act).abs().mean()), 2), vs_r=round(vs_r, 2) if vs_r is not None else None,
                       vs_naive=round(vs_n, 2) if vs_n is not None else None, bias=round(bias, 2), ok=not why, why=why))
-    reg = [r["name"] for r in L if r["n"] >= 50]; c = d.dropna(subset=reg) if reg else d.iloc[0:0]
+    reg = [r["name"] for r in L if r["n"] >= 50 and r["name"] not in PART]; c = d.dropna(subset=reg) if reg else d.iloc[0:0]
     for r in L:
         cc = c if r["name"] in reg else d[d[r["name"]].notna()].dropna(subset=reg)
         r["fact"] = round(float((cc[r["name"]] - cc.act).abs().mean()), 2) if len(cc) else None
         r["fact_n"] = int(round(len(cc) / len(SC)))
+        r["_cc"] = cc
     bf = min([r["fact"] for r in L if r["name"] in reg and r["fact"] is not None] or [0])
+    for r in L:   # partial lists: put on the same footing - best expert's number + his head-to-head gap on his own players
+        cc = r.pop("_cc")
+        if r["name"] in PART and len(cc) and reg:
+            gap = float((cc[r["name"]] - cc.act).abs().mean()) - min(float((cc[e] - cc.act).abs().mean()) for e in reg)
+            r["gap"] = round(gap, 2); r["fact"] = round(bf + gap, 2)
+            if r["fact_n"] < 50 and "under 50 games" not in r["why"]: r["why"].append("under 50 head-to-head games")
     for r in L:
         r["why"] = [w for w in r["why"] if not w.startswith("0.30+")]
         if r["fact"] is None or r["fact"] - bf > .30: r["why"].append("0.30+ worse than the best on the same players")
         r["ok"] = not r["why"]
     L.sort(key=lambda r: (not r["ok"], r["fact"] if r["fact"] is not None else 9))
-    q = [r["name"] for r in L if r["ok"] and r["name"] != "Ratcliffe"]
+    # Nov 28 ~1:55 PM (Dom, voice: "we don't want just one person" / "if we use all three ... we're looking for just average again"):
+    # NO averaging. The #1 graded expert at the position DECIDES, the next two are CHECKS - a check 2+ points off = stop and talk.
+    # Ratcliffe competes for the spots like everyone else. lineup_checks = [decider, check, check].
+    q = [r["name"] for r in L if r["ok"]]
     fq = [r for r in q if r in FWD]
     fb = next((r["name"] for r in L if r["name"] in FWD), None)
-    POS[ps] = dict(experts=L, lineup_checks=q[:3], pickup_checks=fq[:2] or ([fb] if fb else []), pickup_thin=not fq,
+    POS[ps] = dict(experts=L, decider=(q[0] if q else "Ratcliffe"), lineup_checks=q[:3], pickup_checks=fq[:2] or ([fb] if fb else []), pickup_thin=not fq,
                    naive_miss=round(float((d.Naive - d.act).abs().mean()), 2) if d.Naive.notna().any() else None, games=int(round(len(d) / len(SC))))
 W = sorted(int(w) for w in P.week.unique()); last = W[-1]
 partial = g[g.week == last].shape[0] < pd.read_csv(GAMES, low_memory=False).query("season == 2026 and week == @last").shape[0]

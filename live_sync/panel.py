@@ -54,14 +54,15 @@ POS_LINEUP, POS_PO, POS_THIN = {}, {}, set()
 try:
     _G = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dispatch_out", "expert_grades.json")))
     for _ps, _v in (_G.get("positions") or {}).items():
-        POS_LINEUP[_ps] = ("ratcliffe",) + tuple(_ID[n] for n in _v.get("lineup_checks", []) if n in _ID)
+        # Nov 28 ~2 PM (Dom): the #1 graded expert at the position decides (first), the next two check - Ratcliffe only if he grades in
+        POS_LINEUP[_ps] = tuple(_ID[n] for n in _v.get("lineup_checks", []) if n in _ID) or ("ratcliffe",)
         POS_PO[_ps] = ("ratcliffe",) + tuple(_ID[n] for n in _v.get("pickup_checks", []) if n in _ID)
         if _v.get("pickup_thin"): POS_THIN.add(_ps)
 except Exception: pass
 if POS_LINEUP:   # the across-the-board lineup list = Ratcliffe + the checks used at the most positions
     from collections import Counter as _C
-    _c = _C(x for v in POS_LINEUP.values() for x in v[1:])
-    ROLES = ("ratcliffe",) + tuple(x for x, _ in _c.most_common(3))
+    _c = _C(x for v in POS_LINEUP.values() for x in v)
+    ROLES = tuple(x for x, _ in _c.most_common(4))
 def lineup_roles(pos): return POS_LINEUP.get(str(pos).upper(), ROLES)
 def po_roles(pos): return POS_PO.get(str(pos).upper(), PO_ROLES)
 FWD_FALLBACK = ("ratcliffe", "yahoo", "clay", "gotham")   # who stands in for a rest-of-season number when Ratcliffe has none

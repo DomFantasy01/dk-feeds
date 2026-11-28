@@ -152,8 +152,21 @@ python3 "$REPO/live_sync/line_moves.py" "$REPO" "$ROOT/dksys/data/latest/games.c
 # Nov 28 (Dom: "we're going to make sure that we're saving all these numbers"): every expert's full list - this week, rest of
 # season and every week ahead - is kept for good in dispatch_out/archive/<Pacific date>/<expert>_scored.csv.gz (the day's last
 # read; earlier days were backfilled from the repo history back to Oct 29). The grading reads history from here and from git.
+# Nov 28 ~2 PM (Dom: Yahoo and Gotham graded on the top 250 too): save Gotham's whole this-week list (eng_wk, the engine's raw
+# number before the meter's Yahoo ceiling) each build as dispatch_out/gotham_scored.csv, so expert_grade.py can grade it from git
+# history like the experts. lg 1-4 = DK1-DK4.
+python3 - "$ROOT/dksys/engine" "$REPO/dispatch_out/gotham_scored.csv" <<'PYG' || echo "!! Gotham list not saved"
+import sys, os, pandas as pd
+E, out = sys.argv[1], sys.argv[2]; rows = []
+for i, lab in enumerate(("DKI", "DKII", "DKIII", "DKIV"), 1):
+    f = os.path.join(E, f"gotham_{lab}.csv")
+    if not os.path.exists(f): continue
+    d = pd.read_csv(f)
+    for r in d.itertuples(): rows.append(dict(lg=i, key=r.k, name=r.player, team=r.team, pos=r.pos, wk=r.eng_wk, week=getattr(r, "week", None)))
+if rows: pd.DataFrame(rows).to_csv(out, index=False); print(f"   Gotham list saved for grading: {len(rows)} rows")
+PYG
 AD="$REPO/dispatch_out/archive/$(TZ=America/Los_Angeles date +%Y-%m-%d)"; mkdir -p "$AD"
-for f in ftn clay koerner vegas rotoballer drroto gimino; do [ -f "$REPO/dispatch_out/${f}_scored.csv" ] && gzip -c "$REPO/dispatch_out/${f}_scored.csv" > "$AD/${f}_scored.csv.gz"; done
+for f in ftn clay koerner vegas rotoballer drroto gimino gotham; do [ -f "$REPO/dispatch_out/${f}_scored.csv" ] && gzip -c "$REPO/dispatch_out/${f}_scored.csv" > "$AD/${f}_scored.csv.gz"; done
 GR="$REPO/dispatch_out/expert_grades.json"
 # Nov 28 fix: age comes from the file's last COMMIT, not its disk time - a fresh build checkout stamps every file "now", so the
 # old stat check never saw the card as stale and the grades never rebuilt on their own (stuck at the 9:52 AM hand build).

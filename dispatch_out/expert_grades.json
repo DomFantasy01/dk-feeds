@@ -1,5 +1,5 @@
 {
- "built": "Sat Nov 28 2026 9:52 AM PT",
+ "built": "Sat Nov 28 2026 2:03 PM PT",
  "weeks": "Weeks 8-12 (Week 12: games played so far)",
  "pool": "top 250 QB/RB/WR/TE each week",
  "scoring": "your leagues' scoring (DK1-DK3 share one, DK4 its own - both counted)",
@@ -137,6 +137,34 @@
    "rank": 5
   },
   {
+   "id": "yahoo",
+   "name": "Yahoo",
+   "miss": 5.38,
+   "n": 271,
+   "weeks": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "within5": 55,
+   "bias": 1.18,
+   "vs_r": 0.2,
+   "byweek": {
+    "8": 4.95,
+    "9": 5.76,
+    "10": 6.02,
+    "11": 4.45,
+    "12": 6.26
+   },
+   "small": true,
+   "fact": 6.55,
+   "fact_n": 105,
+   "gap": 0.24,
+   "rank": 6
+  },
+  {
    "id": "drroto",
    "name": "Dr. Roto",
    "miss": 5.06,
@@ -153,7 +181,7 @@
    "small": true,
    "fact": 7.68,
    "fact_n": 49,
-   "rank": 6
+   "rank": 7
   }
  ],
  "positions": {
@@ -208,6 +236,22 @@
      "fact_n": 66
     },
     {
+     "name": "Yahoo",
+     "n": 54,
+     "miss": 8.06,
+     "vs_r": 0.26,
+     "vs_naive": -0.91,
+     "bias": 3.61,
+     "ok": false,
+     "why": [
+      "runs 3.6 high",
+      "under 50 head-to-head games"
+     ],
+     "fact": 8.21,
+     "fact_n": 27,
+     "gap": 0.26
+    },
+    {
      "name": "RotoBaller",
      "n": 67,
      "miss": 8.72,
@@ -238,6 +282,7 @@
      "fact_n": 10
     }
    ],
+   "decider": "Koerner",
    "lineup_checks": [
     "Koerner",
     "Vegas",
@@ -313,6 +358,22 @@
      "fact_n": 96
     },
     {
+     "name": "Yahoo",
+     "n": 57,
+     "miss": 4.87,
+     "vs_r": 0.53,
+     "vs_naive": -0.54,
+     "bias": 0.72,
+     "ok": false,
+     "why": [
+      "under 50 head-to-head games",
+      "0.30+ worse than the best on the same players"
+     ],
+     "fact": 7.27,
+     "fact_n": 23,
+     "gap": 0.78
+    },
+    {
      "name": "Dr. Roto",
      "n": 25,
      "miss": 5.9,
@@ -330,6 +391,7 @@
      "fact_n": 13
     }
    ],
+   "decider": "RotoBaller",
    "lineup_checks": [
     "RotoBaller",
     "Koerner",
@@ -405,6 +467,21 @@
      "fact_n": 123
     },
     {
+     "name": "Yahoo",
+     "n": 100,
+     "miss": 4.73,
+     "vs_r": 0.01,
+     "vs_naive": -0.35,
+     "bias": 0.04,
+     "ok": false,
+     "why": [
+      "under 50 head-to-head games"
+     ],
+     "fact": 5.7,
+     "fact_n": 32,
+     "gap": 0.01
+    },
+    {
      "name": "Dr. Roto",
      "n": 46,
      "miss": 4.26,
@@ -420,10 +497,11 @@
      "fact_n": 18
     }
    ],
+   "decider": "Vegas",
    "lineup_checks": [
     "Vegas",
     "RotoBaller",
-    "Koerner"
+    "Ratcliffe"
    ],
    "pickup_checks": [
     "Clay"
@@ -511,12 +589,29 @@
      ],
      "fact": 5.22,
      "fact_n": 8
+    },
+    {
+     "name": "Yahoo",
+     "n": 60,
+     "miss": 4.54,
+     "vs_r": 0.15,
+     "vs_naive": -0.51,
+     "bias": 1.32,
+     "ok": false,
+     "why": [
+      "under 50 head-to-head games",
+      "0.30+ worse than the best on the same players"
+     ],
+     "fact": 5.54,
+     "fact_n": 23,
+     "gap": 0.79
     }
    ],
+   "decider": "RotoBaller",
    "lineup_checks": [
     "RotoBaller",
     "Clay",
-    "Koerner"
+    "Ratcliffe"
    ],
    "pickup_checks": [
     "Clay"
