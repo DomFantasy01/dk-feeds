@@ -2585,7 +2585,7 @@ function openSheet(slug){ const k = KEYOF[slug], L = lgS(k); if (!L) return; con
   addEventListener("scroll", f, {passive: true}); addEventListener("resize", f); try { new ResizeObserver(f).observe(document.body); } catch (e) { setInterval(f, 2000); } f(); })();
 
 /* Nov 25 3:05 PM (Dom): Battery saver switch in Controls - stays the way he last set it on this device (store = localStorage, safe) */
-(function(){ const set = (on) => { document.documentElement.classList.toggle("calm", !!on); const b = document.getElementById("calmBtn");
+(function(){ const set = (on) => { document.documentElement.classList.toggle("calm", !!on); document.querySelectorAll("svg").forEach(v => { try { on ? v.pauseAnimations() : v.unpauseAnimations(); } catch(_){} }); const b = document.getElementById("calmBtn");
     if (b){ b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = "Battery saver: " + (on ? "on" : "off"); } };
   set(store.get("calm", false));
   document.addEventListener("click", (e) => { const b = e.target.closest && e.target.closest("#calmBtn"); if (!b) return; const on = !document.documentElement.classList.contains("calm"); store.set("calm", on); set(on); });
@@ -2600,4 +2600,8 @@ function openSheet(slug){ const k = KEYOF[slug], L = lgS(k); if (!L) return; con
   ["pointerdown", "keydown"].forEach(ev => addEventListener(ev, wake, {passive: true}));
   let sc = 0; addEventListener("scroll", () => { if (Date.now() - sc > 3000){ sc = Date.now(); wake(); } }, {passive: true});
   document.addEventListener("visibilitychange", () => { if (!document.hidden) wake(); });
-  window.__wake = wake; wake(); })();
+  window.__wake = wake; wake();
+  /* Nov 28 (Dom: "when I push the battery saver on, the flames are all still animating"): the flames are SVG <animate> loops,
+     which CSS can't stop - so whenever Battery saver is on, or the page has settled, every SVG's own animation clock is paused
+     (checked every 2 s, so redrawn cards are caught too) */
+  setInterval(() => { if (H.classList.contains("calm") || H.classList.contains("settled")) smil(false); }, 2000); })();

@@ -1,5 +1,5 @@
 {
- "built": "Sat Nov 28 2026 9:04 AM PT",
+ "built": "Sat Nov 28 2026 9:37 AM PT",
  "weeks": "Weeks 8-12 (Week 12: games played so far)",
  "pool": "top 250 QB/RB/WR/TE each week",
  "scoring": "your leagues' scoring (DK1-DK3 share one, DK4 its own - both counted)",
@@ -8,7 +8,7 @@
   {
    "id": "koerner",
    "name": "Koerner",
-   "miss": 4.8,
+   "miss": 4.83,
    "n": 1105,
    "weeks": [
     8,
@@ -18,22 +18,45 @@
     12
    ],
    "within5": 64,
-   "bias": -0.21,
+   "bias": -0.24,
    "vs_r": -0.03,
    "byweek": {
     "8": 4.8,
-    "9": 4.73,
-    "10": 5.21,
-    "11": 4.48,
+    "9": 4.8,
+    "10": 5.26,
+    "11": 4.49,
     "12": 4.74
    },
    "small": false,
    "rank": 1
   },
   {
+   "id": "rotoballer",
+   "name": "RotoBaller",
+   "miss": 5.09,
+   "n": 582,
+   "weeks": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "within5": 62,
+   "bias": -0.52,
+   "vs_r": -0.01,
+   "byweek": {
+    "9": 5.12,
+    "10": 5.36,
+    "11": 4.5,
+    "12": 5.92
+   },
+   "small": false,
+   "rank": 2
+  },
+  {
    "id": "ratcliffe",
    "name": "Ratcliffe",
-   "miss": 4.87,
+   "miss": 4.88,
    "n": 1072,
    "weeks": [
     8,
@@ -43,40 +66,40 @@
     12
    ],
    "within5": 63,
-   "bias": -0.2,
+   "bias": -0.21,
    "vs_r": 0.0,
    "byweek": {
     "8": 4.87,
-    "9": 4.72,
-    "10": 5.22,
-    "11": 4.57,
+    "9": 4.76,
+    "10": 5.24,
+    "11": 4.58,
     "12": 5.03
    },
    "small": false,
-   "rank": 2
+   "rank": 3
   },
   {
-   "id": "rotoballer",
-   "name": "RotoBaller",
-   "miss": 4.89,
-   "n": 620,
+   "id": "vegas",
+   "name": "Vegas",
+   "miss": 6.1,
+   "n": 473,
    "weeks": [
     9,
     10,
     11,
     12
    ],
-   "within5": 62,
-   "bias": 0.09,
-   "vs_r": 0.01,
+   "within5": 50,
+   "bias": 0.12,
+   "vs_r": 0.02,
    "byweek": {
-    "9": 4.27,
-    "10": 5.22,
-    "11": 4.62,
-    "12": 4.87
+    "9": 5.55,
+    "10": 6.75,
+    "11": 5.28,
+    "12": 7.96
    },
    "small": false,
-   "rank": 3
+   "rank": 4
   },
   {
    "id": "drroto",
@@ -93,36 +116,13 @@
     "12": 5.06
    },
    "small": true,
-   "rank": 4
-  },
-  {
-   "id": "vegas",
-   "name": "Vegas",
-   "miss": 5.04,
-   "n": 732,
-   "weeks": [
-    9,
-    10,
-    11,
-    12
-   ],
-   "within5": 61,
-   "bias": 0.32,
-   "vs_r": 0.06,
-   "byweek": {
-    "9": 4.87,
-    "10": 5.22,
-    "11": 5.13,
-    "12": 4.87
-   },
-   "small": false,
    "rank": 5
   },
   {
    "id": "clay",
    "name": "Clay",
-   "miss": 4.93,
-   "n": 1095,
+   "miss": 4.96,
+   "n": 1094,
    "weeks": [
     8,
     9,
@@ -130,14 +130,14 @@
     11,
     12
    ],
-   "within5": 63,
-   "bias": 0.2,
+   "within5": 62,
+   "bias": 0.15,
    "vs_r": 0.08,
    "byweek": {
     "8": 4.97,
-    "9": 4.92,
-    "10": 5.22,
-    "11": 4.62,
+    "9": 4.99,
+    "10": 5.27,
+    "11": 4.63,
     "12": 4.87
    },
    "small": false,
@@ -147,26 +147,6 @@
  "positions": {
   "QB": {
    "experts": [
-    {
-     "name": "RotoBaller",
-     "n": 68,
-     "miss": 7.93,
-     "vs_r": -0.31,
-     "vs_naive": -1.59,
-     "bias": 0.16,
-     "ok": true,
-     "why": []
-    },
-    {
-     "name": "Vegas",
-     "n": 93,
-     "miss": 7.74,
-     "vs_r": -0.19,
-     "vs_naive": -1.46,
-     "bias": 0.53,
-     "ok": true,
-     "why": []
-    },
     {
      "name": "Koerner",
      "n": 122,
@@ -198,6 +178,16 @@
      "why": []
     },
     {
+     "name": "Vegas",
+     "n": 92,
+     "miss": 7.93,
+     "vs_r": 0.05,
+     "vs_naive": -1.19,
+     "bias": 0.75,
+     "ok": true,
+     "why": []
+    },
+    {
      "name": "Dr. Roto",
      "n": 10,
      "miss": 9.92,
@@ -209,12 +199,24 @@
       "under 50 games",
       "runs 3.3 high"
      ]
+    },
+    {
+     "name": "RotoBaller",
+     "n": 67,
+     "miss": 8.72,
+     "vs_r": 0.54,
+     "vs_naive": -0.74,
+     "bias": 1.15,
+     "ok": false,
+     "why": [
+      "0.30+ worse than Ratcliffe"
+     ]
     }
    ],
    "lineup_checks": [
-    "RotoBaller",
-    "Vegas",
-    "Koerner"
+    "Koerner",
+    "Clay",
+    "Vegas"
    ],
    "pickup_checks": [
     "Clay"
@@ -226,52 +228,52 @@
   "RB": {
    "experts": [
     {
+     "name": "RotoBaller",
+     "n": 150,
+     "miss": 5.0,
+     "vs_r": -0.27,
+     "vs_naive": -0.81,
+     "bias": -1.39,
+     "ok": true,
+     "why": []
+    },
+    {
      "name": "Koerner",
-     "n": 284,
-     "miss": 4.81,
-     "vs_r": -0.04,
+     "n": 286,
+     "miss": 4.79,
+     "vs_r": -0.03,
      "vs_naive": -0.77,
      "bias": -0.64,
      "ok": true,
      "why": []
     },
     {
-     "name": "RotoBaller",
-     "n": 159,
-     "miss": 5.05,
-     "vs_r": -0.01,
-     "vs_naive": -0.54,
-     "bias": -0.26,
-     "ok": true,
-     "why": []
-    },
-    {
      "name": "Ratcliffe",
      "n": 276,
-     "miss": 4.91,
+     "miss": 4.9,
      "vs_r": 0.0,
      "vs_naive": -0.69,
-     "bias": -0.62,
+     "bias": -0.61,
      "ok": true,
      "why": []
     },
     {
      "name": "Vegas",
-     "n": 189,
-     "miss": 5.28,
-     "vs_r": 0.2,
-     "vs_naive": -0.63,
-     "bias": 0.18,
+     "n": 134,
+     "miss": 6.3,
+     "vs_r": 0.06,
+     "vs_naive": -0.94,
+     "bias": -1.02,
      "ok": true,
      "why": []
     },
     {
      "name": "Clay",
-     "n": 282,
-     "miss": 5.1,
+     "n": 284,
+     "miss": 5.09,
      "vs_r": 0.23,
      "vs_naive": -0.53,
-     "bias": 0.25,
+     "bias": 0.24,
      "ok": true,
      "why": []
     },
@@ -291,65 +293,65 @@
     }
    ],
    "lineup_checks": [
-    "Koerner",
     "RotoBaller",
+    "Koerner",
     "Vegas"
    ],
    "pickup_checks": [
     "Clay"
    ],
    "pickup_thin": false,
-   "naive_miss": 5.76,
-   "games": 288
+   "naive_miss": 5.75,
+   "games": 289
   },
   "WR": {
    "experts": [
     {
+     "name": "Vegas",
+     "n": 169,
+     "miss": 5.64,
+     "vs_r": -0.05,
+     "vs_naive": -0.64,
+     "bias": -0.19,
+     "ok": true,
+     "why": []
+    },
+    {
      "name": "Koerner",
      "n": 460,
-     "miss": 4.59,
+     "miss": 4.63,
      "vs_r": -0.01,
-     "vs_naive": -0.47,
-     "bias": -0.45,
+     "vs_naive": -0.46,
+     "bias": -0.49,
      "ok": true,
      "why": []
     },
     {
      "name": "Ratcliffe",
-     "n": 442,
-     "miss": 4.6,
+     "n": 443,
+     "miss": 4.63,
      "vs_r": 0.0,
-     "vs_naive": -0.48,
-     "bias": -0.39,
-     "ok": true,
-     "why": []
-    },
-    {
-     "name": "Clay",
-     "n": 453,
-     "miss": 4.68,
-     "vs_r": 0.04,
-     "vs_naive": -0.42,
-     "bias": -0.06,
-     "ok": true,
-     "why": []
-    },
-    {
-     "name": "Vegas",
-     "n": 305,
-     "miss": 4.73,
-     "vs_r": 0.07,
      "vs_naive": -0.46,
-     "bias": 0.05,
+     "bias": -0.41,
      "ok": true,
      "why": []
     },
     {
      "name": "RotoBaller",
-     "n": 256,
-     "miss": 4.77,
-     "vs_r": 0.09,
-     "vs_naive": -0.6,
+     "n": 236,
+     "miss": 4.97,
+     "vs_r": 0.01,
+     "vs_naive": -0.68,
+     "bias": -0.83,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Clay",
+     "n": 452,
+     "miss": 4.72,
+     "vs_r": 0.04,
+     "vs_naive": -0.41,
      "bias": -0.12,
      "ok": true,
      "why": []
@@ -368,66 +370,56 @@
     }
    ],
    "lineup_checks": [
+    "Vegas",
     "Koerner",
-    "Clay",
-    "Vegas"
+    "RotoBaller"
    ],
    "pickup_checks": [
     "Clay"
    ],
    "pickup_thin": false,
-   "naive_miss": 5.06,
+   "naive_miss": 5.09,
    "games": 460
   },
   "TE": {
    "experts": [
     {
-     "name": "Ratcliffe",
-     "n": 232,
-     "miss": 3.56,
-     "vs_r": 0.0,
-     "vs_naive": -0.55,
-     "bias": 0.27,
+     "name": "RotoBaller",
+     "n": 129,
+     "miss": 3.52,
+     "vs_r": -0.02,
+     "vs_naive": -0.54,
+     "bias": 0.18,
      "ok": true,
      "why": []
     },
     {
-     "name": "Vegas",
-     "n": 145,
-     "miss": 3.65,
-     "vs_r": 0.02,
-     "vs_naive": -0.62,
-     "bias": 0.96,
+     "name": "Ratcliffe",
+     "n": 230,
+     "miss": 3.58,
+     "vs_r": 0.0,
+     "vs_naive": -0.54,
+     "bias": 0.26,
      "ok": true,
      "why": []
     },
     {
      "name": "Koerner",
      "n": 238,
-     "miss": 3.54,
-     "vs_r": 0.03,
+     "miss": 3.59,
+     "vs_r": 0.02,
      "vs_naive": -0.53,
-     "bias": 0.36,
-     "ok": true,
-     "why": []
-    },
-    {
-     "name": "RotoBaller",
-     "n": 137,
-     "miss": 3.43,
-     "vs_r": 0.03,
-     "vs_naive": -0.48,
-     "bias": 0.86,
+     "bias": 0.3,
      "ok": true,
      "why": []
     },
     {
      "name": "Clay",
-     "n": 238,
-     "miss": 3.59,
-     "vs_r": 0.08,
-     "vs_naive": -0.48,
-     "bias": 0.3,
+     "n": 236,
+     "miss": 3.66,
+     "vs_r": 0.09,
+     "vs_naive": -0.46,
+     "bias": 0.21,
      "ok": true,
      "why": []
     },
@@ -443,19 +435,31 @@
       "under 50 games",
       "runs 2.0 high"
      ]
+    },
+    {
+     "name": "Vegas",
+     "n": 78,
+     "miss": 4.58,
+     "vs_r": 0.07,
+     "vs_naive": -0.7,
+     "bias": 2.02,
+     "ok": false,
+     "why": [
+      "runs 2.0 high"
+     ]
     }
    ],
    "lineup_checks": [
-    "Vegas",
+    "RotoBaller",
     "Koerner",
-    "RotoBaller"
+    "Clay"
    ],
    "pickup_checks": [
     "Clay"
    ],
    "pickup_thin": false,
-   "naive_miss": 4.06,
-   "games": 240
+   "naive_miss": 4.11,
+   "games": 238
   }
  },
  "position_rule": "An expert counts at a position with 50+ graded games there, beating the simple guess (the player's own last-4-game average), no more than 0.30 points a player worse than Ratcliffe, and not running more than 1.5 points high or low. Ratcliffe decides; the best 3 others are the lineup checks; Clay or Draft Sharks, if they qualify, are the pickup/playoff checks (they're the only others with numbers for the weeks ahead).",

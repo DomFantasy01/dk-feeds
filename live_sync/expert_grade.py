@@ -25,13 +25,13 @@ def snap(path, before):
     sha = git("rev-list", "-1", "--before=" + before, REF, "--", path).strip(); out = (None, None)
     if sha:
         when = git("show", "-s", "--format=%cI", sha).strip()
-        if sha not in PARSED:
+        if (path, sha) not in PARSED:   # Nov 28 fix: keyed by file AND commit - one commit carries several experts' files
             try:
                 d = pd.read_csv(io.StringIO(git("show", f"{sha}:{path}"))); d["nk"] = d["name"].astype(str).map(norm)
                 if "model_fill" in d: d = d[~d.model_fill.astype(str).str.lower().isin(["true", "1", "yes"])]
-                PARSED[sha] = {(int(a), b): float(v) for a, b, v in zip(d.lg, d.nk, d.wk) if v == v}
-            except Exception: PARSED[sha] = None
-        out = (PARSED[sha], when)
+                PARSED[(path, sha)] = {(int(a), b): float(v) for a, b, v in zip(d.lg, d.nk, d.wk) if v == v}
+            except Exception: PARSED[(path, sha)] = None
+        out = (PARSED[(path, sha)], when)
     RL[(path, before)] = out; return out
 EX = {"Ratcliffe": "ftn", "Clay": "clay", "Koerner": "koerner", "Vegas": "vegas", "RotoBaller": "rotoballer", "Dr. Roto": "drroto"}   # Nov 28: Draft Sharks dropped (Dom)
 g = pd.read_csv(GAMES, low_memory=False); g = g[(g.season == 2026) & (g.game_type == "REG") & (g.week >= FIRST) & g.result.notna()]
