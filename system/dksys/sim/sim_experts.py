@@ -79,20 +79,28 @@ def expert_tables(lgk):
             out[nm] = T; read[nm] = str(X.read_pt.iloc[0] if "read_pt" in X else X.read.iloc[0])
     return out, read
 
+# Nov 28 2026 (Dom: "fix that"): the sim still needs a number for every man in the league to play the games, so where an expert
+# is silent the system's number stands in - but that stand-in is NOT the expert's opinion. Every man now carries "xown" (the weeks
+# this expert really projected him), and a move is only credited to an expert when he projected BOTH the man added and the man
+# dropped (or, for start/sit, both men) - otherwise that expert is "no number", left out of the agreement count, never a vote.
+def real(p, weeks, need=1):
+    """True when this expert posted his own number for p in at least `need` of `weeks`."""
+    return sum(1 for w in weeks if w in (p.get("xown") or [])) >= need
+
 def apply_expert(S, table):
     """returns (teams, pool) with every man's weekly values from this expert; system value where the expert is silent.
     A week the system has at 0 (bye, out, IR) stays 0."""
     filled = [0, 0]
     def fix(p):
         p = dict(p); key = DEFKEY.get(p["name"], p["nfl"]) if p["pos"] == "DEF" else k_(p["name"])
-        v = table.get((key, p["pos"])); wk = dict(p["wk"])
+        v = table.get((key, p["pos"])); wk = dict(p["wk"]); p["xown"] = []    # the weeks this expert really projected him
         for w in WEEKS:
             sysv = wk.get(w, 0.0)
             ev = None if v is None else v.get(w)
             if ev is None or not (ev == ev) or sysv <= 0:
                 filled[1] += 1
                 continue
-            wk[w] = float(ev); filled[0] += 1
+            wk[w] = float(ev); filled[0] += 1; p["xown"].append(w)
         p["wk"] = wk; return p
     teams = {t: [fix(p) for p in R] for t, R in S["teams"].items()}
     pool = [fix(p) for p in S["pool"]]
@@ -177,8 +185,10 @@ def run_league(lgk, noise, n=N, scan=True, top=None):
         built[ex] = (teams, pool)
         b = season_full(L, noise, teams, n)
         b["filled"] = filled
+        nw = str(S["now"]); lu = sim.best_lineup(teams[me], S["slots"], int(S["now"])); st = [teams[me][i] for i in lu if i is not None]
+        b["own_starters"] = [sum(1 for q in st if nw in (q.get("xown") or [])), len(st)]   # how many of Dom's starters he really projected
         res["experts"][ex] = b
-        print(f"  {lgk} {ex:11s} this week {b['week_win'].get(int(S['now']), 0):.0%}  playoffs {b['playoffs']:.1%}  final {b['final']:.1%}  title {b['title']:.1%}  (expert numbers {filled[0]}, system fill {filled[1]})", flush=True)
+        print(f"  {lgk} {ex:11s} this week {b['week_win'].get(int(S['now']), 0):.0%}  playoffs {b['playoffs']:.1%}  final {b['final']:.1%}  title {b['title']:.1%}  (expert numbers {filled[0]}, system fill {filled[1]}; his own number on {b['own_starters'][0]} of your {b['own_starters'][1]} starters)", flush=True)
     if not scan: return res
     # dead spot: Dom's lowest-value bench man by the system's Weeks 12-17 (DK_DROP overrides)
     mine = S["teams"][me]
@@ -193,7 +203,7 @@ def run_league(lgk, noise, n=N, scan=True, top=None):
         if p["pos"] in ("DEF", "K"):        # a defense or kicker replaces Dom's weaker one, not the dead bench spot
             same = [q for q in mine if q["pos"] == p["pos"]]
             if same: dp = min(same, key=worth)["name"]
-        row = dict(add=p["name"], pos=p["pos"], nfl=p["nfl"], acq=p.get("acq", ""), drop=dp, by={})
+        row = dict(add=p["name"], pos=p["pos"], nfl=p["nfl"], acq=p.get("acq", ""), drop=dp, by={}, no_number=[])
         for ex in tables:
             teams, pool = built[ex]
             pa = next(q for q in pool if q["name"] == p["name"])
@@ -201,11 +211,18 @@ def run_league(lgk, noise, n=N, scan=True, top=None):
             R[me] = [q for q in R[me] if q["name"] != dp] + [dict(pa, slot="BN")]
             a = season_full(L, noise, R, n)
             base = res["experts"][ex]
+            fut = [w for w in WEEKS if int(w) >= int(S["now"])]
+            dq = next((q for q in teams[me] if q["name"] == dp), {})
+            if not (real(pa, fut, min(3, len(fut))) and real(dq, fut, min(3, len(fut)))):
+                row["no_number"].append(ex); continue      # silent on the add or the drop: not his opinion, not counted
             row["by"][ex] = dict(playoffs=a["playoffs"] - base["playoffs"], title=a["title"] - base["title"],
                                  week=a["week_win"].get(int(S["now"]), 0) - base["week_win"].get(int(S["now"]), 0),
                                  vals={w: round(pa["wk"].get(w, 0), 1) for w in WEEKS})
+        row["for"] = [ex for ex, v in row["by"].items() if v["title"] > 0.002 or v["playoffs"] > 0.005]
+        row["against"] = [ex for ex, v in row["by"].items() if ex not in row["for"]]
         res["moves"].append(row)
-        print(f"   {p['name']:24s} {p['pos']:3s} drop {dp:20s} " +" | ".join(f"{ex[:5]} t{v['title']*100:+.1f} p{v['playoffs']*100:+.1f}" for ex, v in row["by"].items()), flush=True)
+        print(f"   {p['name']:24s} {p['pos']:3s} drop {dp:20s} " +" | ".join(f"{ex[:5]} t{v['title']*100:+.1f} p{v['playoffs']*100:+.1f}" for ex, v in row["by"].items())
+              + (f" | no number: {', '.join(row['no_number'])}" if row["no_number"] else ""), flush=True)
     return res
 
 if __name__ == "__main__":
