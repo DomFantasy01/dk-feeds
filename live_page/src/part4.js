@@ -2596,7 +2596,7 @@ function openSheet(slug){ const k = KEYOF[slug], L = lgS(k); if (!L) return; con
    motion stops) - the page looks the same, but the phone isn't redrawing it 60 times a second while it sits there. */
 (function(){ let t = null; const H = document.documentElement;
   const smil = (on) => document.querySelectorAll("svg").forEach(v => { try { on ? v.unpauseAnimations() : v.pauseAnimations(); } catch(_){} });
-  const wake = () => { H.classList.remove("settled"); smil(true); clearTimeout(t); t = setTimeout(() => { H.classList.add("settled"); smil(false); }, 20000); };
+  const wake = () => { H.classList.remove("settled"); if (!H.classList.contains("calm")) smil(true); clearTimeout(t); t = setTimeout(() => { H.classList.add("settled"); smil(false); }, 20000); };
   ["pointerdown", "keydown"].forEach(ev => addEventListener(ev, wake, {passive: true}));
   let sc = 0; addEventListener("scroll", () => { if (Date.now() - sc > 3000){ sc = Date.now(); wake(); } }, {passive: true});
   document.addEventListener("visibilitychange", () => { if (!document.hidden) wake(); });
@@ -2604,4 +2604,4 @@ function openSheet(slug){ const k = KEYOF[slug], L = lgS(k); if (!L) return; con
   /* Nov 28 (Dom: "when I push the battery saver on, the flames are all still animating"): the flames are SVG <animate> loops,
      which CSS can't stop - so whenever Battery saver is on, or the page has settled, every SVG's own animation clock is paused
      (checked every 2 s, so redrawn cards are caught too) */
-  setInterval(() => { if (H.classList.contains("calm") || H.classList.contains("settled")) smil(false); }, 2000); })();
+  setInterval(() => { if (H.classList.contains("calm") || H.classList.contains("settled")) smil(false); }, 500); })();
