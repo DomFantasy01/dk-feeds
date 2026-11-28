@@ -1,5 +1,5 @@
 {
- "built": "Sat Nov 28 2026 9:43 AM PT",
+ "built": "Sat Nov 28 2026 9:59 AM PT",
  "panel": {
   "order": [
    "Ratcliffe",
@@ -12,8 +12,8 @@
   ],
   "check": [
    "Ratcliffe",
-   "Vegas",
    "Koerner",
+   "Vegas",
    "RotoBaller"
   ],
   "check_po": [
@@ -22,32 +22,6 @@
   ],
   "by_pos": {
    "QB": {
-    "lineup": [
-     "Ratcliffe",
-     "RotoBaller",
-     "Vegas",
-     "Koerner"
-    ],
-    "pickups": [
-     "Ratcliffe",
-     "Clay"
-    ],
-    "thin": false
-   },
-   "RB": {
-    "lineup": [
-     "Ratcliffe",
-     "Koerner",
-     "RotoBaller",
-     "Vegas"
-    ],
-    "pickups": [
-     "Ratcliffe",
-     "Clay"
-    ],
-    "thin": false
-   },
-   "WR": {
     "lineup": [
      "Ratcliffe",
      "Koerner",
@@ -60,12 +34,38 @@
     ],
     "thin": false
    },
-   "TE": {
+   "RB": {
+    "lineup": [
+     "Ratcliffe",
+     "RotoBaller",
+     "Koerner",
+     "Vegas"
+    ],
+    "pickups": [
+     "Ratcliffe",
+     "Clay"
+    ],
+    "thin": false
+   },
+   "WR": {
     "lineup": [
      "Ratcliffe",
      "Vegas",
      "Koerner",
      "RotoBaller"
+    ],
+    "pickups": [
+     "Ratcliffe",
+     "Clay"
+    ],
+    "thin": false
+   },
+   "TE": {
+    "lineup": [
+     "Ratcliffe",
+     "RotoBaller",
+     "Koerner",
+     "Clay"
     ],
     "pickups": [
      "Ratcliffe",
@@ -119,12 +119,12 @@
   "others": [],
   "reads": {
    "Ratcliffe": "Sat Nov 28 2026 8:27 AM PT",
-   "Vegas": "Sat Nov 28 2026 9:38 AM PT",
    "Koerner": "Sat Nov 28 2026 9:05 AM PT",
-   "RotoBaller": "Sat Nov 28 2026 9:38 AM PT",
-   "Gotham": "Sat Nov 28 2026 09:38 AM PT",
+   "Vegas": "Sat Nov 28 2026 9:56 AM PT",
+   "RotoBaller": "Sat Nov 28 2026 9:56 AM PT",
+   "Gotham": "Sat Nov 28 2026 09:56 AM PT",
    "Yahoo": "Sat Nov 28 2026 9:12 AM PT",
-   "Clay": "Sat Nov 28 2026 9:38 AM PT",
+   "Clay": "Sat Nov 28 2026 9:56 AM PT",
    "Dr. Roto": "Sat Nov 28 2026 6:36 AM PT",
    "Draft Sharks": ""
   }
@@ -133,10 +133,10 @@
   "ratcliffe_read": "Sat Nov 28 2026 8:27 AM PT",
   "expert_reads": {
    "Ratcliffe": "Sat Nov 28 2026 8:27 AM PT",
-   "Clay": "Sat Nov 28 2026 9:38 AM PT",
+   "Clay": "Sat Nov 28 2026 9:56 AM PT",
    "Koerner": "Sat Nov 28 2026 9:05 AM PT",
-   "Vegas": "Sat Nov 28 2026 9:38 AM PT",
-   "RotoBaller": "Sat Nov 28 2026 9:38 AM PT",
+   "Vegas": "Sat Nov 28 2026 9:56 AM PT",
+   "RotoBaller": "Sat Nov 28 2026 9:56 AM PT",
    "Dr. Roto": "Sat Nov 28 2026 6:36 AM PT"
   },
   "nflverse_through_week": 12,
@@ -145,7 +145,7 @@
  },
  "leagues": {
   "1": {
-   "read": "Sat Nov 28 9:37 AM PT",
+   "read": "Sat Nov 28 9:55 AM PT",
    "top": [
     {
      "tier": "WATCH",
@@ -194,16 +194,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -214,12 +204,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "5.7 vs Travis Kelce 8.7 (this week)",
         "ok": false
        },
@@ -229,7 +229,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "7.7 vs Travis Kelce 12.6 (a game ahead)",
         "ok": false
        },
@@ -247,9 +247,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.3 vs Travis Kelce 12.3 (Wks 13-17)",
         "ok": false
        },
@@ -288,7 +288,7 @@
       "week": "Week 13: BYE",
       "short": "TE1 \u00b7 QB Mendoza \u00b7 bye"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -337,16 +337,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -357,12 +347,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.5 vs Travis Kelce 8.7 (this week)",
         "ok": false
        },
@@ -372,7 +372,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "8.5 vs Travis Kelce 12.6 (a game ahead)",
         "ok": false
        },
@@ -390,9 +390,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.4 vs Travis Kelce 12.3 (Wks 13-17)",
         "ok": false
        },
@@ -431,7 +431,7 @@
       "week": "Week 13 vs BUF (#20 matchup)",
       "short": "TE1 \u00b7 QB DeVito \u00b7 vs BUF"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -480,16 +480,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -500,12 +490,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "5.7 vs Travis Kelce 8.7 (this week)",
         "ok": false
        },
@@ -515,7 +515,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "8.4 vs Travis Kelce 12.6 (a game ahead)",
         "ok": false
        },
@@ -533,9 +533,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "7.6 vs Travis Kelce 12.3 (Wks 13-17)",
         "ok": false
        },
@@ -574,7 +574,7 @@
       "week": "Week 13 vs HOU (#29 matchup)",
       "short": "TE1 \u00b7 QB Rudolph \u00b7 vs HOU"
      },
-     "status": "Waivers until Dec 2 (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Waivers until Dec 2 (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -623,32 +623,32 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 4,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "8.2 vs Drake London 14.7 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 2,
+        "role": 3,
         "po": null,
         "read": "Sat Nov 28 2026 9:05 AM PT",
         "txt": "9.6 vs Drake London 14.7 (this week)",
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "8.2 vs Drake London 14.7 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 4,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "8.4 vs Drake London 13.3 (this week)",
         "ok": false
        },
@@ -658,7 +658,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "9.1 vs Drake London 13.7 (a game ahead)",
         "ok": false
        },
@@ -676,9 +676,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": 3,
+        "role": null,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "8.2 vs Drake London 14.9 (Wks 13-17)",
         "ok": false
        },
@@ -717,7 +717,7 @@
       "week": "Week 13 vs PIT (#24 matchup)",
       "short": "WR2 \u00b7 QB Stroud \u00b7 vs PIT"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -766,32 +766,32 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 4,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "6.2 vs Drake London 14.7 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 2,
+        "role": 3,
         "po": null,
         "read": "Sat Nov 28 2026 9:05 AM PT",
         "txt": "6.6 vs Drake London 14.7 (this week)",
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "6.2 vs Drake London 14.7 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 4,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.5 vs Drake London 13.3 (this week)",
         "ok": false
        },
@@ -801,7 +801,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "6.3 vs Drake London 13.7 (a game ahead)",
         "ok": false
        },
@@ -819,9 +819,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": 3,
+        "role": null,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "5.6 vs Drake London 14.9 (Wks 13-17)",
         "ok": false
        },
@@ -860,11 +860,11 @@
       "week": "Week 13 vs LAC (#6 matchup)",
       "short": "WR1 \u00b7 QB Mayfield \u00b7 vs LAC"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     }
    ],
    "needs": [],
-   "pieces_built": "Sat Nov 28 9:38 AM PT",
+   "pieces_built": "Sat Nov 28 9:56 AM PT",
    "kicker_slot": true,
    "pool": {
     "michael mayer": [
@@ -2016,7 +2016,7 @@
    }
   },
   "2": {
-   "read": "Sat Nov 28 9:37 AM PT",
+   "read": "Sat Nov 28 9:55 AM PT",
    "top": [
     {
      "tier": "HOT",
@@ -2064,32 +2064,32 @@
         "ok": true
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 4,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "8.9 vs Chris Rodriguez Jr. 19.8 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 2,
+        "role": 3,
         "po": null,
         "read": "Sat Nov 28 2026 9:05 AM PT",
         "txt": "9.8 vs Chris Rodriguez Jr. 19.9 (this week)",
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": true,
+        "role": 4,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "8.9 vs Chris Rodriguez Jr. 19.8 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 3,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "8.6 vs Chris Rodriguez Jr. 20.6 (this week)",
         "ok": false
        },
@@ -2099,7 +2099,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "10.1 vs Chris Rodriguez Jr. 7.2 (a game ahead)",
         "ok": true
        },
@@ -2119,7 +2119,7 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "11.1 vs Chris Rodriguez Jr. 7.1 (Wks 13-17)",
         "ok": true
        },
@@ -2158,7 +2158,7 @@
       "week": "Week 13 vs DAL (#5 matchup)",
       "short": "RB2 \u00b7 QB Lock \u00b7 vs DAL"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "HOT",
@@ -2207,32 +2207,32 @@
         "ok": true
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 4,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 2,
+        "role": 3,
         "po": null,
         "read": "Sat Nov 28 2026 9:05 AM PT",
         "txt": "6.1 vs Konata Mumpfield 8.2 (this week)",
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 4,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "4.9 vs Konata Mumpfield 8.8 (this week)",
         "ok": false
        },
@@ -2242,7 +2242,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "7.8 (a game ahead; no number for Konata Mumpfield)",
         "ok": null
        },
@@ -2260,9 +2260,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": 3,
+        "role": null,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "4.9 vs Konata Mumpfield 6.4 (Wks 13-17)",
         "ok": false
        },
@@ -2301,7 +2301,7 @@
       "week": "Week 13: BYE",
       "short": "WR3 \u00b7 QB Brissett \u00b7 bye"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -2350,16 +2350,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -2370,12 +2360,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "5.7 vs Travis Kelce 8.7 (this week)",
         "ok": false
        },
@@ -2385,7 +2385,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "7.7 vs Travis Kelce 12.6 (a game ahead)",
         "ok": false
        },
@@ -2403,9 +2403,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.3 vs Travis Kelce 12.3 (Wks 13-17)",
         "ok": false
        },
@@ -2444,7 +2444,7 @@
       "week": "Week 13: BYE",
       "short": "TE1 \u00b7 QB Mendoza \u00b7 bye"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -2493,16 +2493,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -2513,12 +2503,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "8.0 vs Travis Kelce 8.7 (this week)",
         "ok": false
        },
@@ -2528,7 +2528,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "7.8 vs Travis Kelce 12.6 (a game ahead)",
         "ok": false
        },
@@ -2546,9 +2546,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.8 vs Travis Kelce 12.3 (Wks 13-17)",
         "ok": false
        },
@@ -2587,7 +2587,7 @@
       "week": "Week 13: BYE",
       "short": "TE1 \u00b7 QB Brissett \u00b7 bye"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -2636,16 +2636,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "9.8 vs Travis Kelce 10.5 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -2656,12 +2646,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "9.8 vs Travis Kelce 10.5 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "8.5 vs Travis Kelce 8.7 (this week)",
         "ok": false
        },
@@ -2671,7 +2671,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "8.2 vs Travis Kelce 12.6 (a game ahead)",
         "ok": false
        },
@@ -2689,9 +2689,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "9.0 vs Travis Kelce 12.3 (Wks 13-17)",
         "ok": false
        },
@@ -2730,11 +2730,11 @@
       "week": "Week 13 vs TEN (#15 matchup)",
       "short": "TE1 \u00b7 QB Daniels \u00b7 vs TEN"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     }
    ],
    "needs": [],
-   "pieces_built": "Sat Nov 28 9:38 AM PT",
+   "pieces_built": "Sat Nov 28 9:56 AM PT",
    "kicker_slot": true,
    "pool": {
     "jadarian price": [
@@ -3898,7 +3898,7 @@
    }
   },
   "3": {
-   "read": "Sat Nov 28 9:37 AM PT",
+   "read": "Sat Nov 28 9:55 AM PT",
    "top": [
     {
      "tier": "WATCH",
@@ -3947,16 +3947,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -3967,12 +3957,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "5.7 vs T.J. Hockenson 9.9 (this week)",
         "ok": false
        },
@@ -3982,7 +3982,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "7.7 vs T.J. Hockenson 11.0 (a game ahead)",
         "ok": false
        },
@@ -4000,9 +4000,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.3 vs T.J. Hockenson 10.6 (Wks 13-17)",
         "ok": false
        },
@@ -4041,7 +4041,7 @@
       "week": "Week 13: BYE",
       "short": "TE1 \u00b7 QB Mendoza \u00b7 bye"
      },
-     "status": "Waivers until Nov 29 (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Waivers until Nov 29 (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -4090,16 +4090,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -4110,12 +4100,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.5 vs T.J. Hockenson 9.9 (this week)",
         "ok": false
        },
@@ -4125,7 +4125,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "8.5 vs T.J. Hockenson 11.0 (a game ahead)",
         "ok": false
        },
@@ -4143,9 +4143,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.4 vs T.J. Hockenson 10.6 (Wks 13-17)",
         "ok": false
        },
@@ -4184,7 +4184,7 @@
       "week": "Week 13 vs BUF (#20 matchup)",
       "short": "TE1 \u00b7 QB DeVito \u00b7 vs BUF"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -4233,16 +4233,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -4253,12 +4243,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "5.6 vs T.J. Hockenson 9.9 (this week)",
         "ok": false
        },
@@ -4268,7 +4268,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "5.6 vs T.J. Hockenson 11.0 (a game ahead)",
         "ok": false
        },
@@ -4286,9 +4286,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.5 vs T.J. Hockenson 10.6 (Wks 13-17)",
         "ok": false
        },
@@ -4327,7 +4327,7 @@
       "week": "Week 13 vs MIA (#7 matchup)",
       "short": "TE1 \u00b7 QB Nix \u00b7 vs MIA"
      },
-     "status": "Waivers until Dec 2 (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Waivers until Dec 2 (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -4376,32 +4376,32 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 4,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 2,
+        "role": 3,
         "po": null,
         "read": "Sat Nov 28 2026 9:05 AM PT",
         "txt": "6.9 vs Caleb Douglas 9.8 (this week)",
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 4,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.7 vs Caleb Douglas 8.8 (this week)",
         "ok": false
        },
@@ -4411,7 +4411,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "7.7 vs Caleb Douglas 10.9 (a game ahead)",
         "ok": false
        },
@@ -4429,9 +4429,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": 3,
+        "role": null,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.4 vs Caleb Douglas 9.7 (Wks 13-17)",
         "ok": false
        },
@@ -4470,7 +4470,7 @@
       "week": "Week 13 vs MIA (#29 matchup)",
       "short": "WR2 \u00b7 QB Nix \u00b7 vs MIA"
      },
-     "status": "Waivers until Dec 2 (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Waivers until Dec 2 (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -4519,16 +4519,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "7.3 vs T.J. Hockenson 11.6 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -4539,12 +4529,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "7.3 vs T.J. Hockenson 11.6 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "5.5 vs T.J. Hockenson 9.9 (this week)",
         "ok": false
        },
@@ -4554,7 +4554,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "6.8 vs T.J. Hockenson 11.0 (a game ahead)",
         "ok": false
        },
@@ -4572,9 +4572,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "7.3 vs T.J. Hockenson 10.6 (Wks 13-17)",
         "ok": false
        },
@@ -4613,11 +4613,11 @@
       "week": "Week 13 vs LAC (#24 matchup)",
       "short": "TE1 \u00b7 QB Mayfield \u00b7 vs LAC"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     }
    ],
    "needs": [],
-   "pieces_built": "Sat Nov 28 9:38 AM PT",
+   "pieces_built": "Sat Nov 28 9:56 AM PT",
    "kicker_slot": false,
    "pool": {
     "michael mayer": [
@@ -5626,7 +5626,7 @@
    }
   },
   "4": {
-   "read": "Sat Nov 28 9:37 AM PT",
+   "read": "Sat Nov 28 9:55 AM PT",
    "top": [
     {
      "tier": "WATCH",
@@ -5676,32 +5676,32 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 4,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "6.8 vs Jakobi Meyers 15.2 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 2,
+        "role": 3,
         "po": null,
         "read": "Sat Nov 28 2026 9:05 AM PT",
         "txt": "7.6 vs Jakobi Meyers 14.4 (this week)",
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "6.8 vs Jakobi Meyers 15.2 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 4,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "7.4 vs Jakobi Meyers 11.2 (this week)",
         "ok": false
        },
@@ -5711,7 +5711,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "10.4 vs Jakobi Meyers 9.6 (a game ahead)",
         "ok": true
        },
@@ -5729,9 +5729,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": 3,
+        "role": null,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "11.6 vs Jakobi Meyers 11.0 (Wks 13-17)",
         "ok": true
        },
@@ -5770,7 +5770,7 @@
       "week": "Week 13 vs HOU (#8 matchup)",
       "short": "WR2 \u00b7 QB Rudolph \u00b7 vs HOU"
      },
-     "status": "Waivers until Dec 2 (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Waivers until Dec 2 (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "STASH",
@@ -5820,16 +5820,6 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "7.8 vs Travis Kelce 10.5 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
@@ -5840,12 +5830,22 @@
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "7.8 vs Travis Kelce 10.5 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 4,
+        "role": 2,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "7.7 vs Travis Kelce 8.7 (this week)",
         "ok": false
        },
@@ -5855,7 +5855,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "8.5 vs Travis Kelce 12.5 (a game ahead)",
         "ok": false
        },
@@ -5873,9 +5873,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": null,
+        "role": 4,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "8.7 vs Travis Kelce 12.3 (Wks 13-17)",
         "ok": false
        },
@@ -5914,7 +5914,7 @@
       "week": "Week 13 vs DET (#2 matchup)",
       "short": "TE1 \u00b7 QB Penix \u00b7 vs DET"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -5964,32 +5964,32 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 4,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "8.2 vs Jakobi Meyers 15.2 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 2,
+        "role": 3,
         "po": null,
         "read": "Sat Nov 28 2026 9:05 AM PT",
         "txt": "9.4 vs Jakobi Meyers 14.4 (this week)",
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "8.2 vs Jakobi Meyers 15.2 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 4,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "8.4 vs Jakobi Meyers 11.2 (this week)",
         "ok": false
        },
@@ -5999,7 +5999,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "9.0 vs Jakobi Meyers 9.6 (a game ahead)",
         "ok": false
        },
@@ -6017,9 +6017,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": 3,
+        "role": null,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "8.2 vs Jakobi Meyers 11.0 (Wks 13-17)",
         "ok": false
        },
@@ -6058,7 +6058,7 @@
       "week": "Week 13 vs PIT (#24 matchup)",
       "short": "WR2 \u00b7 QB Stroud \u00b7 vs PIT"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -6108,32 +6108,32 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 4,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "8.0 vs Jakobi Meyers 15.2 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 2,
+        "role": 3,
         "po": null,
         "read": "Sat Nov 28 2026 9:05 AM PT",
         "txt": "8.6 vs Jakobi Meyers 14.4 (this week)",
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "8.0 vs Jakobi Meyers 15.2 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 4,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "8.5 vs Jakobi Meyers 11.2 (this week)",
         "ok": false
        },
@@ -6143,7 +6143,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "9.2 vs Jakobi Meyers 9.6 (a game ahead)",
         "ok": false
        },
@@ -6161,9 +6161,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": 3,
+        "role": null,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "7.7 vs Jakobi Meyers 11.0 (Wks 13-17)",
         "ok": false
        },
@@ -6202,7 +6202,7 @@
       "week": "Week 13 vs DEN (#27 matchup)",
       "short": "WR2 \u00b7 QB McCord \u00b7 vs DEN"
      },
-     "status": "Waivers until Nov 29 (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Waivers until Nov 29 (per Sat Nov 28 9:55 AM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -6252,32 +6252,32 @@
         "ok": false
        },
        {
-        "ex": "Vegas",
-        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
-        "check": true,
-        "role": 4,
-        "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
-        "txt": "6.1 vs Jakobi Meyers 15.2 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#5 (6.89 missed a player, Wks 9-12), Week 12 numbers only - not counted",
         "check": true,
-        "role": 2,
+        "role": 3,
         "po": null,
         "read": "Sat Nov 28 2026 9:05 AM PT",
         "txt": "6.6 vs Jakobi Meyers 14.4 (this week)",
         "ok": false
        },
        {
+        "ex": "Vegas",
+        "rank": "#3 (6.88 missed a player, Wks 9-12), Week 12 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Sat Nov 28 2026 9:56 AM PT",
+        "txt": "6.1 vs Jakobi Meyers 15.2 (this week)",
+        "ok": false
+       },
+       {
         "ex": "RotoBaller",
         "rank": "#4 (6.88 missed a player, Wks 10-12), Week 12 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 4,
         "po": null,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "6.5 vs Jakobi Meyers 11.2 (this week)",
         "ok": false
        },
@@ -6287,7 +6287,7 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Sat Nov 28 2026 09:38 AM PT",
+        "read": "Sat Nov 28 2026 09:56 AM PT",
         "txt": "6.3 vs Jakobi Meyers 9.6 (a game ahead)",
         "ok": false
        },
@@ -6305,9 +6305,9 @@
         "ex": "Clay",
         "rank": "#7 (6.93 missed a player, Wks 9-12)",
         "check": true,
-        "role": 3,
+        "role": null,
         "po": 2,
-        "read": "Sat Nov 28 2026 9:38 AM PT",
+        "read": "Sat Nov 28 2026 9:56 AM PT",
         "txt": "5.6 vs Jakobi Meyers 11.0 (Wks 13-17)",
         "ok": false
        },
@@ -6346,13 +6346,13 @@
       "week": "Week 13 vs LAC (#6 matchup)",
       "short": "WR1 \u00b7 QB Mayfield \u00b7 vs LAC"
      },
-     "status": "Free agent (per Sat Nov 28 9:37 AM PT read - confirm live)"
+     "status": "Free agent (per Sat Nov 28 9:55 AM PT read - confirm live)"
     }
    ],
    "needs": [
     "A steady second wide receiver (short Weeks 13)"
    ],
-   "pieces_built": "Sat Nov 28 9:38 AM PT",
+   "pieces_built": "Sat Nov 28 9:56 AM PT",
    "kicker_slot": true,
    "pool": {
     "dk metcalf": [
