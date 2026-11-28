@@ -208,8 +208,14 @@ def source(name, t, schedule_hours, note="", level_if_old="gold", by_read=False)
     SOURCES.append({"source": name, "as_of": pt(t), "age": a, "level": lvl, "note": note})
     if lvl in ("red", "gold"): HEALTH.append((lvl, name, f"as of {pt(t)} ({a}) - {note}"))
 for k, v in (M.get("sources") or {}).items():
-    hrs = {"yahoo_matchups": 6, "yahoo_rosters": 6, "yahoo_all_teams": 24, "yahoo_standings": 24, "nfl_schedule": 24}.get(k, 12)
-    lvl_old = "red" if k in ("yahoo_matchups", "yahoo_rosters") else "gold"
+    # Nov 28 (Dom: "We just did this yesterday and you told me everything was up to date. Now ... Ratcliffe 28 hours. Something's
+    # wrong"): FTN signed Dom out Friday noon and every Ratcliffe read failed quietly - only a gold note. Ratcliffe decides, so a
+    # Ratcliffe read older than 14 hours is now RED (NO-GO) with the likely cause named. Draft Sharks is read Sun/Tue/Fri, so it is
+    # judged against that schedule (50 h), not 12 - its 24-hour Saturday age was a false alarm. Dr. Roto is read by hand: 30 h.
+    hrs = {"yahoo_matchups": 6, "yahoo_rosters": 6, "yahoo_all_teams": 24, "yahoo_standings": 24, "nfl_schedule": 24,
+           "ratcliffe": 14, "draftsharks": 50, "drroto": 30}.get(k, 12)
+    lvl_old = "red" if k in ("yahoo_matchups", "yahoo_rosters", "ratcliffe") else "gold"
+    if k == "ratcliffe": v = dict(v, note=(v.get("note") or "") + " - if this is stale, FTN has most likely signed Dom out of Chrome: sign in at ftnfantasy.com")
     st = v.get("status", "")
     source({"yahoo_matchups": "Yahoo matchups (scores, starters)", "yahoo_rosters": "Yahoo rosters (all teams)",
             "yahoo_all_teams": "Yahoo win % (all teams)", "yahoo_standings": "Yahoo standings", "nfl_schedule": "NFL schedule",
