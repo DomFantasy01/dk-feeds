@@ -17,9 +17,9 @@ def norm(n):
     n = re.sub(r"[.']", '', n).replace('-', ' ').strip(); n = re.sub(r'\s+(jr|sr|ii|iii|iv|v)\.?$', '', n, flags=re.I)
     return ' '.join(n.lower().split())
 o = lambda n: f"{n}{'th' if 10 <= n % 100 <= 20 else {1:'st',2:'nd',3:'rd'}.get(n % 10, 'th')}"
-pm = {}
+pm = {}; pmown = {}
 for lab, k in KEY.items():
-    L = M['leagues'][lab]; d = {}
+    L = M['leagues'][lab]; d = {}; own = {}
     for s in L['starters']['me'] + L['starters']['op']:
         # Oct 28 (Dom): Ratcliffe leads. pm = [RATCLIFFE, GOTHAM] - slot 0 drives the page's lead needle, slot 1 the second.
         # Sleeper is off the meters. K and DEF use Ratcliffe in both (Gotham has no kicker/defense model).
@@ -39,6 +39,9 @@ for lab, k in KEY.items():
         vg = s.get('vegas') if s.get('vegas_src') == 'props' else None   # Nov 7 (Dom): Vegas props are slot 3 (Ratcliffe where no prop)
         rb = s.get('rotoballer') if s.get('rotoballer_src') == 'rotoballer' else None   # Nov 8 (Dom): RotoBaller on trial - slot 4 (Ratcliffe where not listed)
         dr = s.get('drroto') if s.get('drroto_src') == 'drroto' else (rc if rc is not None else g)   # Nov 24 (Dom): Dr. Roto = pillar 2 beside Ratcliffe (slot 6)
+        # Nov 28 (Dom: "as accurate as possible"): which slots are the expert's OWN number (bit i = slot i) - a stand-in is never shown as his
+        own[norm(s['player'])] = sum(1 << i for i, x in enumerate((rc, s.get('clay'), ko, vg, rb, s.get('draftsharks') if s.get('draftsharks_src') == 'draftsharks' else None,
+                                                                    s.get('drroto') if s.get('drroto_src') == 'drroto' else None)) if x is not None)
         d[norm(s['player'])] = [rc if rc is not None else g, g, ko, vg if vg is not None else (rc if rc is not None else g), rb if rb is not None else (rc if rc is not None else g), ds, dr]
     # Nov 24: same rule for Vegas and RotoBaller - they stand in Ratcliffe's number only for a man they don't list; when they list
     # NOBODY in this league this week (props not posted yet), the whole slot is empty and the page shows them NOT POSTED
@@ -46,7 +49,7 @@ for lab, k in KEY.items():
         _real = [s for s in L['starters']['me'] + L['starters']['op'] + L.get('bench', []) if s.get(_col + '_src') == _src and s.get(_col) is not None]
         if not _real:
             for _v in d.values(): _v[_i] = None
-    pm[k] = d
+    pm[k] = d; pmown[k] = own
     lg = cur['leagues'].setdefault(k, {})
     lg['rec'] = L['record']; lg['oppRec'] = L['opp_record']; lg['opp'] = L['opp'].upper()
     lg['pieces'] = L.get('pieces') or []; lg['pieces_set'] = L.get('pieces_set')   # Oct 23 (Dom): Missing Pieces
@@ -59,7 +62,7 @@ for lab, k in KEY.items():
     lg['pieces_check'] = L.get('pieces_check')   # Oct 25 (Dom): each piece re-tested against the live roster every build   # Oct 25 (Dom): who the named experts moved up / down (expert_moves.py)
     lg['std'] = ([["DIVISION", o(L['div_rank'])], ["LEAGUE", o(L['rank'])]] if L.get('div_rank')
                  else [["POINTS FOR", o(L['pf_rank'])], ["LEAGUE", o(L['rank'])]])
-cur['pm'] = pm
+cur['pm'] = pm; cur['pmown'] = pmown
 # Oct 28 (Dom): THE SIMULATOR ON LIVE - playoff odds for the season, this week's chance, and the tested moves, per league card
 try:
     import os as _os2
