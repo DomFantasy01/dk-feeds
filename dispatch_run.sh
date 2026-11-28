@@ -146,6 +146,14 @@ if [ -f "$ROOT/cand/scoreboard.py" ]; then python3 "$ROOT/cand/scoreboard.py" "$
 echo "== 6b SNAP WATCH (Nov 27, Dom: growth, players taking over for other players) - snap share + target share, free nflverse"
 python3 "$REPO/live_sync/snap_watch.py" "$REPO" "$ROOT/dksys/gate/fresh/snap_counts_2026.csv" "$ROOT/dksys/gate/fresh/stats_player_week_2026.csv" > "$ROOT/snap_watch.log" 2>&1 && head -1 "$ROOT/snap_watch.log" || { echo "!! SNAP WATCH skipped - the Radar runs without it"; tail -3 "$ROOT/snap_watch.log"; }
 python3 "$REPO/live_sync/line_moves.py" "$REPO" "$ROOT/dksys/data/latest/games.csv" > "$ROOT/line_moves.log" 2>&1 && head -1 "$ROOT/line_moves.log" || { echo "!! LINE MOVES skipped"; tail -3 "$ROOT/line_moves.log"; }
+# Nov 28 (Dom: "regrade everybody based on the top 250 ... it needs to be updated every week on our chart"): the expert report
+# card, regraded at most every 6 hours (new games only land a few times a week). Needs the experts' file history, so the shallow
+# build clone is deepened back to Week 8 first.
+GR="$REPO/dispatch_out/expert_grades.json"
+if [ ! -f "$GR" ] || [ $(( $(date +%s) - $(stat -c %Y "$GR") )) -gt 21600 ] || ! grep -q '"pool"' "$GR"; then
+  git -C "$REPO" fetch -q --shallow-since=2026-10-25 origin main 2>/dev/null || git -C "$REPO" fetch -q --unshallow origin main 2>/dev/null || true
+  python3 "$REPO/live_sync/expert_grade.py" "$REPO" "$ROOT/dksys/gate/fresh/stats_player_week_2026.csv" "$ROOT/dksys/data/latest/games.csv" > "$ROOT/expert_grade.log" 2>&1 && tail -1 "$ROOT/expert_grade.log" || { echo "!! EXPERT GRADES skipped - the last report card stays"; tail -3 "$ROOT/expert_grade.log"; }
+fi
 echo "== 7 the Radar (live news, per league)"
 if (cd "$ROOT/dksys/radar" && python3 radar_data.py && python3 radar_pages.py "$REPO/dispatch_out/DK_Radar_Wk${W}_latest.pdf"); then
   cp "$ROOT/dksys/data/latest/radar/radar_wk$W.json" "$REPO/dispatch_out/"; rm -f "$REPO/dispatch_out/RADAR_FAILED.txt"
