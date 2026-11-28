@@ -2427,4 +2427,15 @@ html.calm .clall *{animation:none !important}
 @keyframes fmign{0%{transform:scale(.3,0)}60%{transform:scale(1.06,1.08)}100%{transform:scale(1,1)}}
 html.calm .fmall *{animation:none !important}
 html.calm .fmall animate{display:none}
+/* Nov 28: expert report card */
+.gcard .gcols,.gcard .grow{display:grid;grid-template-columns:minmax(86px,1.1fr) minmax(70px,2fr) 58px 74px;gap:6px;align-items:center}
+.gcard .gcols{font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#7F8AA3;margin:2px 0 4px}
+.gcard .grow{padding:4px 0;border-top:1px solid rgba(140,160,210,.12);font-size:12px}
+.gcard .gn b{display:inline-block;width:16px;color:#8C97B0}.gcard .gbest .gn{color:#3DDC84;font-weight:800}
+.gcard .gbar{position:relative;height:14px;border-radius:5px;background:rgba(255,255,255,.06);overflow:hidden;display:flex;align-items:center}
+.gcard .gbar>span{height:100%;border-radius:5px;background:linear-gradient(90deg,#F5B83D,#FF6B6B)}.gcard .gbest .gbar>span{background:#3DDC84}.gcard .gbar em{font-style:normal;font-weight:800;font-size:11px;margin-left:6px;color:#EEF1F6;white-space:nowrap}.gcard .gsmall .gbar>span{opacity:.45}
+.gcard .gv{position:absolute;opacity:0}.gcard .gbar+.gv{position:static;opacity:1;font-weight:700;color:#EEF1F6;margin-left:-4px;display:none}
+.gcard .gvs{text-align:right;font-weight:700;color:#C9D1E3}.gcard .gvs.w{color:#FF8A8A}.gcard .gvs.b{color:#3DDC84}
+.gcard .gs{text-align:right;font-size:10px;color:#8C97B0}
+.gcard .grow .gbar::after{content:none}
 </style>

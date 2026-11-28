@@ -426,6 +426,8 @@ try:
         _ln = _sw.get('lines') or {}
         cur['snaps'] = {'built': _sw.get('built'), 'thru': _sw.get('through_week'), 'p': {k: [v['s'], v['t']] for k, v in _ln.items() if k in _want}}
         print('snaps on Live:', len(cur['snaps']['p']), 'players through week', _sw.get('through_week'))
+    _gr = _rider('expert_grades.json')   # Nov 28 (Dom): the expert report card
+    if _gr: cur['grades'] = _gr
     _lm = _rider('line_moves.json')
     if _lm: cur['lines'] = {'built': _lm.get('built'), 'moves': [{k: m[k] for k in ('team', 'wk', 'opp', 'first', 'now', 'move', 'first_at')} for m in (_lm.get('moves') or [])[:16]]}
 except Exception as _e9: print('snaps/lines skipped:', str(_e9)[:120])

@@ -1046,6 +1046,7 @@ function meters(){
   $("#meters2").innerHTML = (() => { try { return battleChart(); } catch(e){ console.error("battleChart", e); return ""; } })() + SEC("msExp", "Experts &amp; Sources", esc(ACCT), "c"); { const xs = $("#msExp"); if (xs){  const NMX = {ratcliffe: "Ratcliffe", drroto: "Dr. Roto", draftsharks: "Draft Sharks", koerner: "Koerner", clay: "Clay", vegas: "Vegas", rotoballer: "RotoBaller", yahoo: "Yahoo", gotham: "Gotham"}, oc = ourCheck(), pc = ourCheckPO();
       /* Nov 12 4:10 PM (Dom: "put the check marks so I know which ones we're actually using"): the two lists, always in view */
       if (oc.length || pc.length) xs.insertAdjacentHTML("beforeend", `<div class="cklg">${oc.length ? `<p><i class="okb okn">&#10003;</i><b>Lineups:</b> ${NMX[oc[0]]} decides; ${oc.slice(1).map(id => NMX[id] || id).join(" and ")} check him.</p>` : ""}${pc.length ? `<p><i class="okb okp">P&#10003;</i><b>Pickups &amp; playoffs:</b> ${NMX[pc[0]]}'s rest of season decides; ${pc.slice(1).map(id => (NMX[id] || id) + "'s rest of season and Weeks 15-17").join(" and ")} check him. 2+ points apart = stop and talk. Talk list: anyone ONE expert likes (Ratcliffe, Clay, Draft Sharks or Vegas) goes on it, with who flagged him.</p>` : ""}${(() => { const x0 = Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.ds_read || x.ranks_read) || {}; return `<p><i class="okb okp">+</i><b>Look-ahead &amp; flags:</b> Draft Sharks (free; lineup check 2 this week in Koerner's place, and Weeks ahead through 18 beside Clay) read ${esc(x0.ds_read || "not yet")} · Orginski (FTN ranks, flag when off Ratcliffe by 4+ at QB/TE, 6+ RB, 8+ WR) read ${esc(x0.ranks_read || "not yet")}.</p><p><i class="okb ${Object.values(M && M.leagues || {}).some(l => (l.xp || {}).gm_read) ? "okn" : "okp"}">${Object.values(M && M.leagues || {}).some(l => (l.xp || {}).gm_read) ? "&#10003;" : "&#8230;"}</i><b>QB &amp; kicker check:</b> Chris Gimino (FantasyLabs, in your subscription; FantasyPros 2026 #4 at QB, #8 at kicker) - his number shows beside Ratcliffe's on quarterbacks and kickers; 2+ points apart = &#9873; talk it through. Read ${esc((Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.gm_read) || {}).gm_read || "not yet - comes with the next FantasyLabs read")}.</p>`; })()}</div>`); }
+    if (xs) { try { xs.insertAdjacentHTML("beforeend", gradeCard()); } catch(e){ console.error("gradeCard", e); } }
     if (xs) xs.insertAdjacentHTML("beforeend", accTable().replace('<details class="fold accf"', `<details class="fold accf"${ACCSHOW ? "" : " hidden"}`)); fitNames(); }   /* Nov 8 (Dom): Win probability above Experts; section called just "Experts" */
   const kick = nextKick();
   $("#sch").innerHTML = KEYS.map(k => { const L = lgS(k); if (!L) return ""; const y = chance(L, "y"), pv = prev && prev.lg[k] ? prev.lg[k].y : null;
@@ -1601,6 +1602,22 @@ function xChart(){
     <div class="xcols"><span>Points missed per player · shorter = closer</span><span>Wk 8→11</span><span>Last read</span></div>
     ${ranked.map(row).join("")}${wait.map(wrow).join("")}
     <p class="xft">▲ usually projects high · ▼ usually low · &#10003;1 decides lineups · Pillar 2 = Dr. Roto, talk when he splits from Ratcliffe by 8+ · ✓ lineup check · P✓ pickups &amp; playoffs</p></div>`;
+}
+/* Nov 28 (Dom: "grade all my experts again ... I want to see what happened ... add that right next to the chart that I'm looking at
+   these experts on"): the REPORT CARD - all seven experts and Yahoo graded against what your players actually scored (Yahoo's actual
+   points, your leagues' scoring), shortest bar = closest. Ranked head-to-head against Ratcliffe on the same players, so a short sample
+   (Dr. Roto, Draft Sharks) isn't flattered. From dispatch_out/expert_grades.json via the Live sync. */
+function gradeCard(){
+  const G = (M && M.grades) || null; if (!G || !(G.experts || []).length) return "";
+  const X = G.experts, top = Math.max(.05, ...X.map(x => x.vs_r || 0));
+  const W = (v) => Math.max(3, Math.min(80, (v || 0) / top * 80)).toFixed(0);
+  const row = (x) => `<div class="grow${x.rank === 1 ? " gbest" : ""}${x.small ? " gsmall" : ""}" title="${esc(`${x.name}: ${x.miss.toFixed(2)} points missed per player on ${x.n} players, Weeks ${x.weeks.join(", ")}; ${x.within5}% within 5 points; usually projects ${x.bias >= 0 ? "high" : "low"} by ${Math.abs(x.bias).toFixed(1)}; on the same players as Ratcliffe ${x.vs_r === 0 ? "-" : (x.vs_r > 0 ? x.vs_r.toFixed(2) + " points worse" : Math.abs(x.vs_r).toFixed(2) + " points better")}`)}">
+      <span class="gn"><b>${x.rank}</b>${esc(x.name)}</span><span class="gbar"><span style="width:${W(x.vs_r)}%"></span><em>${x.id === "ratcliffe" ? "best" : (x.vs_r > 0 ? "+" : "−") + Math.abs(x.vs_r).toFixed(2)}</em></span>
+      <span class="gvs">${x.miss.toFixed(2)}</span><span class="gs">${x.n} · Wk ${x.weeks.length > 1 ? x.weeks[0] + "–" + x.weeks[x.weeks.length - 1] : x.weeks[0]}${x.small ? " · small" : ""}</span></div>`;
+  return `<div class="xchart gcard"><div class="xhd"><b>Report card - who's been right</b><span>${esc(G.weeks || "")} · graded ${esc((G.built || "").replace(/ 2026/, ""))}</span></div>
+    <div class="gcols"><span>Expert</span><span>Extra points missed vs Ratcliffe · shorter = better</span><span>Missed per player</span><span>Players · weeks</span></div>
+    ${X.map(row).join("")}
+    <p class="xft">Graded on what your players actually scored in your leagues. The bar = on the exact same players, how many more points per player that expert missed than Ratcliffe - the fair comparison, and the order. "Missed per player" is each one's own average, but over different players, so don't compare those straight across. "small" = too few players to trust yet (Dr. Roto has only this week's early games; Draft Sharks two weeks).</p></div>`;
 }
 function accTable(){
   /* Nov 9 8:55 AM (Dom): "How far off they were" folds up into Experts & Sources (closed until tapped); 1-7 best on top,
