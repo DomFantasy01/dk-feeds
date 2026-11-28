@@ -2438,6 +2438,17 @@ html.calm .fmall animate{display:none}
 .gcard .gvs{text-align:right;font-weight:700;color:#C9D1E3}.gcard .gvs.w{color:#FF8A8A}.gcard .gvs.b{color:#3DDC84}
 .gcard .gs{text-align:right;font-size:10px;color:#8C97B0}
 .gcard .grow .gbar::after{content:none}
+.gcard .gtw{overflow-x:auto;margin:2px -2px 0}.gcard .gtab{width:100%;border-collapse:collapse;font-size:12px}
+.gcard .gtab th{font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#7F8AA3;font-weight:700;text-align:center;padding:2px 3px 4px}.gcard .gtab th:first-child{text-align:left}
+.gcard .gtab td{padding:5px 3px;border-top:1px solid rgba(140,160,210,.12);text-align:center;white-space:nowrap}
+.gcard .gtab td.gn{text-align:left}.gcard .gtab td.gn b{display:inline-block;width:14px;color:#8C97B0}
+.gcard .gtab td.go{min-width:78px}.gcard .gtab td.go .gbar{height:8px;width:100%;display:block}.gcard .gtab td.go .gbar>span{display:block}.gcard .gtab td.go em{font-style:normal;font-weight:800;font-size:11px}
+.gcard .gtab td.gc{font-weight:700;color:#C9D1E3;border-radius:6px}.gcard .gtab td.gc.use{color:#3DDC84;background:rgba(61,220,132,.1)}.gcard .gtab td.gc.use i{font-style:normal;font-size:9px;margin-left:2px}
+.gcard .gtab td.gc.ok{color:#9AA4BA}.gcard .gtab td.gc.out{color:#5E6880;text-decoration:line-through}.gcard .gtab td.na{color:#4E566A}
+.gcard .gtab td.gs{font-size:10px;color:#8C97B0;text-align:right}.gcard .gtab tr.gsmall td{opacity:.6}
+.gcard .gtab tfoot td{font-size:10px;color:#3DDC84;font-weight:700;border-top:1px solid rgba(61,220,132,.35)}.gcard .gtab tfoot td:first-child{color:#7F8AA3;text-align:left;text-transform:uppercase;font-size:9px;letter-spacing:.06em}
+.gcard .gsplit{margin:8px 0 2px;padding:7px 9px;border-radius:8px;background:rgba(245,184,61,.08);border:1px solid rgba(245,184,61,.3);font-size:12px}.gcard .gsplit>b{color:#F5B83D}
+.gcard .gsf{padding:3px 0;border-top:1px solid rgba(245,184,61,.15)}.gcard .gsf span{display:inline-block;min-width:44px;color:#8C97B0;font-size:10px}.gcard .gsf em{font-style:normal;color:#C9D1E3}.gcard .gsf small{color:#7F8AA3}
 #msExp .xo .opc.cov{font:600 8.5px/1.35 var(--f-body) !important;align-self:center !important;overflow:visible !important;color:#8C97B0 !important;background:none !important;border:0 !important;padding:0 0 0 3px !important;margin:0 !important;white-space:nowrap;flex:none}
 html.settled *:not(#_c),html.settled *:not(#_c)::before,html.settled *:not(#_c)::after{animation-play-state:paused!important}
 .ccard{margin-top:10px}.ccard .ccols,.ccard .crow{display:grid;grid-template-columns:minmax(110px,1.2fr) minmax(90px,2fr) 110px;gap:6px;align-items:center}
@@ -2627,10 +2638,20 @@ function bestPicks(){ const P = (M && M.grades && M.grades.positions) || {}, out
   for (const [pos, v] of Object.entries(P)){ const K = (r) => r.fact !== undefined ? r.fact : r.vs_r; /* Nov 28 (Dom): graded against the facts, every expert on the same players */
     const ok = (v.experts || []).filter(r => r.ok && K(r) !== null && BXI[r.name] !== undefined);
     if (!ok.length) continue;
-    /* Nov 28 ~2 PM (Dom: "if we use all three, then we're looking for just average again"): NO averaging. The #1 graded expert at
-       the position decides the meter; the next two are checks (shown on the report card) - a check 2+ points off = talk it through. */
-    out[pos] = [ok.slice().sort((a, b) => K(a) - K(b))[0].name]; }
+    /* Nov 28 2:40 PM (Dom, settled: "we average the top two, and if there's a discrepancy of more than two points, then we discuss
+       it"): the TOP TWO graded experts at the position are averaged - never one alone, never three. A 2+ point split between them on a
+       player is flagged before kickoff (splitFlags). Replaces the 2:05 PM "#1 decides alone" change. */
+    out[pos] = ok.slice().sort((a, b) => K(a) - K(b)).slice(0, 2).map(r => r.name); }
   return out; }
+/* the 2-point flag: Dom's men not yet played where the two averaged experts are 2+ points apart (both must have posted their own number) */
+function splitFlags(){ const BP = bestPicks(), out = []; if (!Object.keys(BP).length) return out;
+  for (const k of KEYS){ const L = lgS(k); if (!L) continue; const pm = (M && M.pm && M.pm[L.key]) || {}, PO = (M && M.pmown && M.pmown[L.key]) || {};
+    for (const p of L.players){ if (isDone(p) || isLive(p) || /^(Fin|Final)/i.test((p.when || "").trim())) continue; const pos = posOf(L, p), two = BP[pos]; if (!two || two.length < 2) continue;
+      const kk = norm(p.name), a = pm[kk], own = PO[kk] || 0; if (!a) continue;
+      const v = two.map(n => { const i = BXI[n]; return (own & (1 << i)) && a[i] !== null && a[i] !== undefined ? +a[i] : null; });
+      if (v.some(x => x === null)) continue;
+      const d = Math.abs(v[0] - v[1]); if (d >= 2) out.push({lg: ({MOST: "DK1", WINNERS: "DK2", "HERS&HIS": "DK3", NEXTDOOR: "DK4"})[k] || k, who: p.name, pos, slot: p.slot, when: p.when, a: two[0], av: v[0], b: two[1], bv: v[1], d, avg: (v[0] + v[1]) / 2}); } }
+  return out.sort((x, y) => y.d - x.d); }
 function posOf(L, p){ const s = String(p.pos || "").toUpperCase(); if (["QB", "RB", "WR", "TE", "K", "DEF"].includes(s)) return s;
   const x = ((lgM(L.key).xp || {}).players || {})[p.name]; if (x && x.pos) return String(x.pos).toUpperCase().replace("DST", "DEF");
   const sl = String(p.slot || "").toUpperCase(); return ["QB", "RB", "WR", "TE", "K", "DEF"].includes(sl) ? sl : ""; }
@@ -3590,7 +3611,7 @@ function meters(){
     `<section class="frame msec" id="msExp"><span class="lab">Expert Report Card</span><span class="lsub">${esc(ACCT)}</span></section>`; { const xs = $("#msExp"); if (xs){ try { xs.insertAdjacentHTML("beforeend", gradeCard()); } catch(e){ console.error("gradeCard", e); } try { xs.insertAdjacentHTML("beforeend", callsCard()); } catch(e){ console.error("callsCard", e); }  const NMX = {ratcliffe: "Ratcliffe", drroto: "Dr. Roto", draftsharks: "Draft Sharks", koerner: "Koerner", clay: "Clay", vegas: "Vegas", rotoballer: "RotoBaller", yahoo: "Yahoo", gotham: "Gotham"}, oc = ourCheck(), pc = ourCheckPO();
       /* Nov 12 4:10 PM (Dom: "put the check marks so I know which ones we're actually using"): the two lists, always in view */
       { const PG = (M && M.grades && M.grades.positions) || null;
-        xs.insertAdjacentHTML("beforeend", `<div class="cklg">${PG ? `<p><i class="okb okn">&#10003;</i><b>Who decides what (Nov 28):</b> Lineups - Best Experts: the #1 graded expert at each position decides, the next two check (no averaging): ${(() => { const B = bestPicks(); return ["QB", "RB", "WR", "TE"].filter(p => B[p]).map(p => `<b>${p}</b> ${B[p].join(" + ")}${PG[p] && (PG[p].lineup_checks || []).length > 1 ? " (checks " + PG[p].lineup_checks.slice(1).join(", ") + ")" : ""}`).join(" · "); })()}. Pickups, drops and playoffs: Ratcliffe's rest of season decides (best on the rest-of-season test vs the facts: 3.97 missed a game, Clay 4.26), Clay checks${["QB", "RB", "WR", "TE"].some(p => PG[p] && PG[p].pickup_thin) ? " (thin where marked)" : ""}. Kickers and defenses: Ratcliffe for now - not graded yet, so nobody has shown they're better. A check 2+ points off the deciding expert = stop and talk. The lists move by themselves as the grades update.</p>` : ""}${(() => { const x0 = Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.ds_read || x.ranks_read) || {}; return `<p><i class="okb okp">+</i><b>Reads:</b> Orginski (FTN ranks, flag when off Ratcliffe by 4+ at QB/TE, 6+ RB, 8+ WR) read ${esc(x0.ranks_read || "not yet")} · Gimino (QB and kicker check) read ${esc((Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.gm_read) || {}).gm_read || "not yet")}.</p>`; })()}</div>`); } }
+        xs.insertAdjacentHTML("beforeend", `<div class="cklg">${PG ? `<p><i class="okb okn">&#10003;</i><b>Who decides what (Nov 28):</b> Lineups - Best Experts: the top two graded experts at each position, averaged: ${(() => { const B = bestPicks(); return ["QB", "RB", "WR", "TE"].filter(p => B[p]).map(p => `<b>${p}</b> ${B[p].join(" + ")}`).join(" · "); })()}; a 2+ point split between them on your player = flagged before kickoff. Pickups, drops and playoffs: Ratcliffe's rest of season decides (best on the rest-of-season test vs the facts: 3.97 missed a game, Clay 4.26), Clay checks${["QB", "RB", "WR", "TE"].some(p => PG[p] && PG[p].pickup_thin) ? " (thin where marked)" : ""}. Kickers and defenses: Ratcliffe for now - not graded yet, so nobody has shown they're better. The lists move by themselves as the grades update.</p>` : ""}${(() => { const x0 = Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.ds_read || x.ranks_read) || {}; return `<p><i class="okb okp">+</i><b>Reads:</b> Orginski (FTN ranks, flag when off Ratcliffe by 4+ at QB/TE, 6+ RB, 8+ WR) read ${esc(x0.ranks_read || "not yet")} · Gimino (QB and kicker check) read ${esc((Object.values(M && M.leagues || {}).map(l => l.xp || {}).find(x => x.gm_read) || {}).gm_read || "not yet")}.</p>`; })()}</div>`); } }
     fitNames(); }   /* Nov 28: "How far off they were" (last week only) dropped - the report card covers it over five weeks */   /* Nov 8 (Dom): Win probability above Experts; section called just "Experts" */
   const kick = nextKick();
   $("#sch").innerHTML = KEYS.map(k => { const L = lgS(k); if (!L) return ""; const y = chance(L, "y"), pv = prev && prev.lg[k] ? prev.lg[k].y : null;
@@ -4165,22 +4186,28 @@ function callsCard(){
     <p class="xft">A start, sleeper or buy call comes true if he finishes as a starter at his position that week (top 12 QB, 24 RB, 30 WR, 12 TE, in DK1 scoring); a sit or bust call if he doesn't; an add or "role growing" call if he's a starter in one of his next two games. Kickers and defenses are logged, not graded. A week is graded only once all its games are played.</p></div>`;
 }
 function gradeCard(){
+  /* Nov 28 2:45 PM (Dom: "consolidate the expert report card along with the by position deal ... I don't need two of them"): ONE chart.
+     Each expert one row: overall grade, then QB / RB / WR / TE - points missed per player vs what actually happened, every expert on the
+     same players (smaller = better). Green = one of the TOP TWO at that position, averaged for the Best Experts number. Struck = cut. */
   const G = (M && M.grades) || null; if (!G || !(G.experts || []).length) return "";
-  const X = G.experts, FV = X.filter(x => x.fact != null && !x.small).map(x => x.fact), lo = Math.min(...FV) - .3, hi = Math.max(...FV, lo + .5);
-  const W = (v) => Math.max(4, Math.min(90, (v - lo) / (hi - lo) * 90)).toFixed(0);
-  const row = (x) => `<div class="grow${x.rank === 1 ? " gbest" : ""}${x.small ? " gsmall" : ""}" title="${esc(`${x.name}: ${x.miss.toFixed(2)} points missed per player on ${x.n} players, Weeks ${x.weeks.join(", ")}; ${x.within5}% within 5 points; usually projects ${x.bias >= 0 ? "high" : "low"} by ${Math.abs(x.bias).toFixed(1)}; on the ${x.fact_n} players every regular expert projected, missed ${x.fact}`)}">
-      <span class="gn"><b>${x.rank}</b>${esc(x.name)}</span><span class="gbar"><span style="width:${x.fact == null ? 4 : W(x.fact)}%"></span><em>${x.fact == null ? "-" : x.fact.toFixed(2)}${x.small ? " (few games)" : ""}</em></span>
-      <span class="gvs">${x.miss.toFixed(2)}</span><span class="gs">${x.n} · Wk ${x.weeks.length > 1 ? x.weeks[0] + "–" + x.weeks[x.weeks.length - 1] : x.weeks[0]}${x.small ? " · small" : ""}</span></div>`;
-  const POS = G.positions || {}, nm = (n) => esc(n);
-  const BPK = bestPicks();
-  const ptab = Object.keys(POS).length ? `<div class="gsec">BY POSITION · who we use where</div><div class="ptab">${["QB", "RB", "WR", "TE"].filter(p => POS[p]).map(p => { const v = POS[p];
-      const cell = (r) => `<span class="pe ${r.ok ? (v.lineup_checks.includes(r.name) || r.name === "Ratcliffe" ? "use" : "ok") : "out"}" title="${esc(`${r.name} at ${p}: missed ${r.fact} a player on the ${r.fact_n} games everyone projected (${r.miss} over all ${r.n} of his); ${r.ok ? "qualifies" : "out: " + r.why.join(", ")}`)}">${nm(r.name)}<em>${r.fact == null ? Number(r.miss).toFixed(2) : r.fact.toFixed(2)}</em></span>`;
-      return `<div class="prow"><b class="pp">${p}</b><div class="pl">${v.experts.map(cell).join("")}</div><div class="pk"><span><b>Lineups (Best Experts):</b> ${(BPK[p] || []).map(nm).join(" + ") || "Ratcliffe"} decides${(v.lineup_checks || []).slice(1).length ? " - checks " + v.lineup_checks.slice(1).map(nm).join(", ") + " (2+ pts off = talk)" : ""}</span><span><i class="okb okp">P&#10003;</i>${v.pickup_checks.map(nm).join(", ") || "-"}${v.pickup_thin ? " (thin)" : ""}</span></div></div>`; }).join("")}
-      <p class="xft">Each position, best on the left. The number = points that expert missed per player vs what actually happened, every expert on the same players at that position (smaller = better; tap for games). <b style="color:#3DDC84">Green</b> = in use there, grey = qualifies, <s>struck</s> = cut (tap for why). Lineups = who sets the Best Experts number at that position. P&#10003; = pickups, drops and playoffs: only Ratcliffe and Clay post rest-of-season numbers, and on the Oct 31 rest-of-season test (vs what players actually averaged Weeks 8-11) Ratcliffe missed 3.97 a game, Clay 4.26, the simple last-4-games guess 4.43 - so Ratcliffe's rest of season decides and Clay checks. Kickers and defenses aren't graded yet.</p></div>` : "";
-  return `<div class="xchart gcard"><div class="xhd"><b>Report card - who's been right</b><span>${esc(G.weeks || "")} · graded ${esc((G.built || "").replace(/ 2026/, ""))}</span></div>
-    <div class="gcols"><span>Expert</span><span>Points missed vs the facts · same players · shorter = better</span><span>All his players</span><span>Games graded · weeks</span></div>
-    ${X.map(row).join("")}
-    <p class="xft">${G.pool ? `Graded every week on the ${esc(G.pool)} (the top players by the experts' own pregame numbers, picked before the games), against what they actually scored in your scoring.` : "Graded on what your players actually scored in your leagues."} The bar = points missed per player vs what actually happened, with every expert scored on the same players (the ones all of them projected) - the fair comparison, and the order. "All his players" is each one's average over everything he projected, so don't compare those straight across. "small" = too few games to trust yet. Kickers, defenses and Yahoo aren't in this grade. Regraded automatically as games are played.</p>${ptab}</div>`;
+  const POS = G.positions || {}, PS = ["QB", "RB", "WR", "TE"].filter(p => POS[p]), BPK = bestPicks();
+  const at = (p, n) => ((POS[p] || {}).experts || []).find(r => r.name === n);
+  const X = G.experts.slice().sort((a, b) => (a.small - b.small) || ((a.fact ?? 99) - (b.fact ?? 99)));
+  const FV = X.filter(x => x.fact != null && !x.small).map(x => x.fact), lo = Math.min(...FV) - .3, hi = Math.max(...FV, lo + .5);
+  const W = (v) => Math.max(6, Math.min(100, (v - lo) / (hi - lo) * 100)).toFixed(0);
+  const cell = (p, x) => { const r = at(p, x.name); if (!r) return `<td class="gc na">-</td>`;
+    const used = (BPK[p] || []).includes(x.name), v = r.fact == null ? r.miss : r.fact;
+    return `<td class="gc ${used ? "use" : r.ok ? "ok" : "out"}" title="${esc(`${x.name} at ${p}: missed ${v} a player on the ${r.fact_n || r.n} games everyone projected (${r.miss} over all ${r.n} of his)${used ? " - IN USE, averaged with " + (BPK[p] || []).filter(n => n !== x.name).join("") : r.ok ? " - qualifies" : " - cut: " + (r.why || []).join(", ")}`)}">${Number(v).toFixed(2)}${used ? "<i>&#10003;</i>" : ""}</td>`; };
+  const row = (x, i) => `<tr class="${x.small ? "gsmall" : ""}"><td class="gn"><b>${x.small ? "" : i + 1}</b>${esc(x.name)}</td>
+      <td class="go"><span class="gbar"><span style="width:${x.fact == null ? 6 : W(x.fact)}%"></span></span><em>${x.fact == null ? "-" : x.fact.toFixed(2)}</em></td>
+      ${PS.map(p => cell(p, x)).join("")}<td class="gs">${x.n} · Wk ${x.weeks.length > 1 ? x.weeks[0] + "–" + x.weeks[x.weeks.length - 1] : x.weeks[0]}${x.small ? "<br>too few" : ""}</td></tr>`;
+  const SF = splitFlags();
+  const flags = `<div class="gsplit"><b>${SF.length ? "&#9888; Experts split 2+ points - talk before kickoff" : "&#10003; No 2+ point splits"}</b>${SF.length ? SF.map(f => `<div class="gsf"><span>${esc(f.lg)}</span><b>${esc(f.who)}</b> ${esc(f.pos)} · ${esc(f.a)} ${f.av.toFixed(1)} vs ${esc(f.b)} ${f.bv.toFixed(1)} <em>(${f.d.toFixed(1)} apart, using ${f.avg.toFixed(1)})</em> <small>${esc(f.when || "")}</small></div>`).join("") : ` <span class="xft">on your players not yet played - the two experts averaged at each position agree within 2 points.</span>`}</div>`;
+  return `<div class="xchart gcard"><div class="xhd"><b>Expert report card - who's been right, by position</b><span>${esc(G.weeks || "")} · graded ${esc((G.built || "").replace(/ 2026/, ""))}</span></div>
+    <div class="gtw"><table class="gtab"><thead><tr><th>Expert</th><th>Overall</th>${PS.map(p => `<th>${p}</th>`).join("")}<th>Games</th></tr></thead><tbody>${X.map(row).join("")}</tbody>
+    <tfoot><tr><td>Averaged</td><td></td>${PS.map(p => `<td class="gk">${(BPK[p] || []).map(esc).join(" +<br>") || "Ratcliffe"}</td>`).join("")}<td></td></tr></tfoot></table></div>
+    ${flags}
+    <p class="xft">Numbers = points that expert missed per player vs what actually happened (smaller = better), every expert scored on the same players - ${G.pool ? esc(G.pool) + ", " : ""}in your scoring. <b style="color:#3DDC84">Green &#10003;</b> = the top two at that position, averaged for the Best Experts number (a 2+ point split between them on one of your players is flagged above, before kickoff). Grey = qualifies, <s>struck</s> = cut (tap any number for why). Kickers and defenses aren't graded yet - Ratcliffe. Pickups, drops and playoffs: only Ratcliffe and Clay post rest-of-season numbers; on the Oct 31 test vs what players averaged Weeks 8-11 Ratcliffe missed 3.97 a game, Clay 4.26 - Ratcliffe decides, Clay checks. Regraded automatically as games are played.</p></div>`;
 }
 function accTable(){
   /* Nov 9 8:55 AM (Dom): "How far off they were" folds up into Experts & Sources (closed until tapped); 1-7 best on top,
