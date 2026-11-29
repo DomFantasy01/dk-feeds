@@ -110,6 +110,22 @@ try:
         if _wb.get(lab): cur['leagues'].setdefault(k, {})['wire'] = _wb[lab]
     print('wire budget on Live:', {KEY[l]: (v.get('faab'), v.get('wp')) for l, v in _wb.items() if l in KEY})
 except Exception as _e: print('wire budget on Live skipped:', _e)
+# every expert's this-week number, in each league's scoring, for a bench man the best lineup brings in (dispatch_out/*_scored.csv:
+# next to the meter in the Dispatch build, else the repo's copy on GitHub - the game-window syncs run from a bare folder)
+_XC = {}; _TEAM_OF = {}; _POS_OF = {}
+def _XS(e):
+    if e in _XC: return _XC[e]
+    import csv as _csv, io as _io, os as _osx
+    d = {}; f = _osx.path.join(_osx.path.dirname(_osx.path.abspath(sys.argv[2])), f'{e}_scored.csv')
+    try:
+        txt = open(f).read() if _osx.path.exists(f) else (__import__('subprocess').run(['curl', '-sfL', f'https://raw.githubusercontent.com/DomFantasy01/dk-feeds/main/dispatch_out/{e}_scored.csv'], capture_output=True, timeout=25).stdout.decode())
+        for r in _csv.DictReader(_io.StringIO(txt)):
+            try: d[(r['lg'], norm(r['name']))] = round(float(r['wk']), 2)
+            except Exception: continue
+            if r.get('team'): _TEAM_OF.setdefault(norm(r['name']), r['team'])
+            if r.get('pos'): _POS_OF.setdefault(norm(r['name']), r['pos'].upper().replace('DST', 'DEF'))
+    except Exception as _e: print(f'{e} numbers for best-lineup swaps not read:', str(_e)[:80])
+    _XC[e] = d; return d
 best = {}
 for lab, k in KEY.items():
     L = M['leagues'][lab]; bm = L.get('best_moves') or {}
@@ -133,6 +149,25 @@ for lab, k in KEY.items():
     # Nov 10 8:41 AM (Dom): "everything ... based on our opponent's best players - and the same with me, not the players I have in":
     # the page's pre-kickoff needles read 'bestn' = each source's chance with BOTH teams' best legal lineups (L['needles']);
     ent['bestn'] = {s_: (L.get('needles') or {}).get(s_) for s_ in ('ratcliffe', 'gotham', 'koerner', 'clay', 'vegas', 'rotoballer', 'draftsharks', 'drroto')}
+    # Nov 29 8 AM (Dom: "I thought we were already doing that ... those corrections need to be made today"): rule 19 - every number
+    # assumes BOTH teams play their best legal lineup ALL WEEK, not only before the first kickoff. The build's best-lineup step
+    # (system/cand/_best.py) already finds the swaps with locking (a man whose game started stays put; a bench man whose game started
+    # can't come in). Here each swap goes to the page with EVERY expert's number for the man coming in, so the live dials play it.
+    try:
+        _sw = {'me': [], 'op': []}
+        for _side in ('me', 'op'):
+            for mv in (bm.get('ratcliffe') or bm.get('gotham') or {}).get(_side, []):
+                _in = mv.get('into')
+                if not _in or _in == '(nobody eligible)': continue
+                _n = norm(_in); _lg = {'DK I': '1', 'DK II': '2', 'DK III': '3', 'DK IV': '4'}[lab]
+                v = {e: _XS(e).get((_lg, _n)) for e in ('ftn', 'clay', 'koerner', 'vegas', 'rotoballer', 'drroto')}
+                rc = v['ftn'] if v['ftn'] is not None else mv.get('in_v')
+                pm[k][_n] = [rc, v['clay'] if v['clay'] is not None else rc, v['koerner'], v['vegas'] if v['vegas'] is not None else rc,
+                             v['rotoballer'] if v['rotoballer'] is not None else rc, None, v['drroto'] if v['drroto'] is not None else rc]
+                pmown[k][_n] = sum(1 << i for i, x in enumerate((v['ftn'], v['clay'], v['koerner'], v['vegas'], v['rotoballer'], None, v['drroto'])) if x is not None)
+                _sw[_side].append([mv.get('out') or '', _in, round(float(rc or mv.get('in_v') or 0), 2), _TEAM_OF.get(_n, ''), _POS_OF.get(_n, '')])
+        ent['swap'] = _sw
+    except Exception as _e: print('best-lineup swaps not passed to Live:', str(_e)[:120])
     best[k] = ent
 cur['best'] = best
 # stamp = when the Dispatch built these numbers (Pacific text in meter -> UTC ISO)
