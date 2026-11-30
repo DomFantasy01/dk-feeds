@@ -1,14 +1,14 @@
 {
- "built": "Mon Nov 30 2026 12:10 PM PT",
+ "built": "Mon Nov 30 2026 01:59 PM PT",
  "sims": 6000,
  "leagues": {
   "DK I": {
    "week": 12,
-   "built": "Mon Nov 30 2026 12:10 PM PT",
+   "built": "Mon Nov 30 2026 01:59 PM PT",
    "standings": "Sun Nov 29 8:52 PM PT",
    "base": {
     "wins": 7.18,
-    "playoff": 0.339,
+    "playoff": 0.338,
     "title": 0.0335,
     "final": 0.066,
     "semis": 0.185,
@@ -19,8 +19,8 @@
      0.0002,
      0.0155,
      0.1437,
-     0.1792,
-     0.1712,
+     0.179,
+     0.1713,
      0.2405,
      0.2223,
      0.0275,
@@ -30,7 +30,7 @@
     "first": 0.0
    },
    "funnel": {
-    "playoff": 0.339,
+    "playoff": 0.338,
     "semis": 0.185,
     "final": 0.066,
     "title": 0.0335
@@ -56,7 +56,7 @@
     {
      "team": "DIKFORE",
      "playoff": 1.0,
-     "title": 0.4025,
+     "title": 0.4022,
      "me": false,
      "left": false,
      "rec": "8-3"
@@ -64,7 +64,7 @@
     {
      "team": "Punching Bag",
      "playoff": 0.998,
-     "title": 0.1375,
+     "title": 0.1378,
      "me": false,
      "left": false,
      "rec": "8-3"
@@ -88,7 +88,7 @@
     {
      "team": "Mr. Rodgers\u2019 Neighborhood",
      "playoff": 0.801,
-     "title": 0.22,
+     "title": 0.2198,
      "me": false,
      "left": false,
      "rec": "6-5"
@@ -104,14 +104,14 @@
     {
      "team": "Coin Toss Mike",
      "playoff": 0.351,
-     "title": 0.0157,
+     "title": 0.0158,
      "me": false,
      "left": true,
      "rec": "5-6"
     },
     {
      "team": "Dark Knight I",
-     "playoff": 0.339,
+     "playoff": 0.338,
      "title": 0.0335,
      "me": true,
      "left": false,
@@ -201,7 +201,7 @@
      "opp": "Coin Toss Mike",
      "win": 0.0,
      "po_w": null,
-     "po_l": 0.339,
+     "po_l": 0.338,
      "ti_w": null,
      "ti_l": 0.034
     },
@@ -210,7 +210,7 @@
      "opp": "JD",
      "win": 0.724,
      "po_w": 0.453,
-     "po_l": 0.037,
+     "po_l": 0.036,
      "ti_w": 0.046,
      "ti_l": 0.002
     },
@@ -748,7 +748,7 @@
     {
      "name": "Stefon Diggs",
      "pos": "WR",
-     "d_playoff": -0.048,
+     "d_playoff": -0.047,
      "d_title": -0.0073,
      "d_wins": -0.07,
      "role": "starts for you in Weeks 13, 14, 15, 16; would start for 7 rivals (JD, DIKFORE, Rolling With Romo)",
@@ -840,7 +840,7 @@
      "drop": "Will Reichard",
      "before": {
       "wins": 7.18,
-      "playoff": 0.339,
+      "playoff": 0.338,
       "title": 0.0335,
       "final": 0.066,
       "semis": 0.185,
@@ -851,8 +851,8 @@
        0.0002,
        0.0155,
        0.1437,
-       0.1792,
-       0.1712,
+       0.179,
+       0.1713,
        0.2405,
        0.2223,
        0.0275,
@@ -874,9 +874,9 @@
        0.0,
        0.0152,
        0.1435,
-       0.1807,
+       0.1805,
        0.178,
-       0.2375,
+       0.2377,
        0.2172,
        0.028,
        0.0,
@@ -936,7 +936,7 @@
      "add": "Spencer Shrader",
      "drop": "Dalton Kincaid",
      "d_wins": 0.01,
-     "d_playoff": 0.003
+     "d_playoff": 0.004
     },
     {
      "add": "NO defense",
@@ -969,15 +969,129 @@
      "d_playoff": 0.0
     }
    ],
-   "trades": [],
-   "trades_screened": 10,
+   "trades": [
+    {
+     "partner": "Remember the Tutens",
+     "give": [
+      "Jaylen Warren",
+      "Tyler Shough"
+     ],
+     "give_roles": [
+      "starts for you in Weeks 12, 13, 14, 15, 16, 17; would start for 7 rivals (JD, Punching Bag, Raider nation)",
+      "backup QB behind Jayden Daniels; starts for you in Weeks 16, 17; would start for 2 rivals (Coin Toss Mike, RoadDogg)"
+     ],
+     "get": "Kenneth Walker III",
+     "get_pos": "RB",
+     "give_pos": "RB/QB",
+     "me_before": {
+      "wins": 7.18,
+      "playoff": 0.338,
+      "title": 0.0335,
+      "final": 0.066,
+      "semis": 0.185,
+      "seed": 8,
+      "seeds": [
+       0.0,
+       0.0,
+       0.0002,
+       0.0155,
+       0.1437,
+       0.179,
+       0.1713,
+       0.2405,
+       0.2223,
+       0.0275,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "me_after": {
+      "wins": 7.25,
+      "playoff": 0.381,
+      "title": 0.0395,
+      "final": 0.082,
+      "semis": 0.235,
+      "seed": 8,
+      "seeds": [
+       0.0,
+       0.0,
+       0.0002,
+       0.0163,
+       0.1605,
+       0.2038,
+       0.1733,
+       0.2253,
+       0.1975,
+       0.023,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "them_before": {
+      "wins": 8.71,
+      "playoff": 0.954,
+      "title": 0.0648,
+      "final": 0.214,
+      "semis": 0.527,
+      "seed": 3,
+      "seeds": [
+       0.0217,
+       0.2238,
+       0.3975,
+       0.1237,
+       0.1248,
+       0.0623,
+       0.0305,
+       0.0138,
+       0.0017,
+       0.0002,
+       0.0,
+       0.0
+      ],
+      "first": 0.022
+     },
+     "them_after": {
+      "wins": 8.85,
+      "playoff": 0.975,
+      "title": 0.0595,
+      "final": 0.208,
+      "semis": 0.518,
+      "seed": 3,
+      "seeds": [
+       0.029,
+       0.268,
+       0.4117,
+       0.1352,
+       0.0875,
+       0.0433,
+       0.0163,
+       0.0073,
+       0.0017,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "first": 0.029
+     },
+     "d_wins": 0.07,
+     "d_playoff": 0.043,
+     "d_title": 0.006,
+     "them_d_playoff": 0.021,
+     "them_d_title": -0.0053,
+     "them_d_wins": 0.14,
+     "pitch": "Jaylen Warren and Tyler Shough for Kenneth Walker III. On 6,000 simulated seasons your playoff odds go 95% to 97% and your title odds 6.5% to 5.9%, and you add about +0.1 wins - Jaylen Warren and Tyler Shough start for you the rest of the way."
+    }
+   ],
+   "trades_screened": 11,
    "calls": [],
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 245 players",
    "plan": {
     "week": 12,
-    "built": "Mon Nov 30 2026 12:10 PM PT",
+    "built": "Mon Nov 30 2026 01:59 PM PT",
     "standings": "Sun Nov 29 8:52 PM PT",
-    "playoff": 0.3385,
+    "playoff": 0.3383333333333333,
     "wins": 7.180166666666667,
     "first": 0.0,
     "rank": 8,
@@ -986,7 +1100,7 @@
      {
       "team": "DIKFORE",
       "playoff": 1.0,
-      "title": 0.4025,
+      "title": 0.4022,
       "me": false,
       "left": false,
       "rec": "8-3"
@@ -994,7 +1108,7 @@
      {
       "team": "Punching Bag",
       "playoff": 0.998,
-      "title": 0.1375,
+      "title": 0.1378,
       "me": false,
       "left": false,
       "rec": "8-3"
@@ -1018,7 +1132,7 @@
      {
       "team": "Mr. Rodgers\u2019 Neighborhood",
       "playoff": 0.801,
-      "title": 0.22,
+      "title": 0.2198,
       "me": false,
       "left": false,
       "rec": "6-5"
@@ -1034,14 +1148,14 @@
      {
       "team": "Coin Toss Mike",
       "playoff": 0.351,
-      "title": 0.0157,
+      "title": 0.0158,
       "me": false,
       "left": true,
       "rec": "5-6"
      },
      {
       "team": "Dark Knight I",
-      "playoff": 0.339,
+      "playoff": 0.338,
       "title": 0.0335,
       "me": true,
       "left": false,
@@ -1164,7 +1278,7 @@
      {
       "name": "Stefon Diggs",
       "pos": "WR",
-      "d_playoff": -0.048,
+      "d_playoff": -0.047,
       "d_title": -0.0073,
       "d_wins": -0.07,
       "role": "starts for you in Weeks 13, 14, 15, 16; would start for 7 rivals (JD, DIKFORE, Rolling With Romo)",
@@ -1289,7 +1403,7 @@
       "nfl": "IND",
       "acq": "Waivers, clears Dec 2",
       "drop": "Dalton Kincaid",
-      "d_playoff": 0.003,
+      "d_playoff": 0.004,
       "d_week": 0.0,
       "helps": []
      }
@@ -1299,7 +1413,7 @@
   },
   "DK II": {
    "week": 12,
-   "built": "Mon Nov 30 2026 12:10 PM PT",
+   "built": "Mon Nov 30 2026 01:59 PM PT",
    "standings": "Sun Nov 29 8:52 PM PT",
    "base": {
     "wins": 6.03,
@@ -2222,7 +2336,7 @@
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 243 players",
    "plan": {
     "week": 12,
-    "built": "Mon Nov 30 2026 12:10 PM PT",
+    "built": "Mon Nov 30 2026 01:59 PM PT",
     "standings": "Sun Nov 29 8:52 PM PT",
     "playoff": 0.04533333333333334,
     "wins": 6.0305,
@@ -2551,10 +2665,10 @@
   },
   "DK III": {
    "week": 12,
-   "built": "Mon Nov 30 2026 12:10 PM PT",
+   "built": "Mon Nov 30 2026 01:59 PM PT",
    "standings": "Sun Nov 29 8:52 PM PT",
    "base": {
-    "wins": 6.98,
+    "wins": 6.97,
     "playoff": 0.354,
     "title": 0.0128,
     "final": 0.045,
@@ -2565,12 +2679,12 @@
      0.0,
      0.0,
      0.0542,
-     0.1452,
-     0.155,
-     0.2192,
-     0.1622,
-     0.1163,
-     0.0932,
+     0.1442,
+     0.1553,
+     0.2188,
+     0.1617,
+     0.1175,
+     0.0935,
      0.0352,
      0.0158
     ],
@@ -2588,10 +2702,10 @@
     0,
     0,
     0,
-    178,
-    1431,
-    2737,
-    1654,
+    180,
+    1440,
+    2735,
+    1645,
     0,
     0,
     0,
@@ -2603,7 +2717,7 @@
     {
      "team": "Dominique by 6",
      "playoff": 1.0,
-     "title": 0.2455,
+     "title": 0.2452,
      "me": false,
      "left": false,
      "rec": "10-1"
@@ -2619,7 +2733,7 @@
     {
      "team": "Derek\u2019s Better Half",
      "playoff": 1.0,
-     "title": 0.2438,
+     "title": 0.2442,
      "me": false,
      "left": false,
      "rec": "7-4"
@@ -2627,7 +2741,7 @@
     {
      "team": "Mr. Bobo",
      "playoff": 0.945,
-     "title": 0.0722,
+     "title": 0.0723,
      "me": false,
      "left": false,
      "rec": "6-5"
@@ -2643,7 +2757,7 @@
     {
      "team": "Maly\u2019s Better Half",
      "playoff": 0.659,
-     "title": 0.0525,
+     "title": 0.0523,
      "me": false,
      "left": false,
      "rec": "6-5"
@@ -2718,7 +2832,7 @@
    "rec_now": "5-6",
    "line": {
     "median": 7.0,
-    "reach": 0.732,
+    "reach": 0.73,
     "dist": [
      0,
      0,
@@ -2727,8 +2841,8 @@
      0,
      0,
      93,
-     4858,
-     1049,
+     4860,
+     1047,
      0,
      0,
      0,
@@ -2741,7 +2855,7 @@
     {
      "wk": 12,
      "opp": "The Deer Hunter Part Deux",
-     "win": 0.83,
+     "win": 0.827,
      "cum": 5.83
     },
     {
@@ -2754,7 +2868,7 @@
      "wk": 14,
      "opp": "Dawg Pound Eric",
      "win": 0.558,
-     "cum": 6.98
+     "cum": 6.97
     }
    ],
    "protected": [],
@@ -2762,9 +2876,9 @@
     {
      "wk": 12,
      "opp": "The Deer Hunter Part Deux",
-     "win": 0.83,
-     "po_w": 0.405,
-     "po_l": 0.105,
+     "win": 0.827,
+     "po_w": 0.406,
+     "po_l": 0.107,
      "ti_w": 0.015,
      "ti_l": 0.003
     },
@@ -2772,7 +2886,7 @@
      "wk": 13,
      "opp": "And A Goedert To You Sir",
      "win": 0.59,
-     "po_w": 0.523,
+     "po_w": 0.522,
      "po_l": 0.112,
      "ti_w": 0.019,
      "ti_l": 0.004
@@ -2781,7 +2895,7 @@
      "wk": 14,
      "opp": "Dawg Pound Eric",
      "win": 0.558,
-     "po_w": 0.589,
+     "po_w": 0.587,
      "po_l": 0.058,
      "ti_w": 0.022,
      "ti_l": 0.001
@@ -2796,7 +2910,7 @@
      },
      {
       "team": "Mr. Bobo",
-      "p": 0.128
+      "p": 0.127
      },
      {
       "team": "Rushin Roulette \ud83c\udfc8",
@@ -2837,7 +2951,7 @@
      "wk": 12,
      "opp": "The Deer Hunter Part Deux",
      "opp_rec": "9-2",
-     "win": 0.83,
+     "win": 0.827,
      "me": [
       [
        "QB",
@@ -3198,7 +3312,7 @@
     {
      "wk": 12,
      "opp": "The Deer Hunter Part Deux",
-     "win": 0.83
+     "win": 0.827
     },
     {
      "wk": 13,
@@ -3326,7 +3440,7 @@
     {
      "name": "Fernando Mendoza",
      "pos": "QB",
-     "d_playoff": -0.024,
+     "d_playoff": -0.025,
      "d_title": -0.0035,
      "d_wins": -0.04,
      "role": "backup QB behind Jayden Daniels; starts for you in Weeks 14, 16; would start for 2 rivals (Bad and Bougie 2.0, Mrs. Bobo)",
@@ -3420,7 +3534,7 @@
      "get_pos": "RB",
      "give_pos": "TE/QB",
      "me_before": {
-      "wins": 6.98,
+      "wins": 6.97,
       "playoff": 0.354,
       "title": 0.0128,
       "final": 0.045,
@@ -3431,12 +3545,12 @@
        0.0,
        0.0,
        0.0542,
-       0.1452,
-       0.155,
-       0.2192,
-       0.1622,
-       0.1163,
-       0.0932,
+       0.1442,
+       0.1553,
+       0.2188,
+       0.1617,
+       0.1175,
+       0.0935,
        0.0352,
        0.0158
       ],
@@ -3444,21 +3558,21 @@
      },
      "me_after": {
       "wins": 7.09,
-      "playoff": 0.405,
-      "title": 0.0245,
+      "playoff": 0.404,
+      "title": 0.0243,
       "final": 0.074,
-      "semis": 0.172,
+      "semis": 0.171,
       "seed": 7,
       "seeds": [
        0.0,
        0.0,
        0.0,
        0.0645,
-       0.1697,
-       0.1712,
-       0.2238,
-       0.1582,
-       0.1043,
+       0.1682,
+       0.1713,
+       0.2243,
+       0.158,
+       0.1053,
        0.0685,
        0.0237,
        0.0127
@@ -3468,19 +3582,19 @@
      "them_before": {
       "wins": 7.04,
       "playoff": 0.659,
-      "title": 0.0525,
+      "title": 0.0523,
       "final": 0.137,
-      "semis": 0.261,
+      "semis": 0.262,
       "seed": 6,
       "seeds": [
        0.0,
        0.0,
        0.0002,
        0.1058,
-       0.2262,
+       0.2267,
        0.3267,
-       0.1927,
-       0.1025,
+       0.1923,
+       0.1023,
        0.0412,
        0.0047,
        0.0002,
@@ -3490,19 +3604,19 @@
      },
      "them_after": {
       "wins": 7.09,
-      "playoff": 0.666,
-      "title": 0.0757,
-      "final": 0.16,
-      "semis": 0.287,
+      "playoff": 0.667,
+      "title": 0.0755,
+      "final": 0.161,
+      "semis": 0.288,
       "seed": 6,
       "seeds": [
        0.0,
        0.0,
        0.0002,
        0.1185,
-       0.2378,
+       0.2385,
        0.3095,
-       0.1987,
+       0.198,
        0.0945,
        0.0372,
        0.0033,
@@ -3512,12 +3626,12 @@
       "first": 0.0
      },
      "d_wins": 0.11,
-     "d_playoff": 0.051,
-     "d_title": 0.0117,
+     "d_playoff": 0.05,
+     "d_title": 0.0115,
      "them_d_playoff": 0.007,
      "them_d_title": 0.0232,
      "them_d_wins": 0.05,
-     "pitch": "Harold Fannin Jr. and J.J. McCarthy for Ollie Gordon II. On 6,000 simulated seasons your playoff odds go 66% to 67% and your title odds 5.2% to 7.6%, and you add about +0.0 wins - Harold Fannin Jr. and J.J. McCarthy start for you the rest of the way."
+     "pitch": "Harold Fannin Jr. and J.J. McCarthy for Ollie Gordon II. On 6,000 simulated seasons your playoff odds go 66% to 67% and your title odds 5.2% to 7.5%, and you add about +0.0 wins - Harold Fannin Jr. and J.J. McCarthy start for you the rest of the way."
     }
    ],
    "trades_screened": 145,
@@ -3525,10 +3639,10 @@
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 223 players",
    "plan": {
     "week": 12,
-    "built": "Mon Nov 30 2026 12:10 PM PT",
+    "built": "Mon Nov 30 2026 01:59 PM PT",
     "standings": "Sun Nov 29 8:52 PM PT",
-    "playoff": 0.35433333333333333,
-    "wins": 6.977833333333334,
+    "playoff": 0.3536666666666667,
+    "wins": 6.974166666666667,
     "first": 0.0,
     "rank": 7,
     "teams": 14,
@@ -3536,7 +3650,7 @@
      {
       "team": "Dominique by 6",
       "playoff": 1.0,
-      "title": 0.2455,
+      "title": 0.2452,
       "me": false,
       "left": false,
       "rec": "10-1"
@@ -3552,7 +3666,7 @@
      {
       "team": "Derek\u2019s Better Half",
       "playoff": 1.0,
-      "title": 0.2438,
+      "title": 0.2442,
       "me": false,
       "left": false,
       "rec": "7-4"
@@ -3560,7 +3674,7 @@
      {
       "team": "Mr. Bobo",
       "playoff": 0.945,
-      "title": 0.0722,
+      "title": 0.0723,
       "me": false,
       "left": false,
       "rec": "6-5"
@@ -3576,7 +3690,7 @@
      {
       "team": "Maly\u2019s Better Half",
       "playoff": 0.659,
-      "title": 0.0525,
+      "title": 0.0523,
       "me": false,
       "left": false,
       "rec": "6-5"
@@ -3650,7 +3764,7 @@
      {
       "wk": 12,
       "opp": "The Deer Hunter Part Deux",
-      "win": 0.83
+      "win": 0.827
      },
      {
       "wk": 13,
@@ -3663,7 +3777,7 @@
       "win": 0.558
      }
     ],
-    "week_win": 0.8301666666666667,
+    "week_win": 0.8265,
     "po_weeks": [
      {
       "pts": 162.6,
@@ -3781,7 +3895,7 @@
      {
       "name": "Fernando Mendoza",
       "pos": "QB",
-      "d_playoff": -0.024,
+      "d_playoff": -0.025,
       "d_title": -0.0035,
       "d_wins": -0.04,
       "role": "backup QB behind Jayden Daniels; starts for you in Weeks 14, 16; would start for 2 rivals (Bad and Bougie 2.0, Mrs. Bobo)",
@@ -3858,7 +3972,7 @@
   },
   "DK IV": {
    "week": 12,
-   "built": "Mon Nov 30 2026 12:10 PM PT",
+   "built": "Mon Nov 30 2026 01:59 PM PT",
    "standings": "Sun Nov 29 8:52 PM PT",
    "base": {
     "wins": 16.75,
@@ -3871,8 +3985,8 @@
      0.0057,
      0.2382,
      0.2853,
-     0.2425,
-     0.174,
+     0.2423,
+     0.1742,
      0.0488,
      0.0053,
      0.0002,
@@ -4721,8 +4835,8 @@
        0.0057,
        0.2382,
        0.2853,
-       0.2425,
-       0.174,
+       0.2423,
+       0.1742,
        0.0488,
        0.0053,
        0.0002,
@@ -4813,8 +4927,8 @@
        0.0057,
        0.2382,
        0.2853,
-       0.2425,
-       0.174,
+       0.2423,
+       0.1742,
        0.0488,
        0.0053,
        0.0002,
@@ -4960,8 +5074,8 @@
        0.0057,
        0.2382,
        0.2853,
-       0.2425,
-       0.174,
+       0.2423,
+       0.1742,
        0.0488,
        0.0053,
        0.0002,
@@ -5073,8 +5187,8 @@
        0.0057,
        0.2382,
        0.2853,
-       0.2425,
-       0.174,
+       0.2423,
+       0.1742,
        0.0488,
        0.0053,
        0.0002,
@@ -5119,8 +5233,8 @@
        0.0628,
        0.4243,
        0.2478,
-       0.185,
-       0.0682,
+       0.1852,
+       0.068,
        0.0113,
        0.0005,
        0.0,
@@ -5168,7 +5282,7 @@
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 228 players",
    "plan": {
     "week": 12,
-    "built": "Mon Nov 30 2026 12:10 PM PT",
+    "built": "Mon Nov 30 2026 01:59 PM PT",
     "standings": "Sun Nov 29 8:52 PM PT",
     "playoff": 0.9945,
     "wins": 16.752666666666666,
