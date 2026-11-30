@@ -2,11 +2,11 @@
  "DKI": {
   "league": "DK I",
   "read": {
-   "Clay": "Sun Nov 29 2026 9:01 PM PT",
+   "Clay": "Sun Nov 29 2026 9:51 PM PT",
    "Ratcliffe": "Sun Nov 29 2026 4:02 PM PT",
    "Koerner": "Sun Nov 29 2026 6:05 PM PT",
-   "Vegas": "Sun Nov 29 2026 9:01 PM PT",
-   "RotoBaller": "Sun Nov 29 2026 9:01 PM PT",
+   "Vegas": "Sun Nov 29 2026 9:51 PM PT",
+   "RotoBaller": "Sun Nov 29 2026 9:51 PM PT",
    "DrRoto": "Sat Nov 28 2026 2:42 PM PT"
   },
   "experts": {
@@ -49,15 +49,15 @@
     ]
    },
    "Koerner": {
-    "playoffs": 0.8816666666666667,
-    "final": 0.17766666666666667,
-    "title": 0.076,
+    "playoffs": 0.8803333333333333,
+    "final": 0.17866666666666667,
+    "title": 0.077,
     "week_win": {
      "12": 0.8236666666666667,
-     "13": 0.7686666666666667,
-     "14": 0.6016666666666667
+     "13": 0.7683333333333333,
+     "14": 0.595
     },
-    "seed_bye": 0.012,
+    "seed_bye": 0.012333333333333333,
     "filled": [
      228,
      1356
@@ -68,13 +68,13 @@
     ]
    },
    "Vegas": {
-    "playoffs": 0.8796666666666667,
-    "final": 0.188,
-    "title": 0.086,
+    "playoffs": 0.8773333333333333,
+    "final": 0.186,
+    "title": 0.08666666666666667,
     "week_win": {
      "12": 0.8403333333333334,
-     "13": 0.7516666666666667,
-     "14": 0.6173333333333333
+     "13": 0.7513333333333333,
+     "14": 0.6096666666666667
     },
     "seed_bye": 0.01,
     "filled": [
@@ -87,13 +87,13 @@
     ]
    },
    "RotoBaller": {
-    "playoffs": 0.8766666666666667,
+    "playoffs": 0.8743333333333333,
     "final": 0.18133333333333335,
-    "title": 0.08433333333333333,
+    "title": 0.08333333333333333,
     "week_win": {
      "12": 0.8206666666666667,
-     "13": 0.7516666666666667,
-     "14": 0.6173333333333333
+     "13": 0.7513333333333333,
+     "14": 0.6096666666666667
     },
     "seed_bye": 0.010666666666666666,
     "filled": [
@@ -106,13 +106,13 @@
     ]
    },
    "DrRoto": {
-    "playoffs": 0.861,
-    "final": 0.17966666666666667,
-    "title": 0.07866666666666666,
+    "playoffs": 0.8603333333333333,
+    "final": 0.18066666666666667,
+    "title": 0.07833333333333334,
     "week_win": {
      "12": 0.7796666666666666,
-     "13": 0.759,
-     "14": 0.616
+     "13": 0.7586666666666667,
+     "14": 0.612
     },
     "seed_bye": 0.012,
     "filled": [
@@ -987,24 +987,6 @@
     ]
    },
    {
-    "add": "Jake Browning",
-    "pos": "QB",
-    "nfl": "LAC",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Dalton Kincaid",
-    "by": {},
-    "no_number": [
-     "Ratcliffe",
-     "Clay",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": []
-   },
-   {
     "add": "Rachaad White",
     "pos": "RB",
     "nfl": "WAS",
@@ -1051,6 +1033,57 @@
     ]
    },
    {
+    "add": "Jake Browning",
+    "pos": "QB",
+    "nfl": "LAC",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Dalton Kincaid",
+    "by": {},
+    "no_number": [
+     "Ratcliffe",
+     "Clay",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": []
+   },
+   {
+    "add": "IND defense",
+    "pos": "DEF",
+    "nfl": "IND",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Jaguars",
+    "by": {
+     "Clay": {
+      "playoffs": -0.011333333333333306,
+      "title": -0.01133333333333332,
+      "week": -0.017000000000000015,
+      "vals": {
+       "12": 7.0,
+       "13": 0.0,
+       "14": 11.5,
+       "15": 5.9,
+       "16": 3.7,
+       "17": 7.9
+      }
+     }
+    },
+    "no_number": [
+     "Ratcliffe",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": [
+     "Clay"
+    ]
+   },
+   {
     "add": "Carson Beck",
     "pos": "QB",
     "nfl": "ARI",
@@ -1093,39 +1126,6 @@
     "for": [],
     "against": [
      "Ratcliffe",
-     "Clay"
-    ]
-   },
-   {
-    "add": "IND defense",
-    "pos": "DEF",
-    "nfl": "IND",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Jaguars",
-    "by": {
-     "Clay": {
-      "playoffs": -0.011333333333333306,
-      "title": -0.01133333333333332,
-      "week": -0.017000000000000015,
-      "vals": {
-       "12": 7.0,
-       "13": 0.0,
-       "14": 11.5,
-       "15": 5.9,
-       "16": 3.7,
-       "17": 7.9
-      }
-     }
-    },
-    "no_number": [
-     "Ratcliffe",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": [
      "Clay"
     ]
    },
@@ -1308,24 +1308,6 @@
     ]
    },
    {
-    "add": "Kedon Slovis",
-    "pos": "QB",
-    "nfl": "ARI",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Dalton Kincaid",
-    "by": {},
-    "no_number": [
-     "Ratcliffe",
-     "Clay",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": []
-   },
-   {
     "add": "Ja'Kobi Lane",
     "pos": "WR",
     "nfl": "BAL",
@@ -1370,6 +1352,24 @@
      "Ratcliffe",
      "Clay"
     ]
+   },
+   {
+    "add": "Kedon Slovis",
+    "pos": "QB",
+    "nfl": "ARI",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Dalton Kincaid",
+    "by": {},
+    "no_number": [
+     "Ratcliffe",
+     "Clay",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": []
    },
    {
     "add": "Michael Mayer",
@@ -2346,6 +2346,52 @@
     ]
    },
    {
+    "add": "Malachi Fields",
+    "pos": "WR",
+    "nfl": "NYG",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Dalton Kincaid",
+    "by": {
+     "Ratcliffe": {
+      "playoffs": 0.0,
+      "title": 0.0,
+      "week": 0.0,
+      "vals": {
+       "12": 7.4,
+       "13": 7.4,
+       "14": 7.4,
+       "15": 7.4,
+       "16": 7.4,
+       "17": 7.4
+      }
+     },
+     "Clay": {
+      "playoffs": 0.0,
+      "title": 0.0,
+      "week": 0.0,
+      "vals": {
+       "12": 6.8,
+       "13": 6.9,
+       "14": 6.1,
+       "15": 6.5,
+       "16": 6.8,
+       "17": 7.6
+      }
+     }
+    },
+    "no_number": [
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": [
+     "Ratcliffe",
+     "Clay"
+    ]
+   },
+   {
     "add": "Jason Myers",
     "pos": "K",
     "nfl": "SEA",
@@ -2442,52 +2488,6 @@
        "15": 5.3,
        "16": 5.9,
        "17": 5.4
-      }
-     }
-    },
-    "no_number": [
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": [
-     "Ratcliffe",
-     "Clay"
-    ]
-   },
-   {
-    "add": "Malachi Fields",
-    "pos": "WR",
-    "nfl": "NYG",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Dalton Kincaid",
-    "by": {
-     "Ratcliffe": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 7.4,
-       "13": 7.4,
-       "14": 7.4,
-       "15": 7.4,
-       "16": 7.4,
-       "17": 7.4
-      }
-     },
-     "Clay": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 6.8,
-       "13": 6.9,
-       "14": 6.1,
-       "15": 6.5,
-       "16": 6.8,
-       "17": 7.6
       }
      }
     },
@@ -3077,11 +3077,11 @@
  "DKII": {
   "league": "DK II",
   "read": {
-   "Clay": "Sun Nov 29 2026 9:01 PM PT",
+   "Clay": "Sun Nov 29 2026 9:51 PM PT",
    "Ratcliffe": "Sun Nov 29 2026 4:02 PM PT",
    "Koerner": "Sun Nov 29 2026 6:05 PM PT",
-   "Vegas": "Sun Nov 29 2026 9:01 PM PT",
-   "RotoBaller": "Sun Nov 29 2026 9:01 PM PT",
+   "Vegas": "Sun Nov 29 2026 9:51 PM PT",
+   "RotoBaller": "Sun Nov 29 2026 9:51 PM PT",
    "DrRoto": "Sat Nov 28 2026 2:42 PM PT"
   },
   "experts": {
@@ -3124,13 +3124,13 @@
     ]
    },
    "Koerner": {
-    "playoffs": 0.2966666666666667,
-    "final": 0.028,
-    "title": 0.009666666666666667,
+    "playoffs": 0.29333333333333333,
+    "final": 0.027666666666666666,
+    "title": 0.009333333333333334,
     "week_win": {
      "12": 0.6926666666666667,
-     "13": 0.7526666666666667,
-     "14": 0.3616666666666667
+     "13": 0.7493333333333333,
+     "14": 0.3576666666666667
     },
     "seed_bye": 0.0,
     "filled": [
@@ -3143,13 +3143,13 @@
     ]
    },
    "Vegas": {
-    "playoffs": 0.30833333333333335,
-    "final": 0.029,
-    "title": 0.010666666666666666,
+    "playoffs": 0.30366666666666664,
+    "final": 0.028,
+    "title": 0.012,
     "week_win": {
      "12": 0.7286666666666667,
-     "13": 0.7406666666666667,
-     "14": 0.3636666666666667
+     "13": 0.736,
+     "14": 0.361
     },
     "seed_bye": 0.0,
     "filled": [
@@ -3162,13 +3162,13 @@
     ]
    },
    "RotoBaller": {
-    "playoffs": 0.355,
-    "final": 0.032,
-    "title": 0.012333333333333333,
+    "playoffs": 0.351,
+    "final": 0.03166666666666667,
+    "title": 0.013666666666666667,
     "week_win": {
      "12": 0.842,
-     "13": 0.7406666666666667,
-     "14": 0.3636666666666667
+     "13": 0.736,
+     "14": 0.361
     },
     "seed_bye": 0.0,
     "filled": [
@@ -3181,13 +3181,13 @@
     ]
    },
    "DrRoto": {
-    "playoffs": 0.29233333333333333,
-    "final": 0.028666666666666667,
-    "title": 0.012666666666666666,
+    "playoffs": 0.289,
+    "final": 0.029,
+    "title": 0.013,
     "week_win": {
      "12": 0.6606666666666666,
-     "13": 0.7373333333333333,
-     "14": 0.3516666666666667
+     "13": 0.7333333333333333,
+     "14": 0.3466666666666667
     },
     "seed_bye": 0.0,
     "filled": [
@@ -3881,24 +3881,6 @@
     ]
    },
    {
-    "add": "Kedon Slovis",
-    "pos": "QB",
-    "nfl": "ARI",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Konata Mumpfield",
-    "by": {},
-    "no_number": [
-     "Ratcliffe",
-     "Clay",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": []
-   },
-   {
     "add": "Ja'Kobi Lane",
     "pos": "WR",
     "nfl": "BAL",
@@ -3945,6 +3927,57 @@
     ]
    },
    {
+    "add": "Kedon Slovis",
+    "pos": "QB",
+    "nfl": "ARI",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Konata Mumpfield",
+    "by": {},
+    "no_number": [
+     "Ratcliffe",
+     "Clay",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": []
+   },
+   {
+    "add": "NO defense",
+    "pos": "DEF",
+    "nfl": "NO",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Jaguars",
+    "by": {
+     "Clay": {
+      "playoffs": -0.019000000000000017,
+      "title": -0.0019999999999999983,
+      "week": -0.002666666666666706,
+      "vals": {
+       "12": 4.1,
+       "13": 6.6,
+       "14": 5.4,
+       "15": 5.7,
+       "16": 10.1,
+       "17": 5.7
+      }
+     }
+    },
+    "no_number": [
+     "Ratcliffe",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": [
+     "Clay"
+    ]
+   },
+   {
     "add": "Michael Mayer",
     "pos": "TE",
     "nfl": "LV",
@@ -3987,39 +4020,6 @@
     "for": [],
     "against": [
      "Ratcliffe",
-     "Clay"
-    ]
-   },
-   {
-    "add": "NO defense",
-    "pos": "DEF",
-    "nfl": "NO",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Jaguars",
-    "by": {
-     "Clay": {
-      "playoffs": -0.019000000000000017,
-      "title": -0.0019999999999999983,
-      "week": -0.002666666666666706,
-      "vals": {
-       "12": 4.1,
-       "13": 6.6,
-       "14": 5.4,
-       "15": 5.7,
-       "16": 10.1,
-       "17": 5.7
-      }
-     }
-    },
-    "no_number": [
-     "Ratcliffe",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": [
      "Clay"
     ]
    },
@@ -4286,6 +4286,24 @@
     ]
    },
    {
+    "add": "Ricky Pearsall",
+    "pos": "WR",
+    "nfl": "SF",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Konata Mumpfield",
+    "by": {},
+    "no_number": [
+     "Ratcliffe",
+     "Clay",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": []
+   },
+   {
     "add": "NYJ defense",
     "pos": "DEF",
     "nfl": "NYJ",
@@ -4317,24 +4335,6 @@
     "against": [
      "Clay"
     ]
-   },
-   {
-    "add": "Ricky Pearsall",
-    "pos": "WR",
-    "nfl": "SF",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Konata Mumpfield",
-    "by": {},
-    "no_number": [
-     "Ratcliffe",
-     "Clay",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": []
    },
    {
     "add": "Daniel Carlson",
@@ -5190,52 +5190,6 @@
     ]
    },
    {
-    "add": "Mason Taylor",
-    "pos": "TE",
-    "nfl": "NYJ",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Konata Mumpfield",
-    "by": {
-     "Ratcliffe": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 6.1,
-       "13": 0.0,
-       "14": 7.5,
-       "15": 7.5,
-       "16": 7.5,
-       "17": 7.5
-      }
-     },
-     "Clay": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 6.1,
-       "13": 0.0,
-       "14": 5.8,
-       "15": 6.3,
-       "16": 6.4,
-       "17": 5.7
-      }
-     }
-    },
-    "no_number": [
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": [
-     "Ratcliffe",
-     "Clay"
-    ]
-   },
-   {
     "add": "Brian Robinson",
     "pos": "RB",
     "nfl": "ATL",
@@ -5282,28 +5236,40 @@
     ]
    },
    {
-    "add": "Chad Ryland",
-    "pos": "K",
-    "nfl": "ARI",
+    "add": "Mason Taylor",
+    "pos": "TE",
+    "nfl": "NYJ",
     "acq": "Waivers, clears Dec 2",
-    "drop": "Ka'imi Fairbairn",
+    "drop": "Konata Mumpfield",
     "by": {
-     "Clay": {
-      "playoffs": -0.06866666666666668,
-      "title": -0.012666666666666666,
-      "week": -0.01866666666666672,
+     "Ratcliffe": {
+      "playoffs": 0.0,
+      "title": 0.0,
+      "week": 0.0,
       "vals": {
-       "12": 7.5,
-       "13": 7.3,
-       "14": 0.0,
-       "15": 7.9,
-       "16": 7.0,
-       "17": 8.3
+       "12": 6.1,
+       "13": 0.0,
+       "14": 7.5,
+       "15": 7.5,
+       "16": 7.5,
+       "17": 7.5
+      }
+     },
+     "Clay": {
+      "playoffs": 0.0,
+      "title": 0.0,
+      "week": 0.0,
+      "vals": {
+       "12": 6.1,
+       "13": 0.0,
+       "14": 5.8,
+       "15": 6.3,
+       "16": 6.4,
+       "17": 5.7
       }
      }
     },
     "no_number": [
-     "Ratcliffe",
      "Koerner",
      "Vegas",
      "RotoBaller",
@@ -5311,6 +5277,7 @@
     ],
     "for": [],
     "against": [
+     "Ratcliffe",
      "Clay"
     ]
    },
@@ -5357,6 +5324,39 @@
     "for": [],
     "against": [
      "Ratcliffe",
+     "Clay"
+    ]
+   },
+   {
+    "add": "Chad Ryland",
+    "pos": "K",
+    "nfl": "ARI",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Ka'imi Fairbairn",
+    "by": {
+     "Clay": {
+      "playoffs": -0.06866666666666668,
+      "title": -0.012666666666666666,
+      "week": -0.01866666666666672,
+      "vals": {
+       "12": 7.5,
+       "13": 7.3,
+       "14": 0.0,
+       "15": 7.9,
+       "16": 7.0,
+       "17": 8.3
+      }
+     }
+    },
+    "no_number": [
+     "Ratcliffe",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": [
      "Clay"
     ]
    },
@@ -5737,11 +5737,11 @@
  "DKIII": {
   "league": "DK III",
   "read": {
-   "Clay": "Sun Nov 29 2026 9:01 PM PT",
+   "Clay": "Sun Nov 29 2026 9:51 PM PT",
    "Ratcliffe": "Sun Nov 29 2026 4:02 PM PT",
    "Koerner": "Sun Nov 29 2026 6:05 PM PT",
-   "Vegas": "Sun Nov 29 2026 9:01 PM PT",
-   "RotoBaller": "Sun Nov 29 2026 9:01 PM PT",
+   "Vegas": "Sun Nov 29 2026 9:51 PM PT",
+   "RotoBaller": "Sun Nov 29 2026 9:51 PM PT",
    "DrRoto": "Sat Nov 28 2026 2:42 PM PT"
   },
   "experts": {
@@ -5784,13 +5784,13 @@
     ]
    },
    "Koerner": {
-    "playoffs": 0.15666666666666668,
-    "final": 0.012666666666666666,
-    "title": 0.0036666666666666666,
+    "playoffs": 0.15766666666666668,
+    "final": 0.013333333333333334,
+    "title": 0.004333333333333333,
     "week_win": {
      "12": 0.33266666666666667,
-     "13": 0.5693333333333334,
-     "14": 0.2733333333333333
+     "13": 0.5796666666666667,
+     "14": 0.273
     },
     "seed_bye": 0.0,
     "filled": [
@@ -5803,13 +5803,13 @@
     ]
    },
    "Vegas": {
-    "playoffs": 0.15833333333333333,
-    "final": 0.014333333333333333,
-    "title": 0.004666666666666667,
+    "playoffs": 0.159,
+    "final": 0.015,
+    "title": 0.005333333333333333,
     "week_win": {
      "12": 0.3343333333333333,
-     "13": 0.5693333333333334,
-     "14": 0.2733333333333333
+     "13": 0.5796666666666667,
+     "14": 0.273
     },
     "seed_bye": 0.0,
     "filled": [
@@ -5822,13 +5822,13 @@
     ]
    },
    "RotoBaller": {
-    "playoffs": 0.11666666666666667,
-    "final": 0.008666666666666666,
-    "title": 0.0033333333333333335,
+    "playoffs": 0.118,
+    "final": 0.009333333333333334,
+    "title": 0.0036666666666666666,
     "week_win": {
      "12": 0.17433333333333334,
-     "13": 0.5693333333333334,
-     "14": 0.2733333333333333
+     "13": 0.5796666666666667,
+     "14": 0.273
     },
     "seed_bye": 0.0,
     "filled": [
@@ -5841,13 +5841,13 @@
     ]
    },
    "DrRoto": {
-    "playoffs": 0.17766666666666667,
-    "final": 0.016,
-    "title": 0.004333333333333333,
+    "playoffs": 0.17933333333333334,
+    "final": 0.017,
+    "title": 0.005,
     "week_win": {
      "12": 0.45066666666666666,
-     "13": 0.5693333333333334,
-     "14": 0.2733333333333333
+     "13": 0.5796666666666667,
+     "14": 0.273
     },
     "seed_bye": 0.0,
     "filled": [
@@ -6396,6 +6396,39 @@
     "against": []
    },
    {
+    "add": "IND defense",
+    "pos": "DEF",
+    "nfl": "IND",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Commanders",
+    "by": {
+     "Clay": {
+      "playoffs": -0.009000000000000008,
+      "title": -0.0006666666666666661,
+      "week": -0.03300000000000003,
+      "vals": {
+       "12": 7.0,
+       "13": 0.0,
+       "14": 11.5,
+       "15": 5.9,
+       "16": 3.7,
+       "17": 7.9
+      }
+     }
+    },
+    "no_number": [
+     "Ratcliffe",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": [
+     "Clay"
+    ]
+   },
+   {
     "add": "Carson Beck",
     "pos": "QB",
     "nfl": "ARI",
@@ -6438,39 +6471,6 @@
     "for": [],
     "against": [
      "Ratcliffe",
-     "Clay"
-    ]
-   },
-   {
-    "add": "IND defense",
-    "pos": "DEF",
-    "nfl": "IND",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Commanders",
-    "by": {
-     "Clay": {
-      "playoffs": -0.009000000000000008,
-      "title": -0.0006666666666666661,
-      "week": -0.03300000000000003,
-      "vals": {
-       "12": 7.0,
-       "13": 0.0,
-       "14": 11.5,
-       "15": 5.9,
-       "16": 3.7,
-       "17": 7.9
-      }
-     }
-    },
-    "no_number": [
-     "Ratcliffe",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": [
      "Clay"
     ]
    },
@@ -7590,11 +7590,11 @@
  "DKIV": {
   "league": "DK IV",
   "read": {
-   "Clay": "Sun Nov 29 2026 9:01 PM PT",
+   "Clay": "Sun Nov 29 2026 9:51 PM PT",
    "Ratcliffe": "Sun Nov 29 2026 4:02 PM PT",
    "Koerner": "Sun Nov 29 2026 6:05 PM PT",
-   "Vegas": "Sun Nov 29 2026 9:01 PM PT",
-   "RotoBaller": "Sun Nov 29 2026 9:01 PM PT",
+   "Vegas": "Sun Nov 29 2026 9:51 PM PT",
+   "RotoBaller": "Sun Nov 29 2026 9:51 PM PT",
    "DrRoto": "Sat Nov 28 2026 2:42 PM PT"
   },
   "experts": {
@@ -7637,12 +7637,12 @@
     ]
    },
    "Koerner": {
-    "playoffs": 0.9663333333333334,
-    "final": 0.439,
-    "title": 0.277,
+    "playoffs": 0.9656666666666667,
+    "final": 0.43666666666666665,
+    "title": 0.274,
     "week_win": {
      "12": 0.764,
-     "13": 0.6813333333333333,
+     "13": 0.6816666666666666,
      "14": 0.665
     },
     "seed_bye": 0.17033333333333334,
@@ -7656,13 +7656,13 @@
     ]
    },
    "Vegas": {
-    "playoffs": 0.9733333333333334,
-    "final": 0.443,
-    "title": 0.27366666666666667,
+    "playoffs": 0.973,
+    "final": 0.44,
+    "title": 0.2723333333333333,
     "week_win": {
      "12": 0.7886666666666666,
      "13": 0.683,
-     "14": 0.6826666666666666
+     "14": 0.6833333333333333
     },
     "seed_bye": 0.17866666666666667,
     "filled": [
@@ -7675,15 +7675,15 @@
     ]
    },
    "RotoBaller": {
-    "playoffs": 0.963,
-    "final": 0.4266666666666667,
-    "title": 0.27166666666666667,
+    "playoffs": 0.9626666666666667,
+    "final": 0.4226666666666667,
+    "title": 0.26566666666666666,
     "week_win": {
      "12": 0.7146666666666667,
-     "13": 0.6813333333333333,
+     "13": 0.6816666666666666,
      "14": 0.665
     },
-    "seed_bye": 0.12933333333333333,
+    "seed_bye": 0.12866666666666668,
     "filled": [
      192,
      1290
@@ -7695,14 +7695,14 @@
    },
    "DrRoto": {
     "playoffs": 0.968,
-    "final": 0.43533333333333335,
-    "title": 0.274,
+    "final": 0.432,
+    "title": 0.27166666666666667,
     "week_win": {
      "12": 0.708,
-     "13": 0.6813333333333333,
+     "13": 0.6816666666666666,
      "14": 0.665
     },
-    "seed_bye": 0.16466666666666666,
+    "seed_bye": 0.16433333333333333,
     "filled": [
      185,
      1297
@@ -7853,9 +7853,9 @@
     ]
    },
    {
-    "add": "Jake Browning",
+    "add": "Tua Tagovailoa",
     "pos": "QB",
-    "nfl": "LAC",
+    "nfl": "ATL",
     "acq": "Waivers, clears Dec 2",
     "drop": "Tucker Kraft",
     "by": {},
@@ -7871,9 +7871,9 @@
     "against": []
    },
    {
-    "add": "Tua Tagovailoa",
+    "add": "Jake Browning",
     "pos": "QB",
-    "nfl": "ATL",
+    "nfl": "LAC",
     "acq": "Waivers, clears Dec 2",
     "drop": "Tucker Kraft",
     "by": {},
@@ -9116,39 +9116,6 @@
     ]
    },
    {
-    "add": "GB defense",
-    "pos": "DEF",
-    "nfl": "GB",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Seahawks",
-    "by": {
-     "Clay": {
-      "playoffs": 0.0003333333333332966,
-      "title": -0.016000000000000014,
-      "week": 0.0,
-      "vals": {
-       "12": 5.2,
-       "13": 7.0,
-       "14": 6.2,
-       "15": 9.2,
-       "16": 5.8,
-       "17": 5.0
-      }
-     }
-    },
-    "no_number": [
-     "Ratcliffe",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": [
-     "Clay"
-    ]
-   },
-   {
     "add": "Bam Knight",
     "pos": "RB",
     "nfl": "ARI",
@@ -9191,6 +9158,39 @@
     "for": [],
     "against": [
      "Ratcliffe",
+     "Clay"
+    ]
+   },
+   {
+    "add": "GB defense",
+    "pos": "DEF",
+    "nfl": "GB",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Seahawks",
+    "by": {
+     "Clay": {
+      "playoffs": 0.0003333333333332966,
+      "title": -0.016000000000000014,
+      "week": 0.0,
+      "vals": {
+       "12": 5.2,
+       "13": 7.0,
+       "14": 6.2,
+       "15": 9.2,
+       "16": 5.8,
+       "17": 5.0
+      }
+     }
+    },
+    "no_number": [
+     "Ratcliffe",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": [
      "Clay"
     ]
    },
@@ -10133,39 +10133,6 @@
     ]
    },
    {
-    "add": "Chad Ryland",
-    "pos": "K",
-    "nfl": "ARI",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Will Reichard",
-    "by": {
-     "Clay": {
-      "playoffs": -0.032333333333333325,
-      "title": -0.04200000000000001,
-      "week": -0.03266666666666662,
-      "vals": {
-       "12": 7.5,
-       "13": 7.3,
-       "14": 0.0,
-       "15": 7.9,
-       "16": 7.0,
-       "17": 8.3
-      }
-     }
-    },
-    "no_number": [
-     "Ratcliffe",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": [
-     "Clay"
-    ]
-   },
-   {
     "add": "Malachi Fields",
     "pos": "WR",
     "nfl": "NYG",
@@ -10210,6 +10177,57 @@
      "Ratcliffe",
      "Clay"
     ]
+   },
+   {
+    "add": "Chad Ryland",
+    "pos": "K",
+    "nfl": "ARI",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Will Reichard",
+    "by": {
+     "Clay": {
+      "playoffs": -0.032333333333333325,
+      "title": -0.04200000000000001,
+      "week": -0.03266666666666662,
+      "vals": {
+       "12": 7.5,
+       "13": 7.3,
+       "14": 0.0,
+       "15": 7.9,
+       "16": 7.0,
+       "17": 8.3
+      }
+     }
+    },
+    "no_number": [
+     "Ratcliffe",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": [
+     "Clay"
+    ]
+   },
+   {
+    "add": "Trey Benson",
+    "pos": "RB",
+    "nfl": "ARI",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Tucker Kraft",
+    "by": {},
+    "no_number": [
+     "Ratcliffe",
+     "Clay",
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": []
    },
    {
     "add": "Josh Cameron",
@@ -10258,24 +10276,6 @@
     ]
    },
    {
-    "add": "Trey Benson",
-    "pos": "RB",
-    "nfl": "ARI",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Tucker Kraft",
-    "by": {},
-    "no_number": [
-     "Ratcliffe",
-     "Clay",
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": []
-   },
-   {
     "add": "Juwan Johnson",
     "pos": "TE",
     "nfl": "NO",
@@ -10322,52 +10322,6 @@
     ]
    },
    {
-    "add": "Pat Freiermuth",
-    "pos": "TE",
-    "nfl": "PIT",
-    "acq": "Waivers, clears Dec 2",
-    "drop": "Tucker Kraft",
-    "by": {
-     "Ratcliffe": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 7.0,
-       "13": 7.7,
-       "14": 7.7,
-       "15": 7.7,
-       "16": 7.7,
-       "17": 7.7
-      }
-     },
-     "Clay": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 7.3,
-       "13": 6.3,
-       "14": 5.9,
-       "15": 6.6,
-       "16": 6.6,
-       "17": 7.3
-      }
-     }
-    },
-    "no_number": [
-     "Koerner",
-     "Vegas",
-     "RotoBaller",
-     "DrRoto"
-    ],
-    "for": [],
-    "against": [
-     "Ratcliffe",
-     "Clay"
-    ]
-   },
-   {
     "add": "Rashod Bateman",
     "pos": "WR",
     "nfl": "BAL",
@@ -10398,6 +10352,52 @@
        "15": 5.5,
        "16": 5.6,
        "17": 5.8
+      }
+     }
+    },
+    "no_number": [
+     "Koerner",
+     "Vegas",
+     "RotoBaller",
+     "DrRoto"
+    ],
+    "for": [],
+    "against": [
+     "Ratcliffe",
+     "Clay"
+    ]
+   },
+   {
+    "add": "Pat Freiermuth",
+    "pos": "TE",
+    "nfl": "PIT",
+    "acq": "Waivers, clears Dec 2",
+    "drop": "Tucker Kraft",
+    "by": {
+     "Ratcliffe": {
+      "playoffs": 0.0,
+      "title": 0.0,
+      "week": 0.0,
+      "vals": {
+       "12": 7.0,
+       "13": 7.7,
+       "14": 7.7,
+       "15": 7.7,
+       "16": 7.7,
+       "17": 7.7
+      }
+     },
+     "Clay": {
+      "playoffs": 0.0,
+      "title": 0.0,
+      "week": 0.0,
+      "vals": {
+       "12": 7.3,
+       "13": 6.3,
+       "14": 5.9,
+       "15": 6.6,
+       "16": 6.6,
+       "17": 7.3
       }
      }
     },
