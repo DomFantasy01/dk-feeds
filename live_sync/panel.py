@@ -54,8 +54,9 @@ POS_LINEUP, POS_PO, POS_THIN = {}, {}, set()
 try:
     _G = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dispatch_out", "expert_grades.json")))
     for _ps, _v in (_G.get("positions") or {}).items():
-        # Nov 28 ~2 PM (Dom): the #1 graded expert at the position decides (first), the next two check - Ratcliffe only if he grades in
-        POS_LINEUP[_ps] = tuple(_ID[n] for n in _v.get("lineup_checks", []) if n in _ID) or ("ratcliffe",)
+        # Nov 28 2:40 PM (Dom, SETTLED; switched in here Nov 30): the TOP TWO graded experts at the position are AVERAGED for lineups
+        # (never one alone); a 2+ point split between them = flag before kickoff. Replaces the ~2 PM "#1 decides" order.
+        POS_LINEUP[_ps] = tuple(_ID[n] for n in (_v.get("averaged") or _v.get("lineup_checks", [])[:2]) if n in _ID) or ("ratcliffe",)
         POS_PO[_ps] = ("ratcliffe",) + tuple(_ID[n] for n in _v.get("pickup_checks", []) if n in _ID)
         if _v.get("pickup_thin"): POS_THIN.add(_ps)
 except Exception: pass
@@ -95,6 +96,7 @@ class Panel:
     def __init__(self, repo, root=None, save=True):
         self.R = repo; self.root = root or os.environ.get("DK_ROOT", "/home/claude")
         self.notes = []; self.W = self._week(); self.start = self._start()
+        self.split = {}   # (league, key) -> (ratcliffe, clay) when the two are 2+ apart
         self.grades = self._grade(); self.members = self._pick(save)
         self.V = {s: {} for s in ALL}; self.read = {}; self.meta = {}; self.waiting = {}
         self._ratcliffe(); self._clay(); self._yahoo(); self._gotham(); self._weekly()
@@ -245,14 +247,23 @@ class Panel:
 
     # ---- the panel's number
     def rate(self, n, key, pos=None):
-        """(number, {source: value}) - Nov 12 (Dom): Ratcliffe's rest-of-season number decides; no average. When he has none,
-        the most accurate forward source that does stands in (named, never hidden)."""
+        """(number, {source: value}) - Nov 28 2:40 PM (Dom, SETTLED): pickups/drops/playoffs = Ratcliffe AND Clay rest of season,
+        AVERAGED when both have him (never one alone); a 2+ point split between them is a stop-and-talk flag (self.split).
+        When only one of them has him, that one stands in; when neither, the most accurate forward source (named, never hidden)."""
+        r, c = self.V["ratcliffe"].get((int(n), key)), self.V["clay"].get((int(n), key))
+        if r and c:
+            if abs(r - c) >= 2: self.split[(int(n), key)] = (r, c)
+            return round((r + c) / 2, 2), {"ratcliffe": r, "clay": c}
         for s in sorted(FWD_FALLBACK, key=lambda x: (x != "ratcliffe", self.ranked.index(x) if x in self.ranked else 99)):
             v = self.V[s].get((int(n), key))
             if v: return round(v, 2), {s: v}
         return None, {}
     def compare(self, n, ka, kb):
-        """(a, b, sources) - both men on the SAME source: Ratcliffe when he has both, else the most accurate forward source that does."""
+        """(a, b, sources) - both men on the SAME sources: the Ratcliffe + Clay average when both have both men (Nov 28 rule),
+        else Ratcliffe alone, else the most accurate forward source that has both."""
+        R, C = self.V["ratcliffe"], self.V["clay"]; n_ = int(n)
+        if all(X.get((n_, k)) for X in (R, C) for k in (ka, kb)):
+            return round((R[(n_, ka)] + C[(n_, ka)]) / 2, 2), round((R[(n_, kb)] + C[(n_, kb)]) / 2, 2), ["ratcliffe", "clay"]
         for s in sorted(FWD_FALLBACK, key=lambda x: (x != "ratcliffe", self.ranked.index(x) if x in self.ranked else 99)):
             a, b = self.V[s].get((int(n), ka)), self.V[s].get((int(n), kb))
             if a and b: return round(a, 2), round(b, 2), [s]
@@ -262,11 +273,13 @@ class Panel:
         return {s: self.V[s][(int(n), key)] for s in ROLES[1:] if self.V[s].get((int(n), key))}
     def label(self, srcs=None):
         srcs = srcs or ["ratcliffe"]
+        if sorted(srcs) == ["clay", "ratcliffe"]: return "Ratcliffe + Clay average"
         return " + ".join(NAME[s] for s in srcs) + ("" if srcs == ["ratcliffe"] else " (Ratcliffe has no number - stand-in)")
     def summary(self):
         m = self.grades["miss"]
         if self.waiting: self.notes.append("; ".join(f"{NAME[s]} has Week {w} numbers only - waits for Week {self.start}, next source steps in" for s, w in self.waiting.items() if s in self.members))
-        return (f"Panel: lineups 1 {NAME[ROLES[0]]} decides, checks 2 {NAME[ROLES[1]]}, 3 {NAME[ROLES[2]]} and 4 {NAME[ROLES[3]]}; pickups/playoffs 1 {NAME[PO_ROLES[0]]} rest of season, check 2 {NAME[PO_ROLES[1]]} rest of season + Weeks 15-17 (accuracy, points missed per player, {self.grades['players']} player-games, "
+        _avg = "; ".join(f"{ps} {' + '.join(NAME[x] for x in v)}" for ps, v in POS_LINEUP.items())
+        return (f"Panel: lineups = top two graded experts AVERAGED by position ({_avg or 'no grades - Ratcliffe'}), 2+ split flagged; pickups/playoffs = Ratcliffe + Clay rest of season averaged, 2+ split flagged (accuracy, points missed per player, {self.grades['players']} player-games, "
                 f"Week {', '.join(map(str, sorted(self.grades['weeks'])))}: " + ", ".join(f"{NAME[s]} {m[s]:.2f}" for s in sorted(m, key=m.get)) + ")") if m else "Pickup panel: default (no grades)"
 
 if __name__ == "__main__":

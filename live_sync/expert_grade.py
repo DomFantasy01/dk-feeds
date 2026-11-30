@@ -152,13 +152,13 @@ for ps in ("QB", "RB", "WR", "TE"):
         if r["fact"] is None or r["fact"] - bf > .30: r["why"].append("0.30+ worse than the best on the same players")
         r["ok"] = not r["why"]
     L.sort(key=lambda r: (not r["ok"], r["fact"] if r["fact"] is not None else 9))
-    # Nov 28 ~1:55 PM (Dom, voice: "we don't want just one person" / "if we use all three ... we're looking for just average again"):
-    # NO averaging. The #1 graded expert at the position DECIDES, the next two are CHECKS - a check 2+ points off = stop and talk.
-    # Ratcliffe competes for the spots like everyone else. lineup_checks = [decider, check, check].
+    # Nov 28 2:40 PM (Dom, SETTLED - replaces the 1:55 PM "#1 decides"): at each position the TOP TWO graded experts (by the "fact"
+    # grade) are AVERAGED for lineups - never one alone. A 2+ point split between those two on a player = flag before kickoff.
+    # averaged = those two; lineup_checks keeps the top three for display. Ratcliffe competes for the spots like everyone else.
     q = [r["name"] for r in L if r["ok"]]
     fq = [r for r in q if r in FWD]
     fb = next((r["name"] for r in L if r["name"] in FWD), None)
-    POS[ps] = dict(experts=L, decider=(q[0] if q else "Ratcliffe"), lineup_checks=q[:3], pickup_checks=fq[:2] or ([fb] if fb else []), pickup_thin=not fq,
+    POS[ps] = dict(experts=L, averaged=q[:2] or ["Ratcliffe"], decider=(q[0] if q else "Ratcliffe"), lineup_checks=q[:3], pickup_checks=fq[:2] or ([fb] if fb else []), pickup_thin=not fq,
                    naive_miss=round(float((d.Naive - d.act).abs().mean()), 2) if d.Naive.notna().any() else None, games=int(round(len(d) / len(SC))))
 W = sorted(int(w) for w in P.week.unique()); last = W[-1]
 partial = g[g.week == last].shape[0] < pd.read_csv(GAMES, low_memory=False).query("season == 2026 and week == @last").shape[0]
@@ -170,5 +170,5 @@ J = dict(built=dt.datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%a %b 
          position_rule="An expert counts at a position with 50+ graded games there, beating the simple guess (the player's own last-4-game average), no more than 0.30 points a player worse than the best expert on the same players, and not running more than 1.5 points high or low.",
          kd_note="Kickers and defenses: no graded results yet - Ratcliffe decides, Clay checks.")
 json.dump(J, open(os.path.join(REPO, "dispatch_out/expert_grades.json"), "w"), indent=1)
-for ps, v in POS.items(): print(f"  {ps}: lineup checks {', '.join(v['lineup_checks']) or '-'} | pickup checks {', '.join(v['pickup_checks']) or '-'}{' (thin)' if v['pickup_thin'] else ''} | out: " + ", ".join(f"{r['name']} ({'; '.join(r['why'])})" for r in v['experts'] if not r['ok']))
+for ps, v in POS.items(): print(f"  {ps}: averaged {' + '.join(v['averaged'])} |", end=""); print(f" lineup checks {', '.join(v['lineup_checks']) or '-'} | pickup checks {', '.join(v['pickup_checks']) or '-'}{' (thin)' if v['pickup_thin'] else ''} | out: " + ", ".join(f"{r['name']} ({'; '.join(r['why'])})" for r in v['experts'] if not r['ok']))
 print(f"EXPERT GRADES {J['weeks']}, {J['pool']}: " + " | ".join(f"{x['rank']} {x['name']} {x['fact']} ({x['fact_n']} same)" for x in out))

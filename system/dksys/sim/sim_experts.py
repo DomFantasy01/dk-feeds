@@ -42,9 +42,15 @@ def _read(name):
     f = f"{REPO}/dispatch_out/{name}"
     return pd.read_csv(f) if os.path.exists(f) and os.path.getsize(f) > 60 else pd.DataFrame()
 
-def expert_tables(lgk):
-    """{expert: {(key, pos): {week: value}}} in that league's scoring, plus when each was read."""
-    lg = LGN[lgk]; out = {}; read = {}
+def expert_tables(lgk, now=12):
+    """{expert: {(key, pos): {week: value}}} in that league's scoring, plus when each was read.
+    Nov 30: the this-week number ("wk") is filed under the week it is FOR - the file's own week column when it has one, else the
+    league's current week - not a fixed "12" (in Week 13 the weekly-only experts would otherwise all have been system fill)."""
+    lg = LGN[lgk]; out = {}; read = {}; now = int(now)
+    def fwk(df):
+        for c in ("read_week", "week"):
+            if c in df and len(df) and str(df[c].iloc[0]).strip() not in ("", "nan"): return str(int(float(df[c].iloc[0])))
+        return str(now)
     def keyed(df, namecol="name", poscol="pos", teamcol="team"):
         df = df[df.lg == lg]
         for r in df.itertuples(index=False):
@@ -55,7 +61,8 @@ def expert_tables(lgk):
     if len(C):
         T = {}
         for key, pos, d in keyed(C):
-            T[(key, pos)] = {"12": d["wk"], "13": d["w13"], "14": d["w14"], "15": d["w15"], "16": d["w16"], "17": d["w17"]}
+            v = {w: d[f"w{w}"] for w in WEEKS if f"w{w}" in d}; v.setdefault(str(now), d["wk"])
+            T[(key, pos)] = v
         out["Clay"] = T; read["Clay"] = str(C.read.iloc[0])
     D = _read("draftsharks_scored.csv")
     if len(D):
@@ -67,17 +74,52 @@ def expert_tables(lgk):
     if len(F):
         T = {}
         for key, pos, d in keyed(F):
-            ros = d.get("ros_pg"); v = {"12": d["wk"]}
-            for w in WEEKS[1:]: v[w] = ros if ros == ros else None       # bye weeks are zeroed later from the system's calendar
+            ros = d.get("ros_pg"); v = {str(now): d["wk"]}
+            for w in WEEKS:
+                if int(w) > now: v[w] = ros if ros == ros else None       # bye weeks are zeroed later from the system's calendar
             T[(key, pos)] = v
         out["Ratcliffe"] = T; read["Ratcliffe"] = str(F.read_pt.iloc[0])
     for nm, f in (("Koerner", "koerner_scored.csv"), ("Vegas", "vegas_scored.csv"), ("RotoBaller", "rotoballer_scored.csv"), ("DrRoto", "drroto_scored.csv")):   # Nov 24 (Dom): Dr. Roto, pillar 2, this week only
         X = _read(f)
         if len(X):
             T = {}
-            for key, pos, d in keyed(X): T[(key, pos)] = {"12": d["wk"]}
+            wkx = fwk(X)
+            for key, pos, d in keyed(X): T[(key, pos)] = {wkx: d["wk"]}
             out[nm] = T; read[nm] = str(X.read_pt.iloc[0] if "read_pt" in X else X.read.iloc[0])
     return out, read
+
+# Nov 28 2:40 PM (Dom, SETTLED; built into the sim Nov 30) - BEST EXPERTS, the same rule as DK Live's main dial (part4.js bestPicks):
+# THIS WEEK at each position = the AVERAGE of the top two graded experts there (dispatch_out/expert_grades.json, "fact" grade, qualified
+# only); if only one of the two posted a number for the man, his number stands. LATER WEEKS (pickups/drops/playoffs) = the average of
+# Ratcliffe's and Clay's rest-of-season numbers (either alone when the other is silent). K/DEF (not graded) = Ratcliffe.
+# Every 2+ point split between the two averaged numbers is recorded (BEST_SPLITS) so it can be flagged before kickoff.
+GNAME = {"Ratcliffe": "Ratcliffe", "Clay": "Clay", "Koerner": "Koerner", "Vegas": "Vegas", "RotoBaller": "RotoBaller", "Dr. Roto": "DrRoto"}
+BEST_SPLITS = []
+def top_two():
+    try: G = json.load(open(f"{REPO}/dispatch_out/expert_grades.json"))
+    except Exception: return {}
+    out = {}
+    for ps, v in (G.get("positions") or {}).items():
+        names = v.get("averaged") or [r["name"] for r in v.get("experts", []) if r.get("ok")][:2]
+        out[ps] = [GNAME[n] for n in names if n in GNAME][:2]
+    return out
+def best_table(tables, now):
+    TT = top_two(); now = str(int(now)); best = {}; BEST_SPLITS.clear()
+    keys = set().union(*[set(T) for T in tables.values()]) if tables else set()
+    for k in keys:
+        pos = k[1]; v = {}
+        two = TT.get(pos) or ["Ratcliffe"]
+        xs = [(e, tables[e][k].get(now)) for e in two if e in tables and k in tables[e]]
+        xs = [(e, float(x)) for e, x in xs if x is not None and x == x]
+        if xs:
+            v[now] = sum(x for _, x in xs) / len(xs)
+            if len(xs) == 2 and abs(xs[0][1] - xs[1][1]) >= 2: BEST_SPLITS.append(dict(key=k[0], pos=pos, week=now, a=xs[0], b=xs[1]))
+        for w in WEEKS:
+            if int(w) <= int(now): continue
+            ys = [float(tables[e][k][w]) for e in ("Ratcliffe", "Clay") if e in tables and k in tables[e] and tables[e][k].get(w) is not None and tables[e][k][w] == tables[e][k][w]]
+            if ys: v[w] = sum(ys) / len(ys)
+        if v: best[k] = v
+    return best
 
 # Nov 28 2026 (Dom: "fix that"): the sim still needs a number for every man in the league to play the games, so where an expert
 # is silent the system's number stands in - but that stand-in is NOT the expert's opinion. Every man now carries "xown" (the weeks
@@ -175,10 +217,12 @@ def season_full(L, noise, rosters, n=N, seed=7):
 def run_league(lgk, noise, n=N, scan=True, top=None):
     L = sim.load_league(lgk); L["live"] = L.get("live") or {}
     S = L["S"]; me = str(S["me"])
-    tables, read = expert_tables(lgk)
-    order = ["Ratcliffe", "Clay", "DraftSharks", "Koerner", "Vegas", "RotoBaller", "DrRoto"]
+    tables, read = expert_tables(lgk, S["now"])
+    order = ["Ratcliffe", "Clay", "Koerner", "Vegas", "RotoBaller", "DrRoto"]     # Draft Sharks dropped Nov 28
     tables = {k: tables[k] for k in order if k in tables}
-    res = dict(league=sim.LAB[lgk], read=read, experts={}, moves=[])
+    # Best Experts first - the number Dom goes by (top two by position averaged; Ratcliffe + Clay for the weeks ahead)
+    tables = {"Best Experts": best_table(tables, S["now"]), **tables}; read["Best Experts"] = "top two graded experts by position, averaged"
+    res = dict(league=sim.LAB[lgk], read=read, experts={}, moves=[], best_rule=top_two(), best_splits=list(BEST_SPLITS))
     built = {}
     for ex, T in tables.items():
         teams, pool, filled = apply_expert(S, T)
