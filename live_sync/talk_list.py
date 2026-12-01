@@ -358,6 +358,6 @@ if BRIEF:
     first, _, rest = s.partition("\n")
     rest = re.sub(r"\n*Players to talk about \(.*?\n\n", "\n\n", rest, count=1, flags=re.S)
     block_txt = (f"Players to talk about (every pickup to consider, the 10-15% watch list, holes in the next three weeks, and players to block; "
-                 f"anyone ONE expert likes - Ratcliffe or Clay rest of season, Draft Sharks or Vegas this week - 15%+ and 2+ points over your starter, named on each line; Ratcliffe still decides; Ratcliffe read {RAT_AT}; nothing is added without your go):\n" + "\n".join(brief) + "\n\n")
+                 f"anyone ONE expert likes - Ratcliffe or Clay rest of season, any graded expert this week - 15%+ and 2+ points over your starter, named on each line; decisions use the Nov 28 rule: lineups = top two graded experts by position averaged, pickups = Ratcliffe + Clay rest of season averaged, a 2+ split between the two is flagged; Ratcliffe read {RAT_AT}; free agent / waiver labels come from the last roster read - confirm live on Yahoo; nothing is added without your go):\n" + "\n".join(brief) + "\n\n")
     open(bf, "w").write(first + "\n\n" + block_txt + rest.lstrip("\n"))
     print("TALK LIST added to the top of the brief")

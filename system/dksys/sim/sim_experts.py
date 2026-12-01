@@ -157,13 +157,24 @@ def season_full(L, noise, rosters, n=N, seed=7):
     W = {t: np.full(n, L["rec"].get(t, {}).get("w", 0), float) for t in teams}
     PF = {t: np.full(n, L["rec"].get(t, {}).get("pf", 0.0)) for t in teams}
     week_win = {}
+    LV = L.get("live") or {}
     def scores(wk, tf, zero):
         sc = {}
         for t in teams:
             lu = sim.best_lineup(rosters[t], slots, wk)
             pl = [rosters[t][i] for i in lu if i is not None]
-            arr = sim.draw(noise, rng, [(p["wk"].get(str(wk), 0.0), p["pos"], p["nfl"], p.get("ytag", "")) for p in pl], n, zero_now=zero, tf=tf)
+            means = [(p["wk"].get(str(wk), 0.0), p["pos"], p["nfl"], p.get("ytag", "")) for p in pl]
+            arr = sim.draw(noise, rng, means, n, zero_now=zero, tf=tf)
             sc[t] = arr.sum(axis=1)
+            # Nov 30 (Dom: "fix your system"): week under way - real points so far count, exactly as sim.py does. Without this the
+            # expert sim replayed games already over (Monday night it had DK1 77% to win a week it had lost and 84% playoffs vs 34%).
+            if wk == now and t in LV.get("pts", {}):
+                fr = np.array([LV["frac"].get(x[2], 0.0) for x in means]) if means else np.zeros(0)
+                mu = np.array([max(x[0], 0.0) for x in means]) if means else np.zeros(0)
+                dev = ((arr - mu) * np.sqrt(fr)).sum(axis=1) if means else 0.0
+                left = float((mu * fr).sum())
+                if t in LV.get("left", {}): left = LV["left"][t]
+                sc[t] = LV["pts"][t] + left + dev
         return sc
     for wk in range(now, sim.REG_LAST + 1):
         tf = {k: v for k, v in zip(nfl, rng.standard_normal((len(nfl), n)))}

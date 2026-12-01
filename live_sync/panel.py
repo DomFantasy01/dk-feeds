@@ -181,7 +181,7 @@ class Panel:
             try:
                 json.dump({"order": self.order, "accuracy_order": order, "members": list(ROLES), "members_po": list(PO_ROLES), "graded_weeks": self.grades["weeks"], "players": self.grades["players"], "miss": m, "bias": self.grades.get("bias", {}), "pct": self.grades.get("pct", {}), "notes": self.notes,
                            "basis": self.grades.get("basis", ""),
-                           "rule": "Nov 12 4:10 PM (Dom): no averaging, two lists - LINEUPS: 1 Ratcliffe decides, checks 2 Koerner and 3 Vegas; PICKUPS/PLAYOFFS: 1 Ratcliffe rest of season decides, check 2 Clay rest of season and Weeks 15-17 (Nov 14). A check 2+ points off Ratcliffe = stop and talk; the rest are reference, ordered by accuracy over the last 4 graded weeks",
+                           "rule": "Nov 28 2:40 PM (Dom, settled): LINEUPS = the top two graded experts at each position AVERAGED; PICKUPS/DROPS/PLAYOFFS = Ratcliffe + Clay rest of season AVERAGED; a 2+ point split between the two is flagged before kickoff. The rest are reference, ordered by accuracy",
                            "built": datetime.datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%a %b %-d %Y %-I:%M %p PT")}, open(fp, "w"), indent=1)
             except Exception: pass
         return list(ROLES)
