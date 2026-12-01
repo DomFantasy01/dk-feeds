@@ -2460,4 +2460,35 @@ html.settled *:not(#_c),html.settled *:not(#_c)::before,html.settled *:not(#_c):
 .gcard .ptab .pl{display:flex;flex-wrap:wrap;gap:4px}.gcard .ptab .pe{font-size:11px;padding:2px 6px;border-radius:6px;background:rgba(255,255,255,.05);color:#AEB8CE;white-space:nowrap}
 .gcard .ptab .pe em{font-style:normal;font-size:9.5px;margin-left:4px;opacity:.85}.gcard .ptab .pe.use{background:rgba(61,220,132,.16);color:#7DF0AE;font-weight:700}
 .gcard .ptab .pe.out{text-decoration:line-through;opacity:.5}.gcard .ptab .pk{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:#C9D1E3}.gcard .ptab .pk .okb{margin-right:3px}
+
+/* Dec 1 9:41 AM (Dom: "Pills"): BATTLE PILLS */
+.qpall{width:100%;height:auto;display:block}
+.qpall .qr{cursor:pointer}
+.qpall .qdiv{stroke:#1A2233;stroke-width:1}
+.qpall .qsc{stroke:#1E2A40;stroke-width:.8;stroke-dasharray:2 4}
+.qpall .qscl{font:600 7.5px var(--f-body);fill:#4C5670}
+.qpall .qshell{fill:#0B1322;stroke:none}
+.qpall .qrim{fill:none;stroke:#D5E1F2;stroke-opacity:.45;stroke-width:1.2}
+.qpall .qp.me .qrim{stroke:var(--lc);stroke-opacity:.8}
+.qpall .qp.me .qfill{filter:drop-shadow(0 0 4px var(--lc))}
+.qpall .qsheen{fill:#fff;opacity:0}
+.qpall .qgr{fill:#fff;fill-opacity:.75}
+.qpall .qg{stroke:#FFD84A;stroke-width:2.4;stroke-linecap:round}
+.qpall .qgh{stroke:#05080F;stroke-width:5;stroke-opacity:.85}
+.qpall .qk{font:400 20px var(--f-disp,"Bebas Neue");letter-spacing:.06em}
+.qpall .qm{font:600 12px var(--f-body)}
+.qpall .qt{font:700 7.5px var(--f-body);fill:#8C96AE;letter-spacing:.14em}
+.qpall .qv{font:400 18px var(--f-disp,"Bebas Neue");letter-spacing:.03em}
+.qpall .qv.op{fill:#C9D3E3}
+.qpall .qn{font:500 8.5px var(--f-body);fill:#8C96AE}
+.qpall .qn.on{fill:#7CF0A8;font-weight:700}
+.qpall .qfill{transform-box:view-box;transform-origin:96px 0}
+@media (prefers-reduced-motion:no-preference){
+  .qpall .qgr{animation:qdrift var(--gd) ease-in-out infinite;animation-delay:var(--gl)}
+  .qpall .qsheen{animation:qsheen 7s ease-in-out infinite;animation-delay:calc(var(--i) * .6s)}
+  .qpall.fill .qfill{animation:qfill 2.4s cubic-bezier(.3,.1,.2,1) both;animation-delay:calc(var(--i) * .3s)}}
+@keyframes qdrift{0%{transform:translate(0,0);opacity:0}15%{opacity:.85}85%{opacity:.85}100%{transform:translate(var(--gx),0);opacity:0}}
+@keyframes qsheen{0%,70%{opacity:0;transform:skewX(-20deg) translateX(0)}75%{opacity:.18}100%{opacity:0;transform:skewX(-20deg) translateX(560px)}}
+@keyframes qfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+html.calm .qpall *{animation:none !important}
 </style>

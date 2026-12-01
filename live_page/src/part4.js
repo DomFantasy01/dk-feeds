@@ -1594,7 +1594,37 @@ function battleChart(){
         <text x="${a}" y="${FBASE + 40}" class="fmn${pm ? " on" : ""}" text-anchor="middle">${lt(lm, pm)}</text><text x="${b}" y="${FBASE + 40}" class="fmn${po ? " on" : ""}" text-anchor="middle">${lt(lo, po)}</text>
         <text x="${cx}" y="${FBASE + 64}" class="fmk" text-anchor="middle" style="fill:${x.c}">${DK[x.r.k]}</text>
         <text x="${cx}" y="${FBASE + 84}" class="fmm" text-anchor="middle" style="fill:${zc(mg)}">${mg >= 0 ? "▲" : "▼"}${f1(Math.abs(mg))}</text></g>`; }).join("")}</svg>`;
-  return `<section class="frame msec btsec bmsec" id="msBtl"><span class="lab">Battle Flames</span><span class="lsub">${sub}</span><div class="bmw1">${fsvg}</div><div class="bmswg">${swing}</div><div class="bthow">Left fire = your team · blue fire = the opponent · flame height = projected final (Ratcliffe, number on top), same scale for every league - taller fire is winning · white-hot core = points scored so far · gold line = the other side's projected final · embers fly while that side has a player on the field · faint lines every 50 points.</div></section>`;
+  /* Dec 1 9:41 AM (Dom: "Pills"): BATTLE PILLS - each league is a pair of glossy capsules, your team's on top (league color), the
+     opponent's under it (silver). The capsule fills from the left: solid = points scored so far, lighter = still projected (Ratcliffe),
+     where the fill stops = projected final - same scale for every league, so the longer fill is winning. Gold tick = the other side's
+     projected final. Little granules drift inside while that side has a player on the field; a sheen sweeps the glass, and once a
+     minute every capsule refills. */
+  const QMX = Math.max(1, ...TB.flatMap(x => [x.fm, x.fo])) * 1.04, QVW = 600, QRH = 92, QVH = TB.length * QRH + 22, QX0 = 96, QX1 = 512, QH = 24, QR = QH / 2;
+  const qx = (v) => QX0 + (QX1 - QX0) * Math.min(1, Math.max(0, v) / QMX);
+  const pill = (y, val, now, other, col, me, idq, live, i) => { const xf = qx(val), xn = qx(now), xg = qx(other), top = y - QR;
+    const grains = live ? Array.from({length: 8}, (_, n) => `<circle cx="${(QX0 + 8 + n * 9).toFixed(1)}" cy="${(y - 6 + (n % 4) * 4).toFixed(1)}" r="${(1 + (n % 3) * .5).toFixed(1)}" class="qgr" style="--gx:${(Math.max(10, xf - QX0 - 20 - n * 9)).toFixed(0)}px;--gd:${(3 + (n % 4) * .8).toFixed(1)}s;--gl:${(n * .45).toFixed(2)}s"/>`).join("") : "";
+    return `<g class="qp${me ? " me" : ""}" style="--lc:${col};--i:${i}"><defs><clipPath id="${idq}"><rect x="${QX0 - QR}" y="${top}" width="${QX1 - QX0 + QH}" height="${QH}" rx="${QR}"/></clipPath>
+        <linearGradient id="${idq}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient></defs>
+      <rect x="${QX0 - QR}" y="${top}" width="${QX1 - QX0 + QH}" height="${QH}" rx="${QR}" class="qshell"/>
+      <g clip-path="url(#${idq})"><g class="qfill"><rect x="${QX0 - QR}" y="${top}" width="${(xf - QX0 + QR).toFixed(1)}" height="${QH}" fill="${col}" opacity=".42"/>
+        <rect x="${QX0 - QR}" y="${top}" width="${(Math.max(0, xn - QX0) + QR).toFixed(1)}" height="${QH}" fill="${col}"/>
+        <line x1="${xf.toFixed(1)}" y1="${top}" x2="${xf.toFixed(1)}" y2="${top + QH}" stroke="#fff" stroke-opacity=".7" stroke-width="1.4"/></g>
+        ${grains}<rect x="${QX0 - QR}" y="${top}" width="${QX1 - QX0 + QH}" height="${QH}" fill="url(#${idq}g)"/><rect x="${QX0 - 60}" y="${top}" width="34" height="${QH}" class="qsheen" transform="skewX(-20)"/></g>
+      <line x1="${xg.toFixed(1)}" y1="${top - 5}" x2="${xg.toFixed(1)}" y2="${top + QH + 5}" class="qgh"/><line x1="${xg.toFixed(1)}" y1="${top - 5}" x2="${xg.toFixed(1)}" y2="${top + QH + 5}" class="qg"/>
+      <rect x="${QX0 - QR}" y="${top}" width="${QX1 - QX0 + QH}" height="${QH}" rx="${QR}" class="qrim"/></g>`; };
+  const qsvg = `<svg class="tball qpall" viewBox="0 0 ${QVW} ${QVH}" role="img" aria-label="Battle Pills - all four leagues"><rect width="${QVW}" height="${QVH}" fill="#05080F"/>
+    ${[50, 100, 150, 200, 250].filter(v => v < QMX).map(v => `<line x1="${qx(v).toFixed(1)}" y1="8" x2="${qx(v).toFixed(1)}" y2="${QVH - 14}" class="qsc"/><text x="${qx(v).toFixed(1)}" y="${QVH - 3}" class="qscl" text-anchor="middle">${v}</text>`).join("")}
+    ${TB.map((x, i) => { const y0 = i * QRH + 10, yt = y0 + 24, yo = y0 + 58, mg = x.fm - x.fo, L = lgS(x.r.k), lm = L ? leftOf(L.players) : [], lo = L ? leftOf(L.oppPlayers) : [];
+      const pm = lm.filter(isLive).length, po = lo.filter(isLive).length, lt = (l, n) => !l.length ? "done" : n ? `${n} on field · ${l.length} left` : `${l.length} left`;
+      return `<g class="qr" data-jump="${SLUG[x.r.k]}" role="button" tabindex="0"><title>${esc(`${DK[x.r.k]}: your team ${f1(x.fm)} vs the opponent ${f1(x.fo)} projected (Ratcliffe) · scored so far ${f1(x.nm)} to ${f1(x.no)} · tap for the league`)}</title>
+        ${i ? `<line x1="8" y1="${y0 - 6}" x2="${QVW - 8}" y2="${y0 - 6}" class="qdiv"/>` : ""}
+        <text x="10" y="${y0 + 34}" class="qk" style="fill:${x.c}">${DK[x.r.k]}</text>
+        <text x="10" y="${y0 + 54}" class="qm" style="fill:${zc(mg)}">${mg >= 0 ? "▲" : "▼"}${f1(Math.abs(mg))}</text>
+        <text x="${QX0 - QR - 6}" y="${yt + 3}" class="qt" text-anchor="end">TEAM</text><text x="${QX0 - QR - 6}" y="${yo + 3}" class="qt" text-anchor="end">OPP</text>
+        ${pill(yt, x.fm, x.nm, x.fo, x.c, true, "qp" + i + "m", pm > 0, i)}${pill(yo, x.fo, x.no, x.fm, "#AEB6C4", false, "qp" + i + "o", po > 0, i)}
+        <text x="${QX1 + QR + 8}" y="${yt + 1}" class="qv" style="fill:${x.c}">${f1(x.fm)}</text><text x="${QX1 + QR + 8}" y="${yt + 12}" class="qn${pm ? " on" : ""}">${f1(x.nm)} · ${lt(lm, pm)}</text>
+        <text x="${QX1 + QR + 8}" y="${yo + 1}" class="qv op">${f1(x.fo)}</text><text x="${QX1 + QR + 8}" y="${yo + 12}" class="qn${po ? " on" : ""}">${f1(x.no)} · ${lt(lo, po)}</text></g>`; }).join("")}</svg>`;
+  return `<section class="frame msec btsec bmsec" id="msBtl"><span class="lab">Battle Pills</span><span class="lsub">${sub}</span><div class="bmw1">${qsvg}</div><div class="bmswg">${swing}</div><div class="bthow">Top capsule = your team · bottom = the opponent · same scale for every league, the longer fill is winning · solid = points scored so far, lighter = still projected (Ratcliffe), white edge = projected final (number at right) · gold tick = the other side's projected final · granules drift while that side has a player on the field · scale every 50 points.</div></section>`;
 }
 function ridgeChart(){
   /* Nov 25 7:15 AM (Dom: "combine all them into one chart ... from a 3D look, slightly turned sideways ... super, super cool"): one
