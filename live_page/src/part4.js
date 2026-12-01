@@ -1051,7 +1051,9 @@ function meters(){
     const xs = Object.entries(X).filter(([s3]) => !["b", "g", "y"].includes(s3)).map(([, v]) => v).filter(v => v !== null && !isNaN(v)).sort((a, b) => a - b), xmid = xs.length ? (xs[(xs.length - 1) >> 1] + xs[xs.length >> 1]) / 2 : null;
     const mid5 = [y, ...xs].sort((a, b) => a - b)[2];
     const F = finals(L), imp = liveModel(L, "y"), off = Math.abs(y - imp) >= 20;
-    const po = m.champ && m.champ.base ? m.champ.base.playoff : (m.sim ? m.sim.playoff : null);
+    /* Nov 30 (Dom): the PLAYOFFS tile shows the Best Experts simulator (top two graded experts by position averaged); Ratcliffe's run is the fallback */
+    const BS = m.best_sim && m.best_sim.playoff !== null && m.best_sim.playoff !== undefined ? m.best_sim : null;
+    const po = BS ? BS.playoff : m.champ && m.champ.base ? m.champ.base.playoff : (m.sim ? m.sim.playoff : null);
     const goNow = [...L.players, ...L.oppPlayers].some(started), me = score(L.players), op = score(L.oppPlayers), mg = goNow ? me - op : F.me - F.op;
     const onField = L.players.some(isLive), done = settled(L), meL = leftOf(L.players).length, opL = leftOf(L.oppPlayers).length;
     const outs = L.players.filter(isStarter).filter(p => dotState(p) === "out").length;
@@ -1092,7 +1094,7 @@ function meters(){
           const mz = Math.abs(mg) < 3 ? "mid" : mg > 0 ? "win" : "lose", mt = Math.round(mg), lab2 = done ? "FINAL" : goNow ? "LIVE" : "PROJ";
           const tip = done ? `Final margin: ${f1(me)} to ${f1(op)}` : goNow ? `Live margin: ${f1(me)} to ${f1(op)} · you have ${meL} left to play, he has ${opL}` : `Projected margin (Yahoo's projections): ${f1(F.me)} to ${f1(F.op)}`;
           return `<div title="${esc(tip)}"><span>${done ? "FINAL" : "MARGIN"}</span><b class="z-${mz}">${mt > 0 ? "+" : mt < 0 ? "−" : ""}${Math.abs(mt)}</b></div>`; })()}
-          <div title="Playoff odds for the season (championship simulator)"><span>PLAYOFFS</span><b class="z-${PZ}">${pcs(po)}</b></div>${(() => { /* Nov 25 (Dom: "move all three things in that one box"): FAAB/waiver is now the third cell. Nov 11 3 PM (Dom): FAAB left on the front page; DK IV has no FAAB - it runs on waiver order */
+          <div title="${BS ? `Playoff odds for the season - Best Experts simulator (top two graded experts by position, averaged)${BS.ratcliffe != null ? ` · Ratcliffe alone ${pcs(BS.ratcliffe)}` : ""}${BS.title != null ? ` · title ${pcs(BS.title)}` : ""}` : "Playoff odds for the season (championship simulator)"}"><span>PLAYOFFS</span><b class="z-${PZ}">${pcs(po)}</b></div>${(() => { /* Nov 25 (Dom: "move all three things in that one box"): FAAB/waiver is now the third cell. Nov 11 3 PM (Dom): FAAB left on the front page; DK IV has no FAAB - it runs on waiver order */
           const wb = m.wire; if (!wb) return ""; const at = wb.read ? " · Yahoo read " + esc(wb.read) : "";
           return wb.faab !== null && wb.faab !== undefined
             ? `<div class="sgfa" title="FAAB budget left${wb.wp ? " · waiver order #" + wb.wp + " of " + wb.n : ""}${at}"><span>FAAB</span><b>$${wb.faab}</b></div>`

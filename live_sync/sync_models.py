@@ -96,6 +96,25 @@ try:
             swaps=swaps)
     print('sim on Live:', {k: round((cur['leagues'][k].get('sim') or {}).get('playoff') or 0, 3) for k in KEY.values()}, 'run', SIM.get('run'))
 except Exception as _e: print('sim on Live skipped:', _e)
+# Nov 30 2026 (Dom: "go" - switch the Live dial to Best Experts): the PLAYOFFS number on each league tile comes from the expert
+# simulator's Best Experts run (top two graded experts by position averaged this week; Ratcliffe + Clay for later weeks), with
+# Ratcliffe's run kept beside it for comparison. Read next to the meter when the build has it, else from the repo.
+try:
+    import os as _os3
+    _bf = _os3.path.join(_os3.path.dirname(_os3.path.abspath(sys.argv[2])), 'sim', 'sim_experts_latest.json')
+    if _os3.path.exists(_bf): _BE = json.load(open(_bf)); _bwhen = _os3.path.getmtime(_bf)
+    else:
+        import urllib.request, time as _tm3
+        _BE = json.loads(urllib.request.urlopen(f"https://raw.githubusercontent.com/DomFantasy01/dk-feeds/main/dispatch_out/sim/sim_experts_latest.json?t={int(_tm3.time())}", timeout=30).read())
+    _SK3 = {'DK I': 'DKI', 'DK II': 'DKII', 'DK III': 'DKIII', 'DK IV': 'DKIV'}
+    for lab, k in KEY.items():
+        ex = ((_BE.get(_SK3[lab]) or {}).get('experts') or {})
+        be, ra = ex.get('Best Experts'), ex.get('Ratcliffe')
+        cur['leagues'].setdefault(k, {})['best_sim'] = None if not be else dict(
+            playoff=be.get('playoffs'), final=be.get('final'), title=be.get('title'),
+            ratcliffe=(ra or {}).get('playoffs'), rule=(_BE.get(_SK3[lab]) or {}).get('best_rule'))
+    print('best experts sim on Live:', {k: round(((cur['leagues'][k].get('best_sim') or {}).get('playoff') or 0), 3) for k in KEY.values()})
+except Exception as _e: print('best experts sim skipped:', _e)
 # Oct 13 5 PM (Dom): BEST LINEUP, BOTH SIDES - the meter now sets each team's best legal lineup from its whole roster.
 # Live gets the swaps (out man -> in man, per model) so its Gotham and Sleeper needles count the same best lineups.
 # Nov 11 3 PM (Dom): FAAB left (DK I-III) and waiver order (DK IV) on each Scoreboard tile - wire_budget.py, read every build
