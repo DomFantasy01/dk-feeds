@@ -1,28 +1,108 @@
 {
  "_about": "MISSING PIECES (Dom, Oct 23 2026): the one or two pieces that would push each Dark Knight team over the top. Not a filter - the Scout still shows everything it finds; a find at one of these positions gets tagged 'fills a missing piece'. Short on purpose; reviewed each week. pos = the Yahoo positions that would fill it. test (Oct 25) = how the build checks it every run against the live roster and Yahoo's weekly projections: at least `need` rostered men at `pos` projecting `min`+ points, every week from `from` (or this week) through Week 17. The check only reports - it never changes this file; Dom confirms a change first.",
- "set": "Sun Oct 25",
+ "set": "Mon Nov 30 (Dom confirmed)",
  "leagues": {
-  "DK I": [],
+  "DK I": [
+   {
+    "piece": "A reliable second flex (RB or WR)",
+    "pos": [
+     "RB",
+     "WR"
+    ],
+    "term": "long",
+    "why": "Rodriguez is about 7.6 a game (Clay, Weeks 13-17); Diggs (~12) covers the spot now but there is no depth behind him",
+    "test": {
+     "need": 6,
+     "min": 10
+    }
+   }
+  ],
   "DK II": [
-   {"piece": "A lead running back", "pos": ["RB"], "term": "long",
-    "why": "Braelon Allen drops to about 9 a game once Breece Hall is back; Etienne (IR, earliest Week 9) and Montgomery are the hope, neither confirmed",
-    "test": {"need": 1, "min": 13}},
-   {"piece": "A wide receiver for Week 10 on", "pos": ["WR"], "term": "short",
-    "why": "Germie Bernard's role shrinks when Michael Pittman returns; McConkey (claimed Oct 25) is the bet if he clears his concussion",
-    "test": {"need": 3, "min": 10, "from": 10}}
+   {
+    "piece": "A second running back",
+    "pos": [
+     "RB"
+    ],
+    "term": "long",
+    "why": "Etienne (~17) leads; behind him Rodriguez ~7.6 and Emmett Johnson ~9.0 (Clay, Weeks 13-17); Croskey-Merritt ~13 is the best in-house answer",
+    "test": {
+     "need": 2,
+     "min": 12
+    }
+   },
+   {
+    "piece": "A third wide receiver",
+    "pos": [
+     "WR"
+    ],
+    "term": "long",
+    "why": "Chase and London are set; Mumpfield ~6.8 and McConkey ~10.9 (Clay, Weeks 13-17) for the third WR spot",
+    "test": {
+     "need": 3,
+     "min": 10
+    }
+   }
   ],
   "DK III": [
-   {"piece": "A lead running back - save the $91 for him", "pos": ["RB"], "term": "long",
-    "why": "Every back is a fill-in: Bam Knight until Love returns, White until Croskey-Merritt does, Perine in a split, Montgomery hurt",
-    "test": {"need": 1, "min": 13}}
+   {
+    "piece": "A second wide receiver",
+    "pos": [
+     "WR"
+    ],
+    "term": "long",
+    "why": "Pickens leads; Douglas ~10 and Waddle ~9.5 (Clay, Weeks 13-17); Aiyuk returning has no projections yet",
+    "test": {
+     "need": 2,
+     "min": 11
+    }
+   }
   ],
   "DK IV": [
-   {"piece": "A steady second wide receiver", "pos": ["WR"], "term": "long",
-    "why": "Jefferson dips once Jordan Addison is back, Downs fades when Alec Pierce returns, and Flowers is off in Week 13",
-    "test": {"need": 2, "min": 12}}
+   {
+    "piece": "A Week 13 wide receiver (Flowers bye)",
+    "pos": [
+     "WR"
+    ],
+    "term": "short",
+    "why": "Three WRs start; Flowers is off Week 13 and Keenan Allen is ~6.7 unless Deebo Samuel misses time",
+    "test": {
+     "need": 3,
+     "min": 10,
+     "from": 13
+    }
+   }
   ]
  },
  "filled": [
-  {"league": "DK I", "piece": "A third wide receiver you can start every week", "filled_by": "Chris Godwin Jr. (added Sat Oct 24); Diggs is the other", "closed": "Sun Oct 25 (Dom)"}
+  {
+   "league": "DK I",
+   "piece": "A third wide receiver you can start every week",
+   "filled_by": "Chris Godwin Jr. (added Sat Oct 24); Diggs is the other",
+   "closed": "Sun Oct 25 (Dom)"
+  },
+  {
+   "league": "DK II",
+   "piece": "A lead running back",
+   "filled_by": "Travis Etienne Jr. (~17 a game, Clay Weeks 13-17)",
+   "closed": "Mon Nov 30 (Dom)"
+  },
+  {
+   "league": "DK II",
+   "piece": "A wide receiver for Week 10 on",
+   "filled_by": "replaced by 'A third wide receiver'",
+   "closed": "Mon Nov 30 (Dom)"
+  },
+  {
+   "league": "DK III",
+   "piece": "A lead running back",
+   "filled_by": "Jonah Coleman (~19.6 a game, Clay Weeks 13-17)",
+   "closed": "Mon Nov 30 (Dom)"
+  },
+  {
+   "league": "DK IV",
+   "piece": "A steady second wide receiver",
+   "filled_by": "Justin Jefferson and Zay Flowers",
+   "closed": "Mon Nov 30 (Dom)"
+  }
  ]
 }

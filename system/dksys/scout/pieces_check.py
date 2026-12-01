@@ -46,7 +46,11 @@ def run(R, pieces_f, meter_f=None, brief=False, out_dir=None):
         L = dict(proj_read=read, roster_read=roster_read, pieces=[], gaps=[])
         if not w0: L["error"] = "no Yahoo weekly projections file"; rep["leagues"][lab] = L; continue
         # this week's lineup is set once Sunday arrives (Sun/Mon) - judge from next week then
-        w1 = w0 + 1 if dt.datetime.now(EP.PT).weekday() in (6, 0) else w0
+        # Nov 30 fix: only skip the file's first week when it IS the week under way - on Monday night Yahoo's file already starts
+        # at next week (13), and the old rule skipped Week 13 (the DK4 Flowers bye never got checked)
+        try: curw = int(json.load(open(f"{R}/dispatch_out/live_state_latest.json"))["week"])
+        except Exception: curw = w0
+        w1 = w0 + 1 if (dt.datetime.now(EP.PT).weekday() in (6, 0) and w0 <= curw) else w0
         weeks = list(range(w1, LAST + 1))
         def who(pos, w, mn): return sorted(((nm, v.get(w, 0)) for (nm, p), v in P.items() if p in pos and v.get(w, 0) >= mn), key=lambda x: -x[1])
         for pc in MP["leagues"].get(lab, []):
