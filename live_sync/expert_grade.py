@@ -100,6 +100,10 @@ for ex in NM:
                     byweek={str(w): round(float((x[ex] - x.act).abs().mean()), 2) for w, x in d.groupby("week")}, small=n < 200))
 # Nov 28 9:51 AM (Dom): "we weren't going to measure against Ratcliffe ... against the facts." Every expert is scored on the SAME
 # players - the ones every regular expert (200+ games) projected - by points missed vs what actually happened. No baseline expert.
+# Nov 30 fix (Dom: "how accurate is Dr. Roto as of right now?"): an expert with fewer than 3 graded weeks (Dr. Roto, read only in
+# Week 12) no longer joins the shared pool - he shrank everyone's comparison to that one week and reshuffled the top two. He is
+# graded head to head on his own players (like Yahoo), until he has 3 weeks.
+PART = tuple(PART) + tuple(x["name"] for x in out if len(x["weeks"]) < 3 and x["name"] not in PART)
 REG = [x["name"] for x in out if not x["small"] and x["name"] not in PART]
 C = P.dropna(subset=REG)
 for x in out:
