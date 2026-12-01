@@ -149,7 +149,8 @@ class NotPosted(RuntimeError): pass   # Nov 10: site is on the new week but its 
 def not_posted_ok():
     # waiting is normal Tue, Wed and Thu morning PT; still waiting after Thu noon (Thursday-night kickoff) = a real problem, fail loudly
     import datetime as dt; from zoneinfo import ZoneInfo
-    n = dt.datetime.now(ZoneInfo("America/Los_Angeles")); return n.weekday() in (1, 2) or (n.weekday() == 3 and n.hour < 12)
+    # Dec 1 fix: the site flips to the new week Monday night after the last game - Monday from 5 PM counts as waiting too
+    n = dt.datetime.now(ZoneInfo("America/Los_Angeles")); return n.weekday() in (1, 2) or (n.weekday() == 3 and n.hour < 12) or (n.weekday() == 0 and n.hour >= 17)
 
 def read_site(keep_raw=False):
     known = known_names(); out, meta, allj = [], {}, {}

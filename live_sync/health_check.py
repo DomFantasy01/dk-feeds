@@ -176,6 +176,10 @@ healed = [r for r in fails if any(x.get("task") == r.get("task") and x.get("stat
 def _site_waiting(r):
     t = f"{r.get('error') or ''} {r.get('step') or ''}".lower()
     return ("not currently available" in t or "has no week" in t or ("says week" in t and "fantasylabs" in t)) and not (NPT.weekday() in (3, 4, 5, 6) and (NPT.weekday() > 3 or NPT.hour >= 12))
+# Dec 1 fix: a later read that found the NEW week not posted yet also closes an earlier failed read of the OLD week - that week
+# is over, so its failed save no longer matters (Mon 7:34 PM Week 12 save failure kept Koerner red all Tuesday morning)
+healed += [r for r in fails if r not in healed and not _site_waiting(r) and any(_site_waiting(x) and x.get("task") == r.get("task")
+           and (x.get("started") or "") > (r.get("started") or "") for x in fails)]
 waiting = [r for r in fails if r not in healed and _site_waiting(r)]
 open_f = [r for r in fails if r not in healed and r not in waiting]
 for _src_name in sorted({_src(r.get("task")) for r in waiting}):
