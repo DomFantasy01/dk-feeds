@@ -1,6 +1,6 @@
 {
  "week": 13,
- "built": "Tue Dec 01 2026 09:21 AM PT",
+ "built": "Tue Dec 01 2026 09:40 AM PT",
  "ratcliffe_read": "Tue Dec 1 2026 3:36 AM PT",
  "koerner_read": "",
  "leagues": {
@@ -15,7 +15,7 @@
      "over": "Dalton Kincaid",
      "pct": 38,
      "gain": 3.8,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 5.9 vs 11.7 \u00b7 Koerner 6.4 vs 10.4 \u00b7 Yahoo 6.4 vs 10.8 - WORSE this week",
+     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 5.9 vs 11.7 \u00b7 Koerner 6.4 vs 10.4 \u00b7 Yahoo 6.0 vs 10.8 - WORSE this week",
      "scout": true,
      "id": "watch:nodef",
      "first_seen": "Tue Dec 01 2026 04:01 AM PT"
@@ -281,23 +281,10 @@
      "over": "Konata Mumpfield",
      "pct": 22,
      "gain": 3.0,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 11.9 vs 9.8 \u00b7 Koerner 8.6 vs 7.3 \u00b7 Yahoo 8.8 vs 7.8 - better this week",
+     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 11.9 vs 9.8 \u00b7 Koerner 8.6 vs 7.3 \u00b7 Yahoo 8.7 vs 7.8 - better this week",
      "scout": true,
      "id": "talk:cindef",
      "first_seen": "Tue Dec 01 2026 04:01 AM PT"
-    },
-    {
-     "name": "SF DEF",
-     "pos": "DEF",
-     "team": "SF",
-     "acq": "Waivers, clears Dec 2",
-     "over": "Konata Mumpfield",
-     "pct": 22,
-     "gain": 2.8,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 8.2 vs 9.8 \u00b7 Koerner 6.8 vs 7.3 \u00b7 Yahoo 7.8 vs 7.8 - mixed - Ratcliffe says worse",
-     "scout": true,
-     "id": "talk:sfdef",
-     "first_seen": "Tue Dec 01 2026 08:25 AM PT"
     },
     {
      "name": "Jadarian Price",
@@ -352,13 +339,71 @@
      "over": "Konata Mumpfield",
      "pct": 18,
      "gain": 2.9,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 11.6 vs 9.8 \u00b7 Koerner 7.3 vs 7.3 \u00b7 Yahoo 7.6 vs 7.8 - mixed - Ratcliffe says better",
+     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 11.6 vs 9.8 \u00b7 Koerner 7.3 vs 7.3 \u00b7 Yahoo 7.3 vs 7.8 - mixed - Ratcliffe says better",
      "scout": true,
      "id": "talk:gbdef",
      "first_seen": "Tue Dec 01 2026 09:21 AM PT"
+    },
+    {
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "team": "NYG",
+     "acq": "free agent",
+     "over": "Konata Mumpfield",
+     "rat_ros": 10.4,
+     "over_ros": 8.9,
+     "pct": 17,
+     "gain": 1.5,
+     "rat_wk": 11.1,
+     "koe_wk": 8.0,
+     "clay_ros": 9.97,
+     "vegas_wk": null,
+     "flagged_by": [
+      "Clay"
+     ],
+     "flags": [
+      {
+       "src": "Clay",
+       "span": "rest of season, Weeks 14-17",
+       "his": 10.0,
+       "over": "Konata Mumpfield",
+       "over_v": 6.5,
+       "pct": 53,
+       "gain": 3.4
+      },
+      {
+       "src": "Ratcliffe",
+       "span": "rest of season",
+       "his": 10.4,
+       "over": "Konata Mumpfield",
+       "over_v": 8.9,
+       "pct": 17,
+       "gain": 1.5
+      }
+     ],
+     "sharp_po": 65.5,
+     "sharp_rank": 20,
+     "rising": null,
+     "scout": false,
+     "note": "Flagged by Clay (rest of season, Weeks 14-17: 10.0 vs your Konata Mumpfield 6.5, +53%); Ratcliffe has him 10.4 a game vs 8.9; playoff offense #20 of 32 (Sharp betting totals, Weeks 15-17)",
+     "id": "talk:malachifields",
+     "first_seen": "Tue Dec 01 2026 09:40 AM PT"
     }
    ],
    "watch": [
+    {
+     "name": "SF DEF",
+     "pos": "DEF",
+     "team": "SF",
+     "acq": "Waivers, clears Dec 2",
+     "over": "Konata Mumpfield",
+     "pct": 22,
+     "gain": 2.8,
+     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 8.2 vs 9.8 \u00b7 Koerner 6.8 vs 7.3 \u00b7 Yahoo 7.7 vs 7.8 - WORSE this week",
+     "scout": true,
+     "id": "watch:sfdef",
+     "first_seen": "Tue Dec 01 2026 09:40 AM PT"
+    },
     {
      "name": "Kaelon Black",
      "pos": "RB",
@@ -532,39 +577,6 @@
      "scout": false,
      "id": "watch:marvinharrison",
      "first_seen": "Tue Dec 01 2026 03:36 AM PT"
-    },
-    {
-     "name": "Austin Ekeler",
-     "pos": "RB",
-     "team": "WAS",
-     "acq": "waivers until Dec 2",
-     "over": "Chris Rodriguez Jr.",
-     "rat_ros": 7.9,
-     "over_ros": 10.3,
-     "pct": -23,
-     "gain": -2.3,
-     "rat_wk": 10.0,
-     "koe_wk": 9.48,
-     "clay_ros": 9.29,
-     "vegas_wk": null,
-     "flagged_by": [],
-     "flags": [
-      {
-       "src": "Clay",
-       "span": "rest of season, Weeks 14-17",
-       "his": 9.3,
-       "over": "Chris Rodriguez Jr.",
-       "over_v": 7.5,
-       "pct": 23,
-       "gain": 1.7
-      }
-     ],
-     "sharp_po": 69.75,
-     "sharp_rank": 13,
-     "rising": null,
-     "scout": false,
-     "id": "watch:austinekeler",
-     "first_seen": "Tue Dec 01 2026 08:25 AM PT"
     }
    ],
    "cover": [
@@ -788,7 +800,7 @@
      "over": null,
      "pct": 36,
      "gain": 5.9,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 5.9 vs 11.7 \u00b7 Koerner 6.4 vs 10.4 \u00b7 Yahoo 6.4 vs 10.8 - WORSE this week",
+     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 5.9 vs 11.7 \u00b7 Koerner 6.4 vs 10.4 \u00b7 Yahoo 6.0 vs 10.8 - WORSE this week",
      "scout": true,
      "id": "watch:nodef",
      "first_seen": "Wed Nov 25 2026 05:12 PM PT"
@@ -924,6 +936,19 @@
   "DK IV": {
    "talk": [
     {
+     "name": "BUF DEF",
+     "pos": "DEF",
+     "team": "BUF",
+     "acq": "Waivers, clears Dec 2",
+     "over": "Tucker Kraft",
+     "pct": 39,
+     "gain": 2.7,
+     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 9.1 vs 9.8 \u00b7 Koerner 6.9 vs 7.3 \u00b7 Yahoo 7.9 vs 7.8 - mixed - Ratcliffe says worse",
+     "scout": true,
+     "id": "talk:bufdef",
+     "first_seen": "Tue Dec 01 2026 09:40 AM PT"
+    },
+    {
      "name": "Jake Bates",
      "pos": "K",
      "team": "DET",
@@ -931,7 +956,7 @@
      "over": "Tucker Kraft",
      "pct": 18,
      "gain": 2.1,
-     "note": "Scout pick (rest of season): This week vs your K Will Reichard: Ratcliffe 10.0 vs 11.3 \u00b7 Koerner 10.1 vs 10.1 \u00b7 Yahoo 9.0 vs 9.1 - mixed - Ratcliffe says worse",
+     "note": "Scout pick (rest of season): This week vs your K Will Reichard: Ratcliffe 10.0 vs 11.3 \u00b7 Koerner 10.1 vs 10.1 \u00b7 Yahoo 8.7 vs 9.1 - mixed - Ratcliffe says worse",
      "scout": true,
      "id": "talk:jakebates",
      "first_seen": "Tue Dec 01 2026 08:48 AM PT"
@@ -950,21 +975,7 @@
      "first_seen": "Mon Nov 30 2026 08:35 PM PT"
     }
    ],
-   "watch": [
-    {
-     "name": "BUF DEF",
-     "pos": "DEF",
-     "team": "BUF",
-     "acq": "Waivers, clears Dec 2",
-     "over": "Tucker Kraft",
-     "pct": 39,
-     "gain": 2.7,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 9.1 vs 9.8 \u00b7 Koerner 6.9 vs 7.3 \u00b7 Yahoo 7.5 vs 7.8 - WORSE this week",
-     "scout": true,
-     "id": "watch:bufdef",
-     "first_seen": "Tue Dec 01 2026 03:23 AM PT"
-    }
-   ],
+   "watch": [],
    "cover": [
     {
      "title": "TE, Week 13 Fill",
