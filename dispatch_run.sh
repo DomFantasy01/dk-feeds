@@ -174,6 +174,8 @@ GR_T=$(git -C "$REPO" log -1 --format=%ct -- dispatch_out/expert_grades.json 2>/
 if [ ! -f "$GR" ] || [ $(( $(date +%s) - GR_T )) -gt 21600 ] || ! grep -q '"pool"' "$GR"; then
   git -C "$REPO" fetch -q --shallow-since=2026-10-25 origin main 2>/dev/null || git -C "$REPO" fetch -q --unshallow origin main 2>/dev/null || true
   python3 "$REPO/live_sync/expert_grade.py" "$REPO" "$ROOT/dksys/gate/fresh/stats_player_week_2026.csv" "$ROOT/dksys/data/latest/games.csv" > "$ROOT/expert_grade.log" 2>&1 && tail -1 "$ROOT/expert_grade.log" || { echo "!! EXPERT GRADES skipped - the last report card stays"; tail -3 "$ROOT/expert_grade.log"; }
+  # Nov 30 (Dom): the LOOK-AHEAD report card - Ratcliffe, Clay and Yahoo graded on what they said a week+ ahead (dispatch_out/ros_grades.json)
+  python3 "$REPO/live_sync/ros_grade.py" "$REPO" "$ROOT/dksys/gate/fresh/stats_player_week_2026.csv" "$ROOT/dksys/data/latest/games.csv" > "$ROOT/ros_grade.log" 2>&1 && head -3 "$ROOT/ros_grade.log" || { echo "!! LOOK-AHEAD GRADES skipped"; tail -3 "$ROOT/ros_grade.log"; }
 fi
 # Nov 28 (Dom): the CALLS report card - the Radar's role flags (from this repo's history) plus the news sweep's logged calls
 # (dispatch_out/calls_log.json, written by the weekly grading run from the Live page's database)

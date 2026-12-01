@@ -226,6 +226,18 @@ for fn, ex, rd in (("koerner_scored.csv", "Koerner", "read_pt"), ("vegas_scored.
 # Nov 9 8:07 AM (Dom): every pickup is priced on the TOP 3 by accuracy (last graded week), not Ratcliffe alone - live_sync/panel.py.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from panel import Panel, NAME as PNAME, ROLES, PO_ROLES, lineup_roles, po_roles, POS_LINEUP, POS_PO, POS_THIN
 PAN = Panel(ROOT)
+# Nov 30 2026 (Dom: "if they're all in agreement we're probably good. If they're not ... it gives us opportunity to talk"): Yahoo's
+# week-by-week numbers (RotoWire's projections, already in each league's scoring) are the THIRD look-ahead source beside Ratcliffe
+# and Clay for the playoff weeks. Graded in dispatch_out/ros_grades.json (live_sync/ros_grade.py).
+YW = {}
+for _n in LEAGUES:
+    try:
+        for _ln in open(os.path.join(ROOT, "yahoo_drop", "scout", f"yproj_dk{_n}.txt")).read().splitlines()[1:]:
+            _f = _ln.split("|")
+            if len(_f) >= 5 and _f[0].isdigit():
+                try: YW.setdefault((_n, pkey(_f[1], _f[3], _f[2])), {})[int(_f[0])] = float(_f[4])
+                except ValueError: pass
+    except Exception: pass
 START = PAN.start                                  # first week still ahead
 try: SHARP = (json.load(open(os.path.join(ROOT, "dispatch_out", "sharp_totals.json"))) or {}).get("teams", {})
 except Exception: SHARP = {}
@@ -434,6 +446,14 @@ def grade(n, key, d, MY, NEED):
         why.append(f"Playoff check: Ratcliffe rest of season {rros:.1f} a game · Clay Weeks 15-17 {po:.1f}"
                    + (f" - STOP AND TALK: Clay {'higher' if gap_ > 0 else 'lower'} by {abs(gap_):.1f}" if abs(gap_) >= 2 else " - check agrees"))
         chk_flag = bool(chk_flag) or abs(gap_) >= 2
+    yw = YW.get((n, key)) or {}; ypo_w = [yw[w] for w in (15, 16, 17) if yw.get(w)]
+    ypo = round(sum(ypo_w) / len(ypo_w), 1) if ypo_w else None
+    if pos in SKILL and (rros or po is not None or ypo is not None):
+        three = {k: v for k, v in (("Ratcliffe", rros), ("Clay", po), ("Yahoo", ypo)) if v}
+        sp_ = max(three.values()) - min(three.values()) if len(three) >= 2 else 0
+        why.append("Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): " + " · ".join(f"{k} {v:.1f}" for k, v in three.items())
+                   + ("" if len(three) == 3 else f" - only {len(three)} of 3 have him") + (f" - STOP AND TALK: {sp_:.1f} apart" if sp_ >= 2 else " - they agree" if len(three) >= 2 else ""))
+        chk_flag = bool(chk_flag) or sp_ >= 2
     rwk = RATWK.get((n, key)); ck = PAN.checks(n, key); wk_flag = None
     if rwk is not None and ck:
         far = {XNAME[s2]: v for s2, v in ck.items() if abs(v - rwk) >= 2}

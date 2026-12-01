@@ -1,0 +1,147 @@
+{
+ "built": "Mon Nov 30 2026 7:15 PM PT",
+ "weeks": [
+  9,
+  10,
+  11,
+  12
+ ],
+ "method": "Each source's numbers as saved at least 8 days before each graded week's Sunday, vs what the player scored (leagues' scoring); Naive = the player's own last-4-game average at that time. Lower miss is better.",
+ "all_three": {
+  "Ratcliffe": {
+   "miss": 5.02,
+   "bias": -0.11,
+   "n": 205
+  },
+  "Clay": {
+   "miss": 4.98,
+   "bias": 0.34,
+   "n": 205
+  },
+  "Yahoo": {
+   "miss": 4.86,
+   "bias": 0.35,
+   "n": 205
+  },
+  "Naive": {
+   "miss": 5.47,
+   "bias": -0.13,
+   "n": 205
+  }
+ },
+ "ratcliffe_vs_clay": {
+  "Ratcliffe": {
+   "miss": 5.7,
+   "bias": 0.11,
+   "n": 800
+  },
+  "Clay": {
+   "miss": 5.53,
+   "bias": 0.03,
+   "n": 800
+  },
+  "Naive": {
+   "miss": 6.16,
+   "bias": 0.26,
+   "n": 800
+  }
+ },
+ "by_week": {
+  "9": {
+   "Ratcliffe": {
+    "miss": 4.71,
+    "bias": 0.48,
+    "n": 51
+   },
+   "Clay": {
+    "miss": 5.17,
+    "bias": 0.75,
+    "n": 51
+   },
+   "Yahoo": {
+    "miss": 4.87,
+    "bias": 0.79,
+    "n": 51
+   },
+   "Naive": {
+    "miss": 5.14,
+    "bias": 0.55,
+    "n": 51
+   }
+  },
+  "10": {
+   "Ratcliffe": {
+    "miss": 4.94,
+    "bias": -0.25,
+    "n": 52
+   },
+   "Clay": {
+    "miss": 5.05,
+    "bias": 0.01,
+    "n": 52
+   },
+   "Yahoo": {
+    "miss": 4.99,
+    "bias": -0.1,
+    "n": 52
+   },
+   "Naive": {
+    "miss": 5.68,
+    "bias": -0.21,
+    "n": 52
+   }
+  },
+  "11": {
+   "Ratcliffe": {
+    "miss": 4.56,
+    "bias": 0.15,
+    "n": 54
+   },
+   "Clay": {
+    "miss": 4.84,
+    "bias": 0.92,
+    "n": 54
+   },
+   "Yahoo": {
+    "miss": 4.5,
+    "bias": 0.94,
+    "n": 54
+   },
+   "Naive": {
+    "miss": 5.13,
+    "bias": 0.57,
+    "n": 54
+   }
+  },
+  "12": {
+   "Ratcliffe": {
+    "miss": 5.95,
+    "bias": -0.89,
+    "n": 47
+   },
+   "Clay": {
+    "miss": 4.85,
+    "bias": -0.4,
+    "n": 47
+   },
+   "Yahoo": {
+    "miss": 5.1,
+    "bias": -0.31,
+    "n": 47
+   },
+   "Naive": {
+    "miss": 6.0,
+    "bias": -1.59,
+    "n": 47
+   }
+  }
+ },
+ "splits": {
+  "share": 0.46,
+  "closest": {
+   "Ratcliffe": 32,
+   "Clay": 33,
+   "Yahoo": 30
+  }
+ }
+}
