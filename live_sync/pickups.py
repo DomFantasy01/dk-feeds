@@ -389,6 +389,13 @@ def grade(n, key, d, MY, NEED):
     TB, RL, QQ = team_line(key, tm, pos)
     cw = d.get("_clay_wks") or {}; po_w = [cw.get(w) for w in (15, 16, 17) if cw.get(w)]
     po = round(sum(po_w) / len(po_w), 1) if po_w else None
+    # Nov 30 7:22 PM (Dom: "Yes"): the playoff number is the AVERAGE of the three look-ahead sources - Ratcliffe (rest of season),
+    # Clay and Yahoo (Weeks 15-17) - whichever have him; graded about even (ros_grades.json), so none leads. clay_po keeps Clay's own.
+    clay_po = po; _r3 = PAN.V["ratcliffe"].get((int(n), key))
+    yw = YW.get((n, key)) or {}; ypo_w = [yw[w] for w in (15, 16, 17) if yw.get(w)]
+    ypo = round(sum(ypo_w) / len(ypo_w), 1) if ypo_w else None
+    _three = [v for v in (_r3, clay_po, ypo) if v]
+    if _three: po = round(sum(_three) / len(_three), 1)
     # Nov 14 (Dom): Clay is the full rest-of-season second opinion next to Ratcliffe, not only Weeks 15-17
     ros_w = [cw.get(w) for w in range(START, 18) if cw.get(w)]
     cros = round(sum(ros_w) / len(ros_w), 1) if ros_w else None
@@ -425,7 +432,7 @@ def grade(n, key, d, MY, NEED):
                + ("" if rk else " (matchup ranks need this season's scores - scored even)"))
     if wp is not None: why.append(f"{tm} {REC[tm]}")
     why.insert(1, "Team: " + " · ".join(v for v in (TB.get("qb"), TB.get("role"), TB.get("offense"), TB.get("week")) if v))
-    if pos in SKILL: why.insert(1, (f"Playoffs (Clay, Weeks 15-17 in this league's scoring): {po:.1f} a game" if po is not None else "Playoffs: no Clay number for Weeks 15-17")
+    if pos in SKILL: why.insert(1, (f"Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): {po:.1f} a game" if po is not None else "Playoffs: no look-ahead number for Weeks 15-17")
                      + (" - meets the 12+ target" if build == "BUILD" else " - climbing toward it (snaps up 10+ points in 3 games)" if build == "CLIMBING"
                         else " - a one-week fill, fades after this week" if build == "1-WEEK" else ""))
     # Nov 12 4:10 PM (Dom): a pickup is a playoff decision - Ratcliffe's rest-of-season number decides, Clay's Weeks 15-17 is the check;
@@ -439,21 +446,19 @@ def grade(n, key, d, MY, NEED):
     if pos in SKILL and rros and cros is not None:
         gr_ = cros - rros
         why.append(f"Rest-of-season check: Ratcliffe {rros:.1f} a game · Clay {cros:.1f} (Weeks {START}-17)"
-                   + (f" - STOP AND TALK: Clay {'higher' if gr_ > 0 else 'lower'} by {abs(gr_):.1f}" if abs(gr_) >= 2 else " - check agrees"))
-        chk_flag = abs(gr_) >= 2
-    if pos in SKILL and rros and po is not None:
-        gap_ = po - rros
-        why.append(f"Playoff check: Ratcliffe rest of season {rros:.1f} a game · Clay Weeks 15-17 {po:.1f}"
-                   + (f" - STOP AND TALK: Clay {'higher' if gap_ > 0 else 'lower'} by {abs(gap_):.1f}" if abs(gap_) >= 2 else " - check agrees"))
-        chk_flag = bool(chk_flag) or abs(gap_) >= 2
-    yw = YW.get((n, key)) or {}; ypo_w = [yw[w] for w in (15, 16, 17) if yw.get(w)]
-    ypo = round(sum(ypo_w) / len(ypo_w), 1) if ypo_w else None
+                   + (f" - STOP AND TALK: Clay {'higher' if gr_ > 0 else 'lower'} by {abs(gr_):.1f}" if abs(gr_) >= 3 else " - check agrees"))
+        chk_flag = abs(gr_) >= 3
+    if pos in SKILL and rros and clay_po is not None:
+        gap_ = clay_po - rros
+        why.append(f"Playoff check: Ratcliffe rest of season {rros:.1f} a game · Clay Weeks 15-17 {clay_po:.1f}"
+                   + (f" - STOP AND TALK: Clay {'higher' if gap_ > 0 else 'lower'} by {abs(gap_):.1f}" if abs(gap_) >= 3 else " - check agrees"))
+        chk_flag = bool(chk_flag) or abs(gap_) >= 3
     if pos in SKILL and (rros or po is not None or ypo is not None):
-        three = {k: v for k, v in (("Ratcliffe", rros), ("Clay", po), ("Yahoo", ypo)) if v}
+        three = {k: v for k, v in (("Ratcliffe", rros), ("Clay", clay_po), ("Yahoo", ypo)) if v}
         sp_ = max(three.values()) - min(three.values()) if len(three) >= 2 else 0
         why.append("Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): " + " · ".join(f"{k} {v:.1f}" for k, v in three.items())
-                   + ("" if len(three) == 3 else f" - only {len(three)} of 3 have him") + (f" - STOP AND TALK: {sp_:.1f} apart" if sp_ >= 2 else " - they agree" if len(three) >= 2 else ""))
-        chk_flag = bool(chk_flag) or sp_ >= 2
+                   + ("" if len(three) == 3 else f" - only {len(three)} of 3 have him") + (f" - average {sum(three.values())/len(three):.1f}" if three else "") + (f" - STOP AND TALK: {sp_:.1f} apart" if sp_ >= 3 else " - they agree" if len(three) >= 2 else ""))
+        chk_flag = bool(chk_flag) or sp_ >= 3   # Nov 30 (Dom): 3 points, not 2 - the three are 2+ apart on 46% of players
     rwk = RATWK.get((n, key)); ck = PAN.checks(n, key); wk_flag = None
     if rwk is not None and ck:
         far = {XNAME[s2]: v for s2, v in ck.items() if abs(v - rwk) >= 2}
