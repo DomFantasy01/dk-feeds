@@ -1,8 +1,8 @@
 {
  "league": "DK III",
- "run": "2026-12-02T09:00:38.491753-08:00",
- "run_str": "Wed Dec 2, 9:00 AM PT",
- "depth": "Built from real points and workload \u2014 Weeks 1-12 of 2026 data, so read it as a direction \u00b7 rosters Yahoo Wed Dec 2, 8:59 AM PT (API) \u00b7 stats nflverse Wed 8:59 AM PT",
+ "run": "2026-12-02T10:20:41.987215-08:00",
+ "run_str": "Wed Dec 2, 10:20 AM PT",
+ "depth": "Built from real points and workload \u2014 Weeks 1-12 of 2026 data, so read it as a direction \u00b7 rosters Yahoo Wed Dec 2, 10:19 AM PT (API) \u00b7 stats nflverse Wed 10:20 AM PT",
  "gate1": [
   {
    "mark": "gold",
@@ -154,6 +154,10 @@
   }
  ],
  "priced": {
+  "aaronrodgers": {
+   "fwd": 19.0,
+   "gain": 0.0
+  },
   "jalondaniels": {
    "fwd": 18.3,
    "gain": 0.0
@@ -175,7 +179,37 @@
    "gain": 0.0
   }
  },
- "qcont": [],
+ "qcont": [
+  {
+   "name": "Harold Fannin Jr.",
+   "slot": "FLEX1",
+   "tag": "Q",
+   "val": 11.6,
+   "loss": 2.7,
+   "fills": [
+    {
+     "name": "Dameon Pierce",
+     "team": "CHI",
+     "pos": "RB",
+     "now": 6.3,
+     "nxt": 7.7,
+     "fwd": 17.0,
+     "acq": "Free agent"
+    },
+    {
+     "name": "Kendre Miller",
+     "team": "DAL",
+     "pos": "RB",
+     "now": 2.8,
+     "nxt": 0.0,
+     "fwd": 12.3,
+     "acq": "Free agent"
+    }
+   ],
+   "ir": true,
+   "bench": false
+  }
+ ],
  "moves": [],
  "prekick": [],
  "watch": [
@@ -197,52 +231,11 @@
   ],
   "read": [
    "Ratcliffe Tue Dec 1 2026 4:38 PM PT",
-   "Clay Wed Dec 2 2026 9:00 AM PT",
+   "Clay Wed Dec 2 2026 10:20 AM PT",
    "Dr. Roto Tue Dec 1 2026 7:19 PM PT",
    "Koerner Tue Dec 1 2026 4:40 PM PT"
   ],
   "flags": [
-   {
-    "name": "Treylon Burks",
-    "pos": "WR",
-    "team": "WAS",
-    "beats": "Brandon Aiyuk",
-    "basis": [
-     "this week"
-    ],
-    "gain": 4.8,
-    "agree": "Ratcliffe",
-    "yes": [
-     "Ratcliffe"
-    ],
-    "no": [],
-    "votes": {
-     "Ratcliffe": "this week 8.4 v 3.7, rest of season 6.2 v - a game"
-    },
-    "other_experts": {
-     "Clay": "this week 8.7 v -, rest of season 6.6 v -",
-     "Dr. Roto": "this week 5.8 v 1.0",
-     "Koerner": "this week 7.3 v 4.1"
-    },
-    "talk": true,
-    "available": "free agent - instant add",
-    "injury": "Questionable",
-    "done": "Wk10 WAS: 3 tgt, 4.7 pts; Wk11 WAS: 3 tgt, 5.0 pts; Wk12 WAS: 2 tgt, 2.8 pts | snaps 61%/72%/57% | season 6.6 a game over 9",
-    "trend": "falling",
-    "bye": [],
-    "playoffs": [
-     "Wk15 vs ATL (easy)",
-     "Wk16 @ MIN (hard)",
-     "Wk17 @ JAX (neutral)"
-    ],
-    "this_week": "Sun 10:00 AM PT @ TEN",
-    "drop_candidate": "Jordan Addison",
-    "notes": [
-     "TALK - experts split: Dr. Roto 5.8 vs Ratcliffe 8.4 this week"
-    ],
-    "stops": [],
-    "verdict": "flag - worth analyzing"
-   },
    {
     "name": "Pat Bryant",
     "pos": "WR",
@@ -519,6 +512,45 @@
     "notes": [
      "TALK - experts split: Clay 4.4 vs Ratcliffe 6.7 this week; Dr. Roto 4.5 vs Ratcliffe 6.7 this week; Koerner 3.6 vs Ratcliffe 6.7 this week"
     ],
+    "stops": [],
+    "verdict": "flag - worth analyzing"
+   },
+   {
+    "name": "Xavier Worthy",
+    "pos": "WR",
+    "team": "KC",
+    "beats": "Brandon Aiyuk",
+    "basis": [
+     "this week"
+    ],
+    "gain": 3.1,
+    "agree": "Ratcliffe",
+    "yes": [
+     "Ratcliffe"
+    ],
+    "no": [],
+    "votes": {
+     "Ratcliffe": "this week 6.8 v 3.7, rest of season 7.9 v - a game"
+    },
+    "other_experts": {
+     "Clay": "this week 6.0 v -, rest of season 6.6 v -",
+     "Dr. Roto": "this week 7.3 v 1.0",
+     "Koerner": "this week 6.9 v 4.1"
+    },
+    "talk": false,
+    "available": "on waivers until Dec 5 - takes a claim",
+    "injury": "",
+    "done": "Wk10 KC: 3 tgt, 0.0 pts; Wk11 KC: 4 tgt, 11.8 pts; Wk12 KC: 3 tgt, 0.0 pts | snaps 88%/65%/79% | season 7.1 a game over 11",
+    "trend": "falling",
+    "bye": [],
+    "playoffs": [
+     "Wk15 vs NE (easy)",
+     "Wk16 vs SF (easy)",
+     "Wk17 @ LAC (neutral)"
+    ],
+    "this_week": "Thu 5:15 PM PT @ LAR",
+    "drop_candidate": "Jordan Addison",
+    "notes": [],
     "stops": [],
     "verdict": "flag - worth analyzing"
    }
