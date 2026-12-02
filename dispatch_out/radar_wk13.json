@@ -1,48 +1,48 @@
 {
  "week": 13,
- "built": "Wed Dec 2 7:17 AM PT",
- "built_utc": "2026-12-02T15:17:43.225387+00:00",
+ "built": "Wed Dec 2 9:05 AM PT",
+ "built_utc": "2026-12-02T17:05:06.874510+00:00",
  "sources": {
   "rotowire": {
    "label": "RotoWire news",
-   "pulled": "Wed Dec 2 7:09 AM PT",
-   "pulled_ago": "8 min ago",
-   "items": 4672,
-   "newest": "12.6 h ago",
-   "warn": "newest item over 12 h old",
+   "pulled": "Wed Dec 2 8:58 AM PT",
+   "pulled_ago": "7 min ago",
+   "items": 4674,
+   "newest": "55 min ago",
+   "warn": null,
    "failed": null
   },
   "news_extra": {
    "label": "PFT + RotoBaller news",
-   "pulled": "Wed Dec 2 7:09 AM PT",
-   "pulled_ago": "8 min ago",
-   "items": 10894,
-   "newest": "12 min ago",
+   "pulled": "Wed Dec 2 8:58 AM PT",
+   "pulled_ago": "7 min ago",
+   "items": 10914,
+   "newest": "16 min ago",
    "warn": null,
    "failed": null
   },
   "espn_news": {
    "label": "ESPN news",
-   "pulled": "Wed Dec 2 7:09 AM PT",
-   "pulled_ago": "8 min ago",
-   "items": 2714,
-   "newest": "16 min ago",
+   "pulled": "Wed Dec 2 8:58 AM PT",
+   "pulled_ago": "7 min ago",
+   "items": 2722,
+   "newest": "22 min ago",
    "warn": null,
    "failed": null
   },
   "espn_inj": {
    "label": "ESPN injury report",
-   "pulled": "Wed Dec 2 7:09 AM PT",
-   "pulled_ago": "8 min ago",
-   "items": 420,
-   "newest": "2.3 h ago",
+   "pulled": "Wed Dec 2 8:58 AM PT",
+   "pulled_ago": "7 min ago",
+   "items": 421,
+   "newest": "29 min ago",
    "warn": null,
    "failed": null
   },
   "sleeper_trend": {
    "label": "Sleeper trending adds",
-   "pulled": "Wed Dec 2 7:09 AM PT",
-   "pulled_ago": "8 min ago",
+   "pulled": "Wed Dec 2 8:58 AM PT",
+   "pulled_ago": "7 min ago",
    "items": 50,
    "newest": null,
    "warn": null,
@@ -50,8 +50,8 @@
   },
   "yahoo_rosters": {
    "label": "Yahoo rosters, all 48 teams",
-   "pulled": "Wed Dec 2 7:13 AM PT",
-   "pulled_ago": "4 min ago",
+   "pulled": "Wed Dec 2 8:59 AM PT",
+   "pulled_ago": "5 min ago",
    "items": 754,
    "newest": null,
    "warn": null,
@@ -59,7 +59,7 @@
   },
   "gotham": {
    "label": "Gotham engine",
-   "pulled": "Wed Dec 02 2026 07:13 AM PT",
+   "pulled": "Wed Dec 02 2026 08:59 AM PT",
    "pulled_ago": null,
    "items": 294,
    "newest": null,
@@ -68,17 +68,15 @@
   },
   "sleeper_proj": {
    "label": "Sleeper projections",
-   "pulled": "Wed Dec 2 6:44 AM PT",
-   "pulled_ago": "34 min ago",
+   "pulled": "Wed Dec 2 8:45 AM PT",
+   "pulled_ago": "20 min ago",
    "items": 374,
    "newest": null,
    "warn": null,
    "failed": null
   }
  },
- "alarms": [
-  "RotoWire news: newest item over 12 h old"
- ],
+ "alarms": [],
  "leagues": {
   "DK I": {
    "key": "MOST",
@@ -91,15 +89,21 @@
      "team": "NO",
      "slot": "BN",
      "marker": {
-      "count": 6,
-      "recency": 1,
+      "count": 1,
+      "recency": 0,
       "color": "red",
       "grades": [
-       "bad",
-       "note"
+       "bad"
       ]
      },
      "news": [
+      {
+       "t": "Wed Dec 2 8:12 AM PT",
+       "src": "ESPN injury report",
+       "title": "Tyler Shough: Out (Shoulder - AC Joint)",
+       "text": "Shough (shoulder) \"has a chance to return\" to action after about three weeks, sources familiar with the quarterback's injury tell Jeremy Fowler of ESPN.com.",
+       "grade": "bad"
+      },
       {
        "t": "Tue Dec 1 3:54 PM PT",
        "src": "ESPN news",
@@ -113,13 +117,6 @@
        "title": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
        "text": "Saints quarterback Tyler Shough is out indefinitely because of a separated shoulder he suffered in Sunday's loss to the Bengals, sources said.",
        "grade": "bad"
-      },
-      {
-       "t": "Tue Dec 1 11:45 AM PT",
-       "src": "ESPN injury report",
-       "title": "Tyler Shough: Out (Shoulder - AC Joint)",
-       "text": "Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Adam Schefter of ESPN reports.",
-       "grade": "bad"
       }
      ],
      "gotham": 0.0,
@@ -128,49 +125,6 @@
      "workload": "63/50/44/52/25/39/43/53/46/47/45",
      "trend": -0.0,
      "snaps": null
-    },
-    {
-     "name": "Jordan Addison",
-     "pos": "WR",
-     "team": "MIN",
-     "slot": "IR",
-     "marker": {
-      "count": 1,
-      "recency": 1,
-      "color": "gold",
-      "grades": [
-       "caution"
-      ]
-     },
-     "news": [
-      {
-       "t": "Tue Dec 1 4:33 AM PT",
-       "src": "ESPN injury report",
-       "title": "Jordan Addison: Questionable (Thumb)",
-       "text": "questionable",
-       "grade": "caution"
-      },
-      {
-       "t": "Fri Nov 27 12:27 PM PT",
-       "src": "RotoWire news",
-       "title": "Tai Felton: Set for expanded role with Addison out again",
-       "text": "Felton is poised to maintain an expanded role Sunday against the Falcons, as Craig Peters of the Vikings' official site reports that Jordan Addison (thumb) will remain sidelined.",
-       "grade": "note"
-      },
-      {
-       "t": "Fri Nov 27 12:13 PM PT",
-       "src": "rotoballer",
-       "title": "Jordan Addison Ruled Out Against Falcons",
-       "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) has been ruled out for Sunday's game against the Atlanta Falcons, according to [&#8230;]",
-       "grade": "bad"
-      }
-     ],
-     "gotham": 8.9,
-     "gotham_ros": 8.5,
-     "sleeper": 8.5,
-     "workload": "3/5/9/6/3/8/3",
-     "trend": -0.11,
-     "snaps": "W9 96% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 0%"
     },
     {
      "name": "George Pickens",
@@ -257,6 +211,92 @@
      "workload": "30/12/20/19/18/32",
      "trend": 0.35,
      "snaps": "W9 0% \u00b7 W10 33% \u00b7 W11 44% \u00b7 W12 39%"
+    },
+    {
+     "name": "Jordan Addison",
+     "pos": "WR",
+     "team": "MIN",
+     "slot": "IR",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 2 7:13 AM PT",
+       "src": "rotoballer",
+       "title": "Jordan Addison Losing Fantasy Appeal Ahead of Playoffs",
+       "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) missed his third consecutive game Sunday after undergoing surgery in November. The fourth-year [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Tue Dec 1 4:33 AM PT",
+       "src": "ESPN injury report",
+       "title": "Jordan Addison: Questionable (Thumb)",
+       "text": "questionable",
+       "grade": "caution"
+      },
+      {
+       "t": "Fri Nov 27 12:27 PM PT",
+       "src": "RotoWire news",
+       "title": "Tai Felton: Set for expanded role with Addison out again",
+       "text": "Felton is poised to maintain an expanded role Sunday against the Falcons, as Craig Peters of the Vikings' official site reports that Jordan Addison (thumb) will remain sidelined.",
+       "grade": "note"
+      }
+     ],
+     "gotham": 8.9,
+     "gotham_ros": 8.5,
+     "sleeper": 8.5,
+     "workload": "3/5/9/6/3/8/3",
+     "trend": -0.11,
+     "snaps": "W9 96% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 0%"
+    },
+    {
+     "name": "Chris Rodriguez Jr.",
+     "pos": "RB",
+     "team": "JAX",
+     "slot": "BN",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 2 8:27 AM PT",
+       "src": "rotoballer",
+       "title": "Chris Rodriguez Jr.'s Fantasy Stock on the Rise",
+       "text": "Jacksonville Jaguars 27-year-old running back Chris Rodriguez Jr. finished as the RB10 in Week 12 after Bhayshul Tuten (ankle/foot) was [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Nov 29 3:00 PM PT",
+       "src": "RotoWire news",
+       "title": "Chris Rodriguez Jr.: Racks up three TDs as top back",
+       "text": "Rodriguez rushed 12 times for 38 yards and three touchdowns and failed to bring in his only target in the Jaguars' 37-20 win over the Titans on Sunday.",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Nov 29 2:44 PM PT",
+       "src": "rotoballer",
+       "title": "Chris Rodriguez Jr. Gains Flex Value With Goal-Line Role",
+       "text": "Jacksonville Jaguars running back Chris Rodriguez Jr. did most of his fantasy damage near the goal line in Sunday's 37-20 [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "gotham": 8.7,
+     "gotham_ros": 8.8,
+     "sleeper": 9.2,
+     "workload": "7/7/11/7/5/16/8/16/4/7/19",
+     "trend": 0.63,
+     "snaps": "W9 45% \u00b7 W10 14% \u00b7 W11 38% \u00b7 W12 44%"
     },
     {
      "name": "Kaelon Black",
@@ -474,49 +514,6 @@
      "snaps": "W9 61% \u00b7 W10 64% \u00b7 W11 66% \u00b7 W12 56%"
     },
     {
-     "name": "Chris Rodriguez Jr.",
-     "pos": "RB",
-     "team": "JAX",
-     "slot": "BN",
-     "marker": {
-      "count": 3,
-      "recency": 3,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sun Nov 29 3:00 PM PT",
-       "src": "RotoWire news",
-       "title": "Chris Rodriguez Jr.: Racks up three TDs as top back",
-       "text": "Rodriguez rushed 12 times for 38 yards and three touchdowns and failed to bring in his only target in the Jaguars' 37-20 win over the Titans on Sunday.",
-       "grade": "note"
-      },
-      {
-       "t": "Sun Nov 29 2:44 PM PT",
-       "src": "rotoballer",
-       "title": "Chris Rodriguez Jr. Gains Flex Value With Goal-Line Role",
-       "text": "Jacksonville Jaguars running back Chris Rodriguez Jr. did most of his fantasy damage near the goal line in Sunday's 37-20 [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Sun Nov 29 1:13 PM PT",
-       "src": "ESPN news",
-       "title": "Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series",
-       "text": "\u2014 Chris Rodriguez scored three touchdowns for the first time in his NFL career, Trevor Lawrence added another score and the Jacksonville Jaguars beat the Tennessee Titans 37-20 on Sunday to create the longest winning streak in the series.",
-       "grade": "note"
-      }
-     ],
-     "gotham": 8.7,
-     "gotham_ros": 8.8,
-     "sleeper": 9.2,
-     "workload": "7/7/11/7/5/16/8/16/4/7/19",
-     "trend": 0.63,
-     "snaps": "W9 45% \u00b7 W10 14% \u00b7 W11 38% \u00b7 W12 44%"
-    },
-    {
      "name": "Jaylen Warren",
      "pos": "RB",
      "team": "PIT",
@@ -554,7 +551,7 @@
      ],
      "gotham": 15.0,
      "gotham_ros": 17.8,
-     "sleeper": 17.0,
+     "sleeper": 16.9,
      "workload": "24/19/28/31/26/23/29/25/18/16/24",
      "trend": -0.14,
      "snaps": "W8 58% \u00b7 W10 38% \u00b7 W11 68% \u00b7 W12 67%"
@@ -652,7 +649,7 @@
      "pos": "QB",
      "team": "SEA",
      "why": [
-      "Sleeper adds #10 (406,059 in 24 h)"
+      "Sleeper adds #10 (391,194 in 24 h)"
      ],
      "marker": {
       "count": 4,
@@ -691,7 +688,7 @@
      "team": "CLE",
      "why": [
       "good news",
-      "Sleeper adds #4 (796,808 in 24 h)"
+      "Sleeper adds #4 (761,368 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -729,7 +726,7 @@
      "pos": "WR",
      "team": "NYG",
      "why": [
-      "Sleeper adds #3 (1,102,100 in 24 h)"
+      "Sleeper adds #3 (1,061,930 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -767,7 +764,7 @@
      "pos": "TE",
      "team": "SEA",
      "why": [
-      "Sleeper adds #11 (384,192 in 24 h)"
+      "Sleeper adds #11 (383,298 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -805,7 +802,7 @@
      "pos": "WR",
      "team": "WAS",
      "why": [
-      "Sleeper adds #16 (271,768 in 24 h)"
+      "Sleeper adds #17 (267,736 in 24 h)"
      ],
      "marker": {
       "count": 3,
@@ -844,7 +841,7 @@
      "pos": "WR",
      "team": "PHI",
      "why": [
-      "Sleeper adds #19 (226,948 in 24 h)"
+      "Sleeper adds #21 (213,828 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -920,7 +917,7 @@
      "pos": "WR",
      "team": "NO",
      "why": [
-      "Sleeper adds #25 (195,636 in 24 h)"
+      "Sleeper adds #22 (201,586 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -958,7 +955,7 @@
      "pos": "WR",
      "team": "SEA",
      "why": [
-      "Sleeper adds #20 (225,048 in 24 h)"
+      "Sleeper adds #19 (219,708 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1157,6 +1154,49 @@
      "snaps": "W9 0% \u00b7 W10 33% \u00b7 W11 44% \u00b7 W12 39%"
     },
     {
+     "name": "Chris Rodriguez Jr.",
+     "pos": "RB",
+     "team": "JAX",
+     "slot": "BN",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 2 8:27 AM PT",
+       "src": "rotoballer",
+       "title": "Chris Rodriguez Jr.'s Fantasy Stock on the Rise",
+       "text": "Jacksonville Jaguars 27-year-old running back Chris Rodriguez Jr. finished as the RB10 in Week 12 after Bhayshul Tuten (ankle/foot) was [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Nov 29 3:00 PM PT",
+       "src": "RotoWire news",
+       "title": "Chris Rodriguez Jr.: Racks up three TDs as top back",
+       "text": "Rodriguez rushed 12 times for 38 yards and three touchdowns and failed to bring in his only target in the Jaguars' 37-20 win over the Titans on Sunday.",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Nov 29 2:44 PM PT",
+       "src": "rotoballer",
+       "title": "Chris Rodriguez Jr. Gains Flex Value With Goal-Line Role",
+       "text": "Jacksonville Jaguars running back Chris Rodriguez Jr. did most of his fantasy damage near the goal line in Sunday's 37-20 [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "gotham": 8.7,
+     "gotham_ros": 8.8,
+     "sleeper": 9.2,
+     "workload": "7/7/11/7/5/16/8/16/4/7/19",
+     "trend": 0.63,
+     "snaps": "W9 45% \u00b7 W10 14% \u00b7 W11 38% \u00b7 W12 44%"
+    },
+    {
      "name": "Sam Darnold",
      "pos": "QB",
      "team": "SEA",
@@ -1237,7 +1277,7 @@
      ],
      "gotham": 20.2,
      "gotham_ros": 19.3,
-     "sleeper": 17.7,
+     "sleeper": 17.6,
      "workload": "5/10/13/12/8/17/14/15/9/6",
      "trend": -0.38,
      "snaps": "W9 84% \u00b7 W10 89% \u00b7 W11 97% \u00b7 W12 81%"
@@ -1458,49 +1498,6 @@
      "snaps": "W9 0% \u00b7 W10 0% \u00b7 W11 41% \u00b7 W12 43%"
     },
     {
-     "name": "Chris Rodriguez Jr.",
-     "pos": "RB",
-     "team": "JAX",
-     "slot": "BN",
-     "marker": {
-      "count": 3,
-      "recency": 3,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sun Nov 29 3:00 PM PT",
-       "src": "RotoWire news",
-       "title": "Chris Rodriguez Jr.: Racks up three TDs as top back",
-       "text": "Rodriguez rushed 12 times for 38 yards and three touchdowns and failed to bring in his only target in the Jaguars' 37-20 win over the Titans on Sunday.",
-       "grade": "note"
-      },
-      {
-       "t": "Sun Nov 29 2:44 PM PT",
-       "src": "rotoballer",
-       "title": "Chris Rodriguez Jr. Gains Flex Value With Goal-Line Role",
-       "text": "Jacksonville Jaguars running back Chris Rodriguez Jr. did most of his fantasy damage near the goal line in Sunday's 37-20 [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Sun Nov 29 1:13 PM PT",
-       "src": "ESPN news",
-       "title": "Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series",
-       "text": "\u2014 Chris Rodriguez scored three touchdowns for the first time in his NFL career, Trevor Lawrence added another score and the Jacksonville Jaguars beat the Tennessee Titans 37-20 on Sunday to create the longest winning streak in the series.",
-       "grade": "note"
-      }
-     ],
-     "gotham": 8.7,
-     "gotham_ros": 8.8,
-     "sleeper": 9.2,
-     "workload": "7/7/11/7/5/16/8/16/4/7/19",
-     "trend": 0.63,
-     "snaps": "W9 45% \u00b7 W10 14% \u00b7 W11 38% \u00b7 W12 44%"
-    },
-    {
      "name": "Ladd McConkey",
      "pos": "WR",
      "team": "LAC",
@@ -1593,7 +1590,7 @@
      "pos": "WR",
      "team": "NYG",
      "why": [
-      "Sleeper adds #3 (1,102,100 in 24 h)"
+      "Sleeper adds #3 (1,061,930 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1631,7 +1628,7 @@
      "pos": "WR",
      "team": "WAS",
      "why": [
-      "Sleeper adds #16 (271,768 in 24 h)"
+      "Sleeper adds #17 (267,736 in 24 h)"
      ],
      "marker": {
       "count": 3,
@@ -1671,7 +1668,7 @@
      "team": "CLE",
      "why": [
       "good news",
-      "Sleeper adds #4 (796,808 in 24 h)"
+      "Sleeper adds #4 (761,368 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1709,7 +1706,7 @@
      "pos": "TE",
      "team": "SEA",
      "why": [
-      "Sleeper adds #11 (384,192 in 24 h)"
+      "Sleeper adds #11 (383,298 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1937,7 +1934,7 @@
      "pos": "WR",
      "team": "CLE",
      "why": [
-      "Sleeper adds #8 (464,373 in 24 h)"
+      "Sleeper adds #8 (461,295 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1969,44 +1966,6 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
-    },
-    {
-     "name": "Brian Thomas Jr.",
-     "pos": "WR",
-     "team": "JAX",
-     "why": [
-      "opening: Parker Washington \u2014 questionable/limited (ESPN injury report)"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 1,
-      "color": "gold",
-      "grades": [
-       "opening"
-      ]
-     },
-     "news": [
-      {
-       "t": "Tue Dec 1 7:07 AM PT",
-       "src": "rotoballer",
-       "title": "Brian Thomas Jr. Only Worth Stashing in Deep Leagues",
-       "text": "Jacksonville wide receiver Brian Thomas Jr. is only worth stashing in deeper fantasy football leagues after another lackluster performance in [&#8230;]",
-       "grade": "note"
-      }
-     ],
-     "floor": {
-      "name": "Ladd McConkey",
-      "gotham": 8.6
-     },
-     "beats_floor": false,
-     "gotham": 6.0,
-     "gotham_ros": 6.0,
-     "sleeper": 4.8,
-     "workload": "3/8/1/3/4/2/3/4/4/2",
-     "trend": -0.18,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W9 34% \u00b7 W10 48% \u00b7 W11 51% \u00b7 W12 69%"
     },
     {
      "name": "Dohnte Meyers",
@@ -2045,6 +2004,52 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
+    },
+    {
+     "name": "Andrei Iosivas",
+     "pos": "WR",
+     "team": "CIN",
+     "why": [
+      "good news",
+      "opening: Tee Higgins \u2014 questionable/limited (ESPN injury report)"
+     ],
+     "marker": {
+      "count": 2,
+      "recency": 4,
+      "color": "grey",
+      "grades": [
+       "good"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sat Nov 28 1:28 PM PT",
+       "src": "RotoWire news",
+       "title": "Andrei Iosivas: Activated from injured reserve",
+       "text": "The Bengals activated from Iosivas (thumb) from injured reserve Saturday, but he is still listed as questionable for Sunday's game against the Saints, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+       "grade": "good"
+      },
+      {
+       "t": "Sat Nov 28 1:19 PM PT",
+       "src": "rotoballer",
+       "title": "Andrei Iosivas Activated From Injured Reserve",
+       "text": "Cincinnati Bengals wide receiver Andrei Iosivas (thumb) was activated from injured reserve Saturday, the team announced on X. He practiced [&#8230;]",
+       "grade": "good"
+      }
+     ],
+     "floor": {
+      "name": "Ladd McConkey",
+      "gotham": 8.6
+     },
+     "beats_floor": false,
+     "gotham": 5.2,
+     "gotham_ros": 5.0,
+     "sleeper": 4.4,
+     "workload": "4/1/4",
+     "trend": 0.11,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
     }
    ],
    "opp": []
@@ -2055,47 +2060,47 @@
    "unread": [],
    "own": [
     {
-     "name": "Jordan Addison",
-     "pos": "WR",
-     "team": "MIN",
-     "slot": "BN",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "team": "DEN",
+     "slot": "RB",
      "marker": {
       "count": 1,
-      "recency": 1,
-      "color": "gold",
+      "recency": 0,
+      "color": "grey",
       "grades": [
-       "caution"
+       "note"
       ]
      },
      "news": [
       {
-       "t": "Tue Dec 1 4:33 AM PT",
-       "src": "ESPN injury report",
-       "title": "Jordan Addison: Questionable (Thumb)",
-       "text": "questionable",
-       "grade": "caution"
-      },
-      {
-       "t": "Fri Nov 27 12:27 PM PT",
-       "src": "RotoWire news",
-       "title": "Tai Felton: Set for expanded role with Addison out again",
-       "text": "Felton is poised to maintain an expanded role Sunday against the Falcons, as Craig Peters of the Vikings' official site reports that Jordan Addison (thumb) will remain sidelined.",
+       "t": "Wed Dec 2 7:53 AM PT",
+       "src": "rotoballer",
+       "title": "Jonah Coleman Cementing Lead-Back Role in Denver",
+       "text": "Denver Broncos running back Jonah Coleman has totaled 201 scrimmage yards and three touchdowns on 51 touches over the past [&#8230;]",
        "grade": "note"
       },
       {
-       "t": "Fri Nov 27 12:13 PM PT",
+       "t": "Fri Nov 27 7:17 PM PT",
        "src": "rotoballer",
-       "title": "Jordan Addison Ruled Out Against Falcons",
-       "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) has been ruled out for Sunday's game against the Atlanta Falcons, according to [&#8230;]",
-       "grade": "bad"
+       "title": "Jonah Coleman's Efficiency Takes a Hit Against Pittsburgh",
+       "text": "Denver Broncos running back Jonah Coleman rushed for just 26 yards on 15 carries during Friday's Week 12 loss against [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Fri Nov 27 7:20 AM PT",
+       "src": "rotoballer",
+       "title": "Jonah Coleman Carries RB1 Upside Into Black Friday",
+       "text": "Denver Broncos running back Jonah Coleman rushed 24 times for 111 yards and a career-high three touchdowns in Sunday's 38-24 [&#8230;]",
+       "grade": "note"
       }
      ],
-     "gotham": 8.9,
-     "gotham_ros": 8.5,
-     "sleeper": 8.5,
-     "workload": "3/5/9/6/3/8/3",
-     "trend": -0.11,
-     "snaps": "W9 96% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 0%"
+     "gotham": 28.4,
+     "gotham_ros": 25.8,
+     "sleeper": 23.0,
+     "workload": "19/13/28/28/39/34",
+     "trend": 0.42,
+     "snaps": "W8 66% \u00b7 W9 77% \u00b7 W11 85% \u00b7 W12 66%"
     },
     {
      "name": "George Pickens",
@@ -2139,6 +2144,49 @@
      "workload": "6/9/12/3/14/12/7/4/19/12/9",
      "trend": 0.05,
      "snaps": "W9 0% \u00b7 W10 89% \u00b7 W11 75% \u00b7 W12 77%"
+    },
+    {
+     "name": "Jordan Addison",
+     "pos": "WR",
+     "team": "MIN",
+     "slot": "BN",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 2 7:13 AM PT",
+       "src": "rotoballer",
+       "title": "Jordan Addison Losing Fantasy Appeal Ahead of Playoffs",
+       "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) missed his third consecutive game Sunday after undergoing surgery in November. The fourth-year [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Tue Dec 1 4:33 AM PT",
+       "src": "ESPN injury report",
+       "title": "Jordan Addison: Questionable (Thumb)",
+       "text": "questionable",
+       "grade": "caution"
+      },
+      {
+       "t": "Fri Nov 27 12:27 PM PT",
+       "src": "RotoWire news",
+       "title": "Tai Felton: Set for expanded role with Addison out again",
+       "text": "Felton is poised to maintain an expanded role Sunday against the Falcons, as Craig Peters of the Vikings' official site reports that Jordan Addison (thumb) will remain sidelined.",
+       "grade": "note"
+      }
+     ],
+     "gotham": 8.9,
+     "gotham_ros": 8.5,
+     "sleeper": 8.5,
+     "workload": "3/5/9/6/3/8/3",
+     "trend": -0.11,
+     "snaps": "W9 96% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 0%"
     },
     {
      "name": "Fernando Mendoza",
@@ -2399,49 +2447,6 @@
      "snaps": "W8 86% \u00b7 W9 84% \u00b7 W10 87% \u00b7 W12 85%"
     },
     {
-     "name": "Jonah Coleman",
-     "pos": "RB",
-     "team": "DEN",
-     "slot": "RB",
-     "marker": {
-      "count": 2,
-      "recency": 5,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Fri Nov 27 7:17 PM PT",
-       "src": "rotoballer",
-       "title": "Jonah Coleman's Efficiency Takes a Hit Against Pittsburgh",
-       "text": "Denver Broncos running back Jonah Coleman rushed for just 26 yards on 15 carries during Friday's Week 12 loss against [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Fri Nov 27 7:20 AM PT",
-       "src": "rotoballer",
-       "title": "Jonah Coleman Carries RB1 Upside Into Black Friday",
-       "text": "Denver Broncos running back Jonah Coleman rushed 24 times for 111 yards and a career-high three touchdowns in Sunday's 38-24 [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Wed Nov 25 9:05 AM PT",
-       "src": "pft",
-       "title": "Jonah Coleman is the AFC offensive player of the week",
-       "text": "Broncos rookie Jonah Coleman has moved to the top of the running back depth chart in Denver since returning from injured reserve late last month and he had his biggest game yet against the Raiders in Week 11.",
-       "grade": "note"
-      }
-     ],
-     "gotham": 28.4,
-     "gotham_ros": 25.8,
-     "sleeper": 23.0,
-     "workload": "19/13/28/28/39/34",
-     "trend": 0.42,
-     "snaps": "W8 66% \u00b7 W9 77% \u00b7 W11 85% \u00b7 W12 66%"
-    },
-    {
      "name": "Rome Odunze",
      "pos": "WR",
      "team": "CHI",
@@ -2479,7 +2484,7 @@
      ],
      "gotham": 11.7,
      "gotham_ros": 11.2,
-     "sleeper": 12.5,
+     "sleeper": 12.6,
      "workload": "3/4/7/7/10/4/6/6/8/5/10",
      "trend": 0.36,
      "snaps": "W8 90% \u00b7 W9 84% \u00b7 W11 92% \u00b7 W12 99%"
@@ -2534,7 +2539,7 @@
      "pos": "QB",
      "team": "SEA",
      "why": [
-      "Sleeper adds #10 (406,059 in 24 h)"
+      "Sleeper adds #10 (391,194 in 24 h)"
      ],
      "marker": {
       "count": 4,
@@ -2573,7 +2578,7 @@
      "team": "CLE",
      "why": [
       "good news",
-      "Sleeper adds #4 (796,808 in 24 h)"
+      "Sleeper adds #4 (761,368 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -2611,7 +2616,7 @@
      "pos": "WR",
      "team": "WAS",
      "why": [
-      "Sleeper adds #16 (271,768 in 24 h)"
+      "Sleeper adds #17 (267,736 in 24 h)"
      ],
      "marker": {
       "count": 3,
@@ -2688,7 +2693,7 @@
      "pos": "WR",
      "team": "SEA",
      "why": [
-      "Sleeper adds #20 (225,048 in 24 h)"
+      "Sleeper adds #19 (219,708 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -2802,7 +2807,7 @@
      "pos": "WR",
      "team": "CLE",
      "why": [
-      "Sleeper adds #8 (464,373 in 24 h)"
+      "Sleeper adds #8 (461,295 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -2834,44 +2839,6 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
-    },
-    {
-     "name": "Brian Thomas Jr.",
-     "pos": "WR",
-     "team": "JAX",
-     "why": [
-      "opening: Parker Washington \u2014 questionable/limited (ESPN injury report)"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 1,
-      "color": "gold",
-      "grades": [
-       "opening"
-      ]
-     },
-     "news": [
-      {
-       "t": "Tue Dec 1 7:07 AM PT",
-       "src": "rotoballer",
-       "title": "Brian Thomas Jr. Only Worth Stashing in Deep Leagues",
-       "text": "Jacksonville wide receiver Brian Thomas Jr. is only worth stashing in deeper fantasy football leagues after another lackluster performance in [&#8230;]",
-       "grade": "note"
-      }
-     ],
-     "floor": {
-      "name": "Jaylen Waddle",
-      "gotham": 11.5
-     },
-     "beats_floor": false,
-     "gotham": 6.0,
-     "gotham_ros": 6.0,
-     "sleeper": 4.8,
-     "workload": "3/8/1/3/4/2/3/4/4/2",
-     "trend": -0.18,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W9 34% \u00b7 W10 48% \u00b7 W11 51% \u00b7 W12 69%"
     },
     {
      "name": "Dohnte Meyers",
@@ -2962,15 +2929,14 @@
      "pos": "WR",
      "team": "MIN",
      "why": [
-      "opening: Jordan Addison \u2014 questionable/limited (ESPN injury report)",
       "snaps: snap share up 70 points (W9 0% \u00b7 W10 0% \u00b7 W11 78% \u00b7 W12 62%); target share up 9 points (W9 0% \u00b7 W10 0% \u00b7 W11 14% \u00b7 W12 4%) - taking work from Jordan Addison (snaps down 48 points, 0% last game)"
      ],
      "marker": {
-      "count": 1,
+      "count": 3,
       "recency": 1,
       "color": "gold",
       "grades": [
-       "opening"
+       "note"
       ]
      },
      "news": [
@@ -2995,6 +2961,44 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W9 0% \u00b7 W10 0% \u00b7 W11 78% \u00b7 W12 62%"
+    },
+    {
+     "name": "Raheim Sanders",
+     "pos": "RB",
+     "team": "CLE",
+     "why": [
+      "good news"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 4,
+      "color": "grey",
+      "grades": [
+       "good"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sat Nov 28 11:09 AM PT",
+       "src": "RotoWire news",
+       "title": "Raheim Sanders: Activated from IR, cleared to play Sunday",
+       "text": "The Browns activated Sanders (hip) from injured reserve Saturday, and he does not carry an injury designation into Sunday's game against the Raiders.",
+       "grade": "good"
+      }
+     ],
+     "floor": {
+      "name": "David Montgomery",
+      "gotham": 15.2
+     },
+     "beats_floor": false,
+     "gotham": 5.0,
+     "gotham_ros": 5.3,
+     "sleeper": 0.4,
+     "workload": "7/4/10/6/5/0",
+     "trend": -0.69,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
     }
    ],
    "opp": [
@@ -3040,6 +3044,49 @@
    "opponent": "Team Other",
    "unread": [],
    "own": [
+    {
+     "name": "Tucker Kraft",
+     "pos": "TE",
+     "team": "GB",
+     "slot": "BN",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 2 8:49 AM PT",
+       "src": "rotoballer",
+       "title": "Tucker Kraft's Fantasy Stock Continues to Fall Amid Declining Efficiency",
+       "text": "Green Bay Packers tight end Tucker Kraft has seen his stock fall significantly this season, as he is currently the [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Wed Nov 25 9:04 PM PT",
+       "src": "RotoWire news",
+       "title": "Tucker Kraft: Limited to three catches in loss",
+       "text": "Kraft brought in three of five targets for 24 yards in the Packers' 26-13 loss to the Rams on Wednesday night.",
+       "grade": "caution"
+      },
+      {
+       "t": "Wed Nov 25 5:44 PM PT",
+       "src": "pft",
+       "title": "Rams extend lead to 6-0 after Tucker Kraft fumble",
+       "text": "The Rams doubled their lead after forcing the first turnover of Wednesday night's game.",
+       "grade": "note"
+      }
+     ],
+     "gotham": 10.6,
+     "gotham_ros": 10.1,
+     "sleeper": 11.5,
+     "workload": "6/3/9/9/6/9/7/7/3/5/5",
+     "trend": -0.22,
+     "snaps": "W8 88% \u00b7 W9 82% \u00b7 W10 95% \u00b7 W12 98%"
+    },
     {
      "name": "Bijan Robinson",
      "pos": "RB",
@@ -3164,7 +3211,7 @@
      ],
      "gotham": 22.2,
      "gotham_ros": 23.0,
-     "sleeper": 21.1,
+     "sleeper": 21.2,
      "workload": "41/59/30/34/42/35/31/38/42/35/48",
      "trend": 0.12,
      "snaps": null
@@ -3556,50 +3603,6 @@
      "workload": "42/42/37/52/31/35/29/30/32/34/40",
      "trend": 0.04,
      "snaps": null
-    },
-    {
-     "name": "Tucker Kraft",
-     "pos": "TE",
-     "team": "GB",
-     "slot": "BN",
-     "marker": {
-      "count": 2,
-      "recency": 7,
-      "color": "grey",
-      "grades": [
-       "caution",
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Wed Nov 25 9:04 PM PT",
-       "src": "RotoWire news",
-       "title": "Tucker Kraft: Limited to three catches in loss",
-       "text": "Kraft brought in three of five targets for 24 yards in the Packers' 26-13 loss to the Rams on Wednesday night.",
-       "grade": "caution"
-      },
-      {
-       "t": "Wed Nov 25 5:44 PM PT",
-       "src": "pft",
-       "title": "Rams extend lead to 6-0 after Tucker Kraft fumble",
-       "text": "The Rams doubled their lead after forcing the first turnover of Wednesday night's game.",
-       "grade": "note"
-      },
-      {
-       "t": "Tue Nov 24 12:46 PM PT",
-       "src": "rotoballer",
-       "title": "Tucker Kraft a Risky Starter Wednesday Against Rams",
-       "text": "Green Bay Packers tight end Tucker Kraft has caught just two passes for 20 yards over his last two games, [&#8230;]",
-       "grade": "note"
-      }
-     ],
-     "gotham": 10.6,
-     "gotham_ros": 10.1,
-     "sleeper": 11.5,
-     "workload": "6/3/9/9/6/9/7/7/3/5/5",
-     "trend": -0.22,
-     "snaps": "W8 88% \u00b7 W9 82% \u00b7 W10 95% \u00b7 W12 98%"
     }
    ],
    "in": [
@@ -3608,7 +3611,7 @@
      "pos": "RB",
      "team": "ARI",
      "why": [
-      "Sleeper adds #22 (207,665 in 24 h)"
+      "Sleeper adds #24 (193,050 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -3647,7 +3650,7 @@
      "team": "CLE",
      "why": [
       "good news",
-      "Sleeper adds #4 (796,808 in 24 h)"
+      "Sleeper adds #4 (761,368 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3673,7 +3676,7 @@
      "beats_floor": false,
      "gotham": 8.4,
      "gotham_ros": 8.8,
-     "sleeper": 15.4,
+     "sleeper": 15.3,
      "workload": "1/2/44/1",
      "trend": 0.16,
      "yahoo": null,
@@ -3685,7 +3688,7 @@
      "pos": "TE",
      "team": "ATL",
      "why": [
-      "Sleeper adds #13 (335,790 in 24 h)"
+      "Sleeper adds #13 (333,396 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -3723,7 +3726,7 @@
      "pos": "WR",
      "team": "NYG",
      "why": [
-      "Sleeper adds #3 (1,102,100 in 24 h)"
+      "Sleeper adds #3 (1,061,930 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3761,7 +3764,7 @@
      "pos": "WR",
      "team": "WAS",
      "why": [
-      "Sleeper adds #16 (271,768 in 24 h)"
+      "Sleeper adds #17 (267,736 in 24 h)"
      ],
      "marker": {
       "count": 3,
@@ -3800,7 +3803,7 @@
      "pos": "TE",
      "team": "SEA",
      "why": [
-      "Sleeper adds #11 (384,192 in 24 h)"
+      "Sleeper adds #11 (383,298 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3838,7 +3841,7 @@
      "pos": "WR",
      "team": "SEA",
      "why": [
-      "Sleeper adds #20 (225,048 in 24 h)"
+      "Sleeper adds #19 (219,708 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3940,7 +3943,7 @@
      "beats_floor": false,
      "gotham": 7.4,
      "gotham_ros": 8.3,
-     "sleeper": 7.4,
+     "sleeper": 7.3,
      "workload": "7/2/6/4/6/9/4/3/9/3/3",
      "trend": -0.42,
      "yahoo": null,
