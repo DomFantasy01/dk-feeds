@@ -170,7 +170,9 @@ for f in ftn clay koerner vegas rotoballer drroto gimino gotham; do [ -f "$REPO/
 GR="$REPO/dispatch_out/expert_grades.json"
 # Nov 28 fix: age comes from the file's last COMMIT, not its disk time - a fresh build checkout stamps every file "now", so the
 # old stat check never saw the card as stale and the grades never rebuilt on their own (stuck at the 9:52 AM hand build).
-GR_T=$(git -C "$REPO" log -1 --format=%ct -- dispatch_out/expert_grades.json 2>/dev/null); GR_T=${GR_T:-0}
+# Dec 2 fix: the build checkout is shallow (one commit), so "git log" stamped the card with the newest commit time and it
+# never looked older than 6 h - grades froze at Tue 4:45 AM. Age now comes from the card's own "built" stamp.
+GR_T=$(python3 -c "import json,datetime as d,zoneinfo as z,sys;b=json.load(open(sys.argv[1]))['built'];print(int(d.datetime.strptime(b.replace(' PT',''),'%a %b %d %Y %I:%M %p').replace(tzinfo=z.ZoneInfo('America/Los_Angeles')).timestamp()))" "$GR" 2>/dev/null); GR_T=${GR_T:-0}
 if [ ! -f "$GR" ] || [ $(( $(date +%s) - GR_T )) -gt 21600 ] || ! grep -q '"pool"' "$GR"; then
   git -C "$REPO" fetch -q --shallow-since=2026-10-25 origin main 2>/dev/null || git -C "$REPO" fetch -q --unshallow origin main 2>/dev/null || true
   python3 "$REPO/live_sync/expert_grade.py" "$REPO" "$ROOT/dksys/gate/fresh/stats_player_week_2026.csv" "$ROOT/dksys/data/latest/games.csv" > "$ROOT/expert_grade.log" 2>&1 && tail -1 "$ROOT/expert_grade.log" || { echo "!! EXPERT GRADES skipped - the last report card stays"; tail -3 "$ROOT/expert_grade.log"; }
