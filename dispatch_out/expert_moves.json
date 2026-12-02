@@ -1,5 +1,5 @@
 {
- "built": "Wed Dec 2 12:38 AM PT",
+ "built": "Wed Dec 2 3:18 AM PT",
  "week": 12,
  "panel": [
   "Ratcliffe",
@@ -448,8 +448,8 @@
      "team": "JAX",
      "pos": "WR",
      "d": 52.0,
-     "avail": "on waivers until Dec 2",
-     "line": "Josh Cameron (JAX): WR 82 \u2192 WR 30, up 52 spots \u00b7 2 of 2 experts; on waivers until Dec 2 - flag for analysis, not a move"
+     "avail": "free agent",
+     "line": "Josh Cameron (JAX): WR 82 \u2192 WR 30, up 52 spots \u00b7 2 of 2 experts; free agent - flag for analysis, not a move"
     }
    ]
   },
@@ -1200,42 +1200,6 @@
      }
     },
     {
-     "name": "J.J. McCarthy",
-     "team": "Nyg",
-     "pos": "QB",
-     "slot": "BN",
-     "rank_now": "QB 13",
-     "week": {
-      "now": 13.0,
-      "then": 17.5,
-      "d": 4.5,
-      "up": [
-       "Ratcliffe",
-       "Koerner"
-      ],
-      "down": [],
-      "per": {
-       "Ratcliffe": "17->13",
-       "Koerner": "18->13"
-      },
-      "then_s": "QB 18",
-      "now_s": "QB 13"
-     },
-     "pull": {
-      "now": 13.0,
-      "then": 13.0,
-      "d": 0.0,
-      "up": [],
-      "down": [],
-      "per": {
-       "Ratcliffe": "13->13",
-       "Koerner": "13->13"
-      },
-      "then_s": "QB 13",
-      "now_s": "QB 13"
-     }
-    },
-    {
      "name": "Brandon Aiyuk",
      "team": "Was",
      "pos": "WR",
@@ -1284,6 +1248,42 @@
      "pos": "WR",
      "slot": "BN",
      "note": "not ranked this week (bye, hurt or off the lists)"
+    },
+    {
+     "name": "Michael Mayer",
+     "team": "Lv",
+     "pos": "TE",
+     "slot": "BN",
+     "rank_now": "TE 19",
+     "week": {
+      "now": 19.0,
+      "then": 11.5,
+      "d": -7.5,
+      "up": [],
+      "down": [
+       "Ratcliffe",
+       "Koerner"
+      ],
+      "per": {
+       "Ratcliffe": "9->19",
+       "Koerner": "14->19"
+      },
+      "then_s": "TE 12",
+      "now_s": "TE 19"
+     },
+     "pull": {
+      "now": 19.0,
+      "then": 19.0,
+      "d": 0.0,
+      "up": [],
+      "down": [],
+      "per": {
+       "Ratcliffe": "19->19",
+       "Koerner": "19->19"
+      },
+      "then_s": "TE 19",
+      "now_s": "TE 19"
+     }
     }
    ],
    "rising": [],
@@ -1292,6 +1292,11 @@
      "name": "David Montgomery",
      "d": -10.5,
      "line": "David Montgomery (RB): RB 18 \u2192 RB 29, down 10 spots since last week \u00b7 2 of 2 experts"
+    },
+    {
+     "name": "Michael Mayer",
+     "d": -7.5,
+     "line": "Michael Mayer (BN): TE 12 \u2192 TE 19, down 8 spots since last week \u00b7 2 of 2 experts"
     }
    ],
    "wire": []
@@ -1460,43 +1465,6 @@
       },
       "then_s": "WR 15",
       "now_s": "WR 15"
-     }
-    },
-    {
-     "name": "Keenan Allen",
-     "team": "Sf",
-     "pos": "WR",
-     "slot": "WR",
-     "rank_now": "WR 46",
-     "week": {
-      "now": 46.0,
-      "then": 50.0,
-      "d": 4.0,
-      "up": [
-       "Koerner"
-      ],
-      "down": [
-       "Ratcliffe"
-      ],
-      "per": {
-       "Ratcliffe": "44->49",
-       "Koerner": "56->43"
-      },
-      "then_s": "WR 50",
-      "now_s": "WR 46"
-     },
-     "pull": {
-      "now": 46.0,
-      "then": 46.0,
-      "d": 0.0,
-      "up": [],
-      "down": [],
-      "per": {
-       "Ratcliffe": "49->49",
-       "Koerner": "43->43"
-      },
-      "then_s": "WR 46",
-      "now_s": "WR 46"
      }
     },
     {
@@ -1717,6 +1685,42 @@
      }
     },
     {
+     "name": "DK Metcalf",
+     "team": "Pit",
+     "pos": "WR",
+     "slot": "BN",
+     "rank_now": "WR 50",
+     "week": {
+      "now": 49.5,
+      "then": 29.5,
+      "d": -20.0,
+      "up": [],
+      "down": [
+       "Ratcliffe",
+       "Koerner"
+      ],
+      "per": {
+       "Ratcliffe": "28->45",
+       "Koerner": "31->54"
+      },
+      "then_s": "WR 30",
+      "now_s": "WR 50"
+     },
+     "pull": {
+      "now": 49.5,
+      "then": 49.5,
+      "d": 0.0,
+      "up": [],
+      "down": [],
+      "per": {
+       "Ratcliffe": "45->45",
+       "Koerner": "54->54"
+      },
+      "then_s": "WR 50",
+      "now_s": "WR 50"
+     }
+    },
+    {
      "name": "James Conner",
      "team": "Ari",
      "pos": "RB",
@@ -1739,6 +1743,11 @@
     }
    ],
    "sliding": [
+    {
+     "name": "DK Metcalf",
+     "d": -20.0,
+     "line": "DK Metcalf (BN): WR 30 \u2192 WR 50, down 20 spots since last week \u00b7 2 of 2 experts"
+    },
     {
      "name": "D'Andre Swift",
      "d": -7.5,

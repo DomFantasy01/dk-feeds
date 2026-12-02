@@ -1,5 +1,5 @@
 {
- "built": "Wed Dec 2 2026 12:38 AM PT",
+ "built": "Wed Dec 2 2026 3:18 AM PT",
  "through_week": 12,
  "source": "nflverse snap counts + weekly target share (free); route share is not in a free feed - target share stands in",
  "rule": "riser: free/waiver man, snaps +15 pts (last 2 games vs 2 before, 50%+ and 20+ snaps last game) or target share +7 pts (15%+, 4+ targets); faller: your man, snaps -15 pts and under 65%",
@@ -443,7 +443,7 @@
     "name": "Rashid Shaheed",
     "pos": "WR",
     "tm": "SEA",
-    "avail": "waivers",
+    "avail": "free agent",
     "why": [
      "snap share up 56 points (W8 0% \u00b7 W9 0% \u00b7 W10 44% \u00b7 W12 69%)",
      "target share up 8 points (W8 0% \u00b7 W9 0% \u00b7 W10 12% \u00b7 W12 4%)"
@@ -846,6 +846,12 @@
    "d": -4,
    "dt": 3
   },
+  "makai lemon": {
+   "s": "W8 94% \u00b7 W9 93% \u00b7 W11 83% \u00b7 W12 87%",
+   "t": "W8 28% \u00b7 W9 27% \u00b7 W11 14% \u00b7 W12 20%",
+   "d": -8,
+   "dt": -11
+  },
   "jeremiyah love": {
    "s": "W9 0% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 0%",
    "t": "W9 0% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 0%",
@@ -1164,17 +1170,17 @@
    "d": 0,
    "dt": -3
   },
-  "tyler higbee": {
-   "s": "W8 83% \u00b7 W9 80% \u00b7 W10 67% \u00b7 W12 51%",
-   "t": "W8 8% \u00b7 W9 12% \u00b7 W10 15% \u00b7 W12 14%",
-   "d": -22,
-   "dt": 5
-  },
   "dallas goedert": {
    "s": "W8 80% \u00b7 W9 81% \u00b7 W11 89% \u00b7 W12 15%",
    "t": "W8 12% \u00b7 W9 18% \u00b7 W11 5% \u00b7 W12 7%",
    "d": -28,
    "dt": -10
+  },
+  "zach ertz": {
+   "s": "W8 0% \u00b7 W9 0% \u00b7 W11 11% \u00b7 W12 48%",
+   "t": "W8 0% \u00b7 W9 0% \u00b7 W11 0% \u00b7 W12 0%",
+   "d": 30,
+   "dt": 0
   },
   "tee higgins": {
    "s": "W9 68% \u00b7 W10 77% \u00b7 W11 97% \u00b7 W12 0%",
@@ -1229,6 +1235,12 @@
    "t": "W9 16% \u00b7 W10 39% \u00b7 W11 5% \u00b7 W12 18%",
    "d": 18,
    "dt": -16
+  },
+  "tyrone tracy": {
+   "s": "W9 0% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 0%",
+   "t": "W9 0% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 0%",
+   "d": 0,
+   "dt": 0
   },
   "saquon barkley": {
    "s": "W8 32% \u00b7 W9 59% \u00b7 W11 64% \u00b7 W12 17%",
@@ -1386,12 +1398,6 @@
    "d": 0,
    "dt": 12
   },
-  "mark andrews": {
-   "s": "W9 57% \u00b7 W10 58% \u00b7 W11 62% \u00b7 W12 52%",
-   "t": "W9 12% \u00b7 W10 17% \u00b7 W11 8% \u00b7 W12 14%",
-   "d": 0,
-   "dt": -3
-  },
   "aaron jones": {
    "s": "W9 35% \u00b7 W10 43% \u00b7 W11 39% \u00b7 W12 41%",
    "t": "W9 3% \u00b7 W10 3% \u00b7 W11 2% \u00b7 W12 11%",
@@ -1410,18 +1416,6 @@
    "d": -34,
    "dt": 2
   },
-  "kaleb johnson": {
-   "s": "W8 0% \u00b7 W9 39% \u00b7 W10 25% \u00b7 W12 52%",
-   "t": "W8 0% \u00b7 W9 0% \u00b7 W10 0% \u00b7 W12 7%",
-   "d": 19,
-   "dt": 3
-  },
-  "malik washington": {
-   "s": "W9 77% \u00b7 W10 86% \u00b7 W11 88% \u00b7 W12 7%",
-   "t": "W9 14% \u00b7 W10 9% \u00b7 W11 18% \u00b7 W12 5%",
-   "d": -34,
-   "dt": 0
-  },
   "michael pittman": {
    "s": "W8 0% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 38%",
    "t": "W8 0% \u00b7 W10 0% \u00b7 W11 0% \u00b7 W12 15%",
@@ -1434,11 +1428,23 @@
    "d": -2,
    "dt": -2
   },
-  "tutu atwell": {
-   "s": "W8 39% \u00b7 W9 47% \u00b7 W10 21% \u00b7 W12 8%",
-   "t": "W8 16% \u00b7 W9 12% \u00b7 W10 8% \u00b7 W12 0%",
-   "d": -28,
-   "dt": -10
+  "dalton schultz": {
+   "s": "W9 44% \u00b7 W10 66% \u00b7 W11 55% \u00b7 W12 68%",
+   "t": "W9 11% \u00b7 W10 6% \u00b7 W11 4% \u00b7 W12 13%",
+   "d": 6,
+   "dt": 0
+  },
+  "michael mayer": {
+   "s": "W9 76% \u00b7 W10 83% \u00b7 W11 67% \u00b7 W12 76%",
+   "t": "W9 9% \u00b7 W10 11% \u00b7 W11 11% \u00b7 W12 36%",
+   "d": -8,
+   "dt": 13
+  },
+  "jaylen wright": {
+   "s": "W9 0% \u00b7 W10 17% \u00b7 W11 18% \u00b7 W12 7%",
+   "t": "W9 0% \u00b7 W10 6% \u00b7 W11 0% \u00b7 W12 2%",
+   "d": 4,
+   "dt": -2
   },
   "mack hollins": {
    "s": "W8 0% \u00b7 W9 68% \u00b7 W10 92% \u00b7 W12 77%",
@@ -1457,12 +1463,6 @@
    "t": "W9 4% \u00b7 W10 9% \u00b7 W11 15% \u00b7 W12 20%",
    "d": 14,
    "dt": 11
-  },
-  "makai lemon": {
-   "s": "W8 94% \u00b7 W9 93% \u00b7 W11 83% \u00b7 W12 87%",
-   "t": "W8 28% \u00b7 W9 27% \u00b7 W11 14% \u00b7 W12 20%",
-   "d": -8,
-   "dt": -11
   },
   "jayden reed": {
    "s": "W8 0% \u00b7 W9 0% \u00b7 W10 0% \u00b7 W12 0%",
@@ -1500,11 +1500,11 @@
    "d": -64,
    "dt": -14
   },
-  "dalton schultz": {
-   "s": "W9 44% \u00b7 W10 66% \u00b7 W11 55% \u00b7 W12 68%",
-   "t": "W9 11% \u00b7 W10 6% \u00b7 W11 4% \u00b7 W12 13%",
-   "d": 6,
-   "dt": 0
+  "tyler higbee": {
+   "s": "W8 83% \u00b7 W9 80% \u00b7 W10 67% \u00b7 W12 51%",
+   "t": "W8 8% \u00b7 W9 12% \u00b7 W10 15% \u00b7 W12 14%",
+   "d": -22,
+   "dt": 5
   },
   "devin singletary": {
    "s": "W9 93% \u00b7 W10 8% \u00b7 W11 16% \u00b7 W12 46%",
@@ -1535,6 +1535,12 @@
    "t": "W9 25% \u00b7 W10 7% \u00b7 W11 27% \u00b7 W12 14%",
    "d": -2,
    "dt": 4
+  },
+  "malik washington": {
+   "s": "W9 77% \u00b7 W10 86% \u00b7 W11 88% \u00b7 W12 7%",
+   "t": "W9 14% \u00b7 W10 9% \u00b7 W11 18% \u00b7 W12 5%",
+   "d": -34,
+   "dt": 0
   },
   "laquon treadwell": {
    "s": "W9 81% \u00b7 W10 88% \u00b7 W11 80% \u00b7 W12 77%",
@@ -1614,6 +1620,12 @@
    "d": 22,
    "dt": 0
   },
+  "mark andrews": {
+   "s": "W9 57% \u00b7 W10 58% \u00b7 W11 62% \u00b7 W12 52%",
+   "t": "W9 12% \u00b7 W10 17% \u00b7 W11 8% \u00b7 W12 14%",
+   "d": 0,
+   "dt": -3
+  },
   "jakobi lane": {
    "s": "W9 57% \u00b7 W10 64% \u00b7 W11 51% \u00b7 W12 32%",
    "t": "W9 0% \u00b7 W10 23% \u00b7 W11 0% \u00b7 W12 0%",
@@ -1632,6 +1644,12 @@
    "d": -17,
    "dt": -3
   },
+  "kaleb johnson": {
+   "s": "W8 0% \u00b7 W9 39% \u00b7 W10 25% \u00b7 W12 52%",
+   "t": "W8 0% \u00b7 W9 0% \u00b7 W10 0% \u00b7 W12 7%",
+   "d": 19,
+   "dt": 3
+  },
   "elic ayomanor": {
    "s": "W8 65% \u00b7 W10 95% \u00b7 W11 54% \u00b7 W12 44%",
    "t": "W8 13% \u00b7 W10 27% \u00b7 W11 11% \u00b7 W12 11%",
@@ -1643,6 +1661,12 @@
    "t": "W9 7% \u00b7 W10 10% \u00b7 W11 10% \u00b7 W12 15%",
    "d": 12,
    "dt": 4
+  },
+  "lequint allen": {
+   "s": "W9 7% \u00b7 W10 16% \u00b7 W11 19% \u00b7 W12 20%",
+   "t": "W9 8% \u00b7 W10 0% \u00b7 W11 2% \u00b7 W12 7%",
+   "d": 8,
+   "dt": 1
   },
   "romeo doubs": {
    "s": "W8 0% \u00b7 W9 0% \u00b7 W10 0% \u00b7 W12 0%",
@@ -1661,12 +1685,6 @@
    "t": "W8 0% \u00b7 W9 0% \u00b7 W10 23% \u00b7 W12 0%",
    "d": 24,
    "dt": 12
-  },
-  "michael mayer": {
-   "s": "W9 76% \u00b7 W10 83% \u00b7 W11 67% \u00b7 W12 76%",
-   "t": "W9 9% \u00b7 W10 11% \u00b7 W11 11% \u00b7 W12 36%",
-   "d": -8,
-   "dt": 13
   },
   "brian thomas": {
    "s": "W9 34% \u00b7 W10 48% \u00b7 W11 51% \u00b7 W12 69%",
