@@ -101,7 +101,7 @@ def top_two():
     out = {}
     for ps, v in (G.get("positions") or {}).items():
         names = v.get("averaged") or [r["name"] for r in v.get("experts", []) if r.get("ok")][:2]
-        out[ps] = [GNAME[n] for n in names if n in GNAME][:2]
+        out[ps] = [GNAME[n] for n in names if n in GNAME][:3]   # TE carries Dr. Roto as a third voice (Dom, Dec 2)
     return out
 def best_table(tables, now):
     TT = top_two(); now = str(int(now)); best = {}; BEST_SPLITS.clear()
@@ -113,7 +113,9 @@ def best_table(tables, now):
         xs = [(e, float(x)) for e, x in xs if x is not None and x == x]
         if xs:
             v[now] = sum(x for _, x in xs) / len(xs)
-            if len(xs) == 2 and abs(xs[0][1] - xs[1][1]) >= 2: BEST_SPLITS.append(dict(key=k[0], pos=pos, week=now, a=xs[0], b=xs[1]))
+            if len(xs) >= 2:
+                lo, hi = min(xs, key=lambda t: t[1]), max(xs, key=lambda t: t[1])
+                if hi[1] - lo[1] >= 2: BEST_SPLITS.append(dict(key=k[0], pos=pos, week=now, a=hi, b=lo))
         for w in WEEKS:
             if int(w) <= int(now): continue
             ys = [float(tables[e][k][w]) for e in ("Ratcliffe", "Clay") if e in tables and k in tables[e] and tables[e][k].get(w) is not None and tables[e][k][w] == tables[e][k][w]]

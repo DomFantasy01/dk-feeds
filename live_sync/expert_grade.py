@@ -162,7 +162,11 @@ for ps in ("QB", "RB", "WR", "TE"):
     q = [r["name"] for r in L if r["ok"]]
     fq = [r for r in q if r in FWD]
     fb = next((r["name"] for r in L if r["name"] in FWD), None)
-    POS[ps] = dict(experts=L, averaged=q[:2] or ["Ratcliffe"], decider=(q[0] if q else "Ratcliffe"), lineup_checks=q[:3], pickup_checks=fq[:2] or ([fb] if fb else []), pickup_thin=not fq,
+    avg = q[:2] or ["Ratcliffe"]
+    # Dec 2 2026 6:07 AM (Dom, voice): "bring him in for tight end" - Dr. Roto joins the tight-end average as a THIRD voice
+    # beside the top two, ahead of a full grading record (his early TE grade beat the best). Other positions unchanged.
+    if ps == "TE" and "Dr. Roto" not in avg and any(r["name"] == "Dr. Roto" for r in L): avg = avg + ["Dr. Roto"]
+    POS[ps] = dict(experts=L, averaged=avg, decider=(q[0] if q else "Ratcliffe"), lineup_checks=q[:3], pickup_checks=fq[:2] or ([fb] if fb else []), pickup_thin=not fq,
                    naive_miss=round(float((d.Naive - d.act).abs().mean()), 2) if d.Naive.notna().any() else None, games=int(round(len(d) / len(SC))))
 W = sorted(int(w) for w in P.week.unique()); last = W[-1]
 partial = g[g.week == last].shape[0] < pd.read_csv(GAMES, low_memory=False).query("season == 2026 and week == @last").shape[0]
