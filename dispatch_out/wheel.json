@@ -1,9 +1,9 @@
 {
- "built": "Tue Dec 1 2026 4:51 PM PT",
+ "built": "Tue Dec 1 2026 5:03 PM PT",
  "test": true,
  "note": "TEST ONLY - runs beside the system; never used for pickups, drops, claims or MUST/HOT tags",
- "pickups_built": "Tue Dec 1 2026 4:50 PM PT",
- "champ_built": "Tue Dec 01 2026 04:46 PM PT",
+ "pickups_built": "Tue Dec 1 2026 5:03 PM PT",
+ "champ_built": "Tue Dec 01 2026 04:59 PM PT",
  "leagues": {
   "1": {
    "base": 0.273,
@@ -345,6 +345,39 @@
    "week_win": 0.732,
    "picks": [
     {
+     "name": "Eagles DEF",
+     "replaces": "Commanders DEF",
+     "pos": "DEF",
+     "team": "PHI",
+     "tier": "HOT",
+     "grade": 39,
+     "spokes": {
+      "team": 7.5,
+      "consensus": 17.5,
+      "upside": 5.3,
+      "drop": 18.0,
+      "stakes": 12.8
+     },
+     "total": 61,
+     "verdict": "LEAN",
+     "vwhy": "61/100",
+     "why": {
+      "team": "PHI defense allows 25.0 a game (#22 of 32); team 36% wins; workload 8/15",
+      "consensus": "+30% vs Commanders DEF (top-3 average); 3 of 4 sources have him ahead",
+      "upside": "46 pts rest of season; Weeks 15-17 W15 SEA (#13), W16 HOU (#24), W17 SF (#31)",
+      "drop": "drop J.J. McCarthy: his loss alone +0.0 playoff odds; a rival would start him (Bad and Bougie 2.0)",
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.2; this week's game swings the playoff odds 12% to 54%; keeps him from this week's opponent And A Goedert To You Sir; 6 rivals would start him"
+     },
+     "move": {
+      "drop": "J.J. McCarthy",
+      "d_week": 0.0,
+      "d_playoff": 0.002,
+      "d_title": 0.001,
+      "ppg": -1.0,
+      "games": 1
+     }
+    },
+    {
      "name": "Hunter Henry",
      "replaces": "Harold Fannin Jr.",
      "pos": "TE",
@@ -412,7 +445,7 @@
     },
     {
      "name": "Marvin Harrison Jr.",
-     "replaces": "Caleb Douglas",
+     "replaces": "Jaylen Waddle",
      "pos": "WR",
      "team": "HOU",
      "tier": "WATCH",
@@ -429,7 +462,7 @@
      "vwhy": "red flag (under 5): Experts",
      "why": {
       "team": "HOU offense 25.9 a game (#9), last 3 games 25.3 (#11); team 45% wins; workload 11/15",
-      "consensus": "-26% vs Caleb Douglas (top-3 average); 0 of 8 sources have him ahead",
+      "consensus": "-26% vs Jaylen Waddle (top-3 average); 0 of 8 sources have him ahead",
       "upside": "40 pts rest of season; Weeks 15-17 W15 JAX (#12), W16 PHI (#3), W17 GB (#7)",
       "drop": "drop Commanders: his loss alone +0.0 playoff odds; no rival would start him",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; this week's game swings the playoff odds 12% to 54%; 3 rivals would start him"
@@ -464,32 +497,6 @@
       "team": "NE offense 23.3 a game (#14), last 3 games 24.0 (#15); team 55% wins; workload 9/15",
       "consensus": "-47% vs Harold Fannin Jr. (top-3 average); 0 of 7 sources have him ahead",
       "upside": "31 pts rest of season; Weeks 15-17 W15 KC (#7), W16 NYJ (#12), W17 DEN (#3)",
-      "drop": "not in the simulator's pool - scored even",
-      "stakes": "not in the simulator's pool - scored even"
-     },
-     "move": null
-    },
-    {
-     "name": "Evan Engram",
-     "replaces": "Harold Fannin Jr.",
-     "pos": "TE",
-     "team": "DEN",
-     "tier": "WATCH",
-     "grade": 38,
-     "spokes": {
-      "team": 12.4,
-      "consensus": 0.0,
-      "upside": 5.3,
-      "drop": 10,
-      "stakes": 10
-     },
-     "total": 38,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Experts",
-     "why": {
-      "team": "DEN offense 21.9 a game (#19), last 3 games 23.0 (#18); team 73% wins; workload 15/15",
-      "consensus": "-54% vs Harold Fannin Jr. (top-3 average); 0 of 8 sources have him ahead",
-      "upside": "27 pts rest of season; Weeks 15-17 W15 LV (#5), W16 BUF (#20), W17 NE (#32)",
       "drop": "not in the simulator's pool - scored even",
       "stakes": "not in the simulator's pool - scored even"
      },
@@ -671,7 +678,7 @@
    72,
    110
   ],
-  "logged": 200,
+  "logged": 201,
   "weeks": [
    10,
    11,
