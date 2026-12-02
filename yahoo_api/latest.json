@@ -1,6 +1,6 @@
 {
- "read_pt": "Wed Dec 2 1:46 PM PT",
- "read_utc": "2026-12-02T21:46:54+00:00",
+ "read_pt": "Wed Dec 2 2:01 PM PT",
+ "read_utc": "2026-12-02T22:01:32+00:00",
  "game_key": "470",
  "leagues_read": [
   "DKI",
@@ -10,7 +10,7 @@
  ],
  "calls": 30,
  "log": [
-  "DKI TheMostImportantThingInLife: week 13, 12 teams, 186 rostered, 6 matchups, 12 on waivers",
+  "DKI TheMostImportantThingInLife: week 13, 12 teams, 186 rostered, 6 matchups, 13 on waivers",
   "DKII Winners and Sinners: week 13, 12 teams, 196 rostered, 6 matchups, 11 on waivers",
   "DKIII Hers and His Version 2.0: week 13, 14 teams, 204 rostered, 7 matchups, 13 on waivers",
   "DKIV Murrieta NextDoor: week 13, 10 teams, 173 rostered, 5 matchups, 14 on waivers"
@@ -937,7 +937,7 @@
        "name": "Kenny Gainwell",
        "team": "Tb",
        "pos": "RB",
-       "status": "Q",
+       "status": "NA",
        "key": "470.p.33538"
       },
       {
@@ -1403,7 +1403,7 @@
        "name": "RJ Harvey",
        "team": "Den",
        "pos": "RB",
-       "status": "IR",
+       "status": "IR-R",
        "key": "470.p.41845"
       },
       {
@@ -1446,14 +1446,6 @@
       },
       {
        "slot": "RB",
-       "name": "Jonathan Taylor",
-       "team": "Ind",
-       "pos": "RB",
-       "status": "",
-       "key": "470.p.32711"
-      },
-      {
-       "slot": "RB",
        "name": "Javonte Williams",
        "team": "Dal",
        "pos": "RB",
@@ -1461,20 +1453,28 @@
        "key": "470.p.33423"
       },
       {
-       "slot": "WR",
-       "name": "Garrett Wilson",
-       "team": "Nyj",
-       "pos": "WR",
+       "slot": "RB",
+       "name": "Zach Charbonnet",
+       "team": "Sea",
+       "pos": "RB",
        "status": "",
-       "key": "470.p.33965"
+       "key": "470.p.40075"
       },
       {
        "slot": "WR",
        "name": "Matthew Golden",
        "team": "Gb",
        "pos": "WR",
-       "status": "",
+       "status": "Q",
        "key": "470.p.41808"
+      },
+      {
+       "slot": "WR",
+       "name": "Malachi Fields",
+       "team": "Nyg",
+       "pos": "WR",
+       "status": "",
+       "key": "470.p.42696"
       },
       {
        "slot": "TE",
@@ -1486,19 +1486,35 @@
       },
       {
        "slot": "W/R/T",
-       "name": "Zach Charbonnet",
-       "team": "Sea",
-       "pos": "RB",
-       "status": "",
-       "key": "470.p.40075"
-      },
-      {
-       "slot": "W/R/T",
        "name": "Rhamondre Stevenson",
        "team": "Ne",
        "pos": "RB",
        "status": "",
        "key": "470.p.33508"
+      },
+      {
+       "slot": "W/R/T",
+       "name": "Quinshon Judkins",
+       "team": "Cle",
+       "pos": "RB",
+       "status": "",
+       "key": "470.p.41821"
+      },
+      {
+       "slot": "BN",
+       "name": "Garrett Wilson",
+       "team": "Nyj",
+       "pos": "WR",
+       "status": "",
+       "key": "470.p.33965"
+      },
+      {
+       "slot": "BN",
+       "name": "Jonathan Taylor",
+       "team": "Ind",
+       "pos": "RB",
+       "status": "",
+       "key": "470.p.32711"
       },
       {
        "slot": "BN",
@@ -1510,27 +1526,11 @@
       },
       {
        "slot": "BN",
-       "name": "Keon Coleman",
-       "team": "Buf",
-       "pos": "WR",
-       "status": "",
-       "key": "470.p.40911"
-      },
-      {
-       "slot": "BN",
        "name": "Pat Bryant",
        "team": "Den",
        "pos": "WR",
        "status": "",
        "key": "470.p.41860"
-      },
-      {
-       "slot": "BN",
-       "name": "Quinshon Judkins",
-       "team": "Cle",
-       "pos": "RB",
-       "status": "",
-       "key": "470.p.41821"
       },
       {
        "slot": "BN",
@@ -1702,14 +1702,14 @@
        "id": 1,
        "name": "JD",
        "points": "0.00",
-       "proj": "123.43",
+       "proj": "123.66",
        "win_probability": "0.27"
       },
       {
        "id": 2,
        "name": "Dark Knight I",
        "points": "0.00",
-       "proj": "157.22",
+       "proj": "157.28",
        "win_probability": "0.73"
       }
      ]
@@ -1722,14 +1722,14 @@
        "id": 3,
        "name": "DIKFORE",
        "points": "0.00",
-       "proj": "144.31",
+       "proj": "145.19",
        "win_probability": "0.61"
       },
       {
        "id": 8,
        "name": "Coin Toss Mike",
        "points": "0.00",
-       "proj": "129.03",
+       "proj": "129.17",
        "win_probability": "0.39"
       }
      ]
@@ -1742,14 +1742,14 @@
        "id": 4,
        "name": "SkeetSkeetSkeetabooo",
        "points": "0.00",
-       "proj": "129.76",
+       "proj": "129.84",
        "win_probability": "0.45"
       },
       {
        "id": 10,
        "name": "RoadDogg",
        "points": "0.00",
-       "proj": "136.76",
+       "proj": "136.93",
        "win_probability": "0.55"
       }
      ]
@@ -1762,15 +1762,15 @@
        "id": 5,
        "name": "World Of Pain",
        "points": "0.00",
-       "proj": "154.11",
-       "win_probability": "0.55"
+       "proj": "153.62",
+       "win_probability": "0.54"
       },
       {
        "id": 9,
        "name": "Mr. Rodgers\u2019 Neighborhood",
        "points": "0.00",
-       "proj": "147.01",
-       "win_probability": "0.45"
+       "proj": "147.08",
+       "win_probability": "0.46"
       }
      ]
     },
@@ -1782,15 +1782,15 @@
        "id": 6,
        "name": "Punching Bag",
        "points": "0.00",
-       "proj": "139.05",
-       "win_probability": "0.64"
+       "proj": "138.77",
+       "win_probability": "0.46"
       },
       {
        "id": 11,
        "name": "Kraft Beer & TDs",
        "points": "0.00",
-       "proj": "120.43",
-       "win_probability": "0.36"
+       "proj": "143.79",
+       "win_probability": "0.54"
       }
      ]
     },
@@ -1802,14 +1802,14 @@
        "id": 7,
        "name": "Raider nation",
        "points": "0.00",
-       "proj": "69.32",
+       "proj": "69.31",
        "win_probability": "0.05"
       },
       {
        "id": 12,
        "name": "Remember the Tutens",
        "points": "0.00",
-       "proj": "147.49",
+       "proj": "147.18",
        "win_probability": "0.95"
       }
      ]
@@ -2317,6 +2317,11 @@
     {
      "name": "Bam Knight",
      "pos": "RB",
+     "clears": "2026-12-05"
+    },
+    {
+     "name": "Keon Coleman",
+     "pos": "WR",
      "clears": "2026-12-05"
     },
     {
@@ -2921,7 +2926,7 @@
        "name": "Matthew Golden",
        "team": "Gb",
        "pos": "WR",
-       "status": "",
+       "status": "Q",
        "key": "470.p.41808"
       },
       {
@@ -4002,14 +4007,14 @@
        "id": 1,
        "name": "Daejon Love",
        "points": "0.00",
-       "proj": "173.65",
+       "proj": "173.05",
        "win_probability": "0.49"
       },
       {
        "id": 10,
        "name": "Rated PG-18",
        "points": "0.00",
-       "proj": "174.54",
+       "proj": "174.28",
        "win_probability": "0.51"
       }
      ]
@@ -4022,14 +4027,14 @@
        "id": 2,
        "name": "Diddys Booty Butter",
        "points": "0.00",
-       "proj": "151.31",
+       "proj": "151.27",
        "win_probability": "0.63"
       },
       {
        "id": 9,
        "name": "Rams house",
        "points": "0.00",
-       "proj": "133.49",
+       "proj": "133.52",
        "win_probability": "0.37"
       }
      ]
@@ -4042,14 +4047,14 @@
        "id": 3,
        "name": "RFFR",
        "points": "0.00",
-       "proj": "138.31",
+       "proj": "139.26",
        "win_probability": "0.83"
       },
       {
        "id": 12,
        "name": "Ground Game evan",
        "points": "0.00",
-       "proj": "88.04",
+       "proj": "88.07",
        "win_probability": "0.17"
       }
      ]
@@ -4062,14 +4067,14 @@
        "id": 4,
        "name": "FUCKING COWBOYS",
        "points": "0.00",
-       "proj": "148.04",
+       "proj": "148.02",
        "win_probability": "0.55"
       },
       {
        "id": 8,
        "name": "RAIDER FAN \u2620\ufe0f",
        "points": "0.00",
-       "proj": "140.83",
+       "proj": "141.00",
        "win_probability": "0.45"
       }
      ]
@@ -4082,14 +4087,14 @@
        "id": 5,
        "name": "How \u2018Bout Them Points",
        "points": "0.00",
-       "proj": "91.31",
+       "proj": "91.29",
        "win_probability": "0.07"
       },
       {
        "id": 7,
        "name": "Dark Knight II",
        "points": "0.00",
-       "proj": "164.97",
+       "proj": "165.23",
        "win_probability": "0.93"
       }
      ]
@@ -4102,14 +4107,14 @@
        "id": 6,
        "name": "Trophy Hunter \ud83c\udfc6",
        "points": "0.00",
-       "proj": "166.79",
+       "proj": "167.05",
        "win_probability": "0.69"
       },
       {
        "id": 11,
        "name": "Hector Football",
        "points": "0.00",
-       "proj": "139.93",
+       "proj": "139.99",
        "win_probability": "0.31"
       }
      ]
@@ -4155,7 +4160,7 @@
        "name": "Matthew Golden",
        "team": "Gb",
        "pos": "WR",
-       "status": "",
+       "status": "Q",
        "key": "470.p.41808",
        "points": "0.00",
        "stats": {}
@@ -5304,7 +5309,7 @@
        "name": "Matthew Golden",
        "team": "Gb",
        "pos": "WR",
-       "status": "",
+       "status": "Q",
        "key": "470.p.41808"
       },
       {
@@ -5406,7 +5411,7 @@
        "name": "Kenny Gainwell",
        "team": "Tb",
        "pos": "RB",
-       "status": "Q",
+       "status": "NA",
        "key": "470.p.33538"
       },
       {
@@ -6383,14 +6388,14 @@
        "id": 1,
        "name": "Benchdad's Beach",
        "points": "0.00",
-       "proj": "129.34",
+       "proj": "129.42",
        "win_probability": "0.64"
       },
       {
        "id": 4,
        "name": "Bad and Bougie 2.0",
        "points": "0.00",
-       "proj": "110.36",
+       "proj": "110.65",
        "win_probability": "0.36"
       }
      ]
@@ -6403,14 +6408,14 @@
        "id": 2,
        "name": "Dark Knight III",
        "points": "0.00",
-       "proj": "133.02",
+       "proj": "133.04",
        "win_probability": "0.76"
       },
       {
        "id": 12,
        "name": "And A Goedert To You Sir",
        "points": "0.00",
-       "proj": "97.45",
+       "proj": "97.71",
        "win_probability": "0.24"
       }
      ]
@@ -6423,14 +6428,14 @@
        "id": 3,
        "name": "Maly\u2019s Better Half",
        "points": "0.00",
-       "proj": "134.04",
+       "proj": "134.40",
        "win_probability": "0.39"
       },
       {
        "id": 6,
        "name": "The Deer Hunter Part Deux",
        "points": "0.00",
-       "proj": "150.93",
+       "proj": "150.98",
        "win_probability": "0.61"
       }
      ]
@@ -6443,14 +6448,14 @@
        "id": 5,
        "name": "Dawg Pound Eric",
        "points": "0.00",
-       "proj": "113.58",
+       "proj": "113.60",
        "win_probability": "0.57"
       },
       {
        "id": 13,
        "name": "Mr. Bobo",
        "points": "0.00",
-       "proj": "105.67",
+       "proj": "105.68",
        "win_probability": "0.43"
       }
      ]
@@ -6463,14 +6468,14 @@
        "id": 7,
        "name": "Press Coverage steph",
        "points": "0.00",
-       "proj": "123.19",
+       "proj": "122.96",
        "win_probability": "0.37"
       },
       {
        "id": 8,
        "name": "Rushin Roulette \ud83c\udfc8",
        "points": "0.00",
-       "proj": "142.65",
+       "proj": "142.12",
        "win_probability": "0.63"
       }
      ]
@@ -6483,15 +6488,15 @@
        "id": 9,
        "name": "Dominique by 6",
        "points": "0.00",
-       "proj": "128.49",
-       "win_probability": "0.79"
+       "proj": "128.58",
+       "win_probability": "0.78"
       },
       {
        "id": 14,
        "name": "Mrs. Bobo",
        "points": "0.00",
-       "proj": "90.00",
-       "win_probability": "0.21"
+       "proj": "91.09",
+       "win_probability": "0.22"
       }
      ]
     },
@@ -6503,14 +6508,14 @@
        "id": 10,
        "name": "Derek\u2019s Better Half",
        "points": "0.00",
-       "proj": "133.49",
+       "proj": "133.71",
        "win_probability": "0.67"
       },
       {
        "id": 11,
        "name": "Beachmom's Bench",
        "points": "0.00",
-       "proj": "111.04",
+       "proj": "110.97",
        "win_probability": "0.33"
       }
      ]
@@ -7153,7 +7158,7 @@
        "name": "Kenny Gainwell",
        "team": "Tb",
        "pos": "RB",
-       "status": "Q",
+       "status": "NA",
        "key": "470.p.33538"
       },
       {
@@ -7941,7 +7946,7 @@
        "name": "Matthew Golden",
        "team": "Gb",
        "pos": "WR",
-       "status": "",
+       "status": "Q",
        "key": "470.p.41808"
       },
       {
@@ -8494,14 +8499,14 @@
        "id": 1,
        "name": "Brad's Ballers",
        "points": "0.00",
-       "proj": "167.72",
+       "proj": "167.40",
        "win_probability": "0.74"
       },
       {
        "id": 4,
        "name": "Lin's Team \ud83c\udfc8",
        "points": "0.00",
-       "proj": "132.69",
+       "proj": "132.76",
        "win_probability": "0.26"
       }
      ]
@@ -8514,14 +8519,14 @@
        "id": 2,
        "name": "Alan's Team",
        "points": "0.00",
-       "proj": "157.79",
+       "proj": "158.07",
        "win_probability": "0.56"
       },
       {
        "id": 11,
        "name": "Killer Ko-Gees",
        "points": "0.00",
-       "proj": "150.24",
+       "proj": "149.92",
        "win_probability": "0.44"
       }
      ]
@@ -8534,14 +8539,14 @@
        "id": 3,
        "name": "Fly Eagles Fly",
        "points": "0.00",
-       "proj": "146.10",
+       "proj": "146.29",
        "win_probability": "0.54"
       },
       {
        "id": 10,
        "name": "Dream Killers",
        "points": "0.00",
-       "proj": "140.74",
+       "proj": "141.02",
        "win_probability": "0.46"
       }
      ]
@@ -8554,14 +8559,14 @@
        "id": 5,
        "name": "Team Other",
        "points": "0.00",
-       "proj": "150.98",
+       "proj": "150.95",
        "win_probability": "0.41"
       },
       {
        "id": 6,
        "name": "Dark Knight IV",
        "points": "0.00",
-       "proj": "162.75",
+       "proj": "162.96",
        "win_probability": "0.59"
       }
      ]
@@ -8574,14 +8579,14 @@
        "id": 8,
        "name": "Mr. Irrelevant",
        "points": "0.00",
-       "proj": "123.19",
+       "proj": "123.10",
        "win_probability": "0.55"
       },
       {
        "id": 9,
        "name": "Bad and Boujee",
        "points": "0.00",
-       "proj": "116.64",
+       "proj": "116.86",
        "win_probability": "0.45"
       }
      ]
