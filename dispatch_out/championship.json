@@ -1,10 +1,10 @@
 {
- "built": "Thu Dec 03 2026 03:56 AM PT",
+ "built": "Thu Dec 03 2026 04:12 AM PT",
  "sims": 6000,
  "leagues": {
   "DK I": {
    "week": 13,
-   "built": "Thu Dec 03 2026 03:56 AM PT",
+   "built": "Thu Dec 03 2026 04:12 AM PT",
    "standings": "Thu Dec 3 3:27 AM PT",
    "base": {
     "wins": 7.09,
@@ -728,7 +728,7 @@
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 392 players",
    "plan": {
     "week": 13,
-    "built": "Thu Dec 03 2026 03:56 AM PT",
+    "built": "Thu Dec 03 2026 04:12 AM PT",
     "standings": "Thu Dec 3 3:27 AM PT",
     "playoff": 0.2806666666666667,
     "wins": 7.089166666666666,
@@ -1038,7 +1038,7 @@
   },
   "DK II": {
    "week": 13,
-   "built": "Thu Dec 03 2026 03:56 AM PT",
+   "built": "Thu Dec 03 2026 04:12 AM PT",
    "standings": "Thu Dec 3 3:27 AM PT",
    "base": {
     "wins": 5.9,
@@ -1733,7 +1733,94 @@
      ]
     }
    ],
-   "moves": [],
+   "moves": [
+    {
+     "add": "Jacoby Brissett",
+     "pos": "QB",
+     "nfl": "BAL",
+     "acq": "Waivers, clears Dec 5",
+     "drop": "Buccaneers",
+     "before": {
+      "wins": 5.9,
+      "playoff": 0.032,
+      "title": 0.0017,
+      "final": 0.005,
+      "semis": 0.014,
+      "seed": 10,
+      "seeds": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0033,
+       0.0282,
+       0.0615,
+       0.1668,
+       0.3363,
+       0.4038,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "after": {
+      "wins": 5.97,
+      "playoff": 0.043,
+      "title": 0.002,
+      "final": 0.005,
+      "semis": 0.019,
+      "seed": 10,
+      "seeds": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.005,
+       0.0385,
+       0.082,
+       0.1832,
+       0.3262,
+       0.3652,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "d_wins": 0.07,
+     "d_playoff": 0.012,
+     "d_title": 0.0003,
+     "pts_total": 13.2,
+     "pts_per_game": 2.6,
+     "games_used": 5,
+     "wins_hist": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1400,
+      3395,
+      1205,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "this_week": -0.01,
+     "drop_helps": [],
+     "drop_role": "starts for you in Weeks 13, 15, 16",
+     "block": {
+      "rival": "Ground Game evan",
+      "rival_pts": 71.4,
+      "rival_playoff": 0.0,
+      "my_playoff": 0.003,
+      "my_title": 0.0003
+     }
+    }
+   ],
    "not_worth": [
     {
      "add": "Anthony Richardson",
@@ -2053,10 +2140,10 @@
      "tested": 10
     }
    ],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 393 players",
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 394 players",
    "plan": {
     "week": 13,
-    "built": "Thu Dec 03 2026 03:56 AM PT",
+    "built": "Thu Dec 03 2026 04:12 AM PT",
     "standings": "Thu Dec 3 3:27 AM PT",
     "playoff": 0.0315,
     "wins": 5.8985,
@@ -2329,6 +2416,16 @@
     ],
     "moves": [
      {
+      "add": "Jacoby Brissett",
+      "pos": "QB",
+      "nfl": "BAL",
+      "acq": "Waivers, clears Dec 5",
+      "drop": "Buccaneers",
+      "d_playoff": 0.012,
+      "d_week": -0.01,
+      "helps": []
+     },
+     {
       "add": "Anthony Richardson",
       "pos": "QB",
       "nfl": "IND",
@@ -2357,24 +2454,14 @@
       "d_playoff": 0.0,
       "d_week": 0.007,
       "helps": []
-     },
-     {
-      "add": "CLE defense",
-      "pos": "DEF",
-      "nfl": "CLE",
-      "acq": "Free agent",
-      "drop": "Jaguars",
-      "d_playoff": -0.0,
-      "d_week": 0.0,
-      "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 393 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 394 players"
    }
   },
   "DK III": {
    "week": 13,
-   "built": "Thu Dec 03 2026 03:56 AM PT",
+   "built": "Thu Dec 03 2026 04:12 AM PT",
    "standings": "Thu Dec 3 3:27 AM PT",
    "base": {
     "wins": 7.18,
@@ -3163,13 +3250,19 @@
      "d_playoff": 0.0
     },
     {
-     "add": "WAS defense",
+     "add": "ARI defense",
      "drop": "Jordan Addison",
      "d_wins": 0.0,
      "d_playoff": 0.0
     },
     {
      "add": "Michael Penix Jr.",
+     "drop": "Jordan Addison",
+     "d_wins": 0.0,
+     "d_playoff": 0.0
+    },
+    {
+     "add": "Mac Jones",
      "drop": "Jordan Addison",
      "d_wins": 0.0,
      "d_playoff": 0.0
@@ -3182,12 +3275,6 @@
     },
     {
      "add": "Rachaad White",
-     "drop": "Jordan Addison",
-     "d_wins": 0.0,
-     "d_playoff": 0.0
-    },
-    {
-     "add": "Seth McGowan",
      "drop": "Jordan Addison",
      "d_wins": 0.0,
      "d_playoff": 0.0
@@ -3483,10 +3570,10 @@
      "tested": 8
     }
    ],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 358 players",
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 356 players",
    "plan": {
     "week": 13,
-    "built": "Thu Dec 03 2026 03:56 AM PT",
+    "built": "Thu Dec 03 2026 04:12 AM PT",
     "standings": "Thu Dec 3 3:27 AM PT",
     "playoff": 0.3426666666666667,
     "wins": 7.1795,
@@ -3822,12 +3909,12 @@
       "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 358 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 356 players"
    }
   },
   "DK IV": {
    "week": 13,
-   "built": "Thu Dec 03 2026 03:56 AM PT",
+   "built": "Thu Dec 03 2026 04:12 AM PT",
    "standings": "Thu Dec 3 3:27 AM PT",
    "base": {
     "wins": 16.81,
@@ -5201,10 +5288,10 @@
      "tested": 10
     }
    ],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 394 players",
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 392 players",
    "plan": {
     "week": 13,
-    "built": "Thu Dec 03 2026 03:56 AM PT",
+    "built": "Thu Dec 03 2026 04:12 AM PT",
     "standings": "Thu Dec 3 3:27 AM PT",
     "playoff": 0.9885,
     "wins": 16.805833333333332,
@@ -5497,7 +5584,7 @@
       "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 394 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 392 players"
    }
   }
  }
