@@ -270,7 +270,12 @@ def run_league(lgk, noise, n=N, scan=True, top=None):
             base = res["experts"][ex]
             fut = [w for w in WEEKS if int(w) >= int(S["now"])]
             dq = next((q for q in teams[me] if q["name"] == dp), {})
-            if not (real(pa, fut, min(3, len(fut))) and real(dq, fut, min(3, len(fut)))):
+            # Dec 2 (Dom: "what did the sims say"): a drop nobody projects because he's out (Shough, O) is a dead spot, not a
+            # missing opinion - every DK1 add came back with no number. Silent on the drop only blocks when he has real points.
+            # Only the weeks he can play count (Shough is out until Wk 16: two real weeks is all an expert can give him).
+            act = [w for w in fut if dq.get("wk", {}).get(w, 0) > 0]
+            dead = not act
+            if not (real(pa, fut, min(3, len(fut))) and (dead or real(dq, act, min(3, len(act))))):
                 row["no_number"].append(ex); continue      # silent on the add or the drop: not his opinion, not counted
             row["by"][ex] = dict(playoffs=a["playoffs"] - base["playoffs"], title=a["title"] - base["title"],
                                  week=a["week_win"].get(int(S["now"]), 0) - base["week_win"].get(int(S["now"]), 0),
