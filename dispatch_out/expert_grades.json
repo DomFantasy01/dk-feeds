@@ -720,8 +720,189 @@
    "pickup_thin": false,
    "naive_miss": 4.24,
    "games": 267
+  },
+  "K": {
+   "experts": [
+    {
+     "name": "Koerner",
+     "n": 139,
+     "weeks": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "miss": 3.39,
+     "bias": -0.7,
+     "fact": 3.2,
+     "fact_n": 85,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Clay",
+     "n": 140,
+     "weeks": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "miss": 3.37,
+     "bias": 0.1,
+     "fact": 3.22,
+     "fact_n": 85,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Ratcliffe",
+     "n": 138,
+     "weeks": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "miss": 3.53,
+     "bias": 0.51,
+     "fact": 3.3,
+     "fact_n": 85,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Vegas",
+     "n": 112,
+     "weeks": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "miss": 3.39,
+     "bias": -0.35,
+     "fact": 3.31,
+     "fact_n": 85,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "RotoBaller",
+     "n": 86,
+     "weeks": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "miss": 3.44,
+     "bias": -0.97,
+     "fact": 3.42,
+     "fact_n": 85,
+     "ok": true,
+     "why": []
+    }
+   ],
+   "averaged": [
+    "Koerner",
+    "Clay"
+   ],
+   "pool": 85,
+   "weeks": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "DEF": {
+   "experts": [
+    {
+     "name": "Koerner",
+     "n": 140,
+     "weeks": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "miss": 4.9,
+     "bias": -0.42,
+     "fact": 4.9,
+     "fact_n": 140,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Clay",
+     "n": 140,
+     "weeks": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "miss": 4.95,
+     "bias": -0.62,
+     "fact": 4.95,
+     "fact_n": 140,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Ratcliffe",
+     "n": 140,
+     "weeks": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "miss": 5.12,
+     "bias": 0.3,
+     "fact": 5.12,
+     "fact_n": 140,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Dr. Roto",
+     "n": 30,
+     "weeks": [
+      12
+     ],
+     "miss": 5.54,
+     "bias": -2.15,
+     "fact": 5.24,
+     "fact_n": 30,
+     "ok": false,
+     "why": [
+      "fewer than 3 graded weeks"
+     ]
+    }
+   ],
+   "averaged": [
+    "Koerner",
+    "Clay"
+   ],
+   "pool": 140,
+   "weeks": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
   }
  },
  "position_rule": "An expert counts at a position with 50+ graded games there, beating the simple guess (the player's own last-4-game average), no more than 0.30 points a player worse than the best expert on the same players, and not running more than 1.5 points high or low.",
- "kd_note": "Kickers and defenses: no graded results yet - Ratcliffe decides, Clay checks."
+ "kd_note": "Kickers: Koerner + Clay averaged (graded on 85 shared kicker games per league, Weeks 9-12); Defenses: Koerner + Clay averaged (graded on 140 shared defense games per league, Weeks 8-12)",
+ "kd_built": "Thu Dec 3 2026 6:15 AM PT"
 }
