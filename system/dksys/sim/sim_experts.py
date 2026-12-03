@@ -150,6 +150,36 @@ def apply_expert(S, table):
     pool = [fix(p) for p in S["pool"]]
     return teams, pool, filled
 
+# ---------------------------------------------------------------- opponents fill their holes from the wire
+# Dec 3 2026 (Dom: "why didn't you tell me the opponent has problems with his tight end?"): DK3's Week 13 opponent had Bowers OUT,
+# Mason Taylor on a bye and Goedert doubtful - the sim gave him a ZERO at tight end and Dom a 70% chance, when any manager grabs
+# a free tight end and it is really ~62%. Rule 19 is "assume his BEST lineup": for every rival, any starting seat his own roster
+# leaves under 3 points (out, doubtful, bye, empty) gets the best free agent/waiver man for that seat that week - one man per
+# week per league, never Dom's team. The fills are listed in res["fills"] so they can be shown and alerted on.
+def fill_holes(teams, pool, S, me):
+    slots = S["slots"]; now = int(S["now"]); taken = {}; fills = []
+    def eff(p, w):
+        v = p["wk"].get(str(w), 0.0)
+        return v * (1 - sim.ZERO.get(p.get("ytag", ""), 0)) if w == now else v
+    out = {t: list(R) for t, R in teams.items()}
+    for t in sorted(out, key=int):
+        if t == me: continue
+        for w in [int(x) for x in WEEKS if int(x) >= now]:
+            R = out[t]; lu = sim.best_lineup(R, slots, w)
+            for si, i in enumerate(lu):
+                have = eff(R[i], w) if i is not None else 0.0
+                if have >= 3: continue
+                used = taken.setdefault(w, set())
+                c = max((q for q in pool if q["name"] not in used and q["pos"] in sim.ok(slots[si]) and q.get("slot") != "IR"),
+                        key=lambda q: eff(q, w), default=None)
+                if c is None or eff(c, w) - have < 2: continue
+                used.add(c["name"])
+                f = dict(c, slot="BN", wk={str(w): c["wk"].get(str(w), 0.0)}, fill_for=(R[i]["name"] if i is not None else "empty seat"), fill_week=w)
+                f["name"] = c["name"]; out[t] = R + [f]
+                fills.append(dict(team=t, week=w, seat=slots[si], hole=(R[i]["name"] if i is not None else "empty"), hole_tag=(R[i].get("ytag", "") if i is not None else ""),
+                                  hole_pts=round(have, 1), fill=c["name"], fill_pts=round(eff(c, w), 1), fill_acq=c.get("acq", "")))
+    return out, fills
+
 # ---------------------------------------------------------------- the season with the playoffs played
 def season_full(L, noise, rosters, n=N, seed=7):
     S = L["S"]; slots = S["slots"]; now = int(S["now"]); me = str(S["me"])
@@ -250,6 +280,8 @@ def run_league(lgk, noise, n=N, scan=True, top=None):
     built = {}
     for ex, T in tables.items():
         teams, pool, filled = apply_expert(S, T)
+        teams, fills = fill_holes(teams, pool, S, me)
+        if ex == "Best Experts": res["fills"] = fills
         built[ex] = (teams, pool)
         b = season_full(L, noise, teams, n)
         b["filled"] = filled
