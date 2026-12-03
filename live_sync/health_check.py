@@ -325,9 +325,11 @@ else:
     act = sum(1 for x in al.get("items", []) if x.get("active"))
     row("Alerts", "Live alerts", "grey", f"{act} live alerts on the page")
     # Nov 17 (Dom: "make sure that's all up to date and it should be part of our checks every morning"): the news sweep
-    # (4 AM, 10 AM, 2 PM, 7 PM PT) - late = red; any site it could not read = yellow, named.
+    # (3:40, 8:40, 11:40 AM, 1:40, 4:40, 7:40 PM PT) - late = red; any site it could not read = yellow, named.
     nc = iso(al.get("news_checked")); ns = al.get("news_sources") or {}
-    _sl = [dt.datetime(NPT.year, NPT.month, NPT.day, h, 0, tzinfo=PT) - dt.timedelta(days=dd) for dd in (0, 1) for h in (4, 10, 14, 19)]
+    # Dec 3: the sweep moved to 3:40, 8:40, 11:40 AM, 1:40, 4:40, 7:40 PM PT on Nov 30 - this still checked the old
+    # 4/10 AM/2/7 PM times, so a missed 8:40 or 11:40 run never showed late.
+    _sl = [dt.datetime(NPT.year, NPT.month, NPT.day, h, m, tzinfo=PT) - dt.timedelta(days=dd) for dd in (0, 1) for h, m in ((3, 40), (8, 40), (11, 40), (13, 40), (16, 40), (19, 40))]
     _due = max([t for t in _sl if t + dt.timedelta(minutes=50) <= NPT], default=None)
     _late = nc is None or (_due is not None and nc < _due.astimezone(dt.timezone.utc) - dt.timedelta(minutes=10))
     _bad = {k: v for k, v in ns.items() if (v.get("status") if isinstance(v, dict) else str(v)) not in ("read", "nothing new")}
@@ -361,7 +363,7 @@ if md:
     if linked: row("Live", "Live meters use the latest build", "green", "Gotham and Sleeper on Live match the latest build")
     elif ck and build_t and ck > build_t + dt.timedelta(minutes=5):
         row("Live", "Live meters use the latest build", "red", f"a chain check ran at {at(ck)} after the {at(build_t)} build but Live still shows {at(mb)}")
-    else: row("Live", "Live meters use the latest build", "green", f"Live shows the {at(mb)} build; the {at(build_t)} build syncs at the next chain check (8:25 AM, 1:25 PM, 5:25 PM)")
+    else: row("Live", "Live meters use the latest build", "green", f"Live shows the {at(mb)} build; the {at(build_t)} build syncs at the next Live sync")
     if H.get("build_failed"): row("Live", "Build failure flag", "red", str(H["build_failed"])[:160])
 
 # ---------- 11. the morning brief ----------
