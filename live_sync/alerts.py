@@ -1,3 +1,4 @@
+import time, os, urllib.request
 # Dark Knight Live alerts (Dom, Oct 13 2026).
 # One alert per player per event. Raw feed hits make the alert; Gotham only adds the numbers, it never gates.
 # Colors: red = act now, gold = monitor, grey = noted. Green is never an input color: an alert the latest build
@@ -423,17 +424,42 @@ for lg, RL in R.get("leagues", {}).items():
         mk = p.get("marker", {})
         if mk.get("color") != "red" or not p.get("news"): continue
         n0 = p["news"][0]
-        add(id=slug("w", W, lg, "opp", p["name"], n0.get("t")), color="grey", lg=lg, who=p["name"], kind="opp",
+        add(id=slug("w", W, lg, "opp", p["name"], n0.get("t")), color="gold", lg=lg, who=p["name"], kind="opp",
             title=f"Opponent's {p['pos']} " + (n0.get('title') if p['name'] in (n0.get('title') or '') else f"{p['name']}: {n0.get('title')}"), what=n0.get("text") or "",
-            tie=f"Starts for {RL.get('opponent')}, your {lg} opponent.", fix="Nothing for you to do.",
+            tie=f"Starts for {RL.get('opponent')}, your {lg} opponent - bad news for him is good news for you.", fix="Check who he can replace him with, and whether a block is worth a roster spot.",
             ba=None, receipts=[], by=None, feed=feedline(n0), feed_title=n0.get("title"))
 for n in AL.get("notes", []):
     m = re.match(r"(DK [IV]+): opponent starter (.+?) \((\w+)\) has no game", n)
     if m:
         lg, who = m.group(1), m.group(2) + (" defense" if " " not in m.group(2) else "")
-        add(id=slug("w", W, lg, "oppbye", who), color="grey", lg=lg, who=who, kind="opp",
+        add(id=slug("w", W, lg, "oppbye", who), color="gold", lg=lg, who=who, kind="opp",
             title=f"Opponent's {who} has no game this week", what=n, tie=f"Your {lg} opponent must replace him.",
-            fix="Nothing for you to do.", ba=None, receipts=[], by=None, feed="")
+            fix="Check who he can grab, and whether a block is worth a roster spot.", ba=None, receipts=[], by=None, feed="")
+
+# ---------- opponent lineup holes (Dec 3 2026, Dom: "why didn't you tell me the opponent has problems with his tight end?
+# Why aren't you alerting me to these things?") ----------
+# The expert sim now fills every rival's out/bye/empty starting seat with the best man on the wire (rule 19, best lineup).
+# Each fill that lands on THIS week's or NEXT week's opponent becomes a gold card: what his hole is, who he can grab, what it
+# does to Dom's chance, and whether a block can work (it can't when the next man on the wire is about as good).
+try:
+    _sx = os.path.join(os.path.dirname(os.path.abspath(sys.argv[3])), "sim", "sim_experts_latest.json")
+    SX = json.load(open(_sx)) if os.path.exists(_sx) else json.loads(urllib.request.urlopen(
+        "https://raw.githubusercontent.com/DomFantasy01/dk-feeds/main/dispatch_out/sim/sim_experts_latest.json?t=%d" % int(time.time()), timeout=30).read())
+except Exception as e:
+    SX = {}; print("opponent holes: sim file not readable -", e)
+_LGN = {"DKI": "DK I", "DKII": "DK II", "DKIII": "DK III", "DKIV": "DK IV"}
+for _k, _r in (SX or {}).items():
+    lg = _LGN.get(_k, _k)
+    for f in (_r or {}).get("fills", []):
+        if not f.get("vs_dom"): continue
+        hole = f.get("hole") or "empty seat"; why = {"O": "ruled out", "D": "doubtful", "IR": "on IR", "Q": "questionable"}.get(f.get("hole_tag") or "", "no game / no points")
+        add(id=slug("w", W, lg, "opphole", f.get("week"), f.get("seat"), hole), color="gold", lg=lg, who=f"{f.get('team_name')}: {f.get('seat')}", kind="opphole",
+            title=f"Your {f['vs_dom']} opponent {f.get('team_name')} has a hole at {f.get('seat')}: {hole} ({why}, {f1(f.get('hole_pts'))} pts)",
+            what=f"His best fill on the wire is {f.get('fill')} ({f1(f.get('fill_pts'))} pts, {f.get('fill_acq') or 'available'}). The win chance on Live already assumes he makes that pickup.",
+            tie=("Helps you this week if he doesn't fill it; costs you a little if he does." if f["vs_dom"] == "this week" else "Next week's game: watch whether he fixes it."),
+            fix=f"Block only works if {f.get('fill')} is clearly better than the next man on the wire - check before using a roster spot.",
+            ba=None, receipts=[f"Expert sim (Best Experts), Week {f.get('week')}: {hole} {f1(f.get('hole_pts'))} -> {f.get('fill')} {f1(f.get('fill_pts'))}"],
+            by=None, feed="", src="expert sim - opponent best lineup")
 
 # ---------- raw feed hits (Dom, Oct 13 afternoon): the 30-minute fast lane ----------
 # With --feeds DIR, every news item from the last 48 hours in the raw feeds (RotoWire, ESPN news, PFT, RotoBaller,

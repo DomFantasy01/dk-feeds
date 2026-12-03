@@ -281,7 +281,13 @@ def run_league(lgk, noise, n=N, scan=True, top=None):
     for ex, T in tables.items():
         teams, pool, filled = apply_expert(S, T)
         teams, fills = fill_holes(teams, pool, S, me)
-        if ex == "Best Experts": res["fills"] = fills
+        if ex == "Best Experts":
+            nw = int(S["now"])
+            for f in fills:
+                for tag, w in (("this week", nw), ("next week", nw + 1)):
+                    if f["week"] == w and any(me in (a, b) and f["team"] in (a, b) for a, b in L.get("sched", {}).get(w, [])): f["vs_dom"] = tag
+                f["team_name"] = L.get("names", {}).get(f["team"], f["team"])
+            res["fills"] = fills
         built[ex] = (teams, pool)
         b = season_full(L, noise, teams, n)
         b["filled"] = filled
