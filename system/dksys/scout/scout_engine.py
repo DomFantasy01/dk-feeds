@@ -751,7 +751,14 @@ try:
         _SIM["teams"][str(_t)]=[_simrow(m["key"],m["name"],m["pos"],m["ytag"],m["slot"]) for m in _mm]
     _fa=[(k,p) for k,p in PL.items() if k not in taken and p["pos"] in ("QB","RB","WR","TE","K","DEF")]
     _fa.sort(key=lambda kp:-max(weekly(kp[1],x) for x in WEEKS))
-    for k,p in _fa[:80]:
+    # Dec 2 (Dom: "can you do that now?"): the pool was the top 80 by the engine's own number, so men the engine rates low
+    # but the experts carry (Kyle Pitts, Jerome Ford), and every free-agent defense, fell out - the sim could never test them.
+    # Now: the top 80, plus the best at each position, plus every free agent Ratcliffe projects.
+    _q=dict(QB=15,RB=30,WR=35,TE=20,K=12,DEF=16);_sel=set(k for k,_ in _fa[:80]);_n=collections.Counter()
+    for k,p in _fa:
+        if _n[p["pos"]]<_q[p["pos"]]: _sel.add(k);_n[p["pos"]]+=1
+        if rc_has(p): _sel.add(k)
+    for k,p in [kp for kp in _fa if kp[0] in _sel]:
         if (CF["kick"] is None and p["pos"]=="K"): continue
         if k[0] in MYDROPS and WAIV.get(k[0]): continue   # his own drop, still on waivers - Yahoo blocks the claim
         _r=_simrow(k,p["name"],p["pos"],"","")
