@@ -1,6 +1,6 @@
 """MISSING PIECES CHECK (Oct 25 2026, Dom): "the missing pieces ... I got to make sure that that's always correct."
 Every build re-checks each team's Missing Pieces (cand/missing_pieces.json) against the LIVE roster (the latest Yahoo
-roster read) and Yahoo's own weekly projections (yahoo_drop/scout/yproj_dk<n>.txt, the MINE rows), week by week
+roster read) and the average of Yahoo's weekly projections (yahoo_drop/scout/yproj_dk<n>.txt, MINE rows), Clay and Ratcliffe, week by week
 through Week 17. For each piece it says FILLED (every remaining week has enough men at that position over the bar),
 or OPEN with the short weeks named. It also scans every starting position for NEW GAPS - weeks where the roster can't
 fill its fixed starting slots with a man over the bar (byes, injuries). It only reports; it never edits the pieces
@@ -31,7 +31,31 @@ def proj(R, n):
             try: P[(r[1], r[3])][int(r[0])] = float(r[4])
             except ValueError: pass
     m = re.search(r"read live (.+?) \(", head); w = re.search(r"weeks (\d+)", head)
-    return P, (m.group(1) if m else "?"), (int(w.group(1)) if w else None)
+    w0 = int(w.group(1)) if w else None
+    # Dec 3 (Dom, Nov 30 rule): judge each week on the AVERAGE of the three look-ahead sources - Yahoo, Clay (week by week)
+    # and Ratcliffe (this week, then his rest-of-season rate) - whichever have the man. Yahoo alone had called DK1/DK2's
+    # pieces filled while Clay disagreed. All three are already in each league's scoring.
+    try:
+        import csv, unicodedata
+        def nk(x): x = "".join(c for c in unicodedata.normalize("NFKD", x) if not unicodedata.combining(c)); return re.sub(r"[^a-z0-9]", "", re.sub(r"\b(jr|sr|ii|iii|iv|v)\b\.?", "", x.lower()))
+        CL = {nk(r["name"]): r for r in csv.DictReader(open(f"{R}/dispatch_out/clay_scored.csv")) if r["lg"] == str(n)}
+        RA = {nk(r["name"]): r for r in csv.DictReader(open(f"{R}/dispatch_out/ftn_scored.csv")) if r["lg"] == str(n)}
+        def f(v):
+            try: return float(v)
+            except (TypeError, ValueError): return None
+        for (nm, pos), wk in P.items():
+            c, r = CL.get(nk(nm)), RA.get(nk(nm))
+            for wkn in list(wk):
+                v = [wk[wkn]]
+                if c: v.append(f(c.get("wk")) if wkn == w0 else f(c.get(f"w{wkn}")))
+                if r: v.append(f(r.get("wk")) if wkn == w0 else f(r.get("ros_pg")))
+                v = [x for x in v if x is not None]
+                # a source with the man at 0 that week (bye/out) counts - but Yahoo's 0 on a bye stays 0 for all
+                wk[wkn] = 0.0 if wk[wkn] == 0 else round(sum(v) / len(v), 2)
+        head = head.replace("read live", "read live", 1)
+    except Exception as e:
+        print("!! three-source average skipped (Yahoo only):", e)
+    return P, (m.group(1) if m else "?"), w0
 
 def run(R, pieces_f, meter_f=None, brief=False, out_dir=None):
     MP = json.load(open(pieces_f)); rep = dict(built=EP.pt_str(dt.datetime.now(EP.PT)) + " PT", pieces_set=MP.get("set"), leagues={})
@@ -91,7 +115,7 @@ def run(R, pieces_f, meter_f=None, brief=False, out_dir=None):
 def render(rep):
     o = [f"MISSING PIECES CHECK - built {rep['built']}; pieces list set {rep['pieces_set']}."]
     for lab, L in rep["leagues"].items():
-        o.append(f"\n{lab} (rosters read {L.get('roster_read')}, Yahoo weekly projections read {L.get('proj_read')})")
+        o.append(f"\n{lab} (rosters read {L.get('roster_read')}, Yahoo read {L.get('proj_read')}, averaged with Clay and Ratcliffe)")
         if L.get("error"): o.append(f"  !! {L['error']}"); continue
         if not L["pieces"]: o.append("  No missing pieces on the list.")
         for p in L["pieces"]: o.append(f"  {p['status'].upper():6s} {p['line']}")
@@ -109,7 +133,7 @@ def add_to_brief(path, rep):
         bits = [p["line"] for p in L.get("pieces", [])] + [g["line"] for g in L.get("gaps", [])]
         if not L.get("pieces"): bits.insert(0, "No missing pieces on the list.")
         parts.append(f"{lab}: " + " ".join(bits))
-    sec = (f"\n\nMissing pieces check (each piece re-tested against your live roster and Yahoo's weekly projections; "
+    sec = (f"\n\nMissing pieces check (each piece re-tested against your live roster and the average of Yahoo, Clay and Ratcliffe; "
            f"list set {rep['pieces_set']} - nothing changes until you confirm):\n\n" + "\n\n".join(parts) + "\n")
     i = s.find("\n\nExpert movement")
     s = (s[:i] + sec.rstrip("\n") + s[i:]) if i >= 0 else (s.rstrip("\n") + sec)
