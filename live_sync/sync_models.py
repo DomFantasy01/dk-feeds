@@ -112,7 +112,12 @@ try:
         be, ra = ex.get('Best Experts'), ex.get('Ratcliffe')
         cur['leagues'].setdefault(k, {})['best_sim'] = None if not be else dict(
             playoff=be.get('playoffs'), final=be.get('final'), title=be.get('title'),
-            ratcliffe=(ra or {}).get('playoffs'), rule=(_BE.get(_SK3[lab]) or {}).get('best_rule'))
+            ratcliffe=(ra or {}).get('playoffs'), rule=(_BE.get(_SK3[lab]) or {}).get('best_rule'),
+            # Dec 4 (Dom: "it should be exactly with what we discussed ... fix it right now"): ONE Best Experts number everywhere -
+            # the dial's chance to win this week now comes from this same simulator run (injury risk on Q/D tags, rivals filling
+            # empty seats from the wire, real points already scored), not the page's own quicker calculation.
+            week=(lambda ww: ww[min(ww, key=lambda x: int(x))] if ww else None)(be.get('week_win') or {}),
+            week_ratcliffe=(lambda ww: ww[min(ww, key=lambda x: int(x))] if ww else None)((ra or {}).get('week_win') or {}))
     print('best experts sim on Live:', {k: round(((cur['leagues'][k].get('best_sim') or {}).get('playoff') or 0), 3) for k in KEY.values()})
 except Exception as _e: print('best experts sim skipped:', _e)
 # Oct 13 5 PM (Dom): BEST LINEUP, BOTH SIDES - the meter now sets each team's best legal lineup from its whole roster.
