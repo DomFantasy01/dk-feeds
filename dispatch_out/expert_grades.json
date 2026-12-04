@@ -1,6 +1,6 @@
 {
- "built": "Thu Dec 3 2026 5:07 PM PT",
- "weeks": "Weeks 8-12",
+ "built": "Fri Dec 4 2026 2:19 AM PT",
+ "weeks": "Weeks 8-13 (Week 13: games played so far)",
  "pool": "top 250 QB/RB/WR/TE each week",
  "scoring": "your leagues' scoring (DK1-DK3 share one, DK4 its own - both counted)",
  "method": "Top 250 QB/RB/WR/TE each week by the experts' average pregame number; actual points from the NFL stat lines in your scoring; ranked by points missed per player vs what actually happened, every expert on the same players (the ones every regular expert projected).",
@@ -8,179 +8,193 @@
   {
    "id": "vegas",
    "name": "Vegas",
-   "miss": 6.02,
-   "n": 576,
+   "miss": 5.99,
+   "n": 586,
    "weeks": [
     9,
     10,
     11,
-    12
+    12,
+    13
    ],
    "within5": 52,
-   "bias": -0.1,
+   "bias": -0.06,
    "vs_r": -0.01,
    "byweek": {
     "9": 5.55,
     "10": 6.75,
     "11": 5.28,
-    "12": 6.39
+    "12": 6.39,
+    "13": 4.28
    },
    "small": false,
-   "fact": 6.16,
-   "fact_n": 440,
+   "fact": 6.12,
+   "fact_n": 450,
    "rank": 1
   },
   {
    "id": "koerner",
    "name": "Koerner",
-   "miss": 4.89,
-   "n": 1245,
+   "miss": 4.86,
+   "n": 1267,
    "weeks": [
     8,
     9,
     10,
     11,
-    12
+    12,
+    13
    ],
    "within5": 64,
-   "bias": -0.26,
+   "bias": -0.24,
    "vs_r": -0.05,
    "byweek": {
     "8": 4.8,
     "9": 4.8,
     "10": 5.26,
     "11": 4.49,
-    "12": 5.1
+    "12": 5.1,
+    "13": 3.01
    },
    "small": false,
-   "fact": 6.18,
-   "fact_n": 440,
+   "fact": 6.14,
+   "fact_n": 450,
    "rank": 2
   },
   {
    "id": "ratcliffe",
    "name": "Ratcliffe",
-   "miss": 4.94,
-   "n": 1218,
+   "miss": 4.92,
+   "n": 1237,
    "weeks": [
     8,
     9,
     10,
     11,
-    12
+    12,
+    13
    ],
    "within5": 63,
-   "bias": -0.23,
+   "bias": -0.2,
    "vs_r": 0.0,
    "byweek": {
     "8": 4.87,
     "9": 4.76,
     "10": 5.24,
     "11": 4.58,
-    "12": 5.24
+    "12": 5.24,
+    "13": 3.63
    },
    "small": false,
-   "fact": 6.24,
-   "fact_n": 440,
+   "fact": 6.21,
+   "fact_n": 450,
    "rank": 3
   },
   {
    "id": "clay",
    "name": "Clay",
-   "miss": 5.05,
-   "n": 1238,
+   "miss": 5.01,
+   "n": 1260,
    "weeks": [
     8,
     9,
     10,
     11,
-    12
+    12,
+    13
    ],
    "within5": 62,
-   "bias": 0.2,
-   "vs_r": 0.09,
+   "bias": 0.21,
+   "vs_r": 0.08,
    "byweek": {
     "8": 4.97,
     "9": 4.99,
     "10": 5.27,
     "11": 4.63,
-    "12": 5.37
+    "12": 5.37,
+    "13": 2.82
    },
    "small": false,
-   "fact": 6.28,
-   "fact_n": 440,
+   "fact": 6.23,
+   "fact_n": 450,
    "rank": 4
   },
   {
    "id": "rotoballer",
    "name": "RotoBaller",
-   "miss": 5.07,
-   "n": 743,
+   "miss": 5.02,
+   "n": 764,
    "weeks": [
     9,
     10,
     11,
-    12
+    12,
+    13
    ],
-   "within5": 62,
-   "bias": -0.58,
-   "vs_r": -0.0,
+   "within5": 63,
+   "bias": -0.54,
+   "vs_r": -0.01,
    "byweek": {
     "9": 5.12,
     "10": 5.36,
     "11": 4.5,
-    "12": 5.33
+    "12": 5.33,
+    "13": 3.04
    },
    "small": false,
-   "fact": 6.29,
-   "fact_n": 440,
+   "fact": 6.24,
+   "fact_n": 450,
    "rank": 5
   },
   {
    "id": "drroto",
    "name": "Dr. Roto",
-   "miss": 5.25,
-   "n": 248,
+   "miss": 5.09,
+   "n": 270,
    "weeks": [
-    12
+    12,
+    13
    ],
-   "within5": 67,
-   "bias": -0.59,
-   "vs_r": -0.0,
+   "within5": 68,
+   "bias": -0.52,
+   "vs_r": 0.0,
    "byweek": {
-    "12": 5.25
+    "12": 5.25,
+    "13": 3.31
    },
    "small": true,
-   "fact": 6.24,
-   "fact_n": 152,
-   "gap": 0.08,
+   "fact": 6.23,
+   "fact_n": 162,
+   "gap": 0.11,
    "rank": 6
   },
   {
    "id": "yahoo",
    "name": "Yahoo",
-   "miss": 5.23,
-   "n": 325,
+   "miss": 5.2,
+   "n": 329,
    "weeks": [
     8,
     9,
     10,
     11,
-    12
+    12,
+    13
    ],
    "within5": 57,
-   "bias": 1.05,
-   "vs_r": 0.14,
+   "bias": 1.07,
+   "vs_r": 0.15,
    "byweek": {
     "8": 4.95,
     "9": 5.76,
     "10": 6.02,
     "11": 4.45,
-    "12": 4.87
+    "12": 4.87,
+    "13": 3.12
    },
    "small": true,
-   "fact": 6.35,
-   "fact_n": 142,
+   "fact": 6.31,
+   "fact_n": 144,
    "gap": 0.19,
    "rank": 7
   },
@@ -188,20 +202,22 @@
    "id": "gotham",
    "name": "Gotham",
    "miss": 5.66,
-   "n": 126,
+   "n": 136,
    "weeks": [
-    12
+    12,
+    13
    ],
    "within5": 58,
-   "bias": -0.85,
-   "vs_r": 0.2,
+   "bias": -0.39,
+   "vs_r": 0.32,
    "byweek": {
-    "12": 5.66
+    "12": 5.66,
+    "13": 5.64
    },
    "small": true,
-   "fact": 6.37,
-   "fact_n": 91,
-   "gap": 0.21,
+   "fact": 6.54,
+   "fact_n": 100,
+   "gap": 0.42,
    "rank": 8
   }
  ],
@@ -210,83 +226,68 @@
    "experts": [
     {
      "name": "Koerner",
-     "n": 144,
-     "miss": 7.59,
-     "vs_r": -0.17,
-     "vs_naive": -1.47,
-     "bias": 0.73,
+     "n": 146,
+     "miss": 7.53,
+     "vs_r": -0.2,
+     "vs_naive": -1.49,
+     "bias": 0.77,
      "ok": true,
      "why": [],
-     "fact": 7.24,
-     "fact_n": 88
+     "fact": 7.15,
+     "fact_n": 90
     },
     {
      "name": "Vegas",
-     "n": 114,
-     "miss": 7.38,
-     "vs_r": -0.01,
-     "vs_naive": -1.46,
-     "bias": 0.95,
+     "n": 116,
+     "miss": 7.32,
+     "vs_r": -0.04,
+     "vs_naive": -1.48,
+     "bias": 1.0,
      "ok": true,
      "why": [],
-     "fact": 7.29,
-     "fact_n": 88
+     "fact": 7.21,
+     "fact_n": 90
     },
     {
      "name": "Ratcliffe",
-     "n": 144,
-     "miss": 7.76,
+     "n": 146,
+     "miss": 7.74,
      "vs_r": 0.0,
-     "vs_naive": -1.34,
-     "bias": 0.67,
+     "vs_naive": -1.33,
+     "bias": 0.74,
      "ok": true,
      "why": [],
-     "fact": 7.48,
-     "fact_n": 88
-    },
-    {
-     "name": "Gotham",
-     "n": 15,
-     "miss": 5.12,
-     "vs_r": -0.21,
-     "vs_naive": -0.36,
-     "bias": 1.43,
-     "ok": false,
-     "why": [
-      "under 50 games"
-     ],
-     "fact": 7.17,
-     "fact_n": 14,
-     "gap": -0.07
+     "fact": 7.45,
+     "fact_n": 90
     },
     {
      "name": "Dr. Roto",
-     "n": 32,
-     "miss": 6.72,
-     "vs_r": -0.18,
-     "vs_naive": -3.02,
-     "bias": 1.37,
+     "n": 34,
+     "miss": 6.5,
+     "vs_r": -0.33,
+     "vs_naive": -3.04,
+     "bias": 1.47,
      "ok": false,
      "why": [
       "under 50 games"
      ],
-     "fact": 7.33,
-     "fact_n": 32,
-     "gap": 0.09
+     "fact": 7.21,
+     "fact_n": 34,
+     "gap": 0.06
     },
     {
      "name": "Clay",
-     "n": 144,
-     "miss": 7.78,
-     "vs_r": 0.01,
-     "vs_naive": -1.29,
-     "bias": 1.11,
+     "n": 146,
+     "miss": 7.7,
+     "vs_r": -0.03,
+     "vs_naive": -1.32,
+     "bias": 1.13,
      "ok": false,
      "why": [
       "0.30+ worse than the best on the same players"
      ],
-     "fact": 7.62,
-     "fact_n": 88
+     "fact": 7.5,
+     "fact_n": 90
     },
     {
      "name": "Yahoo",
@@ -301,23 +302,40 @@
       "under 50 head-to-head games",
       "0.30+ worse than the best on the same players"
      ],
-     "fact": 7.67,
+     "fact": 7.58,
      "fact_n": 41,
      "gap": 0.43
     },
     {
+     "name": "Gotham",
+     "n": 17,
+     "miss": 5.41,
+     "vs_r": 0.02,
+     "vs_naive": -0.17,
+     "bias": 2.16,
+     "ok": false,
+     "why": [
+      "under 50 games",
+      "runs 2.2 high",
+      "0.30+ worse than the best on the same players"
+     ],
+     "fact": 7.61,
+     "fact_n": 16,
+     "gap": 0.46
+    },
+    {
      "name": "RotoBaller",
-     "n": 89,
-     "miss": 7.92,
-     "vs_r": 0.44,
+     "n": 91,
+     "miss": 7.86,
+     "vs_r": 0.42,
      "vs_naive": -1.13,
-     "bias": 1.28,
+     "bias": 1.37,
      "ok": false,
      "why": [
       "0.30+ worse than the best on the same players"
      ],
-     "fact": 7.85,
-     "fact_n": 88
+     "fact": 7.78,
+     "fact_n": 90
     }
    ],
    "averaged": [
@@ -334,72 +352,72 @@
     "Clay"
    ],
    "pickup_thin": true,
-   "naive_miss": 9.15,
-   "games": 144
+   "naive_miss": 9.11,
+   "games": 146
   },
   "RB": {
    "experts": [
     {
      "name": "Clay",
-     "n": 320,
-     "miss": 5.28,
-     "vs_r": 0.18,
-     "vs_naive": -0.58,
-     "bias": 0.13,
+     "n": 324,
+     "miss": 5.27,
+     "vs_r": 0.17,
+     "vs_naive": -0.62,
+     "bias": 0.18,
      "ok": true,
      "why": [],
-     "fact": 6.69,
-     "fact_n": 128
+     "fact": 6.63,
+     "fact_n": 132
     },
     {
      "name": "Koerner",
-     "n": 320,
+     "n": 324,
      "miss": 5.02,
-     "vs_r": -0.06,
-     "vs_naive": -0.8,
-     "bias": -0.82,
+     "vs_r": -0.05,
+     "vs_naive": -0.83,
+     "bias": -0.77,
      "ok": true,
      "why": [],
-     "fact": 6.73,
-     "fact_n": 128
+     "fact": 6.69,
+     "fact_n": 132
     },
     {
      "name": "Vegas",
-     "n": 166,
-     "miss": 6.41,
-     "vs_r": 0.02,
-     "vs_naive": -0.87,
-     "bias": -1.48,
+     "n": 170,
+     "miss": 6.37,
+     "vs_r": 0.01,
+     "vs_naive": -0.95,
+     "bias": -1.39,
      "ok": true,
      "why": [],
-     "fact": 6.75,
-     "fact_n": 128
+     "fact": 6.69,
+     "fact_n": 132
     },
     {
      "name": "Ratcliffe",
-     "n": 314,
+     "n": 318,
      "miss": 5.09,
      "vs_r": 0.0,
-     "vs_naive": -0.71,
-     "bias": -0.79,
+     "vs_naive": -0.75,
+     "bias": -0.74,
      "ok": true,
      "why": [],
-     "fact": 6.79,
-     "fact_n": 128
+     "fact": 6.75,
+     "fact_n": 132
     },
     {
      "name": "RotoBaller",
-     "n": 190,
-     "miss": 5.28,
-     "vs_r": -0.2,
-     "vs_naive": -0.78,
-     "bias": -1.68,
+     "n": 194,
+     "miss": 5.25,
+     "vs_r": -0.23,
+     "vs_naive": -0.87,
+     "bias": -1.57,
      "ok": false,
      "why": [
-      "runs 1.7 low"
+      "runs 1.6 low"
      ],
-     "fact": 6.69,
-     "fact_n": 128
+     "fact": 6.61,
+     "fact_n": 132
     },
     {
      "name": "Yahoo",
@@ -413,43 +431,43 @@
       "under 50 head-to-head games",
       "0.30+ worse than the best on the same players"
      ],
-     "fact": 7.18,
+     "fact": 7.1,
      "fact_n": 30,
      "gap": 0.49
     },
     {
      "name": "Dr. Roto",
-     "n": 63,
-     "miss": 6.49,
-     "vs_r": 0.36,
-     "vs_naive": -0.08,
-     "bias": -2.65,
+     "n": 67,
+     "miss": 6.51,
+     "vs_r": 0.43,
+     "vs_naive": -0.2,
+     "bias": -2.51,
      "ok": false,
      "why": [
-      "runs 2.7 low",
+      "runs 2.5 low",
       "under 50 head-to-head games",
       "0.30+ worse than the best on the same players"
      ],
-     "fact": 7.22,
-     "fact_n": 45,
-     "gap": 0.53
+     "fact": 7.26,
+     "fact_n": 49,
+     "gap": 0.65
     },
     {
      "name": "Gotham",
-     "n": 36,
-     "miss": 7.2,
-     "vs_r": 0.54,
-     "vs_naive": -0.17,
-     "bias": -2.63,
+     "n": 40,
+     "miss": 7.31,
+     "vs_r": 0.79,
+     "vs_naive": -0.21,
+     "bias": -1.68,
      "ok": false,
      "why": [
       "under 50 games",
-      "runs 2.6 low",
+      "runs 1.7 low",
       "0.30+ worse than the best on the same players"
      ],
-     "fact": 7.67,
-     "fact_n": 30,
-     "gap": 0.98
+     "fact": 7.9,
+     "fact_n": 34,
+     "gap": 1.29
     }
    ],
    "averaged": [
@@ -466,113 +484,113 @@
     "Clay"
    ],
    "pickup_thin": false,
-   "naive_miss": 5.97,
-   "games": 324
+   "naive_miss": 6.01,
+   "games": 328
   },
   "WR": {
    "experts": [
     {
      "name": "Vegas",
-     "n": 204,
-     "miss": 5.65,
+     "n": 206,
+     "miss": 5.64,
      "vs_r": -0.05,
-     "vs_naive": -0.57,
-     "bias": -0.36,
+     "vs_naive": -0.56,
+     "bias": -0.39,
      "ok": true,
      "why": [],
-     "fact": 5.69,
-     "fact_n": 158
+     "fact": 5.67,
+     "fact_n": 160
     },
     {
      "name": "Koerner",
-     "n": 514,
-     "miss": 4.68,
+     "n": 524,
+     "miss": 4.63,
      "vs_r": -0.05,
      "vs_naive": -0.46,
-     "bias": -0.45,
+     "bias": -0.43,
      "ok": true,
      "why": [],
-     "fact": 5.76,
-     "fact_n": 158
+     "fact": 5.75,
+     "fact_n": 160
     },
     {
      "name": "Ratcliffe",
-     "n": 500,
-     "miss": 4.7,
+     "n": 508,
+     "miss": 4.67,
      "vs_r": 0.0,
      "vs_naive": -0.43,
-     "bias": -0.37,
+     "bias": -0.35,
      "ok": true,
      "why": [],
-     "fact": 5.77,
-     "fact_n": 158
+     "fact": 5.76,
+     "fact_n": 160
     },
     {
      "name": "RotoBaller",
-     "n": 303,
-     "miss": 4.86,
-     "vs_r": -0.02,
-     "vs_naive": -0.6,
-     "bias": -0.76,
+     "n": 312,
+     "miss": 4.8,
+     "vs_r": -0.01,
+     "vs_naive": -0.59,
+     "bias": -0.74,
      "ok": true,
      "why": [],
-     "fact": 5.81,
-     "fact_n": 158
+     "fact": 5.8,
+     "fact_n": 160
     },
     {
      "name": "Dr. Roto",
-     "n": 102,
-     "miss": 4.78,
-     "vs_r": 0.03,
-     "vs_naive": -0.37,
-     "bias": -0.42,
+     "n": 112,
+     "miss": 4.57,
+     "vs_r": 0.04,
+     "vs_naive": -0.36,
+     "bias": -0.37,
      "ok": true,
      "why": [],
-     "fact": 5.82,
-     "fact_n": 53,
-     "gap": 0.13
+     "fact": 5.83,
+     "fact_n": 55,
+     "gap": 0.16
     },
     {
      "name": "Clay",
-     "n": 508,
-     "miss": 4.82,
+     "n": 518,
+     "miss": 4.78,
      "vs_r": 0.07,
      "vs_naive": -0.35,
      "bias": -0.01,
      "ok": true,
      "why": [],
-     "fact": 5.93,
-     "fact_n": 158
+     "fact": 5.92,
+     "fact_n": 160
     },
     {
      "name": "Yahoo",
-     "n": 122,
+     "n": 123,
      "miss": 4.62,
-     "vs_r": -0.05,
-     "vs_naive": -0.32,
-     "bias": -0.01,
+     "vs_r": -0.03,
+     "vs_naive": -0.28,
+     "bias": 0.02,
      "ok": false,
      "why": [
       "under 50 head-to-head games"
      ],
-     "fact": 5.62,
+     "fact": 5.6,
      "fact_n": 44,
      "gap": -0.07
     },
     {
      "name": "Gotham",
-     "n": 52,
-     "miss": 5.34,
-     "vs_r": 0.03,
-     "vs_naive": -0.01,
-     "bias": -0.36,
+     "n": 54,
+     "miss": 5.2,
+     "vs_r": -0.01,
+     "vs_naive": -0.02,
+     "bias": -0.29,
      "ok": false,
      "why": [
       "under 50 head-to-head games"
      ],
-     "fact": 5.8,
-     "fact_n": 33,
-     "gap": 0.11
+     "fact": 5.81,
+     "fact_n": 34,
+     "gap": 0.14
     }
    ],
    "averaged": [
@@ -589,118 +607,118 @@
     "Clay"
    ],
    "pickup_thin": false,
-   "naive_miss": 5.13,
-   "games": 514
+   "naive_miss": 5.1,
+   "games": 524
   },
   "TE": {
    "experts": [
     {
      "name": "Clay",
-     "n": 266,
-     "miss": 3.73,
-     "vs_r": 0.07,
-     "vs_naive": -0.52,
-     "bias": 0.18,
+     "n": 272,
+     "miss": 3.69,
+     "vs_r": 0.06,
+     "vs_naive": -0.53,
+     "bias": 0.17,
      "ok": true,
      "why": [],
-     "fact": 4.57,
-     "fact_n": 66
+     "fact": 4.51,
+     "fact_n": 68
     },
     {
      "name": "RotoBaller",
-     "n": 162,
-     "miss": 3.65,
-     "vs_r": 0.01,
-     "vs_naive": -0.57,
-     "bias": 0.03,
+     "n": 168,
+     "miss": 3.6,
+     "vs_r": -0.0,
+     "vs_naive": -0.59,
+     "bias": 0.01,
      "ok": true,
      "why": [],
-     "fact": 4.6,
-     "fact_n": 66
+     "fact": 4.52,
+     "fact_n": 68
     },
     {
      "name": "Ratcliffe",
-     "n": 259,
-     "miss": 3.66,
+     "n": 264,
+     "miss": 3.64,
      "vs_r": 0.0,
-     "vs_naive": -0.59,
-     "bias": 0.22,
+     "vs_naive": -0.6,
+     "bias": 0.21,
      "ok": true,
      "why": [],
-     "fact": 4.65,
-     "fact_n": 66
+     "fact": 4.6,
+     "fact_n": 68
     },
     {
      "name": "Koerner",
-     "n": 266,
-     "miss": 3.67,
+     "n": 272,
+     "miss": 3.65,
      "vs_r": 0.03,
      "vs_naive": -0.57,
      "bias": 0.24,
      "ok": true,
      "why": [],
-     "fact": 4.71,
-     "fact_n": 66
+     "fact": 4.67,
+     "fact_n": 68
     },
     {
      "name": "Dr. Roto",
-     "n": 50,
-     "miss": 3.71,
-     "vs_r": -0.41,
-     "vs_naive": -1.22,
-     "bias": 0.39,
+     "n": 56,
+     "miss": 3.58,
+     "vs_r": -0.36,
+     "vs_naive": -1.2,
+     "bias": 0.33,
      "ok": false,
      "why": [
       "under 50 head-to-head games"
      ],
-     "fact": 4.0,
-     "fact_n": 22,
-     "gap": -0.57
+     "fact": 3.97,
+     "fact_n": 24,
+     "gap": -0.54
     },
     {
      "name": "Vegas",
-     "n": 92,
-     "miss": 4.45,
-     "vs_r": 0.05,
+     "n": 94,
+     "miss": 4.43,
+     "vs_r": 0.06,
      "vs_naive": -0.8,
-     "bias": 1.69,
+     "bias": 1.73,
      "ok": false,
      "why": [
       "runs 1.7 high"
      ],
-     "fact": 4.61,
-     "fact_n": 66
+     "fact": 4.58,
+     "fact_n": 68
     },
     {
      "name": "Gotham",
-     "n": 24,
-     "miss": 4.41,
-     "vs_r": 0.32,
-     "vs_naive": -0.63,
-     "bias": -0.68,
+     "n": 26,
+     "miss": 4.31,
+     "vs_r": 0.46,
+     "vs_naive": -0.58,
+     "bias": -0.31,
      "ok": false,
      "why": [
       "under 50 games"
      ],
-     "fact": 4.7,
-     "fact_n": 14,
-     "gap": 0.13
+     "fact": 4.77,
+     "fact_n": 16,
+     "gap": 0.26
     },
     {
      "name": "Yahoo",
-     "n": 69,
-     "miss": 4.36,
-     "vs_r": 0.11,
-     "vs_naive": -0.63,
-     "bias": 0.99,
+     "n": 72,
+     "miss": 4.29,
+     "vs_r": 0.13,
+     "vs_naive": -0.65,
+     "bias": 1.05,
      "ok": false,
      "why": [
       "under 50 head-to-head games",
       "0.30+ worse than the best on the same players"
      ],
-     "fact": 5.16,
-     "fact_n": 27,
-     "gap": 0.59
+     "fact": 5.2,
+     "fact_n": 29,
+     "gap": 0.69
     }
    ],
    "averaged": [
@@ -718,91 +736,96 @@
     "Clay"
    ],
    "pickup_thin": false,
-   "naive_miss": 4.24,
-   "games": 267
+   "naive_miss": 4.21,
+   "games": 273
   },
   "K": {
    "experts": [
     {
      "name": "Koerner",
-     "n": 141,
+     "n": 143,
      "weeks": [
       8,
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "miss": 3.39,
-     "bias": -0.65,
-     "fact": 3.21,
-     "fact_n": 87,
+     "miss": 3.38,
+     "bias": -0.62,
+     "fact": 3.2,
+     "fact_n": 89,
      "ok": true,
      "why": []
     },
     {
      "name": "Clay",
+     "n": 144,
+     "weeks": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "miss": 3.37,
+     "bias": 0.16,
+     "fact": 3.23,
+     "fact_n": 89,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Ratcliffe",
      "n": 142,
      "weeks": [
       8,
       9,
       10,
       11,
-      12
-     ],
-     "miss": 3.37,
-     "bias": 0.14,
-     "fact": 3.23,
-     "fact_n": 87,
-     "ok": true,
-     "why": []
-    },
-    {
-     "name": "Ratcliffe",
-     "n": 140,
-     "weeks": [
-      8,
-      9,
-      10,
-      11,
-      12
+      12,
+      13
      ],
      "miss": 3.53,
-     "bias": 0.56,
-     "fact": 3.32,
-     "fact_n": 87,
+     "bias": 0.59,
+     "fact": 3.31,
+     "fact_n": 89,
      "ok": true,
      "why": []
     },
     {
      "name": "Vegas",
-     "n": 114,
+     "n": 116,
      "weeks": [
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "miss": 3.39,
-     "bias": -0.28,
-     "fact": 3.32,
-     "fact_n": 87,
+     "miss": 3.38,
+     "bias": -0.25,
+     "fact": 3.31,
+     "fact_n": 89,
      "ok": true,
      "why": []
     },
     {
      "name": "RotoBaller",
-     "n": 88,
+     "n": 90,
      "weeks": [
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "miss": 3.46,
-     "bias": -0.89,
-     "fact": 3.44,
-     "fact_n": 87,
+     "miss": 3.43,
+     "bias": -0.85,
+     "fact": 3.42,
+     "fact_n": 89,
      "ok": true,
      "why": []
     }
@@ -811,77 +834,82 @@
     "Koerner",
     "Clay"
    ],
-   "pool": 87,
+   "pool": 89,
    "weeks": [
     9,
     10,
     11,
-    12
+    12,
+    13
    ]
   },
   "DEF": {
    "experts": [
     {
      "name": "Koerner",
-     "n": 142,
+     "n": 144,
      "weeks": [
       8,
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "miss": 4.96,
-     "bias": -0.4,
-     "fact": 4.96,
-     "fact_n": 142,
+     "miss": 4.92,
+     "bias": -0.42,
+     "fact": 4.92,
+     "fact_n": 144,
      "ok": true,
      "why": []
     },
     {
      "name": "Clay",
-     "n": 142,
+     "n": 144,
      "weeks": [
       8,
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "miss": 5.02,
+     "miss": 4.99,
      "bias": -0.59,
-     "fact": 5.02,
-     "fact_n": 142,
+     "fact": 4.99,
+     "fact_n": 144,
      "ok": true,
      "why": []
     },
     {
      "name": "Ratcliffe",
-     "n": 142,
+     "n": 144,
      "weeks": [
       8,
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "miss": 5.21,
-     "bias": 0.32,
-     "fact": 5.21,
-     "fact_n": 142,
+     "miss": 5.16,
+     "bias": 0.31,
+     "fact": 5.16,
+     "fact_n": 144,
      "ok": true,
      "why": []
     },
     {
      "name": "Dr. Roto",
-     "n": 32,
+     "n": 34,
      "weeks": [
-      12
+      12,
+      13
      ],
-     "miss": 5.74,
-     "bias": -1.99,
-     "fact": 5.2,
-     "fact_n": 32,
+     "miss": 5.59,
+     "bias": -2.04,
+     "fact": 5.17,
+     "fact_n": 34,
      "ok": false,
      "why": [
       "fewer than 3 graded weeks"
@@ -892,17 +920,18 @@
     "Koerner",
     "Clay"
    ],
-   "pool": 142,
+   "pool": 144,
    "weeks": [
     8,
     9,
     10,
     11,
-    12
+    12,
+    13
    ]
   }
  },
  "position_rule": "An expert counts at a position with 50+ graded games there, beating the simple guess (the player's own last-4-game average), no more than 0.30 points a player worse than the best expert on the same players, and not running more than 1.5 points high or low.",
- "kd_note": "Kickers: Koerner + Clay averaged (graded on 87 shared kicker games per league, Weeks 9-12); Defenses: Koerner + Clay averaged (graded on 142 shared defense games per league, Weeks 8-12)",
- "kd_built": "Thu Dec 3 2026 5:07 PM PT"
+ "kd_note": "Kickers: Koerner + Clay averaged (graded on 89 shared kicker games per league, Weeks 9-13); Defenses: Koerner + Clay averaged (graded on 144 shared defense games per league, Weeks 8-13)",
+ "kd_built": "Fri Dec 4 2026 2:19 AM PT"
 }
