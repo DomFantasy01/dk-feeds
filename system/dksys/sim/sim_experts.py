@@ -193,7 +193,7 @@ def season_full(L, noise, rosters, n=N, seed=7):
     def scores(wk, tf, zero):
         sc = {}
         for t in teams:
-            lu = sim.best_lineup(rosters[t], slots, wk)
+            lu = sim.now_lineup(rosters[t], slots, wk, LV.get("frac", {}), t == me) if wk == now else sim.best_lineup(rosters[t], slots, wk)
             pl = [rosters[t][i] for i in lu if i is not None]
             means = [(p["wk"].get(str(wk), 0.0), p["pos"], p["nfl"], p.get("ytag", "")) for p in pl]
             arr = sim.draw(noise, rng, means, n, zero_now=zero, tf=tf)
@@ -205,7 +205,7 @@ def season_full(L, noise, rosters, n=N, seed=7):
                 mu = np.array([max(x[0], 0.0) for x in means]) if means else np.zeros(0)
                 dev = ((arr - mu) * np.sqrt(fr)).sum(axis=1) if means else 0.0
                 left = float((mu * fr).sum())
-                if t in LV.get("left", {}): left = LV["left"][t]
+                # Dec 4: Yahoo's "points left" no longer overrides the experts (rule 10.2)
                 sc[t] = LV["pts"][t] + left + dev
         return sc
     for wk in range(now, sim.REG_LAST + 1):
@@ -277,9 +277,14 @@ def run_league(lgk, noise, n=N, scan=True, top=None):
     # Best Experts first - the number Dom goes by (top two by position averaged; Ratcliffe + Clay for the weeks ahead)
     tables = {"Best Experts": best_table(tables, S["now"]), **tables}; read["Best Experts"] = "top two graded experts by position, averaged"
     res = dict(league=sim.LAB[lgk], read=read, experts={}, moves=[], best_rule=top_two(), best_splits=list(BEST_SPLITS))
+    res["weather"] = {t: {k: (round(v, 3) if isinstance(v, float) else v) for k, v in m.items()} for t, m in sim.weather_mults(S["now"]).items()}
     built = {}
     for ex, T in tables.items():
         teams, pool, filled = apply_expert(S, T)
+        # Dec 4 (Dom): this week's weather counts in every number, both sides
+        WXM = sim.weather_mults(S["now"])
+        if WXM:
+            teams = {t: sim.apply_weather(R, S["now"], WXM) for t, R in teams.items()}; pool = sim.apply_weather(pool, S["now"], WXM)
         teams, fills = fill_holes(teams, pool, S, me)
         if ex == "Best Experts":
             nw = int(S["now"])

@@ -85,6 +85,58 @@ def best_lineup(players, slots, wk):
         if c: used.add(c[1]); pick[si] = c[1]
     return [pick.get(si) for si in range(len(slots))]
 
+# ---------------------------------------------------------------- Dec 4 2026 (Dom: "you're going to fix that weather thing now")
+# 1) WEATHER: this week's forecast (feeds/weather.json, outdoor games only) scales each man's mean for the current week.
+#    Passing (QB/WR/TE) loses with gusts over 20 mph and with rain; kickers lose 1.5x as much; running backs a quarter as much;
+#    both defenses in that game gain a quarter as much. Calibrated so the Dec 6 Tennessee storm (gusts 37, 8 mm) = 0.85 passing.
+YSLOT = {"W/R/T": "FLEX", "Q/W/R/T": "SUPERFLEX", "W/T": "FLEX", "R/W/T": "FLEX"}
+def weather_mults(wk):
+    try: W = json.load(open(f"{REPO}/feeds/weather.json"))
+    except Exception: return {}
+    out = {}
+    for g in W.get("games", []):
+        parts = g.get("game_id", "").split("_")
+        if len(parts) != 4 or int(parts[1]) != int(wk) or g.get("roof") != "outdoors": continue
+        gust = float(g.get("gust_mph_max") or 0); mm = float(g.get("precip_in_total_mm") or 0)
+        hit = min(0.20, 0.004 * max(0.0, gust - 20) + 0.01 * min(mm, 10.0))
+        if hit <= 0.01: continue
+        m = dict(QB=1 - hit, WR=1 - hit, TE=1 - hit, K=1 - min(0.30, 1.5 * hit), RB=1 - 0.25 * hit, DEF=1 + 0.25 * hit,
+                 game=g["game_id"], gust=gust, mm=mm)
+        for t in parts[2:]: out[t] = m
+    return out
+
+def apply_weather(players, wk, mults):
+    """copies of players with this week's mean scaled by the game's weather; untouched when no forecast hit."""
+    w = str(wk); res = []
+    for p in players:
+        m = mults.get(p.get("nfl"))
+        if m and p["pos"] in m and p["wk"].get(w, 0) > 0:
+            p = dict(p); p["wk"] = dict(p["wk"]); p["wk"][w] = p["wk"][w] * m[p["pos"]]; p["wx"] = round(m[p["pos"]], 3)
+        res.append(p)
+    return res
+
+# 2) THIS WEEK'S LINEUP, no Yahoo numbers: Dom's lineup is the one he has set on Yahoo (what will actually score); a rival
+#    plays his best lineup (rule 19) except that a starter whose game has begun is locked in his seat and a benched man whose
+#    game has begun can't come in. Replaces Yahoo's live "points left" for Dom's game (rule 10.2: forget Yahoo for this week).
+def now_lineup(R, slots, wk, frac, mine):
+    started = lambda p: frac.get(p.get("nfl"), 1.0) < 1.0
+    seat = lambda p: YSLOT.get(p.get("slot"), p.get("slot"))
+    pick = {}; used = set()
+    for i, p in enumerate(R):
+        s = seat(p)
+        if s in ("BN", "IR", None): continue
+        if mine or started(p):
+            for si, sl in enumerate(slots):
+                if si not in pick and sl == s: pick[si] = i; used.add(i); break
+    if mine and pick: return [pick.get(si) for si in range(len(slots))]
+    free = [si for si in range(len(slots)) if si not in pick]
+    cand = [p for i, p in enumerate(R) if i not in used and not started(p)]
+    idx = [i for i, p in enumerate(R) if i not in used and not started(p)]
+    sub = best_lineup(cand, [slots[si] for si in free], wk)
+    for k, si in enumerate(free):
+        if sub[k] is not None: pick[si] = idx[sub[k]]
+    return [pick.get(si) for si in range(len(slots))]
+
 # ---------------------------------------------------------------- league data
 def latest_pull(need=None):
     # Nov 10 (Dom: "Record in the race, wins/losses not listed"): since Monday the pulls carry only matchups, so the newest pull
@@ -213,7 +265,8 @@ def season(L, noise, n=N, seed=7, rosters=None, lineups_override=None):
         tf = {k: v for k, v in zip(nfl_teams, rng.standard_normal((len(nfl_teams), n)))}
         score = {}
         for t in teams:
-            lu = (lineups_override or {}).get((t, wk)) or best_lineup(rosters[t], slots, wk)
+            LVq = L.get("live") or {}
+            lu = (lineups_override or {}).get((t, wk)) or (now_lineup(rosters[t], slots, wk, LVq.get("frac", {}), t == me) if wk == now else best_lineup(rosters[t], slots, wk))
             pl = [rosters[t][i] for i in lu if i is not None]
             means = [(p["wk"].get(str(wk), 0.0), p["pos"], p["nfl"], p.get("ytag", "")) for p in pl]
             arr = draw(noise, rng, means, n, zero_now=(wk == now), tf=tf)
@@ -225,8 +278,7 @@ def season(L, noise, n=N, seed=7, rosters=None, lineups_override=None):
                 mu = np.array([max(x[0], 0.0) for x in means]) if means else np.zeros(0)
                 dev = ((arr - mu) * np.sqrt(fr)).sum(axis=1) if means else 0.0
                 left = float((mu * fr).sum())
-                if t in LV["left"]:
-                    left = LV["left"][t]     # Dom's game: Yahoo's live projection knows exactly who is left
+                # Dec 4: Yahoo's "points left" no longer overrides the experts (rule 10.2) - left = expert means x share still to play
                 score[t] = LV["pts"][t] + left + dev
             if t == me and wk == now: out["lineups"][wk] = [(slots[k], rosters[t][i]["name"] if i is not None else None) for k, i in enumerate(lu)]
         med = np.median(np.vstack([score[t] for t in teams]), axis=0) if L["cfg"]["median"] else None
