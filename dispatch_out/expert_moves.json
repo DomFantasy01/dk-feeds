@@ -1,11 +1,11 @@
 {
- "built": "Fri Dec 4 3:29 PM PT",
+ "built": "Fri Dec 4 3:49 PM PT",
  "week": 13,
  "panel": [
   "Ratcliffe",
   "Koerner"
  ],
- "now_read": "Fri Dec 4 2026 3:13 PM PT",
+ "now_read": "Fri Dec 4 2026 3:39 PM PT",
  "prev_pull_read": "Fri Dec 4 2026 11:36 AM PT",
  "last_week_read": "Week 12 final list",
  "yahoo_read": "Fri Dec 4 1:27 PM PT",
@@ -265,46 +265,10 @@
      }
     },
     {
-     "name": "Stefon Diggs",
-     "team": "Was",
-     "pos": "WR",
-     "slot": "W/R/T",
-     "rank_now": "WR 16",
-     "week": {
-      "now": 16.0,
-      "then": 21.5,
-      "d": 5.5,
-      "up": [
-       "Ratcliffe",
-       "Koerner"
-      ],
-      "down": [],
-      "per": {
-       "Ratcliffe": "23->17",
-       "Koerner": "20->15"
-      },
-      "then_s": "WR 22",
-      "now_s": "WR 16"
-     },
-     "pull": {
-      "now": 16.0,
-      "then": 16.0,
-      "d": 0.0,
-      "up": [],
-      "down": [],
-      "per": {
-       "Ratcliffe": "17->17",
-       "Koerner": "15->15"
-      },
-      "then_s": "WR 16",
-      "now_s": "WR 16"
-     }
-    },
-    {
      "name": "Chris Rodriguez Jr.",
      "team": "Jax",
      "pos": "RB",
-     "slot": "BN",
+     "slot": "W/R/T",
      "rank_now": "RB 29",
      "week": {
       "now": 28.5,
@@ -334,6 +298,42 @@
       },
       "then_s": "RB 29",
       "now_s": "RB 29"
+     }
+    },
+    {
+     "name": "Stefon Diggs",
+     "team": "Was",
+     "pos": "WR",
+     "slot": "BN",
+     "rank_now": "WR 16",
+     "week": {
+      "now": 16.0,
+      "then": 21.5,
+      "d": 5.5,
+      "up": [
+       "Ratcliffe",
+       "Koerner"
+      ],
+      "down": [],
+      "per": {
+       "Ratcliffe": "23->17",
+       "Koerner": "20->15"
+      },
+      "then_s": "WR 22",
+      "now_s": "WR 16"
+     },
+     "pull": {
+      "now": 16.0,
+      "then": 16.0,
+      "d": 0.0,
+      "up": [],
+      "down": [],
+      "per": {
+       "Ratcliffe": "17->17",
+       "Koerner": "15->15"
+      },
+      "then_s": "WR 16",
+      "now_s": "WR 16"
      }
     },
     {
@@ -455,14 +455,14 @@
     {
      "name": "Stefon Diggs",
      "d": 5.5,
-     "line": "Stefon Diggs (W/R/T): WR 22 \u2192 WR 16, up 6 spots since last week \u00b7 2 of 2 experts"
+     "line": "Stefon Diggs (BN): WR 22 \u2192 WR 16, up 6 spots since last week \u00b7 2 of 2 experts"
     }
    ],
    "sliding": [
     {
      "name": "Chris Rodriguez Jr.",
      "d": -16.5,
-     "line": "Chris Rodriguez Jr. (BN): RB 12 \u2192 RB 29, down 16 spots since last week \u00b7 2 of 2 experts"
+     "line": "Chris Rodriguez Jr. (W/R/T): RB 12 \u2192 RB 29, down 16 spots since last week \u00b7 2 of 2 experts"
     }
    ],
    "wire": [
@@ -731,22 +731,25 @@
      }
     },
     {
-     "name": "David Montgomery",
-     "team": "Hou",
+     "name": "Chris Rodriguez Jr.",
+     "team": "Jax",
      "pos": "RB",
      "slot": "W/R/T",
      "rank_now": "RB 29",
      "week": {
       "now": 28.5,
-      "then": 28.5,
-      "d": 0.0,
+      "then": 12.0,
+      "d": -16.5,
       "up": [],
-      "down": [],
+      "down": [
+       "Ratcliffe",
+       "Koerner"
+      ],
       "per": {
-       "Ratcliffe": "29->29",
-       "Koerner": "28->28"
+       "Ratcliffe": "15->26",
+       "Koerner": "9->31"
       },
-      "then_s": "RB 29",
+      "then_s": "RB 12",
       "now_s": "RB 29"
      },
      "pull": {
@@ -756,8 +759,8 @@
       "up": [],
       "down": [],
       "per": {
-       "Ratcliffe": "29->29",
-       "Koerner": "28->28"
+       "Ratcliffe": "26->26",
+       "Koerner": "31->31"
       },
       "then_s": "RB 29",
       "now_s": "RB 29"
@@ -797,6 +800,39 @@
       },
       "then_s": "QB 10",
       "now_s": "QB 10"
+     }
+    },
+    {
+     "name": "David Montgomery",
+     "team": "Hou",
+     "pos": "RB",
+     "slot": "BN",
+     "rank_now": "RB 29",
+     "week": {
+      "now": 28.5,
+      "then": 28.5,
+      "d": 0.0,
+      "up": [],
+      "down": [],
+      "per": {
+       "Ratcliffe": "29->29",
+       "Koerner": "28->28"
+      },
+      "then_s": "RB 29",
+      "now_s": "RB 29"
+     },
+     "pull": {
+      "now": 28.5,
+      "then": 28.5,
+      "d": 0.0,
+      "up": [],
+      "down": [],
+      "per": {
+       "Ratcliffe": "29->29",
+       "Koerner": "28->28"
+      },
+      "then_s": "RB 29",
+      "now_s": "RB 29"
      }
     },
     {
@@ -905,42 +941,6 @@
       "then_s": "RB 36",
       "now_s": "RB 36"
      }
-    },
-    {
-     "name": "Chris Rodriguez Jr.",
-     "team": "Jax",
-     "pos": "RB",
-     "slot": "BN",
-     "rank_now": "RB 29",
-     "week": {
-      "now": 28.5,
-      "then": 12.0,
-      "d": -16.5,
-      "up": [],
-      "down": [
-       "Ratcliffe",
-       "Koerner"
-      ],
-      "per": {
-       "Ratcliffe": "15->26",
-       "Koerner": "9->31"
-      },
-      "then_s": "RB 12",
-      "now_s": "RB 29"
-     },
-     "pull": {
-      "now": 28.5,
-      "then": 28.5,
-      "d": 0.0,
-      "up": [],
-      "down": [],
-      "per": {
-       "Ratcliffe": "26->26",
-       "Koerner": "31->31"
-      },
-      "then_s": "RB 29",
-      "now_s": "RB 29"
-     }
     }
    ],
    "rising": [
@@ -974,7 +974,7 @@
     {
      "name": "Chris Rodriguez Jr.",
      "d": -16.5,
-     "line": "Chris Rodriguez Jr. (BN): RB 12 \u2192 RB 29, down 16 spots since last week \u00b7 2 of 2 experts"
+     "line": "Chris Rodriguez Jr. (W/R/T): RB 12 \u2192 RB 29, down 16 spots since last week \u00b7 2 of 2 experts"
     }
    ],
    "wire": [
