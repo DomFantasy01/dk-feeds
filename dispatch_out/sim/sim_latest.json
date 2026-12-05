@@ -1,5 +1,5 @@
 {
- "run": "Sat Dec 5, 12:01 PM PT",
+ "run": "Sat Dec 5, 1:39 PM PT",
  "sims": 10000,
  "noise": {
   "QB": {
@@ -27,27 +27,27 @@
   "DKI": {
    "league": "DK I",
    "week": 13,
-   "standings_read": "Sat Dec 5 9:26 AM PT",
-   "week_win": 0.7381,
-   "playoff": 0.333,
-   "wins": 7.1647,
+   "standings_read": "Sat Dec 5 1:26 PM PT",
+   "week_win": 0.7076,
+   "playoff": 0.3129,
+   "wins": 7.1363,
    "first": 0.0,
    "opp": "JD",
    "scores": {
     "me": [
-     119.08397572658627,
-     149.4092796125655,
-     180.59939085872205
+     118.00955981574016,
+     148.2743085598481,
+     179.5562128480243
     ],
     "opp": [
-     100.07195207643547,
-     128.23922900001097,
-     158.25902212250227
+     101.7501528041719,
+     130.0419170218634,
+     160.21146751981496
     ]
    },
    "weeks": {
-    "13": 0.7381,
-    "14": 0.4266
+    "13": 0.7076,
+    "14": 0.4287
    },
    "swaps": [],
    "tests": [
@@ -57,9 +57,19 @@
      "nfl": "JAX",
      "acq": "Waivers, clears Dec 9",
      "drop": "Buccaneers",
-     "playoff": 0.3026,
-     "d_playoff": -0.030400000000000038,
-     "d_week": -0.12380000000000002
+     "playoff": 0.2778,
+     "d_playoff": -0.03510000000000002,
+     "d_week": -0.13460000000000005
+    },
+    {
+     "add": "CAR defense",
+     "pos": "DEF",
+     "nfl": "CAR",
+     "acq": "Free agent",
+     "drop": "Buccaneers",
+     "playoff": 0.2689,
+     "d_playoff": -0.04400000000000004,
+     "d_week": -0.13460000000000005
     },
     {
      "add": "Andre Szmyt",
@@ -67,9 +77,29 @@
      "nfl": "CLE",
      "acq": "Free agent",
      "drop": "George Pickens",
-     "playoff": 0.2622,
-     "d_playoff": -0.07080000000000003,
-     "d_week": -0.1654
+     "playoff": 0.2471,
+     "d_playoff": -0.06580000000000003,
+     "d_week": -0.1583
+    },
+    {
+     "add": "Tre Harris",
+     "pos": "WR",
+     "nfl": "LAC",
+     "acq": "Free agent",
+     "drop": "George Pickens",
+     "playoff": 0.2416,
+     "d_playoff": -0.0713,
+     "d_week": -0.1583
+    },
+    {
+     "add": "Jason Myers",
+     "pos": "K",
+     "nfl": "SEA",
+     "acq": "Free agent",
+     "drop": "George Pickens",
+     "playoff": 0.2416,
+     "d_playoff": -0.0713,
+     "d_week": -0.1583
     },
     {
      "add": "Chase McLaughlin",
@@ -77,19 +107,9 @@
      "nfl": "TB",
      "acq": "Waivers, clears Dec 6",
      "drop": "George Pickens",
-     "playoff": 0.2579,
-     "d_playoff": -0.0751,
-     "d_week": -0.1654
-    },
-    {
-     "add": "Joey Slye",
-     "pos": "K",
-     "nfl": "TEN",
-     "acq": "Free agent",
-     "drop": "George Pickens",
-     "playoff": 0.2579,
-     "d_playoff": -0.0751,
-     "d_week": -0.1654
+     "playoff": 0.2416,
+     "d_playoff": -0.0713,
+     "d_week": -0.1583
     },
     {
      "add": "Geno Smith",
@@ -97,9 +117,9 @@
      "nfl": "NYJ",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.2258,
-     "d_playoff": -0.10720000000000002,
-     "d_week": -0.2774
+     "playoff": 0.2132,
+     "d_playoff": -0.09970000000000001,
+     "d_week": -0.2696
     },
     {
      "add": "Jacoby Brissett",
@@ -107,9 +127,9 @@
      "nfl": "BAL",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.2148,
-     "d_playoff": -0.11820000000000003,
-     "d_week": -0.2774
+     "playoff": 0.2003,
+     "d_playoff": -0.1126,
+     "d_week": -0.2696
     },
     {
      "add": "Anthony Richardson",
@@ -117,9 +137,9 @@
      "nfl": "IND",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.2112,
-     "d_playoff": -0.12180000000000002,
-     "d_week": -0.2774
+     "playoff": 0.1994,
+     "d_playoff": -0.11350000000000002,
+     "d_week": -0.2696
     },
     {
      "add": "Cam Ward",
@@ -127,9 +147,9 @@
      "nfl": "TEN",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.2103,
-     "d_playoff": -0.12270000000000003,
-     "d_week": -0.2774
+     "playoff": 0.1969,
+     "d_playoff": -0.11600000000000002,
+     "d_week": -0.2696
     },
     {
      "add": "J.J. McCarthy",
@@ -137,9 +157,9 @@
      "nfl": "NYG",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.1838,
-     "d_playoff": -0.14920000000000003,
-     "d_week": -0.2774
+     "playoff": 0.1741,
+     "d_playoff": -0.1388,
+     "d_week": -0.2696
     },
     {
      "add": "Justin Herbert",
@@ -147,102 +167,82 @@
      "nfl": "LAC",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.1795,
-     "d_playoff": -0.15350000000000003,
-     "d_week": -0.2774
-    },
-    {
-     "add": "Tommy DeVito",
-     "pos": "QB",
-     "nfl": "NE",
-     "acq": "Free agent",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1514,
-     "d_playoff": -0.1816,
-     "d_week": -0.2774
-    },
-    {
-     "add": "Mason Rudolph",
-     "pos": "QB",
-     "nfl": "PIT",
-     "acq": "Free agent",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1488,
-     "d_playoff": -0.18420000000000003,
-     "d_week": -0.2774
+     "playoff": 0.1722,
+     "d_playoff": -0.14070000000000002,
+     "d_week": -0.2696
     }
    ],
    "table": [
     {
      "name": "DIKFORE",
      "playoff": 1.0,
-     "wins": 10.4561,
-     "first": 0.9036
+     "wins": 10.4135,
+     "first": 0.8959
     },
     {
      "name": "Punching Bag",
-     "playoff": 0.9997,
-     "wins": 8.8806,
-     "first": 0.0425
+     "playoff": 0.9995,
+     "wins": 8.8836,
+     "first": 0.0482
     },
     {
      "name": "Remember the Tutens",
-     "playoff": 0.9996,
-     "wins": 9.1967,
-     "first": 0.0393
+     "playoff": 0.9995,
+     "wins": 9.196,
+     "first": 0.0417
     },
     {
      "name": "JD",
-     "playoff": 0.9223,
-     "wins": 8.7892,
-     "first": 0.0058
+     "playoff": 0.9199,
+     "wins": 8.8094,
+     "first": 0.0059
     },
     {
      "name": "Mr. Rodgers\u2019 Neighborhood",
-     "playoff": 0.9203,
-     "wins": 7.9204,
-     "first": 0.0088
+     "playoff": 0.9154,
+     "wins": 7.9033,
+     "first": 0.0083
     },
     {
      "name": "World Of Pain",
-     "playoff": 0.6221,
-     "wins": 7.2495,
+     "playoff": 0.6331,
+     "wins": 7.2776,
      "first": 0.0
     },
     {
      "name": "Dark Knight I",
-     "playoff": 0.333,
-     "wins": 7.1647,
+     "playoff": 0.3129,
+     "wins": 7.1363,
      "first": 0.0
     },
     {
      "name": "Coin Toss Mike",
-     "playoff": 0.1398,
-     "wins": 6.6642,
+     "playoff": 0.1571,
+     "wins": 6.7086,
      "first": 0.0
     },
     {
      "name": "Kraft Beer & TDs",
-     "playoff": 0.063,
-     "wins": 6.0782,
+     "playoff": 0.0623,
+     "wins": 6.0822,
      "first": 0.0
     },
     {
      "name": "Rolling With Romo",
-     "playoff": 0.0002,
-     "wins": 5.7192,
+     "playoff": 0.0003,
+     "wins": 5.7485,
      "first": 0.0
     },
     {
      "name": "Raider nation",
      "playoff": 0.0,
-     "wins": 1.7185,
+     "wins": 1.714,
      "first": 0.0
     },
     {
      "name": "RoadDogg",
      "playoff": 0.0,
-     "wins": 4.1627,
+     "wins": 4.127,
      "first": 0.0
     }
    ]
@@ -250,38 +250,78 @@
   "DKII": {
    "league": "DK II",
    "week": 13,
-   "standings_read": "Sat Dec 5 9:26 AM PT",
-   "week_win": 0.6427,
+   "standings_read": "Sat Dec 5 1:26 PM PT",
+   "week_win": 0.6377,
    "playoff": 0.021,
-   "wins": 5.8958,
+   "wins": 5.888,
    "first": 0.0,
    "opp": "How \u2018Bout Them Points",
    "scores": {
     "me": [
-     124.78141562282153,
-     156.7022442690431,
-     190.97262883499405
+     121.95731584873774,
+     154.05369447018055,
+     188.33971137647296
     ],
     "opp": [
-     110.89029471598731,
-     144.50231817444046,
-     178.86721449062537
+     108.25638647095283,
+     142.02826998937388,
+     176.68975122737342
     ]
    },
    "weeks": {
-    "13": 0.6427,
-    "14": 0.2531
+    "13": 0.6377,
+    "14": 0.2503
    },
    "swaps": [],
    "tests": [
     {
-     "add": "Andre Szmyt",
-     "pos": "K",
-     "nfl": "CLE",
+     "add": "Anthony Richardson",
+     "pos": "QB",
+     "nfl": "IND",
+     "acq": "Free agent",
+     "drop": "J.J. McCarthy",
+     "playoff": 0.0284,
+     "d_playoff": 0.0074,
+     "d_week": 0.0
+    },
+    {
+     "add": "Jacoby Brissett",
+     "pos": "QB",
+     "nfl": "BAL",
+     "acq": "Free agent",
+     "drop": "J.J. McCarthy",
+     "playoff": 0.0282,
+     "d_playoff": 0.007199999999999998,
+     "d_week": 0.0
+    },
+    {
+     "add": "Germie Bernard",
+     "pos": "WR",
+     "nfl": "PIT",
+     "acq": "Free agent",
+     "drop": "Konata Mumpfield",
+     "playoff": 0.022,
+     "d_playoff": 0.0009999999999999974,
+     "d_week": 0.0016999999999999238
+    },
+    {
+     "add": "Jordan Addison",
+     "pos": "WR",
+     "nfl": "MIN",
+     "acq": "Free agent",
+     "drop": "Konata Mumpfield",
+     "playoff": 0.022,
+     "d_playoff": 0.0009999999999999974,
+     "d_week": 0.0016999999999999238
+    },
+    {
+     "add": "CHI defense",
+     "pos": "DEF",
+     "nfl": "CHI",
      "acq": "Free agent",
      "drop": "Jaguars",
-     "playoff": 0.019,
-     "d_playoff": -0.0020000000000000018,
+     "playoff": 0.0216,
+     "d_playoff": 0.0005999999999999998,
      "d_week": 0.0
     },
     {
@@ -290,28 +330,8 @@
      "nfl": "SF",
      "acq": "Free agent",
      "drop": "Emmett Johnson",
-     "playoff": 0.0187,
-     "d_playoff": -0.0023,
-     "d_week": 0.0
-    },
-    {
-     "add": "Joey Slye",
-     "pos": "K",
-     "nfl": "TEN",
-     "acq": "Free agent",
-     "drop": "Jaguars",
-     "playoff": 0.0185,
-     "d_playoff": -0.0025000000000000022,
-     "d_week": 0.0
-    },
-    {
-     "add": "Trey Smack",
-     "pos": "K",
-     "nfl": "GB",
-     "acq": "Free agent",
-     "drop": "Jaguars",
-     "playoff": 0.0185,
-     "d_playoff": -0.0025000000000000022,
+     "playoff": 0.02,
+     "d_playoff": -0.0010000000000000009,
      "d_week": 0.0
     },
     {
@@ -320,18 +340,38 @@
      "nfl": "SEA",
      "acq": "Free agent",
      "drop": "Jaguars",
-     "playoff": 0.0185,
-     "d_playoff": -0.0025000000000000022,
+     "playoff": 0.0196,
+     "d_playoff": -0.001400000000000002,
      "d_week": 0.0
     },
     {
-     "add": "Jake Elliott",
+     "add": "Andre Szmyt",
      "pos": "K",
-     "nfl": "PHI",
+     "nfl": "CLE",
      "acq": "Free agent",
      "drop": "Jaguars",
-     "playoff": 0.0185,
-     "d_playoff": -0.0025000000000000022,
+     "playoff": 0.0196,
+     "d_playoff": -0.001400000000000002,
+     "d_week": 0.0
+    },
+    {
+     "add": "Joey Slye",
+     "pos": "K",
+     "nfl": "TEN",
+     "acq": "Free agent",
+     "drop": "Jaguars",
+     "playoff": 0.0196,
+     "d_playoff": -0.001400000000000002,
+     "d_week": 0.0
+    },
+    {
+     "add": "Trey Smack",
+     "pos": "K",
+     "nfl": "GB",
+     "acq": "Free agent",
+     "drop": "Jaguars",
+     "playoff": 0.0196,
+     "d_playoff": -0.001400000000000002,
      "d_week": 0.0
     },
     {
@@ -340,132 +380,92 @@
      "nfl": "LA",
      "acq": "Waivers, clears Dec 9",
      "drop": "Jaguars",
-     "playoff": 0.0185,
-     "d_playoff": -0.0025000000000000022,
+     "playoff": 0.0196,
+     "d_playoff": -0.001400000000000002,
      "d_week": 0.0
     },
     {
-     "add": "Justin Tucker",
+     "add": "Jake Elliott",
      "pos": "K",
-     "nfl": "KC",
-     "acq": "Waivers, clears Dec 9",
-     "drop": "Jaguars",
-     "playoff": 0.0185,
-     "d_playoff": -0.0025000000000000022,
-     "d_week": 0.0
-    },
-    {
-     "add": "Cameron Dicker",
-     "pos": "K",
-     "nfl": "LAC",
+     "nfl": "PHI",
      "acq": "Free agent",
      "drop": "Jaguars",
-     "playoff": 0.0185,
-     "d_playoff": -0.0025000000000000022,
+     "playoff": 0.0196,
+     "d_playoff": -0.001400000000000002,
      "d_week": 0.0
-    },
-    {
-     "add": "Ryan Fitzgerald",
-     "pos": "K",
-     "nfl": "CAR",
-     "acq": "Free agent",
-     "drop": "Jaguars",
-     "playoff": 0.0185,
-     "d_playoff": -0.0025000000000000022,
-     "d_week": 0.0
-    },
-    {
-     "add": "Anthony Richardson",
-     "pos": "QB",
-     "nfl": "IND",
-     "acq": "Free agent",
-     "drop": "Sam Darnold",
-     "playoff": 0.0157,
-     "d_playoff": -0.005300000000000003,
-     "d_week": -0.22580000000000006
-    },
-    {
-     "add": "Jacoby Brissett",
-     "pos": "QB",
-     "nfl": "BAL",
-     "acq": "Free agent",
-     "drop": "Sam Darnold",
-     "playoff": 0.0152,
-     "d_playoff": -0.005800000000000001,
-     "d_week": -0.22580000000000006
     }
    ],
    "table": [
     {
      "name": "Daejon Love",
      "playoff": 1.0,
-     "wins": 12.2287,
-     "first": 0.9988
+     "wins": 12.2117,
+     "first": 0.9984
     },
     {
      "name": "Trophy Hunter \ud83c\udfc6",
      "playoff": 1.0,
-     "wins": 9.9819,
-     "first": 0.0012
+     "wins": 9.9737,
+     "first": 0.0016
     },
     {
      "name": "RAIDER FAN \u2620\ufe0f",
-     "playoff": 0.9836,
-     "wins": 8.7676,
+     "playoff": 0.9799,
+     "wins": 8.6608,
      "first": 0.0
     },
     {
      "name": "RFFR",
-     "playoff": 0.8878,
-     "wins": 7.453,
+     "playoff": 0.8919,
+     "wins": 7.4557,
      "first": 0.0
     },
     {
      "name": "Rated PG-18",
-     "playoff": 0.813,
-     "wins": 7.3858,
+     "playoff": 0.8198,
+     "wins": 7.3987,
      "first": 0.0
     },
     {
      "name": "Diddys Booty Butter",
-     "playoff": 0.7028,
-     "wins": 7.8629,
+     "playoff": 0.6524,
+     "wins": 7.7969,
      "first": 0.0
     },
     {
      "name": "How \u2018Bout Them Points",
-     "playoff": 0.5046,
-     "wins": 7.3271,
+     "playoff": 0.5265,
+     "wins": 7.3325,
      "first": 0.0
     },
     {
      "name": "FUCKING COWBOYS",
-     "playoff": 0.0557,
-     "wins": 6.2772,
+     "playoff": 0.0758,
+     "wins": 6.3846,
      "first": 0.0
     },
     {
      "name": "Hector Football",
-     "playoff": 0.0315,
-     "wins": 6.441,
+     "playoff": 0.0327,
+     "wins": 6.4541,
      "first": 0.0
     },
     {
      "name": "Dark Knight II",
      "playoff": 0.021,
-     "wins": 5.8958,
+     "wins": 5.888,
      "first": 0.0
     },
     {
      "name": "Rams house",
      "playoff": 0.0,
-     "wins": 2.2642,
+     "wins": 2.3408,
      "first": 0.0
     },
     {
      "name": "Ground Game evan",
      "playoff": 0.0,
-     "wins": 2.1148,
+     "wins": 2.1025,
      "first": 0.0
     }
    ]
@@ -473,37 +473,57 @@
   "DKIII": {
    "league": "DK III",
    "week": 13,
-   "standings_read": "Sat Dec 5 9:26 AM PT",
-   "week_win": 0.714,
-   "playoff": 0.2416,
-   "wins": 7.0611,
+   "standings_read": "Sat Dec 5 1:26 PM PT",
+   "week_win": 0.6818,
+   "playoff": 0.2467,
+   "wins": 7.0223,
    "first": 0.0,
    "opp": "And A Goedert To You Sir",
    "scores": {
     "me": [
-     97.23606846243192,
-     126.50868941922913,
-     157.83124320146266
+     95.69050881016908,
+     124.83092704327504,
+     156.11460475685755
     ],
     "opp": [
-     80.913829855092,
-     108.08957989266935,
-     138.62483656586116
+     82.15013702862252,
+     109.9323191389477,
+     139.66603014026822
     ]
    },
    "weeks": {
-    "13": 0.714,
-    "14": 0.3471
+    "13": 0.6818,
+    "14": 0.3405
    },
    "swaps": [],
    "tests": [
+    {
+     "add": "NYG defense",
+     "pos": "DEF",
+     "nfl": "NYG",
+     "acq": "Free agent",
+     "drop": "Steelers",
+     "playoff": 0.2471,
+     "d_playoff": 0.0003999999999999837,
+     "d_week": 0.0
+    },
+    {
+     "add": "WAS defense",
+     "pos": "DEF",
+     "nfl": "WAS",
+     "acq": "Free agent",
+     "drop": "Steelers",
+     "playoff": 0.2467,
+     "d_playoff": 0.0,
+     "d_week": 0.0
+    },
     {
      "add": "Darren Waller",
      "pos": "TE",
      "nfl": "CAR",
      "acq": "Free agent",
      "drop": "Colby Parkinson",
-     "playoff": 0.2416,
+     "playoff": 0.2467,
      "d_playoff": 0.0,
      "d_week": 0.0
     },
@@ -513,9 +533,39 @@
      "nfl": "LAC",
      "acq": "Free agent",
      "drop": "George Pickens",
-     "playoff": 0.1942,
-     "d_playoff": -0.0474,
-     "d_week": -0.15759999999999996
+     "playoff": 0.1955,
+     "d_playoff": -0.051199999999999996,
+     "d_week": -0.1582
+    },
+    {
+     "add": "Ted Hurst III",
+     "pos": "WR",
+     "nfl": "TB",
+     "acq": "Free agent",
+     "drop": "George Pickens",
+     "playoff": 0.1955,
+     "d_playoff": -0.051199999999999996,
+     "d_week": -0.1582
+    },
+    {
+     "add": "Pat Bryant",
+     "pos": "WR",
+     "nfl": "DEN",
+     "acq": "Free agent",
+     "drop": "George Pickens",
+     "playoff": 0.1955,
+     "d_playoff": -0.051199999999999996,
+     "d_week": -0.1582
+    },
+    {
+     "add": "Marvin Harrison Jr.",
+     "pos": "WR",
+     "nfl": "HOU",
+     "acq": "Free agent",
+     "drop": "George Pickens",
+     "playoff": 0.1955,
+     "d_playoff": -0.051199999999999996,
+     "d_week": -0.1582
     },
     {
      "add": "Geno Smith",
@@ -523,9 +573,9 @@
      "nfl": "NYJ",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.1719,
-     "d_playoff": -0.06970000000000001,
-     "d_week": -0.29
+     "playoff": 0.1772,
+     "d_playoff": -0.0695,
+     "d_week": -0.28719999999999996
     },
     {
      "add": "Jacoby Brissett",
@@ -533,9 +583,9 @@
      "nfl": "BAL",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.1626,
+     "playoff": 0.1677,
      "d_playoff": -0.07900000000000001,
-     "d_week": -0.29
+     "d_week": -0.28719999999999996
     },
     {
      "add": "Anthony Richardson",
@@ -543,9 +593,9 @@
      "nfl": "IND",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.16,
-     "d_playoff": -0.0816,
-     "d_week": -0.29
+     "playoff": 0.1652,
+     "d_playoff": -0.08149999999999999,
+     "d_week": -0.28719999999999996
     },
     {
      "add": "J.J. McCarthy",
@@ -553,9 +603,9 @@
      "nfl": "NYG",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.1347,
-     "d_playoff": -0.10690000000000002,
-     "d_week": -0.29
+     "playoff": 0.1428,
+     "d_playoff": -0.10389999999999999,
+     "d_week": -0.28719999999999996
     },
     {
      "add": "Michael Penix Jr.",
@@ -563,144 +613,94 @@
      "nfl": "ATL",
      "acq": "Free agent",
      "drop": "Jayden Daniels",
-     "playoff": 0.1186,
-     "d_playoff": -0.12300000000000001,
-     "d_week": -0.29
-    },
-    {
-     "add": "Tommy DeVito",
-     "pos": "QB",
-     "nfl": "NE",
-     "acq": "Free agent",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1061,
-     "d_playoff": -0.1355,
-     "d_week": -0.29
-    },
-    {
-     "add": "Mason Rudolph",
-     "pos": "QB",
-     "nfl": "PIT",
-     "acq": "Free agent",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1029,
-     "d_playoff": -0.1387,
-     "d_week": -0.29
-    },
-    {
-     "add": "Kyle McCord",
-     "pos": "QB",
-     "nfl": "MIA",
-     "acq": "Free agent",
-     "drop": "Jayden Daniels",
-     "playoff": 0.0896,
-     "d_playoff": -0.15200000000000002,
-     "d_week": -0.29
-    },
-    {
-     "add": "Mac Jones",
-     "pos": "QB",
-     "nfl": "SF",
-     "acq": "Free agent",
-     "drop": "Jayden Daniels",
-     "playoff": 0.0853,
-     "d_playoff": -0.1563,
-     "d_week": -0.29
-    },
-    {
-     "add": "Spencer Rattler",
-     "pos": "QB",
-     "nfl": "NO",
-     "acq": "Free agent",
-     "drop": "Jayden Daniels",
-     "playoff": 0.0764,
-     "d_playoff": -0.1652,
-     "d_week": -0.29
+     "playoff": 0.1237,
+     "d_playoff": -0.123,
+     "d_week": -0.28719999999999996
     }
    ],
    "table": [
     {
      "name": "The Deer Hunter Part Deux",
      "playoff": 1.0,
-     "wins": 9.8283,
-     "first": 0.2354
+     "wins": 9.8404,
+     "first": 0.2295
     },
     {
      "name": "Dominique by 6",
      "playoff": 1.0,
-     "wins": 10.9384,
-     "first": 0.7086
+     "wins": 10.9766,
+     "first": 0.7209
     },
     {
      "name": "Derek\u2019s Better Half",
      "playoff": 1.0,
-     "wins": 9.1305,
-     "first": 0.056
+     "wins": 9.1409,
+     "first": 0.0496
     },
     {
      "name": "Mr. Bobo",
-     "playoff": 0.9298,
-     "wins": 7.771,
+     "playoff": 0.9335,
+     "wins": 7.7831,
      "first": 0.0
     },
     {
      "name": "Rushin Roulette \ud83c\udfc8",
-     "playoff": 0.8279,
-     "wins": 7.3767,
+     "playoff": 0.7808,
+     "wins": 7.2685,
      "first": 0.0
     },
     {
      "name": "Maly\u2019s Better Half",
-     "playoff": 0.6638,
-     "wins": 7.2003,
+     "playoff": 0.687,
+     "wins": 7.1952,
      "first": 0.0
     },
     {
      "name": "Dark Knight III",
-     "playoff": 0.2416,
-     "wins": 7.0611,
+     "playoff": 0.2467,
+     "wins": 7.0223,
      "first": 0.0
     },
     {
      "name": "Mrs. Bobo",
-     "playoff": 0.2305,
-     "wins": 7.079,
+     "playoff": 0.2218,
+     "wins": 7.0389,
      "first": 0.0
     },
     {
      "name": "Dawg Pound Eric",
-     "playoff": 0.1032,
-     "wins": 6.5575,
-     "first": 0.0
-    },
-    {
-     "name": "Beachmom's Bench",
-     "playoff": 0.0018,
-     "wins": 5.6102,
+     "playoff": 0.1242,
+     "wins": 6.5526,
      "first": 0.0
     },
     {
      "name": "And A Goedert To You Sir",
-     "playoff": 0.0012,
-     "wins": 5.6593,
+     "playoff": 0.0031,
+     "wins": 5.6893,
+     "first": 0.0
+    },
+    {
+     "name": "Beachmom's Bench",
+     "playoff": 0.0024,
+     "wins": 5.592,
      "first": 0.0
     },
     {
      "name": "Bad and Bougie 2.0",
-     "playoff": 0.0002,
-     "wins": 5.4361,
+     "playoff": 0.0005,
+     "wins": 5.4893,
      "first": 0.0
     },
     {
      "name": "Benchdad's Beach",
      "playoff": 0.0,
-     "wins": 4.5149,
+     "wins": 4.4728,
      "first": 0.0
     },
     {
      "name": "Press Coverage steph",
      "playoff": 0.0,
-     "wins": 3.8367,
+     "wins": 3.9381,
      "first": 0.0
     }
    ]
@@ -708,26 +708,26 @@
   "DKIV": {
    "league": "DK IV",
    "week": 13,
-   "standings_read": "Sat Dec 5 9:26 AM PT",
-   "week_win": 0.547,
-   "playoff": 0.9894,
-   "wins": 16.8218,
-   "first": 0.0078,
+   "standings_read": "Sat Dec 5 1:26 PM PT",
+   "week_win": 0.6105,
+   "playoff": 0.9916,
+   "wins": 16.9328,
+   "first": 0.0068,
    "opp": "Team Other",
    "scores": {
     "me": [
-     126.15239236091871,
-     158.3912092502208,
-     192.06190650344809
+     126.46068210937057,
+     159.04419481000934,
+     193.00914974289842
     ],
     "opp": [
-     121.09856262423956,
-     154.24103136685983,
-     188.77074582478147
+     116.36829329802406,
+     149.45135234781725,
+     184.0271579117051
     ]
    },
    "weeks": {
-    "13": 0.547,
+    "13": 0.6105,
     "14": 0.7153
    },
    "swaps": [],
@@ -738,8 +738,8 @@
      "nfl": "CLE",
      "acq": "Free agent",
      "drop": "Rams",
-     "playoff": 0.99,
-     "d_playoff": 0.0006000000000000449,
+     "playoff": 0.992,
+     "d_playoff": 0.00039999999999995595,
      "d_week": 0.0
     },
     {
@@ -748,37 +748,17 @@
      "nfl": "DET",
      "acq": "Free agent",
      "drop": "Rams",
-     "playoff": 0.9899,
-     "d_playoff": 0.000500000000000056,
+     "playoff": 0.9917,
+     "d_playoff": 9.999999999998899e-05,
      "d_week": 0.0
     },
     {
-     "add": "Joey Slye",
-     "pos": "K",
-     "nfl": "TEN",
+     "add": "Keenan Allen",
+     "pos": "WR",
+     "nfl": "SF",
      "acq": "Free agent",
-     "drop": "Rams",
-     "playoff": 0.9894,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Wil Lutz",
-     "pos": "K",
-     "nfl": "DEN",
-     "acq": "Free agent",
-     "drop": "Rams",
-     "playoff": 0.9894,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Trey Smack",
-     "pos": "K",
-     "nfl": "GB",
-     "acq": "Free agent",
-     "drop": "Rams",
-     "playoff": 0.9894,
+     "drop": "DK Metcalf",
+     "playoff": 0.9916,
      "d_playoff": 0.0,
      "d_week": 0.0
     },
@@ -788,59 +768,79 @@
      "nfl": "SEA",
      "acq": "Free agent",
      "drop": "Rams",
-     "playoff": 0.9894,
+     "playoff": 0.9916,
      "d_playoff": 0.0,
      "d_week": 0.0
     },
     {
-     "add": "Keenan Allen",
-     "pos": "WR",
-     "nfl": "SF",
-     "acq": "Free agent",
-     "drop": "DK Metcalf",
-     "playoff": 0.9894,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Jake Elliott",
+     "add": "Joey Slye",
      "pos": "K",
-     "nfl": "PHI",
+     "nfl": "TEN",
      "acq": "Free agent",
      "drop": "Rams",
-     "playoff": 0.9894,
+     "playoff": 0.9916,
      "d_playoff": 0.0,
      "d_week": 0.0
     },
     {
-     "add": "Brandon McManus",
-     "pos": "K",
-     "nfl": "LA",
-     "acq": "Waivers, clears Dec 9",
-     "drop": "Rams",
-     "playoff": 0.9894,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Justin Tucker",
-     "pos": "K",
-     "nfl": "KC",
-     "acq": "Waivers, clears Dec 9",
-     "drop": "Rams",
-     "playoff": 0.9894,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Tommy DeVito",
-     "pos": "QB",
-     "nfl": "NE",
+     "add": "Dylan Sampson",
+     "pos": "RB",
+     "nfl": "CLE",
      "acq": "Free agent",
-     "drop": "Dak Prescott",
-     "playoff": 0.9746,
-     "d_playoff": -0.014799999999999924,
-     "d_week": -0.24300000000000005
+     "drop": "Ollie Gordon II",
+     "playoff": 0.9916,
+     "d_playoff": 0.0,
+     "d_week": 0.0
+    },
+    {
+     "add": "Wil Lutz",
+     "pos": "K",
+     "nfl": "DEN",
+     "acq": "Free agent",
+     "drop": "Rams",
+     "playoff": 0.9916,
+     "d_playoff": 0.0,
+     "d_week": 0.0
+    },
+    {
+     "add": "Rico Dowdle",
+     "pos": "RB",
+     "nfl": "PIT",
+     "acq": "Waivers, clears Dec 7",
+     "drop": "Ollie Gordon II",
+     "playoff": 0.9916,
+     "d_playoff": 0.0,
+     "d_week": 0.0
+    },
+    {
+     "add": "Trey Smack",
+     "pos": "K",
+     "nfl": "GB",
+     "acq": "Free agent",
+     "drop": "Rams",
+     "playoff": 0.9916,
+     "d_playoff": 0.0,
+     "d_week": 0.0
+    },
+    {
+     "add": "Dalton Schultz",
+     "pos": "TE",
+     "nfl": "HOU",
+     "acq": "Free agent",
+     "drop": "Travis Kelce",
+     "playoff": 0.9882,
+     "d_playoff": -0.0034000000000000696,
+     "d_week": 0.0
+    },
+    {
+     "add": "Kyle Pitts",
+     "pos": "TE",
+     "nfl": "ATL",
+     "acq": "Free agent",
+     "drop": "Travis Kelce",
+     "playoff": 0.9866,
+     "d_playoff": -0.0050000000000000044,
+     "d_week": 0.0
     },
     {
      "add": "Jacoby Brissett",
@@ -848,70 +848,70 @@
      "nfl": "BAL",
      "acq": "Free agent",
      "drop": "Dak Prescott",
-     "playoff": 0.9746,
-     "d_playoff": -0.014799999999999924,
-     "d_week": -0.24300000000000005
+     "playoff": 0.9784,
+     "d_playoff": -0.01319999999999999,
+     "d_week": -0.23970000000000002
     }
    ],
    "table": [
     {
      "name": "Brad's Ballers",
      "playoff": 1.0,
-     "wins": 19.9428,
-     "first": 0.8865
+     "wins": 20.0081,
+     "first": 0.8784
     },
     {
      "name": "Dream Killers",
      "playoff": 1.0,
-     "wins": 17.7409,
-     "first": 0.094
+     "wins": 17.8651,
+     "first": 0.1033
     },
     {
      "name": "Mr. Irrelevant",
-     "playoff": 0.9959,
-     "wins": 16.4126,
-     "first": 0.0106
+     "playoff": 0.9953,
+     "wins": 16.4706,
+     "first": 0.0105
     },
     {
      "name": "Dark Knight IV",
-     "playoff": 0.9894,
-     "wins": 16.8218,
-     "first": 0.0078
+     "playoff": 0.9916,
+     "wins": 16.9328,
+     "first": 0.0068
     },
     {
      "name": "Team Other",
-     "playoff": 0.8907,
-     "wins": 15.806,
-     "first": 0.0011
+     "playoff": 0.8771,
+     "wins": 15.7176,
+     "first": 0.001
     },
     {
      "name": "Alan's Team",
-     "playoff": 0.8031,
-     "wins": 14.6995,
+     "playoff": 0.8061,
+     "wins": 14.7131,
      "first": 0.0
     },
     {
      "name": "Fly Eagles Fly",
-     "playoff": 0.2733,
-     "wins": 13.5786,
+     "playoff": 0.2902,
+     "wins": 13.5857,
      "first": 0.0
     },
     {
      "name": "Killer Ko-Gees",
-     "playoff": 0.0476,
-     "wins": 11.7067,
+     "playoff": 0.0397,
+     "wins": 11.6251,
      "first": 0.0
     },
     {
      "name": "Lin's Team \ud83c\udfc8",
      "playoff": 0.0,
-     "wins": 7.1586,
+     "wins": 6.9677,
      "first": 0.0
     },
     {
      "name": "Bad and Boujee",
      "playoff": 0.0,
-     "wins": 6.1325,
+     "wins": 6.1142,
      "first": 0.0
     }
    ]
