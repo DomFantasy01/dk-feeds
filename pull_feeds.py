@@ -366,6 +366,25 @@ def weather():
                 out.append({**PREV[g['game_id']], 'note': 'this pull timed out - last good forecast kept'}); continue
             problems.append(f"{g['game_id']}: {type(e).__name__}: {e}"[:200])
             out.append({**row, 'weather': 'PULL FAILED'})
+    # Dec 5 (Dom: "if the weather changes ... excellent idea ... it may affect my opponent"): compare each outdoor game's passing hit
+    # (same formula as the simulator) with the last pull; a move of 5+ points (e.g. calm -> 40 mph gusts) is logged to
+    # weather_changes.json (kept 48 h) for the game-day weather alert, which maps it to Dom's and his opponents' players.
+    def _hit(x):
+        if 'gust_mph_max' not in x or x.get('roof') != 'outdoors': return None
+        return min(.20, .004 * max(0.0, float(x.get('gust_mph_max') or 0) - 20) + .01 * min(float(x.get('precip_in_total_mm') or 0), 10.0))
+    try: _old = {x['game_id']: x for x in json.load(open(os.path.join(MAIN, 'weather.json'))).get('games', [])}
+    except Exception: _old = {}
+    try: _chg = [c for c in json.load(open(os.path.join(MAIN, 'weather_changes.json'))).get('changes', [])
+                 if (NOW - dt.datetime.fromisoformat(c['at'])).total_seconds() < 48 * 3600]
+    except Exception: _chg = []
+    for x in out:
+        a, b = _hit(_old.get(x['game_id'], {})), _hit(x)
+        if a is None or b is None or abs(b - a) < .05: continue
+        _chg.append({'at': NOW.isoformat(timespec='seconds'), 'game_id': x['game_id'], 'kickoff_utc': x.get('kickoff_utc'),
+                     'pass_before': round(1 - a, 3), 'pass_now': round(1 - b, 3), 'worse': b > a,
+                     'before': {k: _old[x['game_id']].get(k) for k in ('gust_mph_max', 'rain_chance_max', 'precip_in_total_mm', 'source')},
+                     'now': {k: x.get(k) for k in ('gust_mph_max', 'rain_chance_max', 'precip_in_total_mm', 'source')}})
+    write('weather_changes.json', {'pulled_utc': NOW.isoformat(timespec='seconds'), 'rule': 'passing hit moved 5+ points since the previous pull', 'changes': _chg})
     write('weather.json', {'pulled_utc': NOW.isoformat(timespec='seconds'), 'source_first': 'Kevin Roth (MySportsWeather)', 'roth_games': sum(1 for o in out if o.get('source', '').startswith('Kevin Roth')), 'roth_errors': ROTH_ERR[:20], 'games': out})
     pulled = sum(1 for o in out if 'wind_mph_max' in o)
     need = sum(1 for o in out if o.get('weather') != 'indoors — not pulled')
