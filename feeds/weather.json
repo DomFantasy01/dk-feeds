@@ -1,12 +1,11 @@
 {
- "pulled_utc": "2026-12-05T20:12:26+00:00",
+ "pulled_utc": "2026-12-05T21:04:17+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
- "roth_games": 11,
+ "roth_games": 12,
  "roth_errors": [
-  "/nfl/2026-12-10/min-ne: page read but table not found (24787 bytes; precip=True wind=True gusts=False; sample='Precipitation chance\", \"value\": \"71%\" } ] } {\"@context\":\"https://schema.org\",\"@t')",
   "/nfl/2026-12-13/tb-bal: page read but table not found (16300 bytes; precip=False wind=False gusts=False; sample=' ')",
   "/nfl/2026-12-13/no-car: page read but table not found (16301 bytes; precip=False wind=False gusts=False; sample=' ')",
-  "/nfl/2026-12-13/kc-cin: page read but table not found (16288 bytes; precip=False wind=False gusts=False; sample=' ')",
+  "/nfl/2026-12-13/kc-cin: page read but table not found (16271 bytes; precip=False wind=False gusts=False; sample=' ')",
   "nfl/2026-12-13/atl-cle: page read but table not found (16270 bytes; precip=False wind=False gusts=False; sample=' ')",
   "nfl/2026-12-13/chi-mia: page read but table not found (16241 bytes; precip=False wind=False gusts=False; sample=' ')",
   "nfl/2026-12-13/den-nyj: page read but table not found (16234 bytes; precip=False wind=False gusts=False; sample=' ')",
@@ -128,9 +127,9 @@
    "roth_url": "https://mysportsweather.com/nfl/2026-12-06/was-ten",
    "wind_mph_max": 15,
    "gust_mph_max": 29,
-   "rain_chance_max": 94,
-   "rain_chance_avg": 80,
-   "precip_in_total_mm": 6.4,
+   "rain_chance_max": 95,
+   "rain_chance_avg": 72,
+   "precip_in_total_mm": 5.7,
    "precip_est": true,
    "kickoff_utc": "2026-12-06T18:00+00:00",
    "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
@@ -240,14 +239,16 @@
    "stadium": "Gillette Stadium",
    "roof": "outdoors",
    "roof_note": null,
-   "resolved_place": "Foxborough, Massachusetts, US",
-   "temp_f_min": 40.0,
-   "wind_mph_max": 8.0,
-   "gust_mph_max": 24.2,
-   "rain_chance_max": 28,
-   "precip_in_total_mm": 0.8,
+   "source": "Kevin Roth (MySportsWeather, NWS)",
+   "roth_url": "https://mysportsweather.com/nfl/2026-12-10/min-ne",
+   "wind_mph_max": 3,
+   "gust_mph_max": 10,
+   "rain_chance_max": 32,
+   "rain_chance_avg": 30,
+   "precip_in_total_mm": 2.4,
+   "precip_est": true,
    "kickoff_utc": "2026-12-11T01:15+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
   },
   {
    "game_id": "2026_14_TB_BAL",
@@ -260,7 +261,7 @@
    "temp_f_min": 55.5,
    "wind_mph_max": 11.9,
    "gust_mph_max": 28.4,
-   "rain_chance_max": 12,
+   "rain_chance_max": 15,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -276,7 +277,7 @@
    "temp_f_min": 55.6,
    "wind_mph_max": 7.6,
    "gust_mph_max": 17.0,
-   "rain_chance_max": 13,
+   "rain_chance_max": 22,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -292,7 +293,7 @@
    "temp_f_min": 45.8,
    "wind_mph_max": 5.5,
    "gust_mph_max": 8.1,
-   "rain_chance_max": 16,
+   "rain_chance_max": 28,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -308,7 +309,7 @@
    "temp_f_min": 42.6,
    "wind_mph_max": 14.0,
    "gust_mph_max": 20.6,
-   "rain_chance_max": 11,
+   "rain_chance_max": 24,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -332,7 +333,7 @@
    "temp_f_min": 80.8,
    "wind_mph_max": 17.6,
    "gust_mph_max": 23.0,
-   "rain_chance_max": 34,
+   "rain_chance_max": 30,
    "precip_in_total_mm": 0.4,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -348,7 +349,7 @@
    "temp_f_min": 54.0,
    "wind_mph_max": 12.1,
    "gust_mph_max": 31.3,
-   "rain_chance_max": 9,
+   "rain_chance_max": 10,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -364,7 +365,7 @@
    "temp_f_min": 54.1,
    "wind_mph_max": 13.7,
    "gust_mph_max": 35.3,
-   "rain_chance_max": 11,
+   "rain_chance_max": 13,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -380,7 +381,7 @@
    "temp_f_min": 55.3,
    "wind_mph_max": 13.0,
    "gust_mph_max": 34.0,
-   "rain_chance_max": 10,
+   "rain_chance_max": 14,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -404,7 +405,7 @@
    "temp_f_min": 45.5,
    "wind_mph_max": 5.1,
    "gust_mph_max": 20.6,
-   "rain_chance_max": 44,
+   "rain_chance_max": 45,
    "precip_in_total_mm": 1.2,
    "kickoff_utc": "2026-12-13T21:25+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -420,7 +421,7 @@
    "temp_f_min": 60.3,
    "wind_mph_max": 4.7,
    "gust_mph_max": 7.4,
-   "rain_chance_max": 2,
+   "rain_chance_max": 1,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T21:25+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -436,7 +437,7 @@
    "temp_f_min": 34.5,
    "wind_mph_max": 9.5,
    "gust_mph_max": 23.5,
-   "rain_chance_max": 3,
+   "rain_chance_max": 5,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-14T01:20+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
