@@ -283,6 +283,33 @@ PLACE = {'Lambeau Field':'Green Bay','Gillette Stadium':'Foxborough','MetLife St
  'Tottenham Hotspur Stadium':'London','Wembley Stadium':'London',
  # Oct 16 (Dom): nflverse still files some games under old or short names
  'Reliant Stadium':'Houston','Bernabeu':'Madrid','Estadio Banorte':'Mexico City','Maracana Stadium':'Rio de Janeiro'}
+
+# Dec 5 2026 (Dom, after Dr. Roto recommended him on SiriusXM: "let's use it ... put it in first place"): KEVIN ROTH, sports
+# meteorologist (MySportsWeather, NWS hourly data, updated every 25 min until an hour before kickoff) is the FIRST weather source.
+# Each game page lists hourly PRECIP %, WIND and GUSTS from an hour before kickoff; we take kickoff to +3 h. He gives rain CHANCE,
+# not an amount, so the rain amount the models use is estimated as 8 mm x the average chance in the window (precip_est=True).
+# Open-Meteo stays only as the fallback when his page for a game can't be read.
+ROTH_ALIAS = {'LA': ['lar', 'la'], 'LV': ['lv', 'lvr'], 'JAX': ['jax', 'jac'], 'WAS': ['was', 'wsh']}
+def roth(g):
+    a, h = g['away_team'], g['home_team']
+    for aa in ROTH_ALIAS.get(a, [a.lower()]):
+        for hh in ROTH_ALIAS.get(h, [h.lower()]):
+            url = f"https://mysportsweather.com/nfl/{g['gameday']}/{aa}-{hh}"
+            try: page = get(url, timeout=25, tries=2).decode('utf-8', 'ignore')
+            except Exception: continue
+            txt = _re.sub(r'\s+', ' ', _html.unescape(_re.sub(r'<[^>]+>', ' ', page)))
+            def row(lab, unit):
+                m = _re.search(lab + r'((?:\s+\d+' + unit + r')+)', txt)
+                return [int(x) for x in _re.findall(r'(\d+)' + unit, m.group(1))] if m else None
+            pr, wi, gu = row('PRECIP', '%'), row('WIND', ' mph'), row('GUSTS', ' mph')
+            if not (pr and wi and gu): continue
+            win = slice(1, 5) if len(pr) >= 5 else slice(0, len(pr))     # columns start an hour before kickoff
+            P, Wd, G = pr[win], wi[win], gu[win]
+            avg = sum(P) / len(P) / 100.0
+            return {'source': 'Kevin Roth (MySportsWeather, NWS)', 'roth_url': url, 'wind_mph_max': max(Wd), 'gust_mph_max': max(G),
+                    'rain_chance_max': max(P), 'rain_chance_avg': round(avg * 100), 'precip_in_total_mm': round(8 * avg, 1), 'precip_est': True}
+    return None
+
 def weather():
     try:
         games = list(csv.DictReader(io.StringIO(get('https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv', 60).decode())))
@@ -307,6 +334,12 @@ def weather():
         row = {'game_id': g['game_id'], 'gameday': g['gameday'], 'kick_et': g['gametime'], 'stadium': g['stadium'], 'roof': roof}
         if roof in ('dome', 'closed'):
             out.append({**row, 'weather': 'indoors — not pulled'}); continue
+        try: R = roth(g)
+        except Exception: R = None
+        if R:
+            kick = dt.datetime.fromisoformat(g['gameday'] + 'T' + g['gametime']).replace(tzinfo=ZoneInfo('America/New_York')).astimezone(dt.timezone.utc)
+            out.append({**row, 'roof_note': ('retractable — roof may be closed' if roof=='retractable/unknown' else None), **R,
+                        'kickoff_utc': kick.isoformat(timespec='minutes'), 'note': 'Kevin Roth hourly NWS forecast, kickoff to +3h'}); continue
         q = PLACE.get(g['stadium'])
         if not q:
             problems.append(f"{g['game_id']}: no location on file for {g['stadium']}")
@@ -332,7 +365,7 @@ def weather():
                 out.append({**PREV[g['game_id']], 'note': 'this pull timed out - last good forecast kept'}); continue
             problems.append(f"{g['game_id']}: {type(e).__name__}: {e}"[:200])
             out.append({**row, 'weather': 'PULL FAILED'})
-    write('weather.json', {'pulled_utc': NOW.isoformat(timespec='seconds'), 'games': out})
+    write('weather.json', {'pulled_utc': NOW.isoformat(timespec='seconds'), 'source_first': 'Kevin Roth (MySportsWeather)', 'roth_games': sum(1 for o in out if o.get('source', '').startswith('Kevin Roth')), 'games': out})
     pulled = sum(1 for o in out if 'wind_mph_max' in o)
     need = sum(1 for o in out if o.get('weather') != 'indoors — not pulled')
     mark('weather', pulled == need and need > 0 or (need == 0 and len(out) > 0),
