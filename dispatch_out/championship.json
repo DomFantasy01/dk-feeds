@@ -1,16 +1,16 @@
 {
- "built": "Fri Dec 04 2026 08:00 PM PT",
+ "built": "Fri Dec 04 2026 09:36 PM PT",
  "sims": 6000,
  "leagues": {
   "DK I": {
    "week": 13,
-   "built": "Fri Dec 04 2026 08:00 PM PT",
-   "standings": "Fri Dec 4 6:26 PM PT",
+   "built": "Fri Dec 04 2026 09:36 PM PT",
+   "standings": "Fri Dec 4 9:26 PM PT",
    "base": {
-    "wins": 7.11,
+    "wins": 7.1,
     "playoff": 0.295,
-    "title": 0.0232,
-    "final": 0.052,
+    "title": 0.023,
+    "final": 0.051,
     "semis": 0.166,
     "seed": 7,
     "seeds": [
@@ -19,10 +19,10 @@
      0.0,
      0.0012,
      0.0955,
-     0.1987,
-     0.2565,
-     0.2458,
-     0.1842,
+     0.1985,
+     0.2558,
+     0.246,
+     0.1848,
      0.0182,
      0.0,
      0.0
@@ -32,8 +32,8 @@
    "funnel": {
     "playoff": 0.295,
     "semis": 0.166,
-    "final": 0.052,
-    "title": 0.0232
+    "final": 0.051,
+    "title": 0.023
    },
    "wins_hist": [
     0,
@@ -42,8 +42,8 @@
     0,
     0,
     0,
-    999,
-    3370,
+    1003,
+    3366,
     1631,
     0,
     0,
@@ -56,7 +56,7 @@
     {
      "team": "Punching Bag",
      "playoff": 1.0,
-     "title": 0.2222,
+     "title": 0.222,
      "me": false,
      "left": false,
      "rec": "8-4"
@@ -80,7 +80,7 @@
     {
      "team": "JD",
      "playoff": 0.939,
-     "title": 0.071,
+     "title": 0.0712,
      "me": false,
      "left": true,
      "rec": "8-4"
@@ -104,7 +104,7 @@
     {
      "team": "Dark Knight I",
      "playoff": 0.295,
-     "title": 0.0232,
+     "title": 0.023,
      "me": true,
      "left": false,
      "rec": "6-6"
@@ -120,7 +120,7 @@
     {
      "team": "Kraft Beer & TDs",
      "playoff": 0.048,
-     "title": 0.0057,
+     "title": 0.0058,
      "me": false,
      "left": true,
      "rec": "5-7"
@@ -155,7 +155,7 @@
    "rec_now": "6-6",
    "line": {
     "median": 7.0,
-    "reach": 0.834,
+    "reach": 0.833,
     "dist": [
      0,
      0,
@@ -178,14 +178,14 @@
     {
      "wk": 13,
      "opp": "JD",
-     "win": 0.732,
+     "win": 0.731,
      "cum": 6.73
     },
     {
      "wk": 14,
      "opp": "Kraft Beer & TDs",
      "win": 0.373,
-     "cum": 7.11
+     "cum": 7.1
     }
    ],
    "protected": [],
@@ -193,7 +193,7 @@
     {
      "wk": 13,
      "opp": "JD",
-     "win": 0.732,
+     "win": 0.731,
      "po_w": 0.393,
      "po_l": 0.028,
      "ti_w": 0.031,
@@ -204,7 +204,7 @@
      "opp": "Kraft Beer & TDs",
      "win": 0.373,
      "po_w": 0.718,
-     "po_l": 0.044,
+     "po_l": 0.043,
      "ti_w": 0.055,
      "ti_l": 0.004
     }
@@ -259,7 +259,7 @@
      "wk": 13,
      "opp": "JD",
      "opp_rec": "8-4",
-     "win": 0.732,
+     "win": 0.731,
      "me": [
       [
        "QB",
@@ -523,7 +523,7 @@
     {
      "wk": 13,
      "opp": "JD",
-     "win": 0.732
+     "win": 0.731
     },
     {
      "wk": 14,
@@ -598,7 +598,7 @@
      "name": "Stefon Diggs",
      "pos": "WR",
      "d_playoff": -0.03,
-     "d_title": -0.0023,
+     "d_title": -0.0022,
      "d_wins": -0.04,
      "role": "starts for you in Weeks 14, 15; would start for 7 rivals (JD, DIKFORE, Rolling With Romo)",
      "starts": [
@@ -616,23 +616,10 @@
      ]
     },
     {
-     "name": "Jaguars",
-     "pos": "DEF",
-     "d_playoff": -0.023,
-     "d_title": -0.003,
-     "d_wins": -0.03,
-     "role": "backup defense behind Buccaneers; starts for you in Weeks 14, 17",
-     "starts": [
-      14,
-      17
-     ],
-     "helps": []
-    },
-    {
      "name": "Kaelon Black",
      "pos": "RB",
      "d_playoff": -0.021,
-     "d_title": -0.0043,
+     "d_title": -0.0042,
      "d_wins": -0.02,
      "role": "handcuff to Christian McCaffrey; starts for you in Weeks 14, 15, 17; would start for 4 rivals (Punching Bag, Raider nation, RoadDogg)",
      "starts": [
@@ -648,10 +635,23 @@
      ]
     },
     {
+     "name": "Jaguars",
+     "pos": "DEF",
+     "d_playoff": -0.022,
+     "d_title": -0.0028,
+     "d_wins": -0.03,
+     "role": "backup defense behind Buccaneers; starts for you in Weeks 14, 17",
+     "starts": [
+      14,
+      17
+     ],
+     "helps": []
+    },
+    {
      "name": "Tyler Shough",
      "pos": "QB",
      "d_playoff": 0.0,
-     "d_title": -0.0043,
+     "d_title": -0.0042,
      "d_wins": 0.0,
      "role": "backup QB behind Jayden Daniels; starts for you in Weeks 16, 17; would start for 3 rivals (Raider nation, Coin Toss Mike, Remember the Tutens)",
      "starts": [
@@ -687,10 +687,10 @@
      "acq": "Free agent",
      "drop": "Chris Rodriguez Jr.",
      "before": {
-      "wins": 7.11,
+      "wins": 7.1,
       "playoff": 0.295,
-      "title": 0.0232,
-      "final": 0.052,
+      "title": 0.023,
+      "final": 0.051,
       "semis": 0.166,
       "seed": 7,
       "seeds": [
@@ -699,10 +699,10 @@
        0.0,
        0.0012,
        0.0955,
-       0.1987,
-       0.2565,
-       0.2458,
-       0.1842,
+       0.1985,
+       0.2558,
+       0.246,
+       0.1848,
        0.0182,
        0.0,
        0.0
@@ -711,10 +711,10 @@
      },
      "after": {
       "wins": 7.15,
-      "playoff": 0.327,
+      "playoff": 0.326,
       "title": 0.0318,
       "final": 0.064,
-      "semis": 0.188,
+      "semis": 0.187,
       "seed": 7,
       "seeds": [
        0.0,
@@ -722,11 +722,11 @@
        0.0,
        0.0012,
        0.1087,
-       0.2167,
-       0.2463,
-       0.2333,
-       0.1772,
-       0.0167,
+       0.2163,
+       0.2462,
+       0.2332,
+       0.1777,
+       0.0168,
        0.0,
        0.0
       ],
@@ -734,7 +734,7 @@
      },
      "d_wins": 0.04,
      "d_playoff": 0.031,
-     "d_title": 0.0087,
+     "d_title": 0.0088,
      "pts_total": 5.6,
      "pts_per_game": 1.4,
      "games_used": 4,
@@ -745,9 +745,9 @@
       0,
       0,
       0,
-      956,
+      958,
       3197,
-      1847,
+      1845,
       0,
       0,
       0,
@@ -765,95 +765,7 @@
       "rival_pts": 27.8,
       "rival_playoff": 0.0,
       "my_playoff": 0.006,
-      "my_title": -0.0017
-     }
-    },
-    {
-     "add": "Andre Szmyt",
-     "pos": "K",
-     "nfl": "CLE",
-     "acq": "Free agent",
-     "drop": "Chris Rodriguez Jr.",
-     "before": {
-      "wins": 7.11,
-      "playoff": 0.295,
-      "title": 0.0232,
-      "final": 0.052,
-      "semis": 0.166,
-      "seed": 7,
-      "seeds": [
-       0.0,
-       0.0,
-       0.0,
-       0.0012,
-       0.0955,
-       0.1987,
-       0.2565,
-       0.2458,
-       0.1842,
-       0.0182,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "after": {
-      "wins": 7.12,
-      "playoff": 0.307,
-      "title": 0.0257,
-      "final": 0.059,
-      "semis": 0.173,
-      "seed": 8,
-      "seeds": [
-       0.0,
-       0.0,
-       0.0,
-       0.0012,
-       0.1005,
-       0.2052,
-       0.2435,
-       0.245,
-       0.1855,
-       0.0192,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "d_wins": 0.01,
-     "d_playoff": 0.012,
-     "d_title": 0.0025,
-     "pts_total": -2.0,
-     "pts_per_game": -0.5,
-     "games_used": 4,
-     "wins_hist": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1011,
-      3281,
-      1708,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ],
-     "this_week": 0.0,
-     "drop_helps": [
-      "Raider nation"
-     ],
-     "drop_role": "starts for you in Weeks 13, 16; would start for 1 rival (Raider nation)",
-     "block": {
-      "rival": "Rolling With Romo",
-      "rival_pts": 43.7,
-      "rival_playoff": 0.0,
-      "my_playoff": 0.0,
-      "my_title": 0.0003
+      "my_title": -0.0015
      }
     },
     {
@@ -863,10 +775,10 @@
      "acq": "Free agent",
      "drop": "Chris Rodriguez Jr.",
      "before": {
-      "wins": 7.11,
+      "wins": 7.1,
       "playoff": 0.295,
-      "title": 0.0232,
-      "final": 0.052,
+      "title": 0.023,
+      "final": 0.051,
       "semis": 0.166,
       "seed": 7,
       "seeds": [
@@ -875,10 +787,10 @@
        0.0,
        0.0012,
        0.0955,
-       0.1987,
-       0.2565,
-       0.2458,
-       0.1842,
+       0.1985,
+       0.2558,
+       0.246,
+       0.1848,
        0.0182,
        0.0,
        0.0
@@ -887,10 +799,10 @@
      },
      "after": {
       "wins": 7.11,
-      "playoff": 0.299,
-      "title": 0.0285,
+      "playoff": 0.298,
+      "title": 0.0283,
       "final": 0.055,
-      "semis": 0.169,
+      "semis": 0.168,
       "seed": 8,
       "seeds": [
        0.0,
@@ -898,18 +810,18 @@
        0.0,
        0.0012,
        0.0972,
-       0.2005,
-       0.2468,
-       0.2472,
-       0.1882,
-       0.019,
+       0.2,
+       0.246,
+       0.248,
+       0.1885,
+       0.0192,
        0.0,
        0.0
       ],
       "first": 0.0
      },
      "d_wins": 0.0,
-     "d_playoff": 0.004,
+     "d_playoff": 0.003,
      "d_title": 0.0053,
      "pts_total": 1.4,
      "pts_per_game": 0.5,
@@ -921,9 +833,9 @@
       0,
       0,
       0,
-      1019,
+      1021,
       3328,
-      1653,
+      1651,
       0,
       0,
       0,
@@ -951,10 +863,10 @@
      "acq": "Waivers, clears Dec 5",
      "drop": "Chris Rodriguez Jr.",
      "before": {
-      "wins": 7.11,
+      "wins": 7.1,
       "playoff": 0.295,
-      "title": 0.0232,
-      "final": 0.052,
+      "title": 0.023,
+      "final": 0.051,
       "semis": 0.166,
       "seed": 7,
       "seeds": [
@@ -963,10 +875,10 @@
        0.0,
        0.0012,
        0.0955,
-       0.1987,
-       0.2565,
-       0.2458,
-       0.1842,
+       0.1985,
+       0.2558,
+       0.246,
+       0.1848,
        0.0182,
        0.0,
        0.0
@@ -974,7 +886,7 @@
       "first": 0.0
      },
      "after": {
-      "wins": 7.11,
+      "wins": 7.1,
       "playoff": 0.296,
       "title": 0.0275,
       "final": 0.059,
@@ -986,11 +898,11 @@
        0.0,
        0.0012,
        0.0943,
-       0.201,
+       0.2005,
        0.2482,
-       0.248,
-       0.189,
-       0.0183,
+       0.2482,
+       0.1892,
+       0.0185,
        0.0,
        0.0
       ],
@@ -998,7 +910,7 @@
      },
      "d_wins": 0.0,
      "d_playoff": 0.001,
-     "d_title": 0.0043,
+     "d_title": 0.0045,
      "pts_total": 2.2,
      "pts_per_game": 0.5,
      "games_used": 4,
@@ -1009,9 +921,9 @@
       0,
       0,
       0,
-      1007,
+      1009,
       3353,
-      1640,
+      1638,
       0,
       0,
       0,
@@ -1031,7 +943,13 @@
      "add": "Jason Sanders",
      "drop": "Will Reichard",
      "d_wins": 0.02,
-     "d_playoff": 0.01
+     "d_playoff": 0.009
+    },
+    {
+     "add": "Andre Szmyt",
+     "drop": "Chris Rodriguez Jr.",
+     "d_wins": 0.01,
+     "d_playoff": 0.011
     },
     {
      "add": "Spencer Shrader",
@@ -1043,37 +961,31 @@
      "add": "LA defense",
      "drop": "Chris Rodriguez Jr.",
      "d_wins": 0.0,
-     "d_playoff": 0.004
+     "d_playoff": 0.003
     },
     {
      "add": "NO defense",
      "drop": "Chris Rodriguez Jr.",
      "d_wins": 0.0,
-     "d_playoff": 0.004
+     "d_playoff": 0.003
     },
     {
      "add": "ARI defense",
      "drop": "Chris Rodriguez Jr.",
      "d_wins": 0.0,
-     "d_playoff": 0.004
+     "d_playoff": 0.003
     },
     {
      "add": "Chase McLaughlin",
      "drop": "Chris Rodriguez Jr.",
      "d_wins": 0.0,
-     "d_playoff": 0.004
+     "d_playoff": 0.003
     },
     {
      "add": "Jason Myers",
      "drop": "Chris Rodriguez Jr.",
      "d_wins": 0.0,
-     "d_playoff": 0.004
-    },
-    {
-     "add": "Devin Singletary",
-     "drop": "Chris Rodriguez Jr.",
-     "d_wins": 0.0,
-     "d_playoff": 0.004
+     "d_playoff": 0.003
     }
    ],
    "trades": [
@@ -1091,10 +1003,10 @@
      "get_pos": "RB",
      "give_pos": "WR/RB",
      "me_before": {
-      "wins": 7.11,
+      "wins": 7.1,
       "playoff": 0.295,
-      "title": 0.0232,
-      "final": 0.052,
+      "title": 0.023,
+      "final": 0.051,
       "semis": 0.166,
       "seed": 7,
       "seeds": [
@@ -1103,10 +1015,10 @@
        0.0,
        0.0012,
        0.0955,
-       0.1987,
-       0.2565,
-       0.2458,
-       0.1842,
+       0.1985,
+       0.2558,
+       0.246,
+       0.1848,
        0.0182,
        0.0,
        0.0
@@ -1125,10 +1037,10 @@
        0.0,
        0.0,
        0.0013,
-       0.1137,
+       0.1135,
        0.2287,
-       0.2107,
-       0.2485,
+       0.2103,
+       0.249,
        0.1783,
        0.0188,
        0.0,
@@ -1150,9 +1062,9 @@
        0.0003,
        0.0262,
        0.089,
-       0.2063,
-       0.3892,
-       0.259,
+       0.2067,
+       0.3893,
+       0.2585,
        0.03,
        0.0,
        0.0
@@ -1173,8 +1085,8 @@
        0.0017,
        0.0387,
        0.1235,
-       0.244,
-       0.3875,
+       0.2445,
+       0.387,
        0.1832,
        0.0215,
        0.0,
@@ -1184,7 +1096,7 @@
      },
      "d_wins": 0.09,
      "d_playoff": 0.048,
-     "d_title": 0.0028,
+     "d_title": 0.003,
      "them_d_playoff": 0.048,
      "them_d_title": 0.0025,
      "them_d_wins": 0.14,
@@ -1196,10 +1108,10 @@
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 399 players",
    "plan": {
     "week": 13,
-    "built": "Fri Dec 04 2026 08:00 PM PT",
-    "standings": "Fri Dec 4 6:26 PM PT",
-    "playoff": 0.29533333333333334,
-    "wins": 7.105333333333333,
+    "built": "Fri Dec 04 2026 09:36 PM PT",
+    "standings": "Fri Dec 4 9:26 PM PT",
+    "playoff": 0.2951666666666667,
+    "wins": 7.104666666666667,
     "first": 0.0,
     "rank": 7,
     "teams": 12,
@@ -1207,7 +1119,7 @@
      {
       "team": "Punching Bag",
       "playoff": 1.0,
-      "title": 0.2222,
+      "title": 0.222,
       "me": false,
       "left": false,
       "rec": "8-4"
@@ -1231,7 +1143,7 @@
      {
       "team": "JD",
       "playoff": 0.939,
-      "title": 0.071,
+      "title": 0.0712,
       "me": false,
       "left": true,
       "rec": "8-4"
@@ -1255,7 +1167,7 @@
      {
       "team": "Dark Knight I",
       "playoff": 0.295,
-      "title": 0.0232,
+      "title": 0.023,
       "me": true,
       "left": false,
       "rec": "6-6"
@@ -1271,7 +1183,7 @@
      {
       "team": "Kraft Beer & TDs",
       "playoff": 0.048,
-      "title": 0.0057,
+      "title": 0.0058,
       "me": false,
       "left": true,
       "rec": "5-7"
@@ -1305,7 +1217,7 @@
      {
       "wk": 13,
       "opp": "JD",
-      "win": 0.732
+      "win": 0.731
      },
      {
       "wk": 14,
@@ -1313,7 +1225,7 @@
       "win": 0.373
      }
     ],
-    "week_win": 0.732,
+    "week_win": 0.7313333333333333,
     "po_weeks": [
      {
       "pts": 188.6,
@@ -1381,7 +1293,7 @@
       "name": "Stefon Diggs",
       "pos": "WR",
       "d_playoff": -0.03,
-      "d_title": -0.0023,
+      "d_title": -0.0022,
       "d_wins": -0.04,
       "role": "starts for you in Weeks 14, 15; would start for 7 rivals (JD, DIKFORE, Rolling With Romo)",
       "starts": [
@@ -1400,24 +1312,10 @@
       "d_po": 0
      },
      {
-      "name": "Jaguars",
-      "pos": "DEF",
-      "d_playoff": -0.023,
-      "d_title": -0.003,
-      "d_wins": -0.03,
-      "role": "backup defense behind Buccaneers; starts for you in Weeks 14, 17",
-      "starts": [
-       14,
-       17
-      ],
-      "helps": [],
-      "d_po": 0
-     },
-     {
       "name": "Kaelon Black",
       "pos": "RB",
       "d_playoff": -0.021,
-      "d_title": -0.0043,
+      "d_title": -0.0042,
       "d_wins": -0.02,
       "role": "handcuff to Christian McCaffrey; starts for you in Weeks 14, 15, 17; would start for 4 rivals (Punching Bag, Raider nation, RoadDogg)",
       "starts": [
@@ -1434,10 +1332,24 @@
       "d_po": 0
      },
      {
+      "name": "Jaguars",
+      "pos": "DEF",
+      "d_playoff": -0.022,
+      "d_title": -0.0028,
+      "d_wins": -0.03,
+      "role": "backup defense behind Buccaneers; starts for you in Weeks 14, 17",
+      "starts": [
+       14,
+       17
+      ],
+      "helps": [],
+      "d_po": 0
+     },
+     {
       "name": "Tyler Shough",
       "pos": "QB",
       "d_playoff": 0.0,
-      "d_title": -0.0043,
+      "d_title": -0.0042,
       "d_wins": 0.0,
       "role": "backup QB behind Jayden Daniels; starts for you in Weeks 16, 17; would start for 3 rivals (Raider nation, Coin Toss Mike, Remember the Tutens)",
       "starts": [
@@ -1484,7 +1396,7 @@
       "nfl": "NYJ",
       "acq": "Waivers, clears Dec 5",
       "drop": "Will Reichard",
-      "d_playoff": 0.01,
+      "d_playoff": 0.009,
       "d_week": 0.004,
       "helps": []
      },
@@ -1494,17 +1406,17 @@
       "nfl": "CLE",
       "acq": "Free agent",
       "drop": "Chris Rodriguez Jr.",
-      "d_playoff": 0.012,
+      "d_playoff": 0.011,
       "d_week": 0.0,
       "helps": []
      },
      {
-      "add": "J.J. McCarthy",
-      "pos": "QB",
-      "nfl": "NYG",
+      "add": "Spencer Shrader",
+      "pos": "K",
+      "nfl": "IND",
       "acq": "Free agent",
       "drop": "Chris Rodriguez Jr.",
-      "d_playoff": 0.004,
+      "d_playoff": 0.007,
       "d_week": 0.0,
       "helps": []
      }
@@ -1514,8 +1426,8 @@
   },
   "DK II": {
    "week": 13,
-   "built": "Fri Dec 04 2026 08:00 PM PT",
-   "standings": "Fri Dec 4 6:26 PM PT",
+   "built": "Fri Dec 04 2026 09:36 PM PT",
+   "standings": "Fri Dec 4 9:26 PM PT",
    "base": {
     "wins": 5.81,
     "playoff": 0.017,
@@ -1530,10 +1442,10 @@
      0.0,
      0.0023,
      0.0145,
-     0.0427,
-     0.1575,
-     0.3118,
-     0.4712,
+     0.0428,
+     0.1573,
+     0.312,
+     0.471,
      0.0,
      0.0
     ],
@@ -1551,9 +1463,9 @@
     0,
     0,
     0,
-    1894,
+    1893,
     3378,
-    728,
+    729,
     0,
     0,
     0,
@@ -1674,8 +1586,8 @@
      0,
      0,
      4,
-     3759,
-     2237,
+     3760,
+     2236,
      0,
      0,
      0,
@@ -1688,14 +1600,14 @@
     {
      "wk": 13,
      "opp": "How \u2018Bout Them Points",
-     "win": 0.604,
-     "cum": 5.6
+     "win": 0.605,
+     "cum": 5.61
     },
     {
      "wk": 14,
      "opp": "Rated PG-18",
      "win": 0.201,
-     "cum": 5.8
+     "cum": 5.81
     }
    ],
    "protected": [],
@@ -1703,7 +1615,7 @@
     {
      "wk": 13,
      "opp": "How \u2018Bout Them Points",
-     "win": 0.604,
+     "win": 0.605,
      "po_w": 0.028,
      "po_l": 0.0,
      "ti_w": 0.001,
@@ -1765,7 +1677,7 @@
      "wk": 13,
      "opp": "How \u2018Bout Them Points",
      "opp_rec": "6-6",
-     "win": 0.604,
+     "win": 0.605,
      "me": [
       [
        "QB",
@@ -2053,7 +1965,7 @@
     {
      "wk": 13,
      "opp": "How \u2018Bout Them Points",
-     "win": 0.604
+     "win": 0.605
     },
     {
      "wk": 14,
@@ -2281,10 +2193,10 @@
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 402 players",
    "plan": {
     "week": 13,
-    "built": "Fri Dec 04 2026 08:00 PM PT",
-    "standings": "Fri Dec 4 6:26 PM PT",
+    "built": "Fri Dec 04 2026 09:36 PM PT",
+    "standings": "Fri Dec 4 9:26 PM PT",
     "playoff": 0.016833333333333332,
-    "wins": 5.805666666666666,
+    "wins": 5.806,
     "first": 0.0,
     "rank": 10,
     "teams": 12,
@@ -2390,7 +2302,7 @@
      {
       "wk": 13,
       "opp": "How \u2018Bout Them Points",
-      "win": 0.604
+      "win": 0.605
      },
      {
       "wk": 14,
@@ -2398,7 +2310,7 @@
       "win": 0.201
      }
     ],
-    "week_win": 0.6043333333333333,
+    "week_win": 0.6046666666666667,
     "po_weeks": [
      {
       "pts": 197.6,
@@ -2575,7 +2487,7 @@
       "acq": "Waivers, clears Dec 5",
       "drop": "Buccaneers",
       "d_playoff": 0.01,
-      "d_week": -0.004,
+      "d_week": -0.003,
       "helps": []
      },
      {
@@ -2585,7 +2497,7 @@
       "acq": "Free agent",
       "drop": "Chris Rodriguez Jr.",
       "d_playoff": 0.005,
-      "d_week": -0.002,
+      "d_week": -0.001,
       "helps": []
      },
      {
@@ -2614,8 +2526,8 @@
   },
   "DK III": {
    "week": 13,
-   "built": "Fri Dec 04 2026 08:00 PM PT",
-   "standings": "Fri Dec 4 6:26 PM PT",
+   "built": "Fri Dec 04 2026 09:36 PM PT",
+   "standings": "Fri Dec 4 9:26 PM PT",
    "base": {
     "wins": 7.12,
     "playoff": 0.294,
@@ -3469,9 +3381,9 @@
        0.1373,
        0.2047,
        0.2625,
-       0.198,
+       0.1978,
        0.1155,
-       0.0503,
+       0.0505,
        0.0073,
        0.0005
       ],
@@ -3537,8 +3449,8 @@
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 362 players",
    "plan": {
     "week": 13,
-    "built": "Fri Dec 04 2026 08:00 PM PT",
-    "standings": "Fri Dec 4 6:26 PM PT",
+    "built": "Fri Dec 04 2026 09:36 PM PT",
+    "standings": "Fri Dec 4 9:26 PM PT",
     "playoff": 0.294,
     "wins": 7.116833333333333,
     "first": 0.0,
@@ -3863,22 +3775,22 @@
   },
   "DK IV": {
    "week": 13,
-   "built": "Fri Dec 04 2026 08:00 PM PT",
-   "standings": "Fri Dec 4 6:26 PM PT",
+   "built": "Fri Dec 04 2026 09:36 PM PT",
+   "standings": "Fri Dec 4 9:26 PM PT",
    "base": {
     "wins": 16.84,
     "playoff": 0.99,
-    "title": 0.3472,
-    "final": 0.484,
+    "title": 0.3467,
+    "final": 0.483,
     "semis": 0.649,
     "seed": 3,
     "seeds": [
      0.0077,
-     0.2112,
-     0.3715,
-     0.23,
-     0.114,
-     0.0553,
+     0.2105,
+     0.3717,
+     0.2295,
+     0.1145,
+     0.0558,
      0.0097,
      0.0007,
      0.0,
@@ -3891,8 +3803,8 @@
    "funnel": {
     "playoff": 0.99,
     "semis": 0.649,
-    "final": 0.484,
-    "title": 0.3472
+    "final": 0.483,
+    "title": 0.3467
    },
    "wins_hist": [
     0,
@@ -3909,17 +3821,17 @@
     0,
     0,
     0,
-    193,
+    195,
     470,
-    1571,
-    1627,
-    2139
+    1576,
+    1623,
+    2136
    ],
    "race": [
     {
      "team": "Dream Killers",
      "playoff": 1.0,
-     "title": 0.1578,
+     "title": 0.158,
      "me": false,
      "left": false,
      "rec": "16-8"
@@ -3927,7 +3839,7 @@
     {
      "team": "Brad's Ballers",
      "playoff": 1.0,
-     "title": 0.2342,
+     "title": 0.2343,
      "me": false,
      "left": false,
      "rec": "17-7"
@@ -3935,7 +3847,7 @@
     {
      "team": "Mr. Irrelevant",
      "playoff": 0.996,
-     "title": 0.0628,
+     "title": 0.063,
      "me": false,
      "left": true,
      "rec": "15-9"
@@ -3943,7 +3855,7 @@
     {
      "team": "Dark Knight IV",
      "playoff": 0.99,
-     "title": 0.3472,
+     "title": 0.3467,
      "me": true,
      "left": false,
      "rec": "14-10"
@@ -3951,7 +3863,7 @@
     {
      "team": "Team Other",
      "playoff": 0.862,
-     "title": 0.0567,
+     "title": 0.0568,
      "me": false,
      "left": true,
      "rec": "14-10"
@@ -3959,7 +3871,7 @@
     {
      "team": "Alan's Team",
      "playoff": 0.813,
-     "title": 0.1027,
+     "title": 0.1025,
      "me": false,
      "left": false,
      "rec": "12-12"
@@ -4019,8 +3931,8 @@
      10,
      218,
      2293,
-     2933,
-     546
+     2934,
+     545
     ]
    },
    "path": [
@@ -4045,8 +3957,8 @@
      "win": 0.581,
      "po_w": 1.0,
      "po_l": 0.975,
-     "ti_w": 0.38,
-     "ti_l": 0.301
+     "ti_w": 0.379,
+     "ti_l": 0.302
     },
     {
      "wk": 14,
@@ -4054,12 +3966,12 @@
      "win": 0.714,
      "po_w": 0.999,
      "po_l": 0.966,
-     "ti_w": 0.372,
-     "ti_l": 0.286
+     "ti_w": 0.371,
+     "ti_l": 0.285
     }
    ],
    "bracket": {
-    "bye": 0.219,
+    "bye": 0.218,
     "r1": [
      {
       "team": "Team Other",
@@ -4077,7 +3989,7 @@
     "r2": [
      {
       "team": "Dream Killers",
-      "p": 0.314
+      "p": 0.315
      },
      {
       "team": "Brad's Ballers",
@@ -4465,7 +4377,7 @@
      "name": "Zay Flowers",
      "pos": "WR",
      "d_playoff": -0.009,
-     "d_title": -0.1278,
+     "d_title": -0.1273,
      "d_wins": -0.22,
      "role": "starts for you in Weeks 14, 15, 16, 17; would start for 9 rivals (Brad's Ballers, Alan's Team, Fly Eagles Fly)",
      "starts": [
@@ -4490,7 +4402,7 @@
      "name": "Rams",
      "pos": "DEF",
      "d_playoff": 0.0,
-     "d_title": -0.0313,
+     "d_title": -0.0312,
      "d_wins": 0.0,
      "role": "backup defense behind Buccaneers; starts for you in Weeks 16, 17",
      "starts": [
@@ -4503,7 +4415,7 @@
      "name": "C.J. Stroud",
      "pos": "QB",
      "d_playoff": -0.006,
-     "d_title": -0.0158,
+     "d_title": -0.0153,
      "d_wins": -0.18,
      "role": "backup QB behind Jared Goff; starts for you in Weeks 14, 16; would start for 6 rivals (Fly Eagles Fly, Lin's Team \ud83c\udfc8, Mr. Irrelevant)",
      "starts": [
@@ -4523,7 +4435,7 @@
      "name": "Ollie Gordon II",
      "pos": "RB",
      "d_playoff": 0.0,
-     "d_title": -0.0038,
+     "d_title": -0.0037,
      "d_wins": 0.0,
      "role": "starts for you in Week 15; would start for 1 rival (Team Other)",
      "starts": [
@@ -4558,17 +4470,17 @@
      "before": {
       "wins": 16.84,
       "playoff": 0.99,
-      "title": 0.3472,
-      "final": 0.484,
+      "title": 0.3467,
+      "final": 0.483,
       "semis": 0.649,
       "seed": 3,
       "seeds": [
        0.0077,
-       0.2112,
-       0.3715,
-       0.23,
-       0.114,
-       0.0553,
+       0.2105,
+       0.3717,
+       0.2295,
+       0.1145,
+       0.0558,
        0.0097,
        0.0007,
        0.0,
@@ -4579,19 +4491,19 @@
       "first": 0.008
      },
      "after": {
-      "wins": 16.89,
+      "wins": 16.88,
       "playoff": 0.991,
-      "title": 0.3672,
-      "final": 0.508,
-      "semis": 0.667,
+      "title": 0.367,
+      "final": 0.507,
+      "semis": 0.666,
       "seed": 3,
       "seeds": [
        0.0075,
-       0.2225,
+       0.2215,
        0.3743,
        0.2307,
-       0.1038,
-       0.0517,
+       0.1047,
+       0.0518,
        0.0088,
        0.0007,
        0.0,
@@ -4603,7 +4515,7 @@
      },
      "d_wins": 0.05,
      "d_playoff": 0.001,
-     "d_title": 0.02,
+     "d_title": 0.0203,
      "pts_total": -5.9,
      "pts_per_game": -1.2,
      "games_used": 5,
@@ -4623,12 +4535,12 @@
       0,
       0,
       187,
-      410,
-      1520,
+      414,
+      1522,
       1658,
-      2225
+      2219
      ],
-     "this_week": 0.006,
+     "this_week": 0.005,
      "drop_helps": [],
      "drop_role": "starts for you in Weeks 13, 14, 15, 16, 17",
      "block": {
@@ -4648,17 +4560,17 @@
      "before": {
       "wins": 16.84,
       "playoff": 0.99,
-      "title": 0.3472,
-      "final": 0.484,
+      "title": 0.3467,
+      "final": 0.483,
       "semis": 0.649,
       "seed": 3,
       "seeds": [
        0.0077,
-       0.2112,
-       0.3715,
-       0.23,
-       0.114,
-       0.0553,
+       0.2105,
+       0.3717,
+       0.2295,
+       0.1145,
+       0.0558,
        0.0097,
        0.0007,
        0.0,
@@ -4670,19 +4582,19 @@
      },
      "after": {
       "wins": 16.86,
-      "playoff": 0.991,
-      "title": 0.3567,
+      "playoff": 0.99,
+      "title": 0.3563,
       "final": 0.498,
-      "semis": 0.664,
+      "semis": 0.663,
       "seed": 3,
       "seeds": [
        0.0073,
-       0.218,
-       0.37,
-       0.2337,
-       0.1073,
+       0.217,
+       0.3703,
+       0.2333,
+       0.1082,
        0.0542,
-       0.0088,
+       0.009,
        0.0007,
        0.0,
        0.0,
@@ -4693,7 +4605,7 @@
      },
      "d_wins": 0.02,
      "d_playoff": 0.001,
-     "d_title": 0.0095,
+     "d_title": 0.0097,
      "pts_total": -10.0,
      "pts_per_game": -2.5,
      "games_used": 4,
@@ -4713,12 +4625,12 @@
       0,
       0,
       204,
-      415,
-      1568,
+      419,
+      1570,
       1628,
-      2185
+      2179
      ],
-     "this_week": 0.006,
+     "this_week": 0.005,
      "drop_helps": [],
      "drop_role": "starts for you in Weeks 13, 14, 15, 16, 17",
      "block": {
@@ -4738,17 +4650,17 @@
      "before": {
       "wins": 16.84,
       "playoff": 0.99,
-      "title": 0.3472,
-      "final": 0.484,
+      "title": 0.3467,
+      "final": 0.483,
       "semis": 0.649,
       "seed": 3,
       "seeds": [
        0.0077,
-       0.2112,
-       0.3715,
-       0.23,
-       0.114,
-       0.0553,
+       0.2105,
+       0.3717,
+       0.2295,
+       0.1145,
+       0.0558,
        0.0097,
        0.0007,
        0.0,
@@ -4761,17 +4673,17 @@
      "after": {
       "wins": 16.84,
       "playoff": 0.988,
-      "title": 0.3512,
-      "final": 0.49,
-      "semis": 0.652,
+      "title": 0.3507,
+      "final": 0.489,
+      "semis": 0.651,
       "seed": 3,
       "seeds": [
-       0.0078,
-       0.215,
-       0.3622,
-       0.2367,
+       0.0077,
+       0.2137,
+       0.3632,
+       0.2368,
        0.1108,
-       0.0552,
+       0.0555,
        0.0115,
        0.0008,
        0.0,
@@ -4802,13 +4714,13 @@
       0,
       0,
       0,
-      214,
-      445,
-      1569,
-      1639,
-      2133
+      215,
+      446,
+      1571,
+      1642,
+      2126
      ],
-     "this_week": 0.0,
+     "this_week": -0.0,
      "drop_helps": [],
      "drop_role": "starts for you in Weeks 13, 14, 15",
      "block": {
@@ -4816,7 +4728,7 @@
       "rival_pts": 11.4,
       "rival_playoff": -0.015,
       "my_playoff": 0.0,
-      "my_title": -0.0005
+      "my_title": -0.0003
      }
     },
     {
@@ -4828,17 +4740,17 @@
      "before": {
       "wins": 16.84,
       "playoff": 0.99,
-      "title": 0.3472,
-      "final": 0.484,
+      "title": 0.3467,
+      "final": 0.483,
       "semis": 0.649,
       "seed": 3,
       "seeds": [
        0.0077,
-       0.2112,
-       0.3715,
-       0.23,
-       0.114,
-       0.0553,
+       0.2105,
+       0.3717,
+       0.2295,
+       0.1145,
+       0.0558,
        0.0097,
        0.0007,
        0.0,
@@ -4850,19 +4762,19 @@
      },
      "after": {
       "wins": 16.86,
-      "playoff": 0.99,
-      "title": 0.3523,
+      "playoff": 0.989,
+      "title": 0.3522,
       "final": 0.488,
       "semis": 0.651,
       "seed": 3,
       "seeds": [
        0.0072,
-       0.2148,
-       0.3747,
-       0.2312,
-       0.1063,
-       0.0555,
-       0.0098,
+       0.2145,
+       0.3742,
+       0.2317,
+       0.1062,
+       0.0557,
+       0.0102,
        0.0005,
        0.0,
        0.0,
@@ -4872,8 +4784,8 @@
       "first": 0.007
      },
      "d_wins": 0.02,
-     "d_playoff": 0.0,
-     "d_title": 0.0052,
+     "d_playoff": -0.0,
+     "d_title": 0.0055,
      "pts_total": -8.5,
      "pts_per_game": -2.8,
      "games_used": 3,
@@ -4892,11 +4804,11 @@
       0,
       0,
       0,
-      196,
-      445,
-      1530,
-      1631,
-      2198
+      200,
+      442,
+      1531,
+      1633,
+      2194
      ],
      "this_week": 0.003,
      "drop_helps": [
@@ -4937,31 +4849,31 @@
      "add": "WAS defense",
      "drop": "DK Metcalf",
      "d_wins": 0.01,
-     "d_playoff": 0.0
+     "d_playoff": -0.0
     },
     {
      "add": "Jason Myers",
      "drop": "DK Metcalf",
      "d_wins": 0.01,
-     "d_playoff": 0.0
+     "d_playoff": -0.0
     },
     {
      "add": "Tommy DeVito",
      "drop": "DK Metcalf",
      "d_wins": 0.01,
-     "d_playoff": 0.0
+     "d_playoff": -0.0
     },
     {
      "add": "Tyler Shough",
      "drop": "DK Metcalf",
      "d_wins": 0.01,
-     "d_playoff": 0.0
+     "d_playoff": -0.0
     },
     {
      "add": "Kedon Slovis",
      "drop": "DK Metcalf",
      "d_wins": 0.01,
-     "d_playoff": 0.0
+     "d_playoff": -0.0
     }
    ],
    "trades": [
@@ -4981,17 +4893,17 @@
      "me_before": {
       "wins": 16.84,
       "playoff": 0.99,
-      "title": 0.3472,
-      "final": 0.484,
+      "title": 0.3467,
+      "final": 0.483,
       "semis": 0.649,
       "seed": 3,
       "seeds": [
        0.0077,
-       0.2112,
-       0.3715,
-       0.23,
-       0.114,
-       0.0553,
+       0.2105,
+       0.3717,
+       0.2295,
+       0.1145,
+       0.0558,
        0.0097,
        0.0007,
        0.0,
@@ -5004,16 +4916,16 @@
      "me_after": {
       "wins": 16.84,
       "playoff": 0.989,
-      "title": 0.4108,
+      "title": 0.4103,
       "final": 0.547,
-      "semis": 0.701,
+      "semis": 0.7,
       "seed": 3,
       "seeds": [
        0.0082,
-       0.216,
-       0.3645,
-       0.2342,
-       0.1097,
+       0.2153,
+       0.3647,
+       0.2343,
+       0.11,
        0.056,
        0.0112,
        0.0003,
@@ -5025,18 +4937,18 @@
       "first": 0.008
      },
      "them_before": {
-      "wins": 17.69,
+      "wins": 17.7,
       "playoff": 1.0,
-      "title": 0.1578,
+      "title": 0.158,
       "final": 0.349,
       "semis": 0.772,
       "seed": 2,
       "seeds": [
-       0.0828,
-       0.5307,
-       0.2583,
-       0.1083,
-       0.019,
+       0.083,
+       0.5313,
+       0.2575,
+       0.1085,
+       0.0188,
        0.0008,
        0.0,
        0.0,
@@ -5050,15 +4962,15 @@
      "them_after": {
       "wins": 17.63,
       "playoff": 1.0,
-      "title": 0.1748,
+      "title": 0.1752,
       "final": 0.351,
       "semis": 0.774,
       "seed": 2,
       "seeds": [
        0.0792,
-       0.5182,
-       0.2643,
-       0.1192,
+       0.5187,
+       0.2642,
+       0.1188,
        0.0175,
        0.0017,
        0.0,
@@ -5070,11 +4982,11 @@
       ],
       "first": 0.079
      },
-     "d_wins": -0.0,
+     "d_wins": 0.0,
      "d_playoff": -0.001,
      "d_title": 0.0637,
      "them_d_playoff": 0.0,
-     "them_d_title": 0.017,
+     "them_d_title": 0.0172,
      "them_d_wins": -0.06,
      "pitch": "DK Metcalf and C.J. Stroud for Ashton Jeanty. On 6,000 simulated seasons your playoff odds go 100% to 100% and your title odds 15.8% to 17.5%, and you add about -0.1 wins - DK Metcalf and C.J. Stroud start for you the rest of the way."
     }
@@ -5084,10 +4996,10 @@
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 400 players",
    "plan": {
     "week": 13,
-    "built": "Fri Dec 04 2026 08:00 PM PT",
-    "standings": "Fri Dec 4 6:26 PM PT",
+    "built": "Fri Dec 04 2026 09:36 PM PT",
+    "standings": "Fri Dec 4 9:26 PM PT",
     "playoff": 0.9896666666666667,
-    "wins": 16.8415,
+    "wins": 16.839166666666667,
     "first": 0.007666666666666666,
     "rank": 4,
     "teams": 10,
@@ -5095,7 +5007,7 @@
      {
       "team": "Dream Killers",
       "playoff": 1.0,
-      "title": 0.1578,
+      "title": 0.158,
       "me": false,
       "left": false,
       "rec": "16-8"
@@ -5103,7 +5015,7 @@
      {
       "team": "Brad's Ballers",
       "playoff": 1.0,
-      "title": 0.2342,
+      "title": 0.2343,
       "me": false,
       "left": false,
       "rec": "17-7"
@@ -5111,7 +5023,7 @@
      {
       "team": "Mr. Irrelevant",
       "playoff": 0.996,
-      "title": 0.0628,
+      "title": 0.063,
       "me": false,
       "left": true,
       "rec": "15-9"
@@ -5119,7 +5031,7 @@
      {
       "team": "Dark Knight IV",
       "playoff": 0.99,
-      "title": 0.3472,
+      "title": 0.3467,
       "me": true,
       "left": false,
       "rec": "14-10"
@@ -5127,7 +5039,7 @@
      {
       "team": "Team Other",
       "playoff": 0.862,
-      "title": 0.0567,
+      "title": 0.0568,
       "me": false,
       "left": true,
       "rec": "14-10"
@@ -5135,7 +5047,7 @@
      {
       "team": "Alan's Team",
       "playoff": 0.813,
-      "title": 0.1027,
+      "title": 0.1025,
       "me": false,
       "left": false,
       "rec": "12-12"
@@ -5185,7 +5097,7 @@
       "win": 0.714
      }
     ],
-    "week_win": 0.581,
+    "week_win": 0.5805,
     "po_weeks": [
      {
       "pts": 197.3,
@@ -5243,7 +5155,7 @@
       "name": "Zay Flowers",
       "pos": "WR",
       "d_playoff": -0.009,
-      "d_title": -0.1278,
+      "d_title": -0.1273,
       "d_wins": -0.22,
       "role": "starts for you in Weeks 14, 15, 16, 17; would start for 9 rivals (Brad's Ballers, Alan's Team, Fly Eagles Fly)",
       "starts": [
@@ -5269,7 +5181,7 @@
       "name": "Rams",
       "pos": "DEF",
       "d_playoff": 0.0,
-      "d_title": -0.0313,
+      "d_title": -0.0312,
       "d_wins": 0.0,
       "role": "backup defense behind Buccaneers; starts for you in Weeks 16, 17",
       "starts": [
@@ -5283,7 +5195,7 @@
       "name": "C.J. Stroud",
       "pos": "QB",
       "d_playoff": -0.006,
-      "d_title": -0.0158,
+      "d_title": -0.0153,
       "d_wins": -0.18,
       "role": "backup QB behind Jared Goff; starts for you in Weeks 14, 16; would start for 6 rivals (Fly Eagles Fly, Lin's Team \ud83c\udfc8, Mr. Irrelevant)",
       "starts": [
@@ -5304,7 +5216,7 @@
       "name": "Ollie Gordon II",
       "pos": "RB",
       "d_playoff": 0.0,
-      "d_title": -0.0038,
+      "d_title": -0.0037,
       "d_wins": 0.0,
       "role": "starts for you in Week 15; would start for 1 rival (Team Other)",
       "starts": [
@@ -5339,7 +5251,7 @@
       "acq": "Free agent",
       "drop": "Will Reichard",
       "d_playoff": 0.001,
-      "d_week": 0.006,
+      "d_week": 0.005,
       "helps": []
      },
      {
@@ -5349,7 +5261,7 @@
       "acq": "Free agent",
       "drop": "Will Reichard",
       "d_playoff": 0.001,
-      "d_week": 0.006,
+      "d_week": 0.005,
       "helps": []
      },
      {
@@ -5359,7 +5271,7 @@
       "acq": "Free agent",
       "drop": "Will Reichard",
       "d_playoff": -0.001,
-      "d_week": 0.008,
+      "d_week": 0.007,
       "helps": []
      },
      {
@@ -5369,7 +5281,7 @@
       "acq": "Waivers, clears Dec 9",
       "drop": "Buccaneers",
       "d_playoff": -0.002,
-      "d_week": 0.0,
+      "d_week": -0.0,
       "helps": []
      }
     ],

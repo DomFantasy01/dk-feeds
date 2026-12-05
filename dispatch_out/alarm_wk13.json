@@ -1,22 +1,22 @@
 {
  "week": 13,
- "built_pt": "Fri Dec 04 2026 08:00 PM PT",
+ "built_pt": "Fri Dec 04 2026 09:36 PM PT",
  "alarms": [],
  "lineup": [],
  "notes": [
   "DK I: Sleeper lists Chimere Dike with no projection (it blanks players it doubts) - Yahoo used on the Sleeper needle",
   "DK I: no Ratcliffe number for Chimere Dike - Yahoo used on the Ratcliffe needle",
   "DK I: Gotham 8.6 vs Yahoo 14.0 / Sleeper 16.5 on Chris Rodriguez Jr. - check role/news",
-  "DK I: Gotham 28.5 vs Yahoo 21.5 / Sleeper 21.4 on Jonah Coleman - check role/news",
-  "DK II: Gotham 8.6 vs Yahoo 14.2 / Sleeper 16.5 on Chris Rodriguez Jr. - check role/news",
-  "DK III: Gotham 28.5 vs Yahoo 21.5 / Sleeper 21.4 on Jonah Coleman - check role/news",
-  "DK IV: Gotham 25.4 vs Yahoo 19.8 / Sleeper 18.1 on Dak Prescott - check role/news"
+  "DK I: Gotham 28.5 vs Yahoo 21.5 / Sleeper 21.5 on Jonah Coleman - check role/news",
+  "DK II: Gotham 8.6 vs Yahoo 14.1 / Sleeper 16.5 on Chris Rodriguez Jr. - check role/news",
+  "DK III: Gotham 28.5 vs Yahoo 21.5 / Sleeper 21.5 on Jonah Coleman - check role/news",
+  "DK IV: Gotham 25.4 vs Yahoo 19.8 / Sleeper 18.0 on Dak Prescott - check role/news"
  ],
  "sources": {
   "nfl_schedule": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/games.csv",
-   "pulled_pt": "Fri Dec 04 08:00 PM PT",
+   "pulled_pt": "Fri Dec 04 09:35 PM PT",
    "age_h": 0.0,
    "rows": 14,
    "need": 14,
@@ -25,7 +25,7 @@
   "yahoo_matchups": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk13/dom_matchups_api.txt",
-   "pulled_pt": "Fri Dec 04 08:00 PM PT",
+   "pulled_pt": "Fri Dec 04 09:35 PM PT",
    "age_h": 0.0,
    "rows": 41,
    "need": 41,
@@ -34,7 +34,7 @@
   "yahoo_all_teams": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk13/league_windows_api.txt",
-   "pulled_pt": "Fri Dec 04 08:00 PM PT",
+   "pulled_pt": "Fri Dec 04 09:35 PM PT",
    "age_h": 0.0,
    "rows": 48,
    "need": 48,
@@ -42,9 +42,9 @@
   },
   "yahoo_standings": {
    "status": "OK",
-   "path": "/home/claude/dksys/data/latest/yahoo/wk13/standings_fri1826.txt",
-   "pulled_pt": "Fri Dec 04 06:26 PM PT",
-   "age_h": 1.6,
+   "path": "/home/claude/dksys/data/latest/yahoo/wk13/standings_fri2126.txt",
+   "pulled_pt": "Fri Dec 04 09:26 PM PT",
+   "age_h": 0.2,
    "rows": 48,
    "need": 48,
    "note": "rank, division rank, points for"
@@ -52,17 +52,17 @@
   "gotham": {
    "status": "OK",
    "path": "/home/claude/dksys/engine/gotham_status.json",
-   "pulled_pt": "Fri Dec 04 08:00 PM PT",
+   "pulled_pt": "Fri Dec 04 09:36 PM PT",
    "age_h": 0.0,
    "rows": 13,
    "need": 13,
-   "note": "Gotham run Fri Dec 04 2026 08:00 PM PT for week 13"
+   "note": "Gotham run Fri Dec 04 2026 09:36 PM PT for week 13"
   },
   "ratcliffe": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/ftn_scored.csv",
    "pulled_pt": "Fri Dec 4 2026 7:26 PM PT",
-   "age_h": 0.6,
+   "age_h": 2.2,
    "rows": 2200,
    "note": "Jeff Ratcliffe (FTN), scored in each league's rules"
   },
@@ -70,7 +70,7 @@
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/koerner_scored.csv",
    "pulled_pt": "Fri Dec 4 2026 7:34 PM PT",
-   "age_h": 0.4,
+   "age_h": 2.0,
    "rows": 2572,
    "note": "Sean Koerner (FantasyLabs), scored in each league's rules"
   },
@@ -78,32 +78,32 @@
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/gimino_scored.csv",
    "pulled_pt": "Fri Dec 4 2026 7:34 PM PT",
-   "age_h": 0.4,
+   "age_h": 2.0,
    "rows": 2572,
    "note": "Chris Gimino (FantasyLabs), QB and kicker check, scored in each league's rules"
   },
   "sleeper_skill": {
    "status": "OK",
-   "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper/wk13_2026-12-05T0256Z.csv",
-   "pulled_pt": "Fri Dec 04 06:56 PM PT",
-   "age_h": 1.1,
+   "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper/wk13_2026-12-05T0443Z.csv",
+   "pulled_pt": "Fri Dec 04 08:43 PM PT",
+   "age_h": 0.9,
    "rows": 3118,
    "need": 400,
-   "note": "GitHub job checked 1.1 h ago (saved 3118 rows)"
+   "note": "GitHub job checked 0.9 h ago (saved 3118 rows)"
   },
   "sleeper_kdef": {
    "status": "OK",
-   "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper_kdef/wk13_2026-12-05T0256Z.csv",
-   "pulled_pt": "Fri Dec 04 06:56 PM PT",
-   "age_h": 1.1,
+   "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper_kdef/wk13_2026-12-05T0443Z.csv",
+   "pulled_pt": "Fri Dec 04 08:43 PM PT",
+   "age_h": 0.9,
    "rows": 185,
    "need": 60,
-   "note": "GitHub job checked 1.1 h ago (saved 185 rows)"
+   "note": "GitHub job checked 0.9 h ago (saved 185 rows)"
   },
   "yahoo_rosters": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk13/dom_rosters.json",
-   "pulled_pt": "Fri Dec 04 08:00 PM PT",
+   "pulled_pt": "Fri Dec 04 09:35 PM PT",
    "age_h": 0.0,
    "rows": 64,
    "need": null,
