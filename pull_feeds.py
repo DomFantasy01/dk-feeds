@@ -289,6 +289,7 @@ PLACE = {'Lambeau Field':'Green Bay','Gillette Stadium':'Foxborough','MetLife St
 # Each game page lists hourly PRECIP %, WIND and GUSTS from an hour before kickoff; we take kickoff to +3 h. He gives rain CHANCE,
 # not an amount, so the rain amount the models use is estimated as 8 mm x the average chance in the window (precip_est=True).
 # Open-Meteo stays only as the fallback when his page for a game can't be read.
+ROTH_ERR = []
 ROTH_ALIAS = {'LA': ['lar', 'la'], 'LV': ['lv', 'lvr'], 'JAX': ['jax', 'jac'], 'WAS': ['was', 'wsh']}
 def roth(g):
     a, h = g['away_team'], g['home_team']
@@ -296,13 +297,13 @@ def roth(g):
         for hh in ROTH_ALIAS.get(h, [h.lower()]):
             url = f"https://mysportsweather.com/nfl/{g['gameday']}/{aa}-{hh}"
             try: page = get(url, timeout=25, tries=2).decode('utf-8', 'ignore')
-            except Exception: continue
+            except Exception as e: ROTH_ERR.append(f"{url[-22:]}: {type(e).__name__} {e}"[:120]); continue
             txt = _re.sub(r'\s+', ' ', _html.unescape(_re.sub(r'<[^>]+>', ' ', page)))
             def row(lab, unit):
-                m = _re.search(lab + r'((?:\s+\d+' + unit + r')+)', txt)
-                return [int(x) for x in _re.findall(r'(\d+)' + unit, m.group(1))] if m else None
+                m = _re.search(r'\b' + lab + r'\b((?:\s*\d+\s*' + unit.strip() + r')+)', txt, _re.I)
+                return [int(x) for x in _re.findall(r'(\d+)\s*' + unit.strip(), m.group(1), _re.I)] if m else None
             pr, wi, gu = row('PRECIP', '%'), row('WIND', ' mph'), row('GUSTS', ' mph')
-            if not (pr and wi and gu): continue
+            if not (pr and wi and gu): ROTH_ERR.append(f"{url[-22:]}: page read but table not found ({len(page)} bytes; precip={bool(pr)} wind={bool(wi)} gusts={bool(gu)}; sample={txt[txt.lower().find('precip'):][:80]!r})"[:220]); continue
             win = slice(1, 5) if len(pr) >= 5 else slice(0, len(pr))     # columns start an hour before kickoff
             P, Wd, G = pr[win], wi[win], gu[win]
             avg = sum(P) / len(P) / 100.0
@@ -365,7 +366,7 @@ def weather():
                 out.append({**PREV[g['game_id']], 'note': 'this pull timed out - last good forecast kept'}); continue
             problems.append(f"{g['game_id']}: {type(e).__name__}: {e}"[:200])
             out.append({**row, 'weather': 'PULL FAILED'})
-    write('weather.json', {'pulled_utc': NOW.isoformat(timespec='seconds'), 'source_first': 'Kevin Roth (MySportsWeather)', 'roth_games': sum(1 for o in out if o.get('source', '').startswith('Kevin Roth')), 'games': out})
+    write('weather.json', {'pulled_utc': NOW.isoformat(timespec='seconds'), 'source_first': 'Kevin Roth (MySportsWeather)', 'roth_games': sum(1 for o in out if o.get('source', '').startswith('Kevin Roth')), 'roth_errors': ROTH_ERR[:20], 'games': out})
     pulled = sum(1 for o in out if 'wind_mph_max' in o)
     need = sum(1 for o in out if o.get('weather') != 'indoors — not pulled')
     mark('weather', pulled == need and need > 0 or (need == 0 and len(out) > 0),
