@@ -1,6 +1,16 @@
 {
- "pulled_utc": "2026-12-06T19:54:29+00:00",
+ "pulled_utc": "2026-12-06T20:10:38+00:00",
  "players": [
+  {
+   "team": "Arizona Cardinals",
+   "name": "Joey Aguilar",
+   "espn_id": "",
+   "pos": "QB",
+   "status": "Out",
+   "date": "2026-12-06T19:48Z",
+   "detail": "Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles on Sunday, Darren Urban of the Cardinals' official site reports.",
+   "type": "Coach's Decision"
+  },
   {
    "team": "Arizona Cardinals",
    "name": "Bam Knight",
@@ -10,16 +20,6 @@
    "date": "2026-12-06T19:41Z",
    "detail": "inactive",
    "type": "Back"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "name": "Joey Aguilar",
-   "espn_id": "",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-12-06T19:41Z",
-   "detail": "inactive",
-   "type": "Coach's Decision"
   },
   {
    "team": "Arizona Cardinals",
@@ -163,16 +163,6 @@
   },
   {
    "team": "Atlanta Falcons",
-   "name": "Austin Hooper",
-   "espn_id": "",
-   "pos": "TE",
-   "status": "Questionable",
-   "date": "2026-12-06T19:25Z",
-   "detail": "questionable",
-   "type": "Concussion"
-  },
-  {
-   "team": "Atlanta Falcons",
    "name": "Beaux Collins",
    "espn_id": "",
    "pos": "WR",
@@ -180,6 +170,16 @@
    "date": "2026-12-06T19:54Z",
    "detail": "Collins (concussion) has been ruled out for the rest of Sunday's game against the Lions, William McFadden of the Falcons' official site reports.",
    "type": "Concussion"
+  },
+  {
+   "team": "Atlanta Falcons",
+   "name": "Austin Hooper",
+   "espn_id": "",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-06T19:27Z",
+   "detail": "Hooper is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Lions, William McFadden of the Falcons' official site reports.",
+   "type": "Head"
   },
   {
    "team": "Atlanta Falcons",
@@ -443,6 +443,16 @@
   },
   {
    "team": "Buffalo Bills",
+   "name": "Keon Coleman",
+   "espn_id": "",
+   "pos": "WR",
+   "status": "Out",
+   "date": "2026-12-06T19:58Z",
+   "detail": "inactive",
+   "type": "Coach's Decision"
+  },
+  {
+   "team": "Buffalo Bills",
    "name": "James Cook III",
    "espn_id": "",
    "pos": "RB",
@@ -519,16 +529,6 @@
    "status": "Active",
    "date": "2026-11-27T22:54Z",
    "detail": "Johnson grabbed both of his targets for 12 yards during the Bills' 13-10 win over the Chiefs on Thursday.",
-   "type": null
-  },
-  {
-   "team": "Buffalo Bills",
-   "name": "Keon Coleman",
-   "espn_id": "",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-11-27T15:15Z",
-   "detail": "Coleman didn't catch his only target in Thursday's 13-10 win over the Chiefs.",
    "type": null
   },
   {
@@ -679,7 +679,7 @@
    "status": "Active",
    "date": "2026-12-01T12:33Z",
    "detail": "",
-   "type": null
+   "type": "Coach's Decision"
   },
   {
    "team": "Carolina Panthers",
@@ -1273,32 +1273,12 @@
   },
   {
    "team": "Denver Broncos",
-   "name": "Lil'Jordan Humphrey",
-   "espn_id": "",
-   "pos": "WR",
-   "status": "Out",
-   "date": "2026-12-06T19:35Z",
-   "detail": "inactive",
-   "type": "Coach's Decision"
-  },
-  {
-   "team": "Denver Broncos",
    "name": "Sam Ehlinger",
    "espn_id": "",
    "pos": "QB",
    "status": "Out",
-   "date": "2026-12-06T19:35Z",
-   "detail": "inactive",
-   "type": "Coach's Decision"
-  },
-  {
-   "team": "Denver Broncos",
-   "name": "Dallen Bentley",
-   "espn_id": "",
-   "pos": "TE",
-   "status": "Out",
-   "date": "2026-12-06T19:35Z",
-   "detail": "inactive",
+   "date": "2026-12-06T19:55Z",
+   "detail": "Ehlinger (coach's decision) is inactive but will serve as the Broncos' emergency third quarterback against the Dolphins on Sunday.",
    "type": "Coach's Decision"
   },
   {
@@ -1316,16 +1296,6 @@
    "name": "Lil'Jordan Humphrey",
    "espn_id": "",
    "pos": "WR",
-   "status": "Out",
-   "date": "2026-12-06T19:35Z",
-   "detail": "inactive",
-   "type": "Coach's Decision"
-  },
-  {
-   "team": "Denver Broncos",
-   "name": "Sam Ehlinger",
-   "espn_id": "",
-   "pos": "QB",
    "status": "Out",
    "date": "2026-12-06T19:35Z",
    "detail": "inactive",
@@ -2753,23 +2723,43 @@
   },
   {
    "team": "Minnesota Vikings",
-   "name": "Jordan Addison",
-   "espn_id": "",
-   "pos": "WR",
-   "status": "Questionable",
-   "date": "2026-12-06T12:52Z",
-   "detail": "Addison (thumb) has \"a realistic chance\" to play Sunday against the Panthers, per Ian Rapoport of NFL Network.",
-   "type": "Thumb"
-  },
-  {
-   "team": "Minnesota Vikings",
    "name": "Myles Price",
    "espn_id": "",
    "pos": "WR",
-   "status": "Questionable",
-   "date": "2026-12-05T00:15Z",
-   "detail": "Price (groin) is listed as questionable for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports.",
+   "status": "Out",
+   "date": "2026-12-06T20:04Z",
+   "detail": "inactive",
    "type": "Groin"
+  },
+  {
+   "team": "Minnesota Vikings",
+   "name": "Carson Wentz",
+   "espn_id": "",
+   "pos": "QB",
+   "status": "Out",
+   "date": "2026-12-06T20:04Z",
+   "detail": "inactive",
+   "type": "Coach's Decision"
+  },
+  {
+   "team": "Minnesota Vikings",
+   "name": "Max Brosmer",
+   "espn_id": "",
+   "pos": "QB",
+   "status": "Out",
+   "date": "2026-12-06T20:04Z",
+   "detail": "inactive",
+   "type": "Coach's Decision"
+  },
+  {
+   "team": "Minnesota Vikings",
+   "name": "Jordan Addison",
+   "espn_id": "",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-06T20:00Z",
+   "detail": "Addison (thumb) is active for Sunday's game against the Panthers, Ben Goessling of The Minnesota Star Tribune reports.",
+   "type": null
   },
   {
    "team": "Minnesota Vikings",
@@ -2843,16 +2833,6 @@
   },
   {
    "team": "Minnesota Vikings",
-   "name": "Max Brosmer",
-   "espn_id": "",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-11-30T16:29Z",
-   "detail": "",
-   "type": null
-  },
-  {
-   "team": "Minnesota Vikings",
    "name": "Kirk Cousins",
    "espn_id": "",
    "pos": "QB",
@@ -2902,24 +2882,24 @@
    "type": null
   },
   {
-   "team": "Minnesota Vikings",
-   "name": "Carson Wentz",
+   "team": "New England Patriots",
+   "name": "Drake Maye",
    "espn_id": "",
    "pos": "QB",
-   "status": "Active",
-   "date": "2026-11-29T16:47Z",
-   "detail": "Wentz (coach's decision) is inactive as the emergency third quarterback for Sunday's game against the Falcons.",
-   "type": null
+   "status": "Out",
+   "date": "2026-12-06T20:00Z",
+   "detail": "inactive",
+   "type": "Lower Leg"
   },
   {
    "team": "New England Patriots",
    "name": "Romeo Doubs",
    "espn_id": "",
    "pos": "WR",
-   "status": "Questionable",
+   "status": "Active",
    "date": "2026-12-06T17:20Z",
    "detail": "Doubs (shoulder), who is listed as questionable for Sunday's game against the Bills but expected to play, is likely to have his snaps managed, Jeremy Fowler of ESPN.com reports.",
-   "type": "Shoulder"
+   "type": null
   },
   {
    "team": "New England Patriots",
@@ -3020,26 +3000,6 @@
    "date": "2026-12-01T02:04Z",
    "detail": "Borregales made all five of his extra-point tries during the Patriots' 35-10 win over the Chargers on Sunday.",
    "type": null
-  },
-  {
-   "team": "New England Patriots",
-   "name": "Drake Maye",
-   "espn_id": "",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-11-30T16:30Z",
-   "detail": "out",
-   "type": "Lower Leg"
-  },
-  {
-   "team": "New Orleans Saints",
-   "name": "CJ Donaldson",
-   "espn_id": "",
-   "pos": "RB",
-   "status": "Questionable",
-   "date": "2026-12-06T19:18Z",
-   "detail": "Donaldson (leg) was carted off the field during Sunday's game against the Packers, John Hendrix of NewOrleans.football reports.",
-   "type": "Leg"
   },
   {
    "team": "New Orleans Saints",
@@ -3423,6 +3383,16 @@
   },
   {
    "team": "Philadelphia Eagles",
+   "name": "Cole Payton",
+   "espn_id": "",
+   "pos": "QB",
+   "status": "Out",
+   "date": "2026-12-06T19:47Z",
+   "detail": "Payton (coach's decision) is inactive but will serve as the Eagles' emergency third quarterback against the Cardinals on Sunday.",
+   "type": "Coach's Decision"
+  },
+  {
+   "team": "Philadelphia Eagles",
    "name": "DeVonta Smith",
    "espn_id": "",
    "pos": "WR",
@@ -3430,16 +3400,6 @@
    "date": "2026-12-06T19:37Z",
    "detail": "Smith (glute/elbow) is listed as active Sunday in Arizona.",
    "type": null
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "name": "Cole Payton",
-   "espn_id": "",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-12-06T19:36Z",
-   "detail": "inactive",
-   "type": "Coach's Decision"
   },
   {
    "team": "Philadelphia Eagles",
@@ -4148,7 +4108,7 @@
    "pos": "QB",
    "status": "Out",
    "date": "2026-12-06T19:38Z",
-   "detail": "The Commanders downgraded Daniels (ankle) to out for the remainder of Sunday's game against the Titans, Ralph Vacchiano reports.",
+   "detail": "The Commanders downgraded Daniels (ankle) to out for the remainder of Sunday's game against the Titans, Ralph Vacchiano of FoxSports.com reports.",
    "type": "Ankle"
   },
   {
