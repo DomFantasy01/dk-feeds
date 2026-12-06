@@ -1,5 +1,5 @@
 {
- "built": "Sun Dec 6 2026 12:26 AM PT",
+ "built": "Sun Dec 6 2026 3:23 AM PT",
  "weeks": [
   13,
   14
@@ -8,6 +8,17 @@
  "note": "History starts Nov 27 2026; a team's 'first' is the first line this system saw that week, not the opening line.",
  "flag_rule": "implied team total moved 2+ points since first seen",
  "moves": [
+  {
+   "team": "CLE",
+   "wk": 13,
+   "opp": "vs CIN",
+   "first": 20.2,
+   "now": 16.2,
+   "move": -4.0,
+   "first_at": "Fri Nov 27 8:21 AM PT",
+   "total_first": 46.5,
+   "total_now": 39.5
+  },
   {
    "team": "DET",
    "wk": 13,
@@ -31,37 +42,37 @@
    "total_now": 36.5
   },
   {
-   "team": "CLE",
-   "wk": 13,
-   "opp": "vs CIN",
-   "first": 20.2,
-   "now": 16.8,
-   "move": -3.4,
-   "first_at": "Fri Nov 27 8:21 AM PT",
-   "total_first": 46.5,
-   "total_now": 40.5
-  },
-  {
    "team": "CHI",
    "wk": 13,
    "opp": "vs JAX",
    "first": 26.2,
-   "now": 23.2,
-   "move": -3.0,
+   "now": 22.8,
+   "move": -3.4,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 49.5,
-   "total_now": 43.5
+   "total_now": 42.5
   },
   {
    "team": "JAX",
    "wk": 13,
    "opp": "@ CHI",
    "first": 23.2,
-   "now": 20.2,
-   "move": -3.0,
+   "now": 19.8,
+   "move": -3.4,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 49.5,
-   "total_now": 43.5
+   "total_now": 42.5
+  },
+  {
+   "team": "CIN",
+   "wk": 13,
+   "opp": "@ CLE",
+   "first": 26.2,
+   "now": 23.2,
+   "move": -3.0,
+   "first_at": "Fri Nov 27 8:21 AM PT",
+   "total_first": 46.5,
+   "total_now": 39.5
   },
   {
    "team": "WAS",
@@ -79,8 +90,8 @@
    "wk": 13,
    "opp": "@ DEN",
    "first": 12.5,
-   "now": 10.0,
-   "move": -2.5,
+   "now": 9.5,
+   "move": -3.0,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 39.5,
    "total_now": 36.5
@@ -97,23 +108,12 @@
    "total_now": 48.5
   },
   {
-   "team": "CIN",
-   "wk": 13,
-   "opp": "@ CLE",
-   "first": 26.2,
-   "now": 23.8,
-   "move": -2.4,
-   "first_at": "Fri Nov 27 8:21 AM PT",
-   "total_first": 46.5,
-   "total_now": 40.5
-  },
-  {
    "team": "NO",
    "wk": 13,
    "opp": "vs GB",
    "first": 21.0,
-   "now": 19.0,
-   "move": -2.0,
+   "now": 18.8,
+   "move": -2.2,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 46.5,
    "total_now": 43.5
@@ -224,52 +224,52 @@
    "wk": 13,
    "opp": "vs JAX",
    "first": 26.2,
-   "now": 23.2,
-   "move": -3.0,
+   "now": 22.8,
+   "move": -3.4,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 49.5,
-   "total_now": 43.5
+   "total_now": 42.5
   },
   "JAX:13": {
    "team": "JAX",
    "wk": 13,
    "opp": "@ CHI",
    "first": 23.2,
-   "now": 20.2,
-   "move": -3.0,
+   "now": 19.8,
+   "move": -3.4,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 49.5,
-   "total_now": 43.5
+   "total_now": 42.5
   },
   "CLE:13": {
    "team": "CLE",
    "wk": 13,
    "opp": "vs CIN",
    "first": 20.2,
-   "now": 16.8,
-   "move": -3.4,
+   "now": 16.2,
+   "move": -4.0,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 46.5,
-   "total_now": 40.5
+   "total_now": 39.5
   },
   "CIN:13": {
    "team": "CIN",
    "wk": 13,
    "opp": "@ CLE",
    "first": 26.2,
-   "now": 23.8,
-   "move": -2.4,
+   "now": 23.2,
+   "move": -3.0,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 46.5,
-   "total_now": 40.5
+   "total_now": 39.5
   },
   "NO:13": {
    "team": "NO",
    "wk": 13,
    "opp": "vs GB",
    "first": 21.0,
-   "now": 19.0,
-   "move": -2.0,
+   "now": 18.8,
+   "move": -2.2,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 46.5,
    "total_now": 43.5
@@ -279,8 +279,8 @@
    "wk": 13,
    "opp": "@ NO",
    "first": 25.5,
-   "now": 24.5,
-   "move": -1.0,
+   "now": 24.8,
+   "move": -0.7,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 46.5,
    "total_now": 43.5
@@ -378,8 +378,8 @@
    "wk": 13,
    "opp": "vs MIA",
    "first": 27.0,
-   "now": 26.5,
-   "move": -0.5,
+   "now": 27.0,
+   "move": 0.0,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 39.5,
    "total_now": 36.5
@@ -389,8 +389,8 @@
    "wk": 13,
    "opp": "@ DEN",
    "first": 12.5,
-   "now": 10.0,
-   "move": -2.5,
+   "now": 9.5,
+   "move": -3.0,
    "first_at": "Fri Nov 27 8:21 AM PT",
    "total_first": 39.5,
    "total_now": 36.5
