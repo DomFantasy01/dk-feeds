@@ -173,6 +173,16 @@ for lab, k in KEY.items():
     # Nov 10 8:41 AM (Dom): "everything ... based on our opponent's best players - and the same with me, not the players I have in":
     # the page's pre-kickoff needles read 'bestn' = each source's chance with BOTH teams' best legal lineups (L['needles']);
     ent['bestn'] = {s_: (L.get('needles') or {}).get(s_) for s_ in ('ratcliffe', 'gotham', 'koerner', 'clay', 'vegas', 'rotoballer', 'draftsharks', 'drroto')}
+    # Dec 6 (Dom: "make sure all the other numbers on my dial are correct"): every expert needle that the simulator also runs now
+    # shows the SIMULATOR's chance for that expert (same weather, injury risk, rivals' best lineups and real points as the
+    # Best Experts number) instead of the Dispatch's quicker spread model - one method for every needle on the dial.
+    # Gotham (engine only) keeps the Dispatch's number.
+    try:
+        _sx = (((globals().get('_BE') or {}).get({'DK I': 'DKI', 'DK II': 'DKII', 'DK III': 'DKIII', 'DK IV': 'DKIV'}[lab]) or {}).get('experts') or {})
+        for s_, nm_ in (('ratcliffe', 'Ratcliffe'), ('clay', 'Clay'), ('koerner', 'Koerner'), ('vegas', 'Vegas'), ('rotoballer', 'RotoBaller'), ('drroto', 'DrRoto')):
+            ww = (_sx.get(nm_) or {}).get('week_win') or {}
+            if ww: ent['bestn'][s_] = round(100 * ww[min(ww, key=lambda x: int(x))], 1)
+    except Exception as _e: print('sim needles skipped:', str(_e)[:80])
     # Nov 29 8 AM (Dom: "I thought we were already doing that ... those corrections need to be made today"): rule 19 - every number
     # assumes BOTH teams play their best legal lineup ALL WEEK, not only before the first kickoff. The build's best-lineup step
     # (system/cand/_best.py) already finds the swaps with locking (a man whose game started stays put; a bench man whose game started
