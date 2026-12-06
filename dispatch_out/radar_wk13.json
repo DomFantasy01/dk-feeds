@@ -1,48 +1,48 @@
 {
  "week": 13,
- "built": "Sun Dec 6 12:30 PM PT",
- "built_utc": "2026-12-06T20:30:54.508719+00:00",
+ "built": "Sun Dec 6 12:49 PM PT",
+ "built_utc": "2026-12-06T20:49:54.461338+00:00",
  "sources": {
   "rotowire": {
    "label": "RotoWire news",
-   "pulled": "Sun Dec 6 12:10 PM PT",
-   "pulled_ago": "20 min ago",
-   "items": 5125,
-   "newest": "21 min ago",
+   "pulled": "Sun Dec 6 12:32 PM PT",
+   "pulled_ago": "17 min ago",
+   "items": 5129,
+   "newest": "19 min ago",
    "warn": null,
    "failed": null
   },
   "news_extra": {
    "label": "PFT + RotoBaller news",
-   "pulled": "Sun Dec 6 12:10 PM PT",
-   "pulled_ago": "20 min ago",
-   "items": 11810,
-   "newest": "22 min ago",
+   "pulled": "Sun Dec 6 12:32 PM PT",
+   "pulled_ago": "17 min ago",
+   "items": 11813,
+   "newest": "23 min ago",
    "warn": null,
    "failed": null
   },
   "espn_news": {
    "label": "ESPN news",
-   "pulled": "Sun Dec 6 12:10 PM PT",
-   "pulled_ago": "20 min ago",
+   "pulled": "Sun Dec 6 12:32 PM PT",
+   "pulled_ago": "17 min ago",
    "items": 2875,
-   "newest": "30 min ago",
+   "newest": "53 min ago",
    "warn": null,
    "failed": null
   },
   "espn_inj": {
    "label": "ESPN injury report",
-   "pulled": "Sun Dec 6 12:10 PM PT",
-   "pulled_ago": "20 min ago",
-   "items": 393,
-   "newest": "27 min ago",
+   "pulled": "Sun Dec 6 12:32 PM PT",
+   "pulled_ago": "17 min ago",
+   "items": 392,
+   "newest": "37 min ago",
    "warn": null,
    "failed": null
   },
   "sleeper_trend": {
    "label": "Sleeper trending adds",
-   "pulled": "Sun Dec 6 12:10 PM PT",
-   "pulled_ago": "20 min ago",
+   "pulled": "Sun Dec 6 12:32 PM PT",
+   "pulled_ago": "17 min ago",
    "items": 50,
    "newest": null,
    "warn": null,
@@ -50,8 +50,8 @@
   },
   "yahoo_rosters": {
    "label": "Yahoo rosters, all 48 teams",
-   "pulled": "Sun Dec 6 12:14 PM PT",
-   "pulled_ago": "16 min ago",
+   "pulled": "Sun Dec 6 12:35 PM PT",
+   "pulled_ago": "14 min ago",
    "items": 758,
    "newest": null,
    "warn": null,
@@ -59,7 +59,7 @@
   },
   "gotham": {
    "label": "Gotham engine",
-   "pulled": "Sun Dec 06 2026 12:15 PM PT",
+   "pulled": "Sun Dec 06 2026 12:35 PM PT",
    "pulled_ago": null,
    "items": 294,
    "newest": null,
@@ -69,7 +69,7 @@
   "sleeper_proj": {
    "label": "Sleeper projections",
    "pulled": "Sun Dec 6 11:19 AM PT",
-   "pulled_ago": "1.2 h ago",
+   "pulled_ago": "1.5 h ago",
    "items": 366,
    "newest": null,
    "warn": null,
@@ -222,7 +222,7 @@
      "team": "MIN",
      "slot": "BN",
      "marker": {
-      "count": 3,
+      "count": 4,
       "recency": 0,
       "color": "gold",
       "grades": [
@@ -231,6 +231,13 @@
       ]
      },
      "news": [
+      {
+       "t": "Sun Dec 6 12:14 PM PT",
+       "src": "rotoballer",
+       "title": "Jordan Addison Active Against Panthers",
+       "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) is active for Sunday's Week 13 game against the Carolina Panthers, according to [&#8230;]",
+       "grade": "note"
+      },
       {
        "t": "Sun Dec 6 12:08 PM PT",
        "src": "pft",
@@ -244,13 +251,6 @@
        "title": "Jordan Addison will be Active Sunday Against Panthers",
        "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) is expected to be active for the Week 13 matchup against the Carolina [&#8230;]",
        "grade": "note"
-      },
-      {
-       "t": "Sun Dec 6 5:25 AM PT",
-       "src": "rotoballer",
-       "title": "Jordan Addison Considered a Game-Time Decision in Week 13",
-       "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) is a game-time decision for Sunday's game against the Carolina Panthers. Addison underwent [&#8230;]",
-       "grade": "caution"
       }
      ],
      "gotham": 9.0,
@@ -695,6 +695,44 @@
      "snaps": null
     },
     {
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "why": [
+      "Sleeper adds #24 (83,528 in 24 h)"
+     ],
+     "marker": {
+      "count": 3,
+      "recency": 0,
+      "color": "gold",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sun Dec 6 12:05 PM PT",
+       "src": "pft",
+       "title": "Shedeur Sanders throws second TD pass, Browns lead Bengals 21-10",
+       "text": "The Browns are in an unfamiliar position for 2026 \u2014 playing with a lead before the fourth quarter.",
+       "grade": "note"
+      }
+     ],
+     "floor": {
+      "name": "Jayden Daniels",
+      "gotham": 0.0
+     },
+     "beats_floor": true,
+     "gotham": 8.4,
+     "gotham_ros": 8.9,
+     "sleeper": 13.5,
+     "workload": "1/2/49/1",
+     "trend": 0.17,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
+    },
+    {
      "name": "Juwan Johnson",
      "pos": "TE",
      "team": "NO",
@@ -738,44 +776,6 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W9 53% \u00b7 W10 68% \u00b7 W11 38% \u00b7 W12 0%"
-    },
-    {
-     "name": "Tyler Higbee",
-     "pos": "TE",
-     "team": "LA",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Wed Dec 2 12:46 PM PT",
-       "src": "rotoballer",
-       "title": "Tyler Higbee Will Play on Thursday Night",
-       "text": "Los Angeles Rams tight end Tyler Higbee (chest) does not have an injury status designation for Thursday night's game against [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Travis Kelce",
-      "gotham": 6.4
-     },
-     "beats_floor": true,
-     "gotham": 5.3,
-     "gotham_ros": 7.9,
-     "sleeper": 7.2,
-     "workload": "12/6/6/4/3/2/6/5/3/3",
-     "trend": -0.43,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W9 80% \u00b7 W10 67% \u00b7 W12 51% \u00b7 W13 85%"
     },
     {
      "name": "Pat Freiermuth",
@@ -904,7 +904,7 @@
      "team": "NE",
      "why": [
       "good news",
-      "Sleeper adds #10 (142,768 in 24 h)"
+      "Sleeper adds #9 (146,792 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -942,7 +942,7 @@
      "pos": "WR",
      "team": "NO",
      "why": [
-      "Sleeper adds #11 (141,253 in 24 h)"
+      "Sleeper adds #11 (142,723 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -981,7 +981,7 @@
      "team": "SEA",
      "why": [
       "good news",
-      "Sleeper adds #3 (305,454 in 24 h)"
+      "Sleeper adds #3 (317,838 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -1072,7 +1072,7 @@
      "team": "WAS",
      "why": [
       "good news",
-      "Sleeper adds #6 (166,873 in 24 h)"
+      "Sleeper adds #6 (166,992 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1634,7 +1634,7 @@
      "pos": "TE",
      "team": "SEA",
      "why": [
-      "Sleeper adds #4 (243,246 in 24 h)"
+      "Sleeper adds #4 (247,128 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1711,44 +1711,6 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W9 53% \u00b7 W10 68% \u00b7 W11 38% \u00b7 W12 0%"
-    },
-    {
-     "name": "Tyler Higbee",
-     "pos": "TE",
-     "team": "LA",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Wed Dec 2 12:46 PM PT",
-       "src": "rotoballer",
-       "title": "Tyler Higbee Will Play on Thursday Night",
-       "text": "Los Angeles Rams tight end Tyler Higbee (chest) does not have an injury status designation for Thursday night's game against [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Travis Kelce",
-      "gotham": 6.4
-     },
-     "beats_floor": true,
-     "gotham": 5.3,
-     "gotham_ros": 7.9,
-     "sleeper": 7.2,
-     "workload": "12/6/6/4/3/2/6/5/3/3",
-     "trend": -0.43,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W9 80% \u00b7 W10 67% \u00b7 W12 51% \u00b7 W13 85%"
     },
     {
      "name": "Jameis Winston",
@@ -1838,10 +1800,10 @@
      "pos": "WR",
      "team": "MIN",
      "why": [
-      "Sleeper adds #17 (106,308 in 24 h)"
+      "Sleeper adds #16 (110,034 in 24 h)"
      ],
      "marker": {
-      "count": 3,
+      "count": 4,
       "recency": 0,
       "color": "gold",
       "grades": [
@@ -1851,10 +1813,10 @@
      },
      "news": [
       {
-       "t": "Sun Dec 6 12:08 PM PT",
-       "src": "pft",
-       "title": "Vikings WR Jordan Addison, LT Christian Darrisaw are active",
-       "text": "The Vikings will see the return of wide receiver Jordan Addison and left tackle Christian Darrisaw.",
+       "t": "Sun Dec 6 12:14 PM PT",
+       "src": "rotoballer",
+       "title": "Jordan Addison Active Against Panthers",
+       "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) is active for Sunday's Week 13 game against the Carolina Panthers, according to [&#8230;]",
        "grade": "note"
       }
      ],
@@ -1878,7 +1840,7 @@
      "team": "NE",
      "why": [
       "good news",
-      "Sleeper adds #10 (142,768 in 24 h)"
+      "Sleeper adds #9 (146,792 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1962,7 +1924,7 @@
      "team": "WAS",
      "why": [
       "good news",
-      "Sleeper adds #6 (166,873 in 24 h)"
+      "Sleeper adds #6 (166,992 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -2108,6 +2070,45 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
+    },
+    {
+     "name": "Jerry Jeudy",
+     "pos": "WR",
+     "team": "CLE",
+     "why": [
+      "good news",
+      "Sleeper adds #8 (148,572 in 24 h)"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 2,
+      "color": "green",
+      "grades": [
+       "good"
+      ]
+     },
+     "news": [
+      {
+       "t": "Fri Dec 4 1:37 PM PT",
+       "src": "RotoWire news",
+       "title": "Jerry Jeudy: Cleared to play",
+       "text": "Jeudy (hip) doesn't have an injury designation for Sunday's game against the Bengals, while teammate Denzel Boston (quad) is listed as questionable after missing practice all week, Mary Kay Cabot of The Cleveland Plain Dealer reports.",
+       "grade": "good"
+      }
+     ],
+     "floor": {
+      "name": "Drake London",
+      "gotham": 15.1
+     },
+     "beats_floor": false,
+     "gotham": 6.1,
+     "gotham_ros": 6.8,
+     "sleeper": 6.1,
+     "workload": "4/1/3/7/4/5/1/4/4/9",
+     "trend": 0.97,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
     }
    ],
    "opp": [
@@ -2240,7 +2241,7 @@
      "team": "MIN",
      "slot": "BN",
      "marker": {
-      "count": 3,
+      "count": 4,
       "recency": 0,
       "color": "gold",
       "grades": [
@@ -2249,6 +2250,13 @@
       ]
      },
      "news": [
+      {
+       "t": "Sun Dec 6 12:14 PM PT",
+       "src": "rotoballer",
+       "title": "Jordan Addison Active Against Panthers",
+       "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) is active for Sunday's Week 13 game against the Carolina Panthers, according to [&#8230;]",
+       "grade": "note"
+      },
       {
        "t": "Sun Dec 6 12:08 PM PT",
        "src": "pft",
@@ -2262,13 +2270,6 @@
        "title": "Jordan Addison will be Active Sunday Against Panthers",
        "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) is expected to be active for the Week 13 matchup against the Carolina [&#8230;]",
        "grade": "note"
-      },
-      {
-       "t": "Sun Dec 6 5:25 AM PT",
-       "src": "rotoballer",
-       "title": "Jordan Addison Considered a Game-Time Decision in Week 13",
-       "text": "Minnesota Vikings wide receiver Jordan Addison (thumb) is a game-time decision for Sunday's game against the Carolina Panthers. Addison underwent [&#8230;]",
-       "grade": "caution"
       }
      ],
      "gotham": 9.0,
@@ -2672,7 +2673,7 @@
      "pos": "RB",
      "team": "SEA",
      "why": [
-      "Sleeper adds #1 (1,293,048 in 24 h)"
+      "Sleeper adds #1 (1,308,564 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -2706,12 +2707,50 @@
      "snaps": "W8 0% \u00b7 W9 0% \u00b7 W10 0% \u00b7 W12 0%"
     },
     {
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "why": [
+      "Sleeper adds #24 (83,528 in 24 h)"
+     ],
+     "marker": {
+      "count": 3,
+      "recency": 0,
+      "color": "gold",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sun Dec 6 12:05 PM PT",
+       "src": "pft",
+       "title": "Shedeur Sanders throws second TD pass, Browns lead Bengals 21-10",
+       "text": "The Browns are in an unfamiliar position for 2026 \u2014 playing with a lead before the fourth quarter.",
+       "grade": "note"
+      }
+     ],
+     "floor": {
+      "name": "Jayden Daniels",
+      "gotham": 0.0
+     },
+     "beats_floor": true,
+     "gotham": 8.4,
+     "gotham_ros": 8.9,
+     "sleeper": 13.5,
+     "workload": "1/2/49/1",
+     "trend": 0.17,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
+    },
+    {
      "name": "Cooper Kupp",
      "pos": "WR",
      "team": "SEA",
      "why": [
       "good news",
-      "Sleeper adds #3 (305,454 in 24 h)"
+      "Sleeper adds #3 (317,838 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -2947,7 +2986,7 @@
      "team": "CLE",
      "why": [
       "good news",
-      "Sleeper adds #7 (147,069 in 24 h)"
+      "Sleeper adds #8 (148,572 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3090,44 +3129,6 @@
      "sleeper": null,
      "workload": "33/43/50/46/44/40/41/44/54/44",
      "trend": 0.1,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": null
-    },
-    {
-     "name": "Jameis Winston",
-     "pos": "QB",
-     "team": "NYG",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 2,
-      "color": "green",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Fri Dec 4 2:14 PM PT",
-       "src": "RotoWire news",
-       "title": "Jameis Winston: Cleared for Sunday",
-       "text": "Winston (hamstring) doesn't have an injury designation for Sunday's game against the 49ers.",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Jayden Daniels",
-      "gotham": 0.0
-     },
-     "beats_floor": true,
-     "gotham": 0.0,
-     "gotham_ros": 11.8,
-     "sleeper": null,
-     "workload": "31/26/29/63/31/7/12/4/6/4",
-     "trend": -0.8,
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
@@ -3788,7 +3789,7 @@
      "pos": "RB",
      "team": "SEA",
      "why": [
-      "Sleeper adds #1 (1,293,048 in 24 h)"
+      "Sleeper adds #1 (1,308,564 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -3871,7 +3872,7 @@
      "pos": "WR",
      "team": "IND",
      "why": [
-      "Sleeper adds #9 (144,324 in 24 h)"
+      "Sleeper adds #10 (145,276 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -3910,7 +3911,7 @@
      "team": "SEA",
      "why": [
       "good news",
-      "Sleeper adds #3 (305,454 in 24 h)"
+      "Sleeper adds #3 (317,838 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -4236,7 +4237,7 @@
      "team": "CLE",
      "why": [
       "good news",
-      "Sleeper adds #7 (147,069 in 24 h)"
+      "Sleeper adds #8 (148,572 in 24 h)"
      ],
      "marker": {
       "count": 1,
