@@ -1,36 +1,36 @@
 {
  "week": 13,
- "built": "Sat Dec 05 2026 04:37 PM PT",
- "ratcliffe_read": "Sat Dec 5 2026 1:26 PM PT",
+ "built": "Sat Dec 05 2026 04:50 PM PT",
+ "ratcliffe_read": "Sat Dec 5 2026 4:39 PM PT",
  "koerner_read": "",
  "leagues": {
   "DK I": {
    "talk": [
-    {
-     "name": "Jason Sanders",
-     "pos": "K",
-     "team": "NYJ",
-     "acq": "Free agent",
-     "over": "Dalton Kincaid",
-     "pct": 20,
-     "gain": 5.4,
-     "note": "Scout pick (rest of season): This week: Jason Sanders has a bye - no help this week",
-     "scout": true,
-     "id": "talk:jasonsanders",
-     "first_seen": "Wed Dec 02 2026 03:13 AM PT"
-    },
     {
      "name": "Jacoby Brissett",
      "pos": "QB",
      "team": "BAL",
      "acq": "Free agent",
      "over": "Dalton Kincaid",
-     "pct": 17,
-     "gain": 6.1,
+     "pct": 25,
+     "gain": 11.2,
      "note": "Scout pick (rest of season): This week: Jacoby Brissett has a bye - no help this week",
      "scout": true,
      "id": "talk:jacobybrissett",
      "first_seen": "Fri Dec 04 2026 05:07 PM PT"
+    },
+    {
+     "name": "Geno Smith",
+     "pos": "QB",
+     "team": "NYJ",
+     "acq": "Free agent",
+     "over": "Dalton Kincaid",
+     "pct": 22,
+     "gain": 14.1,
+     "note": "Scout pick (rest of season): This week: Geno Smith has a bye - no help this week",
+     "scout": true,
+     "id": "talk:genosmith",
+     "first_seen": "Sat Dec 05 2026 04:50 PM PT"
     },
     {
      "name": "Sean Tucker",
@@ -39,10 +39,10 @@
      "acq": "free agent",
      "over": "Devin Singletary",
      "rat_ros": 5.5,
-     "over_ros": 6.5,
-     "pct": -15,
-     "gain": -1.0,
-     "rat_wk": 3.5,
+     "over_ros": 6.1,
+     "pct": -9,
+     "gain": -0.6,
+     "rat_wk": 3.7,
      "koe_wk": 6.68,
      "clay_ros": 7.88,
      "vegas_wk": 5.73,
@@ -64,7 +64,7 @@
      "sharp_rank": 14,
      "rising": null,
      "scout": false,
-     "note": "Flagged by Clay (rest of season, Weeks 14-17: 7.9 vs your Devin Singletary 4.7, +66%); Ratcliffe has him 5.5 a game vs 6.5; playoff offense #14 of 32 (Sharp betting totals, Weeks 15-17)",
+     "note": "Flagged by Clay (rest of season, Weeks 14-17: 7.9 vs your Devin Singletary 4.7, +66%); Ratcliffe has him 5.5 a game vs 6.1; playoff offense #14 of 32 (Sharp betting totals, Weeks 15-17)",
      "id": "talk:seantucker",
      "first_seen": "Sat Dec 05 2026 08:24 AM PT"
     }
@@ -78,7 +78,7 @@
      "over": "Dalton Kincaid",
      "pct": 63,
      "gain": 10.3,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 8.2 vs 11.7 \u00b7 Koerner 6.8 vs 11.3 \u00b7 Yahoo 6.8 vs 10.8 - WORSE this week",
+     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 8.1 vs 11.7 \u00b7 Koerner 6.8 vs 11.3 \u00b7 Yahoo 6.8 vs 10.8 - WORSE this week",
      "scout": true,
      "id": "watch:ladef",
      "first_seen": "Wed Dec 02 2026 03:13 AM PT"
@@ -104,23 +104,76 @@
      "over": "Dalton Kincaid",
      "pct": 36,
      "gain": 5.8,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe not read vs 11.7 \u00b7 Koerner 5.4 vs 11.3 \u00b7 Yahoo 6.2 vs 10.8 - WORSE this week",
+     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 5.8 vs 11.7 \u00b7 Koerner 5.4 vs 11.3 \u00b7 Yahoo 6.2 vs 10.8 - WORSE this week",
      "scout": true,
      "id": "watch:nodef",
      "first_seen": "Thu Dec 03 2026 05:40 PM PT"
     },
     {
-     "name": "CAR DEF",
-     "pos": "DEF",
-     "team": "CAR",
-     "acq": "Free agent",
-     "over": "Dalton Kincaid",
-     "pct": 30,
-     "gain": 4.8,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe not read vs 11.7 \u00b7 Koerner 5.2 vs 11.3 \u00b7 Yahoo 6.0 vs 10.8 - WORSE this week",
-     "scout": true,
-     "id": "watch:cardef",
+     "name": "Bam Knight",
+     "pos": "RB",
+     "team": "ARI",
+     "acq": "free agent",
+     "over": "Devin Singletary",
+     "rat_ros": 8.1,
+     "over_ros": 6.1,
+     "pct": 32,
+     "gain": 2.0,
+     "rat_wk": 0.0,
+     "koe_wk": null,
+     "clay_ros": null,
+     "vegas_wk": null,
+     "flagged_by": [],
+     "flags": [
+      {
+       "src": "Ratcliffe",
+       "span": "rest of season",
+       "his": 8.1,
+       "over": "Devin Singletary",
+       "over_v": 6.1,
+       "pct": 32,
+       "gain": 2.0
+      }
+     ],
+     "sharp_po": 60.0,
+     "sharp_rank": 27,
+     "rising": null,
+     "scout": false,
+     "id": "watch:bamknight",
      "first_seen": "Sat Dec 05 2026 08:24 AM PT"
+    },
+    {
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "team": "DET",
+     "acq": "free agent",
+     "over": "Devin Singletary",
+     "rat_ros": 7.9,
+     "over_ros": 6.1,
+     "pct": 29,
+     "gain": 1.8,
+     "rat_wk": 5.0,
+     "koe_wk": 5.66,
+     "clay_ros": null,
+     "vegas_wk": null,
+     "flagged_by": [],
+     "flags": [
+      {
+       "src": "Ratcliffe",
+       "span": "rest of season",
+       "his": 7.9,
+       "over": "Devin Singletary",
+       "over_v": 6.1,
+       "pct": 29,
+       "gain": 1.8
+      }
+     ],
+     "sharp_po": 75.0,
+     "sharp_rank": 5,
+     "rising": null,
+     "scout": false,
+     "id": "watch:sionevaki",
+     "first_seen": "Sat Dec 05 2026 04:50 PM PT"
     },
     {
      "name": "Audric Estime",
@@ -128,11 +181,11 @@
      "team": "NO",
      "acq": "free agent",
      "over": "Devin Singletary",
-     "rat_ros": 8.0,
-     "over_ros": 6.5,
-     "pct": 23,
-     "gain": 1.5,
-     "rat_wk": 5.6,
+     "rat_ros": 7.9,
+     "over_ros": 6.1,
+     "pct": 29,
+     "gain": 1.8,
+     "rat_wk": 4.9,
      "koe_wk": 6.11,
      "clay_ros": 6.21,
      "vegas_wk": null,
@@ -141,11 +194,11 @@
       {
        "src": "Ratcliffe",
        "span": "rest of season",
-       "his": 8.0,
+       "his": 7.9,
        "over": "Devin Singletary",
-       "over_v": 6.5,
-       "pct": 23,
-       "gain": 1.5
+       "over_v": 6.1,
+       "pct": 29,
+       "gain": 1.8
       },
       {
        "src": "Clay",
@@ -162,39 +215,6 @@
      "rising": null,
      "scout": false,
      "id": "watch:audricestime",
-     "first_seen": "Sat Dec 05 2026 08:24 AM PT"
-    },
-    {
-     "name": "Bam Knight",
-     "pos": "RB",
-     "team": "ARI",
-     "acq": "free agent",
-     "over": "Devin Singletary",
-     "rat_ros": 8.0,
-     "over_ros": 6.5,
-     "pct": 23,
-     "gain": 1.5,
-     "rat_wk": 0.0,
-     "koe_wk": null,
-     "clay_ros": null,
-     "vegas_wk": null,
-     "flagged_by": [],
-     "flags": [
-      {
-       "src": "Ratcliffe",
-       "span": "rest of season",
-       "his": 8.0,
-       "over": "Devin Singletary",
-       "over_v": 6.5,
-       "pct": 23,
-       "gain": 1.5
-      }
-     ],
-     "sharp_po": 60.0,
-     "sharp_rank": 27,
-     "rising": null,
-     "scout": false,
-     "id": "watch:bamknight",
      "first_seen": "Sat Dec 05 2026 08:24 AM PT"
     }
    ],
@@ -214,41 +234,17 @@
    "fa_tags": {},
    "splits": [
     {
-     "name": "Travis Etienne Jr.",
-     "pos": "RB",
-     "team": "No",
-     "slot": "W/R/T",
-     "splits": [
-      {
-       "span": "rest of season",
-       "expert": "Ratcliffe",
-       "his": 12.8,
-       "others": 17.4,
-       "note": "Ratcliffe 12.8 a game vs Clay 17.4 for the rest of the season"
-      }
-     ],
-     "ros_rank": 38,
-     "ros_rank_at": "12/01"
-    },
-    {
      "name": "Devin Singletary",
      "pos": "RB",
      "team": "Nyg",
      "slot": "W/R/T",
      "splits": [
       {
-       "span": "this week",
-       "expert": "Ratcliffe",
-       "his": 10.8,
-       "others": 14.8,
-       "note": "Ratcliffe 10.8 vs the others' middle 14.8 this week"
-      },
-      {
        "span": "rest of season",
        "expert": "Ratcliffe",
-       "his": 8.2,
+       "his": 7.5,
        "others": 4.7,
-       "note": "Ratcliffe 8.2 a game vs Clay 4.7 for the rest of the season"
+       "note": "Ratcliffe 7.5 a game vs Clay 4.7 for the rest of the season"
       }
      ],
      "ros_rank": 59,
@@ -317,78 +313,6 @@
   "DK II": {
    "talk": [
     {
-     "name": "RJ Harvey",
-     "pos": "RB",
-     "team": "DEN",
-     "acq": "free agent",
-     "over": "Chris Rodriguez Jr.",
-     "rat_ros": 9.3,
-     "over_ros": 9.2,
-     "pct": 0,
-     "gain": 0.0,
-     "rat_wk": 7.5,
-     "koe_wk": 9.79,
-     "clay_ros": 9.98,
-     "vegas_wk": null,
-     "flagged_by": [
-      "Clay"
-     ],
-     "flags": [
-      {
-       "src": "Clay",
-       "span": "rest of season, Weeks 14-17",
-       "his": 10.0,
-       "over": "Chris Rodriguez Jr.",
-       "over_v": 7.5,
-       "pct": 32,
-       "gain": 2.4
-      }
-     ],
-     "sharp_po": 64.75,
-     "sharp_rank": 22,
-     "rising": null,
-     "scout": false,
-     "note": "Flagged by Clay (rest of season, Weeks 14-17: 10.0 vs your Chris Rodriguez Jr. 7.5, +32%); Ratcliffe has him 9.3 a game vs 9.2; playoff offense #22 of 32 (Sharp betting totals, Weeks 15-17)",
-     "id": "talk:rjharvey",
-     "first_seen": "Sat Dec 05 2026 02:14 PM PT"
-    },
-    {
-     "name": "Justice Hill",
-     "pos": "RB",
-     "team": "BAL",
-     "acq": "free agent",
-     "over": "Chris Rodriguez Jr.",
-     "rat_ros": 9.2,
-     "over_ros": 9.2,
-     "pct": 0,
-     "gain": -0.0,
-     "rat_wk": 0.0,
-     "koe_wk": null,
-     "clay_ros": 11.35,
-     "vegas_wk": null,
-     "flagged_by": [
-      "Clay"
-     ],
-     "flags": [
-      {
-       "src": "Clay",
-       "span": "rest of season, Weeks 14-17",
-       "his": 11.3,
-       "over": "Chris Rodriguez Jr.",
-       "over_v": 7.5,
-       "pct": 50,
-       "gain": 3.8
-      }
-     ],
-     "sharp_po": 73.0,
-     "sharp_rank": 8,
-     "rising": null,
-     "scout": false,
-     "note": "Flagged by Clay (rest of season, Weeks 14-17: 11.3 vs your Chris Rodriguez Jr. 7.5, +50%); Ratcliffe has him 9.2 a game vs 9.2; playoff offense #8 of 32 (Sharp betting totals, Weeks 15-17)",
-     "id": "talk:justicehill",
-     "first_seen": "Fri Dec 04 2026 05:07 PM PT"
-    },
-    {
      "name": "Anthony Richardson Sr.",
      "pos": "QB",
      "team": "IND",
@@ -423,7 +347,7 @@
        "over": "Sam Darnold",
        "over_v": 16.3,
        "pct": 19,
-       "gain": 3.0
+       "gain": 3.1
       }
      ],
      "sharp_po": 70.75,
@@ -435,40 +359,17 @@
      "first_seen": "Mon Nov 30 2026 08:35 PM PT"
     },
     {
-     "name": "Tyler Shough",
-     "pos": "QB",
-     "team": "NO",
-     "acq": "free agent",
-     "over": "Sam Darnold",
-     "rat_ros": 20.4,
-     "over_ros": 15.3,
-     "pct": 34,
-     "gain": 5.1,
-     "rat_wk": 0.0,
-     "koe_wk": 0.0,
-     "clay_ros": null,
-     "vegas_wk": null,
-     "flagged_by": [
-      "Ratcliffe"
-     ],
-     "flags": [
-      {
-       "src": "Ratcliffe",
-       "span": "rest of season",
-       "his": 20.4,
-       "over": "Sam Darnold",
-       "over_v": 15.3,
-       "pct": 34,
-       "gain": 5.1
-      }
-     ],
-     "sharp_po": 65.25,
-     "sharp_rank": 21,
-     "rising": null,
-     "scout": false,
-     "note": "Flagged by Ratcliffe (rest of season: 20.4 vs your Sam Darnold 15.3, +34%); playoff offense #21 of 32 (Sharp betting totals, Weeks 15-17)",
-     "id": "talk:tylershough",
-     "first_seen": "Wed Dec 02 2026 12:00 PM PT"
+     "name": "Jason Myers",
+     "pos": "K",
+     "team": "SEA",
+     "acq": "Free agent",
+     "over": "Konata Mumpfield",
+     "pct": 28,
+     "gain": 2.3,
+     "note": "Scout pick (rest of season): This week vs your K Dominic Zvada: Ratcliffe 10.5 vs 8.2 \u00b7 Koerner 9.7 vs 8.0 \u00b7 Yahoo 8.7 vs 7.7 - better this week",
+     "scout": true,
+     "id": "talk:jasonmyers",
+     "first_seen": "Sat Dec 05 2026 04:50 PM PT"
     },
     {
      "name": "Omar Cooper Jr.",
@@ -476,7 +377,7 @@
      "team": "NYJ",
      "acq": "free agent",
      "over": "Konata Mumpfield",
-     "rat_ros": 9.7,
+     "rat_ros": 9.8,
      "over_ros": 7.7,
      "pct": 26,
      "gain": 2.0,
@@ -491,7 +392,7 @@
       {
        "src": "Ratcliffe",
        "span": "rest of season",
-       "his": 9.7,
+       "his": 9.8,
        "over": "Konata Mumpfield",
        "over_v": 7.7,
        "pct": 26,
@@ -511,7 +412,7 @@
      "sharp_rank": 30,
      "rising": null,
      "scout": false,
-     "note": "Flagged by Ratcliffe (rest of season: 9.7 vs your Konata Mumpfield 7.7, +26%); playoff offense #30 of 32 (Sharp betting totals, Weeks 15-17)",
+     "note": "Flagged by Ratcliffe (rest of season: 9.8 vs your Konata Mumpfield 7.7, +26%); playoff offense #30 of 32 (Sharp betting totals, Weeks 15-17)",
      "id": "talk:omarcooper",
      "first_seen": "Sat Dec 05 2026 04:08 AM PT"
     },
@@ -521,13 +422,13 @@
      "team": "MIN",
      "acq": "free agent",
      "over": "Konata Mumpfield",
-     "rat_ros": 9.6,
+     "rat_ros": 9.5,
      "over_ros": 7.7,
      "pct": 24,
-     "gain": 1.9,
-     "rat_wk": 7.5,
+     "gain": 1.8,
+     "rat_wk": 8.0,
      "koe_wk": 9.12,
-     "clay_ros": 10.43,
+     "clay_ros": 10.44,
      "vegas_wk": null,
      "flagged_by": [
       "Clay"
@@ -545,20 +446,101 @@
       {
        "src": "Ratcliffe",
        "span": "rest of season",
-       "his": 9.6,
+       "his": 9.5,
        "over": "Konata Mumpfield",
        "over_v": 7.7,
        "pct": 24,
-       "gain": 1.9
+       "gain": 1.8
       }
      ],
      "sharp_po": 67.5,
      "sharp_rank": 17,
      "rising": null,
      "scout": false,
-     "note": "Flagged by Clay (rest of season, Weeks 14-17: 10.4 vs your Konata Mumpfield 6.5, +60%); Ratcliffe has him 9.6 a game vs 7.7; playoff offense #17 of 32 (Sharp betting totals, Weeks 15-17)",
+     "note": "Flagged by Clay (rest of season, Weeks 14-17: 10.4 vs your Konata Mumpfield 6.5, +60%); Ratcliffe has him 9.5 a game vs 7.7; playoff offense #17 of 32 (Sharp betting totals, Weeks 15-17)",
      "id": "talk:jordanaddison",
      "first_seen": "Thu Dec 03 2026 08:59 AM PT"
+    },
+    {
+     "name": "Jacoby Brissett",
+     "pos": "QB",
+     "team": "BAL",
+     "acq": "free agent",
+     "over": "Sam Darnold",
+     "rat_ros": 18.3,
+     "over_ros": 15.3,
+     "pct": 20,
+     "gain": 3.0,
+     "rat_wk": 0.0,
+     "koe_wk": null,
+     "clay_ros": 12.73,
+     "vegas_wk": null,
+     "flagged_by": [
+      "Ratcliffe"
+     ],
+     "flags": [
+      {
+       "src": "Ratcliffe",
+       "span": "rest of season",
+       "his": 18.3,
+       "over": "Sam Darnold",
+       "over_v": 15.3,
+       "pct": 20,
+       "gain": 3.0
+      }
+     ],
+     "sharp_po": 73.0,
+     "sharp_rank": 8,
+     "rising": null,
+     "scout": true,
+     "note": "Flagged by Ratcliffe (rest of season: 18.3 vs your Sam Darnold 15.3, +20%); playoff offense #8 of 32 (Sharp betting totals, Weeks 15-17)",
+     "id": "talk:jacobybrissett",
+     "first_seen": "Sat Dec 05 2026 04:50 PM PT"
+    },
+    {
+     "name": "Mike Washington Jr.",
+     "pos": "RB",
+     "team": "LV",
+     "acq": "free agent",
+     "over": "Chris Rodriguez Jr.",
+     "rat_ros": 11.1,
+     "over_ros": 9.2,
+     "pct": 20,
+     "gain": 1.8,
+     "rat_wk": 0.0,
+     "koe_wk": null,
+     "clay_ros": 10.3,
+     "vegas_wk": null,
+     "flagged_by": [
+      "Clay"
+     ],
+     "flags": [
+      {
+       "src": "Clay",
+       "span": "rest of season, Weeks 14-17",
+       "his": 10.3,
+       "over": "Chris Rodriguez Jr.",
+       "over_v": 7.5,
+       "pct": 36,
+       "gain": 2.8
+      },
+      {
+       "src": "Ratcliffe",
+       "span": "rest of season",
+       "his": 11.1,
+       "over": "Chris Rodriguez Jr.",
+       "over_v": 9.2,
+       "pct": 20,
+       "gain": 1.8
+      }
+     ],
+     "sharp_po": 61.25,
+     "sharp_rank": 26,
+     "rising": null,
+     "scout": false,
+     "note": "Flagged by Clay (rest of season, Weeks 14-17: 10.3 vs your Chris Rodriguez Jr. 7.5, +36%); Ratcliffe has him 11.1 a game vs 9.2; playoff offense #26 of 32 (Sharp betting totals, Weeks 15-17)",
+     "id": "talk:mikewashington",
+     "first_seen": "Sat Dec 05 2026 04:50 PM PT"
     }
    ],
    "watch": [
@@ -605,46 +587,37 @@
      "first_seen": "Fri Dec 04 2026 03:39 PM PT"
     },
     {
-     "name": "Jason Myers",
-     "pos": "K",
+     "name": "Emanuel Wilson",
+     "pos": "RB",
      "team": "SEA",
      "acq": "free agent",
-     "over": "Dominic Zvada",
-     "rat_ros": 8.3,
-     "over_ros": 7.9,
-     "pct": 5,
-     "gain": 0.4,
-     "rat_wk": 10.4,
-     "koe_wk": 9.71,
-     "clay_ros": 7.53,
-     "vegas_wk": 9.52,
+     "over": "Chris Rodriguez Jr.",
+     "rat_ros": 9.6,
+     "over_ros": 9.2,
+     "pct": 4,
+     "gain": 0.3,
+     "rat_wk": 7.5,
+     "koe_wk": 7.51,
+     "clay_ros": 9.12,
+     "vegas_wk": null,
      "flagged_by": [],
      "flags": [
       {
-       "src": "Draft Sharks",
-       "span": "this week",
-       "his": 9.7,
-       "over": "Dominic Zvada",
-       "over_v": 8.0,
-       "pct": 22,
-       "gain": 1.8
-      },
-      {
-       "src": "Vegas",
-       "span": "this week",
-       "his": 9.5,
-       "over": "Dominic Zvada",
-       "over_v": 7.9,
-       "pct": 20,
+       "src": "Clay",
+       "span": "rest of season, Weeks 14-17",
+       "his": 9.1,
+       "over": "Chris Rodriguez Jr.",
+       "over_v": 7.5,
+       "pct": 21,
        "gain": 1.6
       }
      ],
      "sharp_po": 68.0,
      "sharp_rank": 16,
      "rising": null,
-     "scout": true,
-     "id": "watch:jasonmyers",
-     "first_seen": "Tue Dec 01 2026 11:40 AM PT"
+     "scout": false,
+     "id": "watch:emanuelwilson",
+     "first_seen": "Sat Dec 05 2026 04:50 PM PT"
     },
     {
      "name": "Tre' Harris",
@@ -656,7 +629,7 @@
      "over_ros": 7.7,
      "pct": 4,
      "gain": 0.3,
-     "rat_wk": 7.5,
+     "rat_wk": 8.2,
      "koe_wk": 8.02,
      "clay_ros": 7.7,
      "vegas_wk": 7.69,
@@ -689,7 +662,7 @@
      "over_ros": 7.7,
      "pct": 2,
      "gain": 0.2,
-     "rat_wk": 6.8,
+     "rat_wk": 6.4,
      "koe_wk": 5.5,
      "clay_ros": 7.75,
      "vegas_wk": null,
@@ -722,8 +695,8 @@
      "over_ros": 7.7,
      "pct": 2,
      "gain": 0.2,
-     "rat_wk": 5.0,
-     "koe_wk": 4.9,
+     "rat_wk": 5.5,
+     "koe_wk": 6.44,
      "clay_ros": 8.48,
      "vegas_wk": null,
      "flagged_by": [],
@@ -791,9 +764,9 @@
    "cover": [
     {
      "title": "K, Week 13 Fill",
-     "target": "Target 8.5 pts",
+     "target": "Target 8.2 pts",
      "mark": "red",
-     "why": "Full strength ~11.4 (Zvada). Wk 13 Zvada ~8.5.",
+     "why": "Full strength ~11.4 (Zvada). Wk 13 Zvada ~8.2.",
      "picks": [
       "Jason Myers (Free agent)"
      ],
@@ -802,27 +775,27 @@
     },
     {
      "title": "RB1, Week 14 Fill",
-     "target": "Target 16.1 pts",
+     "target": "Target 16.2 pts",
      "mark": "gold",
-     "why": "Full strength ~15.7 (Etienne). Wk 14 Montgomery ~16.1 (Etienne has a worse matchup).",
+     "why": "Full strength ~15.7 (Etienne). Wk 14 Montgomery ~16.2 (Etienne moves up to FLEX, Montgomery slides in).",
      "picks": [],
      "id": "cover:rb1week14fill",
      "first_seen": "Thu Dec 03 2026 09:40 PM PT"
     },
     {
      "title": "RB2, Week 14 Fill",
-     "target": "Target 14.5 pts",
+     "target": "Target 15.0 pts",
      "mark": "gold",
-     "why": "Full strength ~14.7 (Croskey-Merritt). Wk 14 Johnson ~14.5 (Croskey-Merritt moves up to FLEX, Johnson slides in).",
+     "why": "Full strength ~14.7 (Croskey-Merritt). Wk 14 Johnson ~15.0 (Croskey-Merritt has a worse matchup).",
      "picks": [],
      "id": "cover:rb2week14fill",
      "first_seen": "Sat Nov 28 2026 07:35 AM PT"
     },
     {
      "title": "FLEX, Week 14 Fill",
-     "target": "Target 14.2 pts",
+     "target": "Target 14.9 pts",
      "mark": "gold",
-     "why": "Full strength ~14.2 (Montgomery). Wk 14 Croskey-Merritt ~14.2 (Montgomery moves up to RB1, Croskey-Merritt slides in).",
+     "why": "Full strength ~14.2 (Montgomery). Wk 14 Etienne ~14.9 (Montgomery moves up to RB1, Etienne slides in).",
      "picks": [],
      "id": "cover:flexweek14fill",
      "first_seen": "Thu Dec 03 2026 09:40 PM PT"
@@ -838,22 +811,9 @@
      "acq": "free agent",
      "would_start_over": "Joe Milton",
      "rat_ros": 20.8,
-     "their_ros": 16.7,
+     "their_ros": 17.1,
      "id": "block:anthonyrichardson",
      "first_seen": "Tue Dec 01 2026 03:36 AM PT"
-    },
-    {
-     "week": 14,
-     "opp": "Rated PG-18",
-     "name": "Tyler Shough",
-     "pos": "QB",
-     "team": "NO",
-     "acq": "free agent",
-     "would_start_over": "Joe Milton",
-     "rat_ros": 20.4,
-     "their_ros": 16.7,
-     "id": "block:tylershough",
-     "first_seen": "Wed Dec 02 2026 12:00 PM PT"
     }
    ],
    "backup": [],
@@ -864,23 +824,6 @@
     }
    },
    "splits": [
-    {
-     "name": "Travis Etienne Jr.",
-     "pos": "RB",
-     "team": "No",
-     "slot": "RB",
-     "splits": [
-      {
-       "span": "rest of season",
-       "expert": "Ratcliffe",
-       "his": 12.8,
-       "others": 17.4,
-       "note": "Ratcliffe 12.8 a game vs Clay 17.4 for the rest of the season"
-      }
-     ],
-     "ros_rank": 38,
-     "ros_rank_at": "12/01"
-    },
     {
      "name": "Konata Mumpfield",
      "pos": "WR",
@@ -924,29 +867,12 @@
       {
        "span": "rest of season",
        "expert": "Ratcliffe",
-       "his": 14.8,
+       "his": 15.3,
        "others": 9.3,
-       "note": "Ratcliffe 14.8 a game vs Clay 9.3 for the rest of the season"
+       "note": "Ratcliffe 15.3 a game vs Clay 9.3 for the rest of the season"
       }
      ],
      "ros_rank": 35,
-     "ros_rank_at": "12/01"
-    },
-    {
-     "name": "Justice Hill",
-     "pos": "RB",
-     "team": "BAL",
-     "slot": "free agent",
-     "splits": [
-      {
-       "span": "rest of season",
-       "expert": "Ratcliffe",
-       "his": 7.0,
-       "others": 11.3,
-       "note": "Ratcliffe 7.0 a game vs Clay 11.3 for the rest of the season"
-      }
-     ],
-     "ros_rank": 75,
      "ros_rank_at": "12/01"
     }
    ]
@@ -1002,7 +928,7 @@
      "over": null,
      "pct": 31,
      "gain": 3.2,
-     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe not read vs 11.7 \u00b7 Koerner 5.4 vs 11.3 \u00b7 Yahoo 6.2 vs 10.8 - WORSE this week",
+     "note": "Scout pick (rest of season): This week vs your DEF Buccaneers DEF: Ratcliffe 5.8 vs 11.7 \u00b7 Koerner 5.4 vs 11.3 \u00b7 Yahoo 6.2 vs 10.8 - WORSE this week",
      "scout": true,
      "id": "watch:nodef",
      "first_seen": "Thu Dec 03 2026 07:48 PM PT"
@@ -1013,9 +939,9 @@
      "team": "NYG",
      "acq": "Free agent",
      "over": null,
-     "pct": 19,
-     "gain": 7.7,
-     "note": "Scout pick (rest of season): This week vs your QB Jayden Daniels: Ratcliffe 16.6 vs 22.9 \u00b7 Koerner 17.8 vs 21.7 \u00b7 Yahoo 17.6 vs 24.3 \u00b7 Gotham not read vs 21.8 - WORSE this week",
+     "pct": 16,
+     "gain": 6.5,
+     "note": "Scout pick (rest of season): This week vs your QB Jayden Daniels: Ratcliffe 16.6 vs 21.9 \u00b7 Koerner 17.8 vs 21.7 \u00b7 Yahoo 17.6 vs 24.3 \u00b7 Gotham not read vs 21.8 - WORSE this week",
      "scout": true,
      "id": "watch:jjmccarthy",
      "first_seen": "Sat Dec 05 2026 03:26 AM PT"
@@ -1026,10 +952,10 @@
      "team": "LV",
      "acq": "waivers until Dec 6",
      "over": "Jayden Daniels",
-     "rat_ros": 24.1,
+     "rat_ros": 24.2,
      "over_ros": 21.7,
-     "pct": 11,
-     "gain": 2.4,
+     "pct": 12,
+     "gain": 2.5,
      "rat_wk": 0.0,
      "koe_wk": null,
      "clay_ros": 23.31,
@@ -1039,11 +965,11 @@
       {
        "src": "Ratcliffe",
        "span": "rest of season",
-       "his": 24.1,
+       "his": 24.2,
        "over": "Jayden Daniels",
        "over_v": 21.7,
-       "pct": 11,
-       "gain": 2.4
+       "pct": 12,
+       "gain": 2.5
       }
      ],
      "sharp_po": 61.25,
@@ -1057,18 +983,18 @@
    "cover": [
     {
      "title": "WR1, Weeks 13-14 Fill",
-     "target": "Target 12.6 pts",
+     "target": "Target 12.4 pts",
      "mark": "gold",
-     "why": "Full strength ~15.8 (Pickens). Wk 13 Pickens ~13.9 (hard matchup vs SEA) \u00b7 Wk 14 Douglas ~11.3 (Pickens on bye, Douglas slides in).",
+     "why": "Full strength ~15.8 (Pickens). Wk 13 Pickens ~13.6 (hard matchup vs SEA) \u00b7 Wk 14 Waddle ~11.2 (Pickens on bye, Waddle slides in).",
      "picks": [],
      "id": "cover:wr1weeks1314fill",
      "first_seen": "Sat Dec 05 2026 01:54 PM PT"
     },
     {
      "title": "WR2, Week 14 Fill",
-     "target": "Target 11.2 pts",
+     "target": "Target 11.1 pts",
      "mark": "gold",
-     "why": "Full strength ~11.6 (Odunze). Wk 14 Waddle ~11.2 (Odunze moves up to FLEX1, Waddle slides in).",
+     "why": "Full strength ~11.6 (Odunze). Wk 14 Douglas ~11.1 (Odunze moves up to FLEX1, Douglas slides in).",
      "picks": [],
      "id": "cover:wr2week14fill",
      "first_seen": "Thu Nov 26 2026 02:20 PM PT"
@@ -1083,8 +1009,8 @@
      "team": "LV",
      "acq": "waivers until Dec 6",
      "would_start_over": "Kirk Cousins",
-     "rat_ros": 24.1,
-     "their_ros": 19.9,
+     "rat_ros": 24.2,
+     "their_ros": 19.8,
      "id": "block:fernandomendoza",
      "first_seen": "Thu Dec 03 2026 04:23 PM PT"
     },
@@ -1096,8 +1022,8 @@
      "team": "LV",
      "acq": "waivers until Dec 6",
      "would_start_over": "Matthew Stafford",
-     "rat_ros": 24.1,
-     "their_ros": 18.6,
+     "rat_ros": 24.2,
+     "their_ros": 18.7,
      "id": "block:fernandomendoza",
      "first_seen": "Thu Dec 03 2026 04:23 PM PT"
     },
@@ -1110,7 +1036,7 @@
      "acq": "free agent",
      "would_start_over": "Matthew Stafford",
      "rat_ros": 21.6,
-     "their_ros": 18.6,
+     "their_ros": 18.7,
      "id": "block:genosmith",
      "first_seen": "Wed Dec 02 2026 09:42 PM PT"
     }
@@ -1192,9 +1118,9 @@
      "acq": "free agent",
      "over": "Caleb Douglas",
      "rat_ros": 3.2,
-     "over_ros": 10.8,
+     "over_ros": 10.6,
      "pct": -70,
-     "gain": -7.6,
+     "gain": -7.4,
      "rat_wk": 10.0,
      "koe_wk": 9.58,
      "clay_ros": 6.17,
@@ -1222,9 +1148,9 @@
    "cover": [
     {
      "title": "QB, Week 13 Fill",
-     "target": "Target 22.6 pts",
+     "target": "Target 23.8 pts",
      "mark": "gold",
-     "why": "Full strength ~28.4 (Prescott). Wk 13 Goff ~22.6 (Prescott moves up to SUPERFLEX, Goff slides in).",
+     "why": "Full strength ~28.4 (Prescott). Wk 13 Goff ~23.8 (Prescott moves up to SUPERFLEX, Goff slides in).",
      "picks": [],
      "id": "cover:qbweek13fill",
      "first_seen": "Sat Dec 05 2026 01:54 PM PT"
@@ -1239,7 +1165,7 @@
     },
     "Keenan Allen": {
      "tag": "No action needed",
-     "why": "Ratcliffe has him at 8.5 a game, below your Caleb Douglas (10.8)"
+     "why": "Ratcliffe has him at 8.5 a game, below your Caleb Douglas (10.6)"
     },
     "Kyle Pitts Sr.": {
      "tag": "No action needed",
@@ -1273,9 +1199,9 @@
       {
        "span": "rest of season",
        "expert": "Ratcliffe",
-       "his": 20.8,
+       "his": 19.9,
        "others": 13.9,
-       "note": "Ratcliffe 20.8 a game vs Clay 13.9 for the rest of the season"
+       "note": "Ratcliffe 19.9 a game vs Clay 13.9 for the rest of the season"
       }
      ],
      "ros_rank": 15,
