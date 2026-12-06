@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-05T23:37:19+00:00",
+ "pulled_utc": "2026-12-06T00:20:56+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
  "roth_games": 12,
  "roth_errors": [
@@ -15,7 +15,9 @@
   "nfl/2026-12-13/nyg-sea: page read but table not found (16228 bytes; precip=False wind=False gusts=False; sample=' ')",
   "/nfl/2026-12-13/lar-sf: HTTPError HTTP Error 404: Not Found",
   "m/nfl/2026-12-13/la-sf: HTTPError HTTP Error 404: Not Found",
-  "/nfl/2026-12-13/buf-gb: HTTPError HTTP Error 404: Not Found"
+  "/nfl/2026-12-13/buf-gb: HTTPError HTTP Error 404: Not Found",
+  "nfl/2026-12-14/pit-jax: HTTPError HTTP Error 404: Not Found",
+  "nfl/2026-12-14/pit-jac: HTTPError HTTP Error 404: Not Found"
  ],
  "games": [
   {
@@ -29,9 +31,9 @@
    "roth_url": "https://mysportsweather.com/nfl/2026-12-06/det-atl",
    "wind_mph_max": 15,
    "gust_mph_max": 26,
-   "rain_chance_max": 74,
-   "rain_chance_avg": 59,
-   "precip_in_total_mm": 4.7,
+   "rain_chance_max": 69,
+   "rain_chance_avg": 57,
+   "precip_in_total_mm": 4.6,
    "precip_est": true,
    "kickoff_utc": "2026-12-06T18:00+00:00",
    "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
@@ -294,7 +296,7 @@
    "wind_mph_max": 8.2,
    "gust_mph_max": 8.1,
    "rain_chance_max": 28,
-   "precip_in_total_mm": 0.0,
+   "precip_in_total_mm": 3.8,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
@@ -310,7 +312,7 @@
    "wind_mph_max": 10.5,
    "gust_mph_max": 20.6,
    "rain_chance_max": 24,
-   "precip_in_total_mm": 0.0,
+   "precip_in_total_mm": 5.3,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
@@ -334,7 +336,7 @@
    "wind_mph_max": 18.8,
    "gust_mph_max": 23.0,
    "rain_chance_max": 30,
-   "precip_in_total_mm": 0.4,
+   "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
@@ -406,7 +408,7 @@
    "wind_mph_max": 13.9,
    "gust_mph_max": 20.6,
    "rain_chance_max": 45,
-   "precip_in_total_mm": 1.2,
+   "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-13T21:25+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
@@ -440,6 +442,22 @@
    "rain_chance_max": 5,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-14T01:20+00:00",
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+  },
+  {
+   "game_id": "2026_14_PIT_JAX",
+   "gameday": "2026-12-14",
+   "kick_et": "20:15",
+   "stadium": "EverBank Stadium",
+   "roof": "outdoors",
+   "roof_note": null,
+   "resolved_place": "Jacksonville, Florida, US",
+   "temp_f_min": 61.7,
+   "wind_mph_max": 6.8,
+   "gust_mph_max": 11.4,
+   "rain_chance_max": 29,
+   "precip_in_total_mm": 0.0,
+   "kickoff_utc": "2026-12-15T01:15+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   }
  ]
