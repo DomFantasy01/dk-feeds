@@ -145,7 +145,12 @@ def _pt(iso):
         return dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo("America/Los_Angeles")).strftime("%a %b %-d %-I:%M %p PT")
     except Exception: return iso or ""
 
-class NotPosted(RuntimeError): pass   # Nov 10: site is on the new week but its rankings aren't up yet ("Want to know first when Week N rankings drop?")
+class NotPosted(RuntimeError): pass
+# Dec 8 2026 (Dom: "Fix"): the site flips to the new week Monday night, but our week only rolls when the Mon-Sat Yahoo read saves.
+# When that read is late (Dec 7-8: GitHub signed out, then Chrome reset) the site is one week AHEAD of us and every run failed red.
+# Now the ahead week is saved under its own week number (ready for when we roll) and the run ends green, saying why.
+class AheadWeek(RuntimeError):
+    def __init__(self, week, players, meta): super().__init__(f"site is on Week {week}, our system is still on Week {NOW}"); self.week, self.players, self.meta = week, players, meta   # Nov 10: site is on the new week but its rankings aren't up yet ("Want to know first when Week N rankings drop?")
 def not_posted_ok():
     # waiting is normal Tue, Wed and Thu morning PT; still waiting after Thu noon (Thursday-night kickoff) = a real problem, fail loudly
     import datetime as dt; from zoneinfo import ZoneInfo
@@ -172,7 +177,9 @@ def read_site(keep_raw=False):
         js = from_json(allj); ups = sorted(r["updated_at"] for r in js if r.get("updated_at"))
         meta["data_rows"] = len(js); meta["updated_at"] = _pt(ups[-1]) if ups else ""
         wks = [r.get("week") for r in allj.values() if r.get("week")]
-        if wks and max(set(wks), key=wks.count) != NOW: raise RuntimeError(f"site data is Week {max(set(wks), key=wks.count)}, this is Week {NOW}")
+        sw = max(set(wks), key=wks.count) if wks else NOW
+        if sw == NOW + 1: raise AheadWeek(sw, js, meta)
+        if sw != NOW: raise RuntimeError(f"site data is Week {sw}, this is Week {NOW}")
         print(f"   VEGAS: using the page data rows ({len(js)} players, site data updated {meta['updated_at']})")
         return js, meta
     if all(meta[p]["n"] < 15 for p in ("QB", "RB", "WR", "TE")) and all(meta[p].get("waiting") for p in ("QB", "RB", "WR", "TE")):
@@ -202,6 +209,13 @@ if __name__ == "__main__":
                         site_updated=meta.get("updated_at") or meta.get("RB", {}).get("updated", ""), players=pl)
             os.makedirs(os.path.dirname(SAVE), exist_ok=True); json.dump(data, open(SAVE, "w"), indent=0)
             print(f"VEGAS: read {len(pl)} players, {data['read']} (site updated {data['site_updated']})")
+        except AheadWeek as e:
+            ahead = dict(read=pt_now(), week=e.week, source="First Down Studio Vegas prop rankings (firstdown.studio)", pages=e.meta,
+                         site_updated=e.meta.get("updated_at") or "", players=e.players)
+            os.makedirs(os.path.dirname(SAVE), exist_ok=True); json.dump(ahead, open(SAVE, "w"), indent=0)
+            print(f"VEGAS: {e} - saved {len(e.players)} Week {e.week} players for when the Yahoo read rolls the system to Week {e.week}; "
+                  f"nothing scored into the Week {NOW} meter (that week's games are over)")
+            sys.exit(0)
         except NotPosted as e:
             ok = not_posted_ok()
             print(f"{'VEGAS' if ok else '!! VEGAS'}: {e} - Week {NOW} Vegas waits ({'normal before Thursday noon PT' if ok else 'past Thursday noon PT - FAILING'})")
