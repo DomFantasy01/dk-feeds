@@ -1,11 +1,8 @@
 {
- "pulled_utc": "2026-12-08T13:35:03+00:00",
+ "pulled_utc": "2026-12-08T14:36:39+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
- "roth_games": 12,
- "roth_errors": [
-  "nfl/2026-12-14/pit-jax: page read but table not found (16274 bytes; precip=False wind=False gusts=False; sample=' ')",
-  "nfl/2026-12-14/pit-jac: HTTPError HTTP Error 404: Not Found"
- ],
+ "roth_games": 13,
+ "roth_errors": [],
  "games": [
   {
    "game_id": "2026_14_MIN_NE",
@@ -246,14 +243,16 @@
    "stadium": "EverBank Stadium",
    "roof": "outdoors",
    "roof_note": null,
-   "resolved_place": "Jacksonville, Florida, US",
-   "temp_f_min": 66.5,
-   "wind_mph_max": 11.3,
-   "gust_mph_max": 28.2,
-   "rain_chance_max": 40,
-   "precip_in_total_mm": 0.0,
+   "source": "Kevin Roth (MySportsWeather, NWS)",
+   "roth_url": "https://mysportsweather.com/nfl/2026-12-14/pit-jax",
+   "wind_mph_max": 8,
+   "gust_mph_max": 12,
+   "rain_chance_max": 44,
+   "rain_chance_avg": 44,
+   "precip_in_total_mm": 3.5,
+   "precip_est": true,
    "kickoff_utc": "2026-12-15T01:15+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
   }
  ]
 }
