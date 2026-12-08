@@ -115,10 +115,24 @@ def apply_weather(players, wk, mults):
         res.append(p)
     return res
 
-# 2) THIS WEEK'S LINEUP, no Yahoo numbers: Dom's lineup is the one he has set on Yahoo (what will actually score); a rival
-#    plays his best lineup (rule 19) except that a starter whose game has begun is locked in his seat and a benched man whose
-#    game has begun can't come in. Replaces Yahoo's live "points left" for Dom's game (rule 10.2: forget Yahoo for this week).
+# 2) THIS WEEK'S LINEUP, no Yahoo numbers. Dec 8 2026 (Dom: "You're supposed to figure it with my best lineup too... That's
+#    supposed to be a rule"): EVERY team, Dom's included, plays his best lineup, except that a starter whose game has begun is
+#    locked in his seat and a benched man whose game has begun can't come in. Before Dec 8 Dom was scored with the lineup set on
+#    Yahoo, so bye players left in (Pickens, Dak) counted as zeros while rivals got their best - every headline ran low.
+#    The lineup as set on Yahoo is still scored separately (yahoo_lineup) and shown as a "fix your lineup" warning.
+#    Replaces Yahoo's live "points left" for Dom's game (rule 10.2: forget Yahoo for this week).
+def yahoo_lineup(R, slots):
+    """Dom's lineup exactly as set on Yahoo right now (for the "fix your lineup" warning only)."""
+    seat = lambda p: YSLOT.get(p.get("slot"), p.get("slot")); pick = {}
+    for i, p in enumerate(R):
+        s = seat(p)
+        if s in ("BN", "IR", None): continue
+        for si, sl in enumerate(slots):
+            if si not in pick and sl == s: pick[si] = i; break
+    return [pick.get(si) for si in range(len(slots))]
+
 def now_lineup(R, slots, wk, frac, mine):
+    mine = False      # Dec 8 2026: Dom plays his best lineup like everyone else (see note above)
     started = lambda p: frac.get(p.get("nfl"), 1.0) < 1.0
     seat = lambda p: YSLOT.get(p.get("slot"), p.get("slot"))
     pick = {}; used = set()
@@ -370,6 +384,13 @@ def main():
         p10, p50, p90 = (np.percentile(ws["me"], q) for q in (10, 50, 90)) if ws else (0, 0, 0)
         o10, o50, o90 = (np.percentile(ws["opp"], q) for q in (10, 50, 90)) if ws else (0, 0, 0)
         lw, allswaps = lineup_swaps(L, noise)
+        # Dec 8: the lineup as set on Yahoo vs the best lineup - warn when it costs 1+ point of win chance
+        set_win = None
+        if not L.get("live"):
+            try:
+                ys = season(L, noise, lineups_override={(me, now): yahoo_lineup(S["teams"][me], S["slots"])})
+                set_win = ys["week_win"].get(now)
+            except Exception: set_win = None
         swaps = [s for s in allswaps if s["delta"] >= .005][:3]
         # pickups: the Scout's pool players that would start for Dom some week, each with the Scout-style drop (lowest season value)
         mine = S["teams"][me]
@@ -393,12 +414,15 @@ def main():
         oppid = ws.get("opp_id") if ws else None
         J["leagues"][lgk] = dict(league=LAB[lgk], week=now, standings_read=L["stamp"], week_win=wk_win, playoff=mt["playoff"], wins=mt["wins"],
                                  first=mt["first"], opp=L["names"].get(oppid, oppid), scores=dict(me=[p10, p50, p90], opp=[o10, o50, o90]),
-                                 weeks=base["week_win"], swaps=swaps, tests=tests,
+                                 weeks=base["week_win"], swaps=swaps, tests=tests, set_lineup_win=set_win,
                                  table=sorted(base["teams"].values(), key=lambda x: -x["playoff"]))
         T.append(f"\n{LAB[lgk]} - Week {now}{' (under way)' if L.get('live') else ''} vs {L['names'].get(oppid, oppid)}: win {wk_win:.0%}  |  playoffs {mt['playoff']:.0%}, about {mt['wins']:.1f} wins")
         T.append(f"  Your score: 10% chance under {p10:.0f}, middle {p50:.0f}, 10% chance over {p90:.0f}  |  theirs {o10:.0f} / {o50:.0f} / {o90:.0f}")
         T.append("  Rest of the regular season, chance to win each game: " + ", ".join(f"Wk {w} {v:.0%}" for w, v in sorted(base["week_win"].items()) if w > now))
         for s in swaps: T.append(f"  Lineup: start {s['into']} over {s['out']} ({s['slot']}) - win {lw:.0%} -> {s['win']:.0%} (same draws)")
+        if set_win is not None and wk_win - set_win >= .01:
+            holes = [p["name"] for i, p in enumerate(S["teams"][me]) if i in set(x for x in yahoo_lineup(S["teams"][me], S["slots"]) if x is not None) and p["wk"].get(str(now), 0) <= 0]
+            T.append(f"  FIX YOUR LINEUP: as set on Yahoo you're {set_win:.0%} to win, {wk_win:.0%} with your best lineup" + (f" - zero in a starting seat: {', '.join(holes)}" if holes else ""))
         if L.get("live"): T.append("  Week under way - this week's chance counts the points already scored (Yahoo API scoreboard); no pregame swap check")
         elif not swaps: T.append("  Lineup: no bench swap raises your chance this week")
         good = [t for t in tests if t["d_playoff"] >= .01]
