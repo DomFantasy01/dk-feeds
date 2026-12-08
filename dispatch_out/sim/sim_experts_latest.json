@@ -2,11 +2,11 @@
  "DKI": {
   "league": "DK I",
   "read": {
-   "Clay": "Tue Dec 8 2026 1:36 PM PT",
+   "Clay": "Tue Dec 8 2026 1:46 PM PT",
    "Ratcliffe": "Tue Dec 8 2026 7:05 AM PT",
    "Koerner": "Tue Dec 8 2026 11:34 AM PT",
-   "Vegas": "Tue Dec 8 2026 1:36 PM PT",
-   "RotoBaller": "Tue Dec 8 2026 1:36 PM PT",
+   "Vegas": "Tue Dec 8 2026 1:46 PM PT",
+   "RotoBaller": "Tue Dec 8 2026 1:47 PM PT",
    "DrRoto": "Tue Dec 8 2026 1:19 PM PT",
    "Best Experts": "top two graded experts by position, averaged"
   },
@@ -34,8 +34,8 @@
      }
     },
     "filled": [
-     1780,
-     1316
+     1778,
+     1318
     ],
     "own_starters": [
      10,
@@ -65,8 +65,8 @@
      }
     },
     "filled": [
-     1587,
-     1509
+     1585,
+     1511
     ],
     "own_starters": [
      10,
@@ -96,8 +96,8 @@
      }
     },
     "filled": [
-     1773,
-     1323
+     1771,
+     1325
     ],
     "own_starters": [
      10,
@@ -9109,59 +9109,18 @@
     "nfl": "MIA",
     "acq": "Waivers, clears Dec 9",
     "drop": "Jordan Addison",
-    "by": {
-     "Best Experts": {
-      "playoffs": 0.001333333333333353,
-      "title": 0.0006666666666666661,
-      "week": 0.001333333333333353,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 2.1,
-       "16": 2.1,
-       "17": 2.1
-      }
-     },
-     "Ratcliffe": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 4.2,
-       "16": 4.2,
-       "17": 4.2
-      }
-     },
-     "Clay": {
-      "playoffs": -0.01833333333333334,
-      "title": 0.0013333333333333322,
-      "week": -0.01833333333333334,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 0.0,
-       "16": 0.0,
-       "17": 0.0
-      }
-     }
-    },
+    "by": {},
     "no_number": [
+     "Best Experts",
+     "Ratcliffe",
+     "Clay",
      "Koerner",
      "Vegas",
      "RotoBaller",
      "DrRoto"
     ],
     "for": [],
-    "against": [
-     "Best Experts",
-     "Ratcliffe",
-     "Clay"
-    ]
+    "against": []
    },
    {
     "add": "MarShawn Lloyd",
@@ -18691,15 +18650,132 @@
   },
   "best_splits": [
    {
-    "key": "djgiddens",
+    "key": "romeodunze",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     14.15
+    ],
+    "b": [
+     "Koerner",
+     11.96
+    ]
+   },
+   {
+    "key": "dandreswift",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     3.28
+     18.53
     ],
     "b": [
      "Koerner",
+     17.25
+    ]
+   },
+   {
+    "key": "georgekittle",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     13.58
+    ],
+    "b": [
+     "DrRoto",
+     8.07
+    ]
+   },
+   {
+    "key": "brockbowers",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     19.64
+    ],
+    "b": [
+     "DrRoto",
+     6.1
+    ]
+   },
+   {
+    "key": "ricodowdle",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     9.19
+    ],
+    "b": [
+     "Koerner",
+     0.0
+    ]
+   },
+   {
+    "key": "zachertz",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     3.79
+    ],
+    "b": [
+     "Clay",
+     0.44
+    ]
+   },
+   {
+    "key": "lewnichols",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     2.89
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "willshipley",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     6.88
+    ],
+    "b": [
+     "Clay",
+     4.07
+    ]
+   },
+   {
+    "key": "lutherburden",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     14.93
+    ],
+    "b": [
+     "Koerner",
+     12.56
+    ]
+   },
+   {
+    "key": "jackendries",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     4.23
+    ],
+    "b": [
+     "DrRoto",
      0.53
     ]
    },
@@ -18717,33 +18793,358 @@
     ]
    },
    {
-    "key": "dandreswift",
+    "key": "jahmyrgibbs",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     18.53
+     35.33
     ],
     "b": [
      "Koerner",
-     16.05
+     29.52
     ]
    },
    {
-    "key": "cadeotton",
+    "key": "kalebjohnson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     3.32
+    ],
+    "b": [
+     "Clay",
+     1.11
+    ]
+   },
+   {
+    "key": "travisetienne",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     15.83
+    ],
+    "b": [
+     "Koerner",
+     11.31
+    ]
+   },
+   {
+    "key": "treylonburks",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     7.93
+    ],
+    "b": [
+     "Koerner",
+     5.16
+    ]
+   },
+   {
+    "key": "kenyonsadiq",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.8
+    ],
+    "b": [
+     "DrRoto",
+     1.62
+    ]
+   },
+   {
+    "key": "patfreiermuth",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     8.0
+    ],
+    "b": [
+     "DrRoto",
+     5.84
+    ]
+   },
+   {
+    "key": "omarionhampton",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     21.01
+    ],
+    "b": [
+     "Koerner",
+     17.71
+    ]
+   },
+   {
+    "key": "daltonschultz",
     "pos": "TE",
     "week": "14",
     "a": [
      "DrRoto",
-     8.25
+     9.82
     ],
     "b": [
-     "Ratcliffe",
-     6.13
+     "Clay",
+     5.26
     ]
    },
    {
-    "key": "joshwilliams",
+    "key": "rhamondrestevenson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     20.26
+    ],
+    "b": [
+     "Koerner",
+     17.16
+    ]
+   },
+   {
+    "key": "eliraridon",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     6.77
+    ],
+    "b": [
+     "DrRoto",
+     1.99
+    ]
+   },
+   {
+    "key": "jonathantaylor",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     21.91
+    ],
+    "b": [
+     "Koerner",
+     19.08
+    ]
+   },
+   {
+    "key": "daltonkincaid",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     9.94
+    ],
+    "b": [
+     "DrRoto",
+     7.15
+    ]
+   },
+   {
+    "key": "emanuelwilson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     10.12
+    ],
+    "b": [
+     "Koerner",
+     7.68
+    ]
+   },
+   {
+    "key": "maxklare",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.35
+    ],
+    "b": [
+     "DrRoto",
+     0.72
+    ]
+   },
+   {
+    "key": "denzelboston",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     9.5
+    ],
+    "b": [
+     "Koerner",
+     7.46
+    ]
+   },
+   {
+    "key": "mikewashington",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     10.11
+    ],
+    "b": [
+     "Koerner",
+     8.08
+    ]
+   },
+   {
+    "key": "chigokonkwo",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     8.97
+    ],
+    "b": [
+     "DrRoto",
+     6.15
+    ]
+   },
+   {
+    "key": "quinshonjudkins",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     18.52
+    ],
+    "b": [
+     "Koerner",
+     15.29
+    ]
+   },
+   {
+    "key": "ameerabdullah",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     10.77
+    ],
+    "b": [
+     "Clay",
+     0.46
+    ]
+   },
+   {
+    "key": "juwanjohnson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     9.5
+    ],
+    "b": [
+     "Clay",
+     4.58
+    ]
+   },
+   {
+    "key": "quentinjohnston",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     7.21
+    ],
+    "b": [
+     "Koerner",
+     5.2
+    ]
+   },
+   {
+    "key": "olliegordon",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     17.68
+    ],
+    "b": [
+     "Koerner",
+     14.95
+    ]
+   },
+   {
+    "key": "tjhockenson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     11.54
+    ],
+    "b": [
+     "DrRoto",
+     6.49
+    ]
+   },
+   {
+    "key": "orondegadsden",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     6.38
+    ],
+    "b": [
+     "Clay",
+     2.0
+    ]
+   },
+   {
+    "key": "isaiahlikely",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     12.46
+    ],
+    "b": [
+     "DrRoto",
+     4.48
+    ]
+   },
+   {
+    "key": "theojohnson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     3.17
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "derrickhenry",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     20.95
+    ],
+    "b": [
+     "Koerner",
+     17.56
+    ]
+   },
+   {
+    "key": "keatonmitchell",
     "pos": "RB",
     "week": "14",
     "a": [
@@ -18808,250 +19209,16 @@
     ]
    },
    {
-    "key": "haroldfannin",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     12.0
-    ],
-    "b": [
-     "DrRoto",
-     7.87
-    ]
-   },
-   {
-    "key": "jonathonbrooks",
+    "key": "djgiddens",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     6.49
+     3.28
     ],
     "b": [
      "Koerner",
-     3.75
-    ]
-   },
-   {
-    "key": "stephencarlson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     5.8
-    ],
-    "b": [
-     "DrRoto",
-     2.56
-    ]
-   },
-   {
-    "key": "kalebjohnson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     3.32
-    ],
-    "b": [
-     "Clay",
-     1.11
-    ]
-   },
-   {
-    "key": "lewnichols",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     2.89
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "rhamondrestevenson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     20.26
-    ],
-    "b": [
-     "Koerner",
-     17.16
-    ]
-   },
-   {
-    "key": "SF",
-    "pos": "DEF",
-    "week": "14",
-    "a": [
-     "Koerner",
-     9.91
-    ],
-    "b": [
-     "Clay",
-     7.86
-    ]
-   },
-   {
-    "key": "olliegordon",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     17.68
-    ],
-    "b": [
-     "Koerner",
-     14.95
-    ]
-   },
-   {
-    "key": "isaiahlikely",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     12.46
-    ],
-    "b": [
-     "DrRoto",
-     4.48
-    ]
-   },
-   {
-    "key": "eliraridon",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     6.77
-    ],
-    "b": [
-     "DrRoto",
-     1.99
-    ]
-   },
-   {
-    "key": "TEN",
-    "pos": "DEF",
-    "week": "14",
-    "a": [
-     "Koerner",
-     3.01
-    ],
-    "b": [
-     "Clay",
-     0.74
-    ]
-   },
-   {
-    "key": "quentinjohnston",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     7.21
-    ],
-    "b": [
-     "Koerner",
-     5.2
-    ]
-   },
-   {
-    "key": "orondegadsden",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     6.38
-    ],
-    "b": [
-     "Clay",
-     2.0
-    ]
-   },
-   {
-    "key": "romeodunze",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     14.15
-    ],
-    "b": [
-     "Koerner",
-     11.96
-    ]
-   },
-   {
-    "key": "sethmcgowan",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     4.14
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "ricodowdle",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     9.19
-    ],
-    "b": [
-     "Koerner",
-     0.0
-    ]
-   },
-   {
-    "key": "elistowers",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.45
-    ],
-    "b": [
-     "Clay",
-     1.43
-    ]
-   },
-   {
-    "key": "bryceyoung",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     21.17
-    ],
-    "b": [
-     "Koerner",
-     19.1
-    ]
-   },
-   {
-    "key": "ameerabdullah",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     10.77
-    ],
-    "b": [
-     "Clay",
-     0.46
+     0.53
     ]
    },
    {
@@ -19068,458 +19235,29 @@
     ]
    },
    {
-    "key": "bhayshultuten",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     17.63
-    ],
-    "b": [
-     "Koerner",
-     0.0
-    ]
-   },
-   {
-    "key": "daltonschultz",
+    "key": "cadeotton",
     "pos": "TE",
     "week": "14",
     "a": [
      "DrRoto",
-     9.82
+     8.25
     ],
     "b": [
-     "Clay",
-     5.26
+     "Ratcliffe",
+     6.13
     ]
    },
    {
-    "key": "chrisrodriguez",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     9.0
-    ],
-    "b": [
-     "Clay",
-     5.69
-    ]
-   },
-   {
-    "key": "jaylenwright",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     5.83
-    ],
-    "b": [
-     "Koerner",
-     3.5
-    ]
-   },
-   {
-    "key": "quinshonjudkins",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     18.52
-    ],
-    "b": [
-     "Koerner",
-     15.29
-    ]
-   },
-   {
-    "key": "patfreiermuth",
+    "key": "elistowers",
     "pos": "TE",
     "week": "14",
     "a": [
      "Ratcliffe",
-     8.0
-    ],
-    "b": [
-     "DrRoto",
-     5.84
-    ]
-   },
-   {
-    "key": "chigokonkwo",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     8.97
-    ],
-    "b": [
-     "DrRoto",
-     6.15
-    ]
-   },
-   {
-    "key": "justicehill",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     11.91
-    ],
-    "b": [
-     "Koerner",
-     9.86
-    ]
-   },
-   {
-    "key": "juwanjohnson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     9.5
+     4.45
     ],
     "b": [
      "Clay",
-     4.58
-    ]
-   },
-   {
-    "key": "saquonbarkley",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     16.89
-    ],
-    "b": [
-     "Koerner",
-     14.3
-    ]
-   },
-   {
-    "key": "breecehall",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     15.65
-    ],
-    "b": [
-     "Koerner",
-     13.1
-    ]
-   },
-   {
-    "key": "theojohnson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     3.17
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "jaylenwarren",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     21.34
-    ],
-    "b": [
-     "Clay",
-     16.53
-    ]
-   },
-   {
-    "key": "zachcharbonnet",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     22.12
-    ],
-    "b": [
-     "Koerner",
-     19.13
-    ]
-   },
-   {
-    "key": "denzelboston",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     9.5
-    ],
-    "b": [
-     "Koerner",
-     7.46
-    ]
-   },
-   {
-    "key": "lutherburden",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     14.93
-    ],
-    "b": [
-     "Koerner",
-     12.56
-    ]
-   },
-   {
-    "key": "zachertz",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     3.79
-    ],
-    "b": [
-     "Clay",
-     0.44
-    ]
-   },
-   {
-    "key": "calebwilliams",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     25.01
-    ],
-    "b": [
-     "Koerner",
-     22.23
-    ]
-   },
-   {
-    "key": "samroush",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     9.02
-    ],
-    "b": [
-     "Clay",
-     5.3
-    ]
-   },
-   {
-    "key": "keatonmitchell",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.46
-    ],
-    "b": [
-     "Koerner",
-     7.3
-    ]
-   },
-   {
-    "key": "jackendries",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.23
-    ],
-    "b": [
-     "DrRoto",
-     0.53
-    ]
-   },
-   {
-    "key": "cadestover",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     2.52
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "dallasgoedert",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     7.65
-    ],
-    "b": [
-     "DrRoto",
-     4.64
-    ]
-   },
-   {
-    "key": "jatavionsanders",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     2.41
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "daltonkincaid",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     9.94
-    ],
-    "b": [
-     "DrRoto",
-     7.15
-    ]
-   },
-   {
-    "key": "CAR",
-    "pos": "DEF",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.81
-    ],
-    "b": [
-     "Koerner",
-     8.15
-    ]
-   },
-   {
-    "key": "kenyonsadiq",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.8
-    ],
-    "b": [
-     "DrRoto",
-     1.62
-    ]
-   },
-   {
-    "key": "maxklare",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.35
-    ],
-    "b": [
-     "DrRoto",
-     0.72
-    ]
-   },
-   {
-    "key": "mitchellevans",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.05
-    ],
-    "b": [
-     "DrRoto",
-     2.02
-    ]
-   },
-   {
-    "key": "nateboerkircher",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.24
-    ],
-    "b": [
-     "DrRoto",
-     1.9
-    ]
-   },
-   {
-    "key": "jamescook",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     22.66
-    ],
-    "b": [
-     "Koerner",
-     20.36
-    ]
-   },
-   {
-    "key": "brockpurdy",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     25.11
-    ],
-    "b": [
-     "Koerner",
-     23.09
-    ]
-   },
-   {
-    "key": "tjhockenson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     11.54
-    ],
-    "b": [
-     "DrRoto",
-     6.49
-    ]
-   },
-   {
-    "key": "joshcuevas",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     2.38
-    ],
-    "b": [
-     "DrRoto",
-     0.33
-    ]
-   },
-   {
-    "key": "derrickhenry",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     20.95
-    ],
-    "b": [
-     "Koerner",
-     17.56
+     1.43
     ]
    },
    {
@@ -19536,71 +19274,6 @@
     ]
    },
    {
-    "key": "treylonburks",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     7.93
-    ],
-    "b": [
-     "Koerner",
-     5.16
-    ]
-   },
-   {
-    "key": "willshipley",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     6.88
-    ],
-    "b": [
-     "Clay",
-     4.07
-    ]
-   },
-   {
-    "key": "jahmyrgibbs",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     35.33
-    ],
-    "b": [
-     "Koerner",
-     29.52
-    ]
-   },
-   {
-    "key": "emanuelwilson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.12
-    ],
-    "b": [
-     "Koerner",
-     7.68
-    ]
-   },
-   {
-    "key": "mikewashington",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.11
-    ],
-    "b": [
-     "Koerner",
-     8.08
-    ]
-   },
-   {
     "key": "rjharvey",
     "pos": "RB",
     "week": "14",
@@ -19614,42 +19287,42 @@
     ]
    },
    {
-    "key": "michaelmayer",
+    "key": "dallasgoedert",
     "pos": "TE",
     "week": "14",
     "a": [
-     "Ratcliffe",
-     6.72
+     "Clay",
+     7.65
     ],
     "b": [
      "DrRoto",
-     4.42
+     4.64
     ]
    },
    {
-    "key": "georgekittle",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     13.58
-    ],
-    "b": [
-     "DrRoto",
-     8.07
-    ]
-   },
-   {
-    "key": "ashtonjeanty",
+    "key": "breecehall",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     19.76
+     15.65
     ],
     "b": [
      "Koerner",
-     17.25
+     13.1
+    ]
+   },
+   {
+    "key": "bhayshultuten",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     17.63
+    ],
+    "b": [
+     "Koerner",
+     0.0
     ]
    },
    {
@@ -19666,6 +19339,123 @@
     ]
    },
    {
+    "key": "brockpurdy",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     25.11
+    ],
+    "b": [
+     "Koerner",
+     23.09
+    ]
+   },
+   {
+    "key": "TEN",
+    "pos": "DEF",
+    "week": "14",
+    "a": [
+     "Koerner",
+     3.01
+    ],
+    "b": [
+     "Clay",
+     0.74
+    ]
+   },
+   {
+    "key": "sethmcgowan",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     4.14
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "mitchellevans",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.05
+    ],
+    "b": [
+     "DrRoto",
+     2.02
+    ]
+   },
+   {
+    "key": "jamescook",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     22.66
+    ],
+    "b": [
+     "Koerner",
+     20.36
+    ]
+   },
+   {
+    "key": "CAR",
+    "pos": "DEF",
+    "week": "14",
+    "a": [
+     "Clay",
+     10.81
+    ],
+    "b": [
+     "Koerner",
+     8.15
+    ]
+   },
+   {
+    "key": "michaelmayer",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     6.72
+    ],
+    "b": [
+     "DrRoto",
+     4.42
+    ]
+   },
+   {
+    "key": "jonathonbrooks",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     6.49
+    ],
+    "b": [
+     "Koerner",
+     3.75
+    ]
+   },
+   {
+    "key": "dandreswift",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     18.53
+    ],
+    "b": [
+     "Koerner",
+     16.05
+    ]
+   },
+   {
     "key": "kennethwalker",
     "pos": "RB",
     "week": "14",
@@ -19679,29 +19469,237 @@
     ]
    },
    {
-    "key": "brockbowers",
+    "key": "calebwilliams",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     25.01
+    ],
+    "b": [
+     "Koerner",
+     22.23
+    ]
+   },
+   {
+    "key": "nateboerkircher",
     "pos": "TE",
     "week": "14",
     "a": [
      "Ratcliffe",
-     19.64
+     4.24
     ],
     "b": [
      "DrRoto",
-     6.1
+     1.9
     ]
    },
    {
-    "key": "travisetienne",
+    "key": "chrisrodriguez",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     9.0
+    ],
+    "b": [
+     "Clay",
+     5.69
+    ]
+   },
+   {
+    "key": "jaylenwarren",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     21.34
+    ],
+    "b": [
+     "Clay",
+     16.53
+    ]
+   },
+   {
+    "key": "joshcuevas",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     2.38
+    ],
+    "b": [
+     "DrRoto",
+     0.33
+    ]
+   },
+   {
+    "key": "stephencarlson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     5.8
+    ],
+    "b": [
+     "DrRoto",
+     2.56
+    ]
+   },
+   {
+    "key": "joemilton",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     20.04
+    ],
+    "b": [
+     "Vegas",
+     17.21
+    ]
+   },
+   {
+    "key": "jaylenwright",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     15.83
+     5.83
     ],
     "b": [
      "Koerner",
-     11.31
+     3.5
+    ]
+   },
+   {
+    "key": "justicehill",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     11.91
+    ],
+    "b": [
+     "Koerner",
+     9.86
+    ]
+   },
+   {
+    "key": "haroldfannin",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     12.0
+    ],
+    "b": [
+     "DrRoto",
+     7.87
+    ]
+   },
+   {
+    "key": "bryceyoung",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     21.17
+    ],
+    "b": [
+     "Koerner",
+     19.1
+    ]
+   },
+   {
+    "key": "cadestover",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     2.52
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "jatavionsanders",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     2.41
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "SF",
+    "pos": "DEF",
+    "week": "14",
+    "a": [
+     "Koerner",
+     9.91
+    ],
+    "b": [
+     "Clay",
+     7.86
+    ]
+   },
+   {
+    "key": "joshwilliams",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     5.13
+    ],
+    "b": [
+     "Koerner",
+     1.48
+    ]
+   },
+   {
+    "key": "samroush",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     9.02
+    ],
+    "b": [
+     "Clay",
+     5.3
+    ]
+   },
+   {
+    "key": "zachcharbonnet",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     22.12
+    ],
+    "b": [
+     "Koerner",
+     19.13
+    ]
+   },
+   {
+    "key": "saquonbarkley",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     16.89
+    ],
+    "b": [
+     "Koerner",
+     14.3
     ]
    }
   ],
@@ -19941,11 +19939,11 @@
  "DKII": {
   "league": "DK II",
   "read": {
-   "Clay": "Tue Dec 8 2026 1:36 PM PT",
+   "Clay": "Tue Dec 8 2026 1:46 PM PT",
    "Ratcliffe": "Tue Dec 8 2026 7:05 AM PT",
    "Koerner": "Tue Dec 8 2026 11:34 AM PT",
-   "Vegas": "Tue Dec 8 2026 1:36 PM PT",
-   "RotoBaller": "Tue Dec 8 2026 1:36 PM PT",
+   "Vegas": "Tue Dec 8 2026 1:46 PM PT",
+   "RotoBaller": "Tue Dec 8 2026 1:47 PM PT",
    "DrRoto": "Tue Dec 8 2026 1:19 PM PT",
    "Best Experts": "top two graded experts by position, averaged"
   },
@@ -19973,8 +19971,8 @@
      }
     },
     "filled": [
-     1778,
-     1324
+     1776,
+     1326
     ],
     "own_starters": [
      11,
@@ -20004,8 +20002,8 @@
      }
     },
     "filled": [
-     1568,
-     1534
+     1566,
+     1536
     ],
     "own_starters": [
      11,
@@ -20035,8 +20033,8 @@
      }
     },
     "filled": [
-     1771,
-     1331
+     1769,
+     1333
     ],
     "own_starters": [
      11,
@@ -28325,59 +28323,18 @@
     "nfl": "MIA",
     "acq": "Waivers, clears Dec 9",
     "drop": "Chris Rodriguez Jr.",
-    "by": {
-     "Best Experts": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 2.1,
-       "16": 2.1,
-       "17": 2.1
-      }
-     },
-     "Ratcliffe": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 4.2,
-       "16": 4.2,
-       "17": 4.2
-      }
-     },
-     "Clay": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 0.0,
-       "16": 0.0,
-       "17": 0.0
-      }
-     }
-    },
+    "by": {},
     "no_number": [
+     "Best Experts",
+     "Ratcliffe",
+     "Clay",
      "Koerner",
      "Vegas",
      "RotoBaller",
      "DrRoto"
     ],
     "for": [],
-    "against": [
-     "Best Experts",
-     "Ratcliffe",
-     "Clay"
-    ]
+    "against": []
    },
    {
     "add": "MarShawn Lloyd",
@@ -37967,15 +37924,132 @@
   },
   "best_splits": [
    {
-    "key": "djgiddens",
+    "key": "romeodunze",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     14.15
+    ],
+    "b": [
+     "Koerner",
+     11.96
+    ]
+   },
+   {
+    "key": "dandreswift",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     3.28
+     18.53
     ],
     "b": [
      "Koerner",
+     17.25
+    ]
+   },
+   {
+    "key": "georgekittle",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     13.58
+    ],
+    "b": [
+     "DrRoto",
+     8.07
+    ]
+   },
+   {
+    "key": "brockbowers",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     19.64
+    ],
+    "b": [
+     "DrRoto",
+     6.1
+    ]
+   },
+   {
+    "key": "ricodowdle",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     9.19
+    ],
+    "b": [
+     "Koerner",
+     0.0
+    ]
+   },
+   {
+    "key": "zachertz",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     3.79
+    ],
+    "b": [
+     "Clay",
+     0.44
+    ]
+   },
+   {
+    "key": "lewnichols",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     2.89
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "willshipley",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     6.88
+    ],
+    "b": [
+     "Clay",
+     4.07
+    ]
+   },
+   {
+    "key": "lutherburden",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     14.93
+    ],
+    "b": [
+     "Koerner",
+     12.56
+    ]
+   },
+   {
+    "key": "jackendries",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     4.23
+    ],
+    "b": [
+     "DrRoto",
      0.53
     ]
    },
@@ -37993,33 +38067,358 @@
     ]
    },
    {
-    "key": "dandreswift",
+    "key": "jahmyrgibbs",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     18.53
+     35.33
     ],
     "b": [
      "Koerner",
-     16.05
+     29.52
     ]
    },
    {
-    "key": "cadeotton",
+    "key": "kalebjohnson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     3.32
+    ],
+    "b": [
+     "Clay",
+     1.11
+    ]
+   },
+   {
+    "key": "travisetienne",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     15.83
+    ],
+    "b": [
+     "Koerner",
+     11.31
+    ]
+   },
+   {
+    "key": "treylonburks",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     7.93
+    ],
+    "b": [
+     "Koerner",
+     5.16
+    ]
+   },
+   {
+    "key": "kenyonsadiq",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.8
+    ],
+    "b": [
+     "DrRoto",
+     1.62
+    ]
+   },
+   {
+    "key": "patfreiermuth",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     8.0
+    ],
+    "b": [
+     "DrRoto",
+     5.84
+    ]
+   },
+   {
+    "key": "omarionhampton",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     21.01
+    ],
+    "b": [
+     "Koerner",
+     17.71
+    ]
+   },
+   {
+    "key": "daltonschultz",
     "pos": "TE",
     "week": "14",
     "a": [
      "DrRoto",
-     8.25
+     9.82
     ],
     "b": [
-     "Ratcliffe",
-     6.13
+     "Clay",
+     5.26
     ]
    },
    {
-    "key": "joshwilliams",
+    "key": "rhamondrestevenson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     20.26
+    ],
+    "b": [
+     "Koerner",
+     17.16
+    ]
+   },
+   {
+    "key": "eliraridon",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     6.77
+    ],
+    "b": [
+     "DrRoto",
+     1.99
+    ]
+   },
+   {
+    "key": "jonathantaylor",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     21.91
+    ],
+    "b": [
+     "Koerner",
+     19.08
+    ]
+   },
+   {
+    "key": "daltonkincaid",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     9.94
+    ],
+    "b": [
+     "DrRoto",
+     7.15
+    ]
+   },
+   {
+    "key": "emanuelwilson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     10.12
+    ],
+    "b": [
+     "Koerner",
+     7.68
+    ]
+   },
+   {
+    "key": "maxklare",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.35
+    ],
+    "b": [
+     "DrRoto",
+     0.72
+    ]
+   },
+   {
+    "key": "denzelboston",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     9.5
+    ],
+    "b": [
+     "Koerner",
+     7.46
+    ]
+   },
+   {
+    "key": "mikewashington",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     10.11
+    ],
+    "b": [
+     "Koerner",
+     8.08
+    ]
+   },
+   {
+    "key": "chigokonkwo",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     8.97
+    ],
+    "b": [
+     "DrRoto",
+     6.15
+    ]
+   },
+   {
+    "key": "quinshonjudkins",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     18.52
+    ],
+    "b": [
+     "Koerner",
+     15.29
+    ]
+   },
+   {
+    "key": "ameerabdullah",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     10.77
+    ],
+    "b": [
+     "Clay",
+     0.46
+    ]
+   },
+   {
+    "key": "juwanjohnson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     9.5
+    ],
+    "b": [
+     "Clay",
+     4.58
+    ]
+   },
+   {
+    "key": "quentinjohnston",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     7.21
+    ],
+    "b": [
+     "Koerner",
+     5.2
+    ]
+   },
+   {
+    "key": "olliegordon",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     17.68
+    ],
+    "b": [
+     "Koerner",
+     14.95
+    ]
+   },
+   {
+    "key": "tjhockenson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     11.54
+    ],
+    "b": [
+     "DrRoto",
+     6.49
+    ]
+   },
+   {
+    "key": "orondegadsden",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     6.38
+    ],
+    "b": [
+     "Clay",
+     2.0
+    ]
+   },
+   {
+    "key": "isaiahlikely",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     12.46
+    ],
+    "b": [
+     "DrRoto",
+     4.48
+    ]
+   },
+   {
+    "key": "theojohnson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     3.17
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "derrickhenry",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     20.95
+    ],
+    "b": [
+     "Koerner",
+     17.56
+    ]
+   },
+   {
+    "key": "keatonmitchell",
     "pos": "RB",
     "week": "14",
     "a": [
@@ -38084,224 +38483,16 @@
     ]
    },
    {
-    "key": "haroldfannin",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     12.0
-    ],
-    "b": [
-     "DrRoto",
-     7.87
-    ]
-   },
-   {
-    "key": "jonathonbrooks",
+    "key": "djgiddens",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     6.49
+     3.28
     ],
     "b": [
      "Koerner",
-     3.75
-    ]
-   },
-   {
-    "key": "stephencarlson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     5.8
-    ],
-    "b": [
-     "DrRoto",
-     2.56
-    ]
-   },
-   {
-    "key": "kalebjohnson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     3.32
-    ],
-    "b": [
-     "Clay",
-     1.11
-    ]
-   },
-   {
-    "key": "lewnichols",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     2.89
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "rhamondrestevenson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     20.26
-    ],
-    "b": [
-     "Koerner",
-     17.16
-    ]
-   },
-   {
-    "key": "olliegordon",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     17.68
-    ],
-    "b": [
-     "Koerner",
-     14.95
-    ]
-   },
-   {
-    "key": "isaiahlikely",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     12.46
-    ],
-    "b": [
-     "DrRoto",
-     4.48
-    ]
-   },
-   {
-    "key": "eliraridon",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     6.77
-    ],
-    "b": [
-     "DrRoto",
-     1.99
-    ]
-   },
-   {
-    "key": "quentinjohnston",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     7.21
-    ],
-    "b": [
-     "Koerner",
-     5.2
-    ]
-   },
-   {
-    "key": "orondegadsden",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     6.38
-    ],
-    "b": [
-     "Clay",
-     2.0
-    ]
-   },
-   {
-    "key": "romeodunze",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     14.15
-    ],
-    "b": [
-     "Koerner",
-     11.96
-    ]
-   },
-   {
-    "key": "sethmcgowan",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     4.14
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "ricodowdle",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     9.19
-    ],
-    "b": [
-     "Koerner",
-     0.0
-    ]
-   },
-   {
-    "key": "elistowers",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.45
-    ],
-    "b": [
-     "Clay",
-     1.43
-    ]
-   },
-   {
-    "key": "bryceyoung",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     21.17
-    ],
-    "b": [
-     "Koerner",
-     19.1
-    ]
-   },
-   {
-    "key": "ameerabdullah",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     10.77
-    ],
-    "b": [
-     "Clay",
-     0.46
+     0.53
     ]
    },
    {
@@ -38318,445 +38509,29 @@
     ]
    },
    {
-    "key": "bhayshultuten",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     17.63
-    ],
-    "b": [
-     "Koerner",
-     0.0
-    ]
-   },
-   {
-    "key": "daltonschultz",
+    "key": "cadeotton",
     "pos": "TE",
     "week": "14",
     "a": [
      "DrRoto",
-     9.82
+     8.25
     ],
     "b": [
-     "Clay",
-     5.26
+     "Ratcliffe",
+     6.13
     ]
    },
    {
-    "key": "chrisrodriguez",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     9.0
-    ],
-    "b": [
-     "Clay",
-     5.69
-    ]
-   },
-   {
-    "key": "jaylenwright",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     5.83
-    ],
-    "b": [
-     "Koerner",
-     3.5
-    ]
-   },
-   {
-    "key": "quinshonjudkins",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     18.52
-    ],
-    "b": [
-     "Koerner",
-     15.29
-    ]
-   },
-   {
-    "key": "patfreiermuth",
+    "key": "elistowers",
     "pos": "TE",
     "week": "14",
     "a": [
      "Ratcliffe",
-     8.0
-    ],
-    "b": [
-     "DrRoto",
-     5.84
-    ]
-   },
-   {
-    "key": "chigokonkwo",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     8.97
-    ],
-    "b": [
-     "DrRoto",
-     6.15
-    ]
-   },
-   {
-    "key": "justicehill",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     11.91
-    ],
-    "b": [
-     "Koerner",
-     9.86
-    ]
-   },
-   {
-    "key": "juwanjohnson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     9.5
+     4.45
     ],
     "b": [
      "Clay",
-     4.58
-    ]
-   },
-   {
-    "key": "saquonbarkley",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     16.89
-    ],
-    "b": [
-     "Koerner",
-     14.3
-    ]
-   },
-   {
-    "key": "breecehall",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     15.65
-    ],
-    "b": [
-     "Koerner",
-     13.1
-    ]
-   },
-   {
-    "key": "theojohnson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     3.17
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "jaylenwarren",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     21.34
-    ],
-    "b": [
-     "Clay",
-     16.53
-    ]
-   },
-   {
-    "key": "zachcharbonnet",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     22.12
-    ],
-    "b": [
-     "Koerner",
-     19.13
-    ]
-   },
-   {
-    "key": "denzelboston",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     9.5
-    ],
-    "b": [
-     "Koerner",
-     7.46
-    ]
-   },
-   {
-    "key": "lutherburden",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     14.93
-    ],
-    "b": [
-     "Koerner",
-     12.56
-    ]
-   },
-   {
-    "key": "zachertz",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     3.79
-    ],
-    "b": [
-     "Clay",
-     0.44
-    ]
-   },
-   {
-    "key": "calebwilliams",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     25.01
-    ],
-    "b": [
-     "Koerner",
-     22.23
-    ]
-   },
-   {
-    "key": "samroush",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     9.02
-    ],
-    "b": [
-     "Clay",
-     5.3
-    ]
-   },
-   {
-    "key": "keatonmitchell",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.46
-    ],
-    "b": [
-     "Koerner",
-     7.3
-    ]
-   },
-   {
-    "key": "jackendries",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.23
-    ],
-    "b": [
-     "DrRoto",
-     0.53
-    ]
-   },
-   {
-    "key": "cadestover",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     2.52
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "dallasgoedert",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     7.65
-    ],
-    "b": [
-     "DrRoto",
-     4.64
-    ]
-   },
-   {
-    "key": "jatavionsanders",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     2.41
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "daltonkincaid",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     9.94
-    ],
-    "b": [
-     "DrRoto",
-     7.15
-    ]
-   },
-   {
-    "key": "kenyonsadiq",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.8
-    ],
-    "b": [
-     "DrRoto",
-     1.62
-    ]
-   },
-   {
-    "key": "maxklare",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.35
-    ],
-    "b": [
-     "DrRoto",
-     0.72
-    ]
-   },
-   {
-    "key": "mitchellevans",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.05
-    ],
-    "b": [
-     "DrRoto",
-     2.02
-    ]
-   },
-   {
-    "key": "nateboerkircher",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.24
-    ],
-    "b": [
-     "DrRoto",
-     1.9
-    ]
-   },
-   {
-    "key": "jamescook",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     22.66
-    ],
-    "b": [
-     "Koerner",
-     20.36
-    ]
-   },
-   {
-    "key": "brockpurdy",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     25.11
-    ],
-    "b": [
-     "Koerner",
-     23.09
-    ]
-   },
-   {
-    "key": "tjhockenson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     11.54
-    ],
-    "b": [
-     "DrRoto",
-     6.49
-    ]
-   },
-   {
-    "key": "joshcuevas",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     2.38
-    ],
-    "b": [
-     "DrRoto",
-     0.33
-    ]
-   },
-   {
-    "key": "derrickhenry",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     20.95
-    ],
-    "b": [
-     "Koerner",
-     17.56
+     1.43
     ]
    },
    {
@@ -38773,71 +38548,6 @@
     ]
    },
    {
-    "key": "treylonburks",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     7.93
-    ],
-    "b": [
-     "Koerner",
-     5.16
-    ]
-   },
-   {
-    "key": "willshipley",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     6.88
-    ],
-    "b": [
-     "Clay",
-     4.07
-    ]
-   },
-   {
-    "key": "jahmyrgibbs",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     35.33
-    ],
-    "b": [
-     "Koerner",
-     29.52
-    ]
-   },
-   {
-    "key": "emanuelwilson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.12
-    ],
-    "b": [
-     "Koerner",
-     7.68
-    ]
-   },
-   {
-    "key": "mikewashington",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.11
-    ],
-    "b": [
-     "Koerner",
-     8.08
-    ]
-   },
-   {
     "key": "rjharvey",
     "pos": "RB",
     "week": "14",
@@ -38851,42 +38561,42 @@
     ]
    },
    {
-    "key": "michaelmayer",
+    "key": "dallasgoedert",
     "pos": "TE",
     "week": "14",
     "a": [
-     "Ratcliffe",
-     6.72
+     "Clay",
+     7.65
     ],
     "b": [
      "DrRoto",
-     4.42
+     4.64
     ]
    },
    {
-    "key": "georgekittle",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     13.58
-    ],
-    "b": [
-     "DrRoto",
-     8.07
-    ]
-   },
-   {
-    "key": "ashtonjeanty",
+    "key": "breecehall",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     19.76
+     15.65
     ],
     "b": [
      "Koerner",
-     17.25
+     13.1
+    ]
+   },
+   {
+    "key": "bhayshultuten",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     17.63
+    ],
+    "b": [
+     "Koerner",
+     0.0
     ]
    },
    {
@@ -38903,6 +38613,97 @@
     ]
    },
    {
+    "key": "brockpurdy",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     25.11
+    ],
+    "b": [
+     "Koerner",
+     23.09
+    ]
+   },
+   {
+    "key": "sethmcgowan",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     4.14
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "mitchellevans",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.05
+    ],
+    "b": [
+     "DrRoto",
+     2.02
+    ]
+   },
+   {
+    "key": "jamescook",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     22.66
+    ],
+    "b": [
+     "Koerner",
+     20.36
+    ]
+   },
+   {
+    "key": "michaelmayer",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     6.72
+    ],
+    "b": [
+     "DrRoto",
+     4.42
+    ]
+   },
+   {
+    "key": "jonathonbrooks",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     6.49
+    ],
+    "b": [
+     "Koerner",
+     3.75
+    ]
+   },
+   {
+    "key": "dandreswift",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     18.53
+    ],
+    "b": [
+     "Koerner",
+     16.05
+    ]
+   },
+   {
     "key": "kennethwalker",
     "pos": "RB",
     "week": "14",
@@ -38916,29 +38717,224 @@
     ]
    },
    {
-    "key": "brockbowers",
+    "key": "calebwilliams",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     25.01
+    ],
+    "b": [
+     "Koerner",
+     22.23
+    ]
+   },
+   {
+    "key": "nateboerkircher",
     "pos": "TE",
     "week": "14",
     "a": [
      "Ratcliffe",
-     19.64
+     4.24
     ],
     "b": [
      "DrRoto",
-     6.1
+     1.9
     ]
    },
    {
-    "key": "travisetienne",
+    "key": "chrisrodriguez",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     9.0
+    ],
+    "b": [
+     "Clay",
+     5.69
+    ]
+   },
+   {
+    "key": "jaylenwarren",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     21.34
+    ],
+    "b": [
+     "Clay",
+     16.53
+    ]
+   },
+   {
+    "key": "joshcuevas",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     2.38
+    ],
+    "b": [
+     "DrRoto",
+     0.33
+    ]
+   },
+   {
+    "key": "stephencarlson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     5.8
+    ],
+    "b": [
+     "DrRoto",
+     2.56
+    ]
+   },
+   {
+    "key": "joemilton",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     20.04
+    ],
+    "b": [
+     "Vegas",
+     17.21
+    ]
+   },
+   {
+    "key": "jaylenwright",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     15.83
+     5.83
     ],
     "b": [
      "Koerner",
-     11.31
+     3.5
+    ]
+   },
+   {
+    "key": "justicehill",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     11.91
+    ],
+    "b": [
+     "Koerner",
+     9.86
+    ]
+   },
+   {
+    "key": "haroldfannin",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     12.0
+    ],
+    "b": [
+     "DrRoto",
+     7.87
+    ]
+   },
+   {
+    "key": "bryceyoung",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     21.17
+    ],
+    "b": [
+     "Koerner",
+     19.1
+    ]
+   },
+   {
+    "key": "cadestover",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     2.52
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "jatavionsanders",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     2.41
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "joshwilliams",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     5.13
+    ],
+    "b": [
+     "Koerner",
+     1.48
+    ]
+   },
+   {
+    "key": "samroush",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     9.02
+    ],
+    "b": [
+     "Clay",
+     5.3
+    ]
+   },
+   {
+    "key": "zachcharbonnet",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     22.12
+    ],
+    "b": [
+     "Koerner",
+     19.13
+    ]
+   },
+   {
+    "key": "saquonbarkley",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     16.89
+    ],
+    "b": [
+     "Koerner",
+     14.3
     ]
    }
   ],
@@ -39130,11 +39126,11 @@
  "DKIII": {
   "league": "DK III",
   "read": {
-   "Clay": "Tue Dec 8 2026 1:36 PM PT",
+   "Clay": "Tue Dec 8 2026 1:46 PM PT",
    "Ratcliffe": "Tue Dec 8 2026 7:05 AM PT",
    "Koerner": "Tue Dec 8 2026 11:34 AM PT",
-   "Vegas": "Tue Dec 8 2026 1:36 PM PT",
-   "RotoBaller": "Tue Dec 8 2026 1:36 PM PT",
+   "Vegas": "Tue Dec 8 2026 1:46 PM PT",
+   "RotoBaller": "Tue Dec 8 2026 1:47 PM PT",
    "DrRoto": "Tue Dec 8 2026 1:19 PM PT",
    "Best Experts": "top two graded experts by position, averaged"
   },
@@ -39162,8 +39158,8 @@
      }
     },
     "filled": [
-     1647,
-     1269
+     1645,
+     1271
     ],
     "own_starters": [
      9,
@@ -39193,8 +39189,8 @@
      }
     },
     "filled": [
-     1538,
-     1378
+     1536,
+     1380
     ],
     "own_starters": [
      9,
@@ -39224,8 +39220,8 @@
      }
     },
     "filled": [
-     1640,
-     1276
+     1638,
+     1278
     ],
     "own_starters": [
      9,
@@ -45370,59 +45366,18 @@
     "nfl": "MIA",
     "acq": "Waivers, clears Dec 9",
     "drop": "Jordan Addison",
-    "by": {
-     "Best Experts": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 2.1,
-       "16": 2.1,
-       "17": 2.1
-      }
-     },
-     "Ratcliffe": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 4.2,
-       "16": 4.2,
-       "17": 4.2
-      }
-     },
-     "Clay": {
-      "playoffs": -0.0020000000000000018,
-      "title": -0.00033333333333333327,
-      "week": 0.02566666666666667,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 0.0,
-       "16": 0.0,
-       "17": 0.0
-      }
-     }
-    },
+    "by": {},
     "no_number": [
+     "Best Experts",
+     "Ratcliffe",
+     "Clay",
      "Koerner",
      "Vegas",
      "RotoBaller",
      "DrRoto"
     ],
     "for": [],
-    "against": [
-     "Best Experts",
-     "Ratcliffe",
-     "Clay"
-    ]
+    "against": []
    },
    {
     "add": "MarShawn Lloyd",
@@ -55009,15 +54964,132 @@
   },
   "best_splits": [
    {
-    "key": "djgiddens",
+    "key": "romeodunze",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     14.15
+    ],
+    "b": [
+     "Koerner",
+     11.96
+    ]
+   },
+   {
+    "key": "dandreswift",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     3.28
+     18.53
     ],
     "b": [
      "Koerner",
+     17.25
+    ]
+   },
+   {
+    "key": "georgekittle",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     13.58
+    ],
+    "b": [
+     "DrRoto",
+     8.07
+    ]
+   },
+   {
+    "key": "brockbowers",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     19.64
+    ],
+    "b": [
+     "DrRoto",
+     6.1
+    ]
+   },
+   {
+    "key": "ricodowdle",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     9.19
+    ],
+    "b": [
+     "Koerner",
+     0.0
+    ]
+   },
+   {
+    "key": "zachertz",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     3.79
+    ],
+    "b": [
+     "Clay",
+     0.44
+    ]
+   },
+   {
+    "key": "lewnichols",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     2.89
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "willshipley",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     6.88
+    ],
+    "b": [
+     "Clay",
+     4.07
+    ]
+   },
+   {
+    "key": "lutherburden",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     14.93
+    ],
+    "b": [
+     "Koerner",
+     12.56
+    ]
+   },
+   {
+    "key": "jackendries",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     4.23
+    ],
+    "b": [
+     "DrRoto",
      0.53
     ]
    },
@@ -55035,33 +55107,358 @@
     ]
    },
    {
-    "key": "dandreswift",
+    "key": "jahmyrgibbs",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     18.53
+     35.33
     ],
     "b": [
      "Koerner",
-     16.05
+     29.52
     ]
    },
    {
-    "key": "cadeotton",
+    "key": "kalebjohnson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     3.32
+    ],
+    "b": [
+     "Clay",
+     1.11
+    ]
+   },
+   {
+    "key": "travisetienne",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     15.83
+    ],
+    "b": [
+     "Koerner",
+     11.31
+    ]
+   },
+   {
+    "key": "treylonburks",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     7.93
+    ],
+    "b": [
+     "Koerner",
+     5.16
+    ]
+   },
+   {
+    "key": "kenyonsadiq",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.8
+    ],
+    "b": [
+     "DrRoto",
+     1.62
+    ]
+   },
+   {
+    "key": "patfreiermuth",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     8.0
+    ],
+    "b": [
+     "DrRoto",
+     5.84
+    ]
+   },
+   {
+    "key": "omarionhampton",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     21.01
+    ],
+    "b": [
+     "Koerner",
+     17.71
+    ]
+   },
+   {
+    "key": "daltonschultz",
     "pos": "TE",
     "week": "14",
     "a": [
      "DrRoto",
-     8.25
+     9.82
     ],
     "b": [
-     "Ratcliffe",
-     6.13
+     "Clay",
+     5.26
     ]
    },
    {
-    "key": "joshwilliams",
+    "key": "rhamondrestevenson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     20.26
+    ],
+    "b": [
+     "Koerner",
+     17.16
+    ]
+   },
+   {
+    "key": "eliraridon",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     6.77
+    ],
+    "b": [
+     "DrRoto",
+     1.99
+    ]
+   },
+   {
+    "key": "jonathantaylor",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     21.91
+    ],
+    "b": [
+     "Koerner",
+     19.08
+    ]
+   },
+   {
+    "key": "daltonkincaid",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     9.94
+    ],
+    "b": [
+     "DrRoto",
+     7.15
+    ]
+   },
+   {
+    "key": "emanuelwilson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     10.12
+    ],
+    "b": [
+     "Koerner",
+     7.68
+    ]
+   },
+   {
+    "key": "maxklare",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.35
+    ],
+    "b": [
+     "DrRoto",
+     0.72
+    ]
+   },
+   {
+    "key": "denzelboston",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     9.5
+    ],
+    "b": [
+     "Koerner",
+     7.46
+    ]
+   },
+   {
+    "key": "mikewashington",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     10.11
+    ],
+    "b": [
+     "Koerner",
+     8.08
+    ]
+   },
+   {
+    "key": "chigokonkwo",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     8.97
+    ],
+    "b": [
+     "DrRoto",
+     6.15
+    ]
+   },
+   {
+    "key": "quinshonjudkins",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     18.52
+    ],
+    "b": [
+     "Koerner",
+     15.29
+    ]
+   },
+   {
+    "key": "ameerabdullah",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     10.77
+    ],
+    "b": [
+     "Clay",
+     0.46
+    ]
+   },
+   {
+    "key": "juwanjohnson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     9.5
+    ],
+    "b": [
+     "Clay",
+     4.58
+    ]
+   },
+   {
+    "key": "quentinjohnston",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     7.21
+    ],
+    "b": [
+     "Koerner",
+     5.2
+    ]
+   },
+   {
+    "key": "olliegordon",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     17.68
+    ],
+    "b": [
+     "Koerner",
+     14.95
+    ]
+   },
+   {
+    "key": "tjhockenson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     11.54
+    ],
+    "b": [
+     "DrRoto",
+     6.49
+    ]
+   },
+   {
+    "key": "orondegadsden",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     6.38
+    ],
+    "b": [
+     "Clay",
+     2.0
+    ]
+   },
+   {
+    "key": "isaiahlikely",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     12.46
+    ],
+    "b": [
+     "DrRoto",
+     4.48
+    ]
+   },
+   {
+    "key": "theojohnson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     3.17
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "derrickhenry",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     20.95
+    ],
+    "b": [
+     "Koerner",
+     17.56
+    ]
+   },
+   {
+    "key": "keatonmitchell",
     "pos": "RB",
     "week": "14",
     "a": [
@@ -55126,250 +55523,16 @@
     ]
    },
    {
-    "key": "haroldfannin",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     12.0
-    ],
-    "b": [
-     "DrRoto",
-     7.87
-    ]
-   },
-   {
-    "key": "jonathonbrooks",
+    "key": "djgiddens",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     6.49
+     3.28
     ],
     "b": [
      "Koerner",
-     3.75
-    ]
-   },
-   {
-    "key": "stephencarlson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     5.8
-    ],
-    "b": [
-     "DrRoto",
-     2.56
-    ]
-   },
-   {
-    "key": "kalebjohnson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     3.32
-    ],
-    "b": [
-     "Clay",
-     1.11
-    ]
-   },
-   {
-    "key": "lewnichols",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     2.89
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "rhamondrestevenson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     20.26
-    ],
-    "b": [
-     "Koerner",
-     17.16
-    ]
-   },
-   {
-    "key": "SF",
-    "pos": "DEF",
-    "week": "14",
-    "a": [
-     "Koerner",
-     9.91
-    ],
-    "b": [
-     "Clay",
-     7.86
-    ]
-   },
-   {
-    "key": "olliegordon",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     17.68
-    ],
-    "b": [
-     "Koerner",
-     14.95
-    ]
-   },
-   {
-    "key": "isaiahlikely",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     12.46
-    ],
-    "b": [
-     "DrRoto",
-     4.48
-    ]
-   },
-   {
-    "key": "eliraridon",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     6.77
-    ],
-    "b": [
-     "DrRoto",
-     1.99
-    ]
-   },
-   {
-    "key": "TEN",
-    "pos": "DEF",
-    "week": "14",
-    "a": [
-     "Koerner",
-     3.01
-    ],
-    "b": [
-     "Clay",
-     0.74
-    ]
-   },
-   {
-    "key": "quentinjohnston",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     7.21
-    ],
-    "b": [
-     "Koerner",
-     5.2
-    ]
-   },
-   {
-    "key": "orondegadsden",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     6.38
-    ],
-    "b": [
-     "Clay",
-     2.0
-    ]
-   },
-   {
-    "key": "romeodunze",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     14.15
-    ],
-    "b": [
-     "Koerner",
-     11.96
-    ]
-   },
-   {
-    "key": "sethmcgowan",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     4.14
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "ricodowdle",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     9.19
-    ],
-    "b": [
-     "Koerner",
-     0.0
-    ]
-   },
-   {
-    "key": "elistowers",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.45
-    ],
-    "b": [
-     "Clay",
-     1.43
-    ]
-   },
-   {
-    "key": "bryceyoung",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     21.17
-    ],
-    "b": [
-     "Koerner",
-     19.1
-    ]
-   },
-   {
-    "key": "ameerabdullah",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     10.77
-    ],
-    "b": [
-     "Clay",
-     0.46
+     0.53
     ]
    },
    {
@@ -55386,458 +55549,29 @@
     ]
    },
    {
-    "key": "bhayshultuten",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     17.63
-    ],
-    "b": [
-     "Koerner",
-     0.0
-    ]
-   },
-   {
-    "key": "daltonschultz",
+    "key": "cadeotton",
     "pos": "TE",
     "week": "14",
     "a": [
      "DrRoto",
-     9.82
+     8.25
     ],
     "b": [
-     "Clay",
-     5.26
+     "Ratcliffe",
+     6.13
     ]
    },
    {
-    "key": "chrisrodriguez",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     9.0
-    ],
-    "b": [
-     "Clay",
-     5.69
-    ]
-   },
-   {
-    "key": "jaylenwright",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     5.83
-    ],
-    "b": [
-     "Koerner",
-     3.5
-    ]
-   },
-   {
-    "key": "quinshonjudkins",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     18.52
-    ],
-    "b": [
-     "Koerner",
-     15.29
-    ]
-   },
-   {
-    "key": "patfreiermuth",
+    "key": "elistowers",
     "pos": "TE",
     "week": "14",
     "a": [
      "Ratcliffe",
-     8.0
-    ],
-    "b": [
-     "DrRoto",
-     5.84
-    ]
-   },
-   {
-    "key": "chigokonkwo",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     8.97
-    ],
-    "b": [
-     "DrRoto",
-     6.15
-    ]
-   },
-   {
-    "key": "justicehill",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     11.91
-    ],
-    "b": [
-     "Koerner",
-     9.86
-    ]
-   },
-   {
-    "key": "juwanjohnson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     9.5
+     4.45
     ],
     "b": [
      "Clay",
-     4.58
-    ]
-   },
-   {
-    "key": "saquonbarkley",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     16.89
-    ],
-    "b": [
-     "Koerner",
-     14.3
-    ]
-   },
-   {
-    "key": "breecehall",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     15.65
-    ],
-    "b": [
-     "Koerner",
-     13.1
-    ]
-   },
-   {
-    "key": "theojohnson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     3.17
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "jaylenwarren",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     21.34
-    ],
-    "b": [
-     "Clay",
-     16.53
-    ]
-   },
-   {
-    "key": "zachcharbonnet",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     22.12
-    ],
-    "b": [
-     "Koerner",
-     19.13
-    ]
-   },
-   {
-    "key": "denzelboston",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     9.5
-    ],
-    "b": [
-     "Koerner",
-     7.46
-    ]
-   },
-   {
-    "key": "lutherburden",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     14.93
-    ],
-    "b": [
-     "Koerner",
-     12.56
-    ]
-   },
-   {
-    "key": "zachertz",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     3.79
-    ],
-    "b": [
-     "Clay",
-     0.44
-    ]
-   },
-   {
-    "key": "calebwilliams",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     25.01
-    ],
-    "b": [
-     "Koerner",
-     22.23
-    ]
-   },
-   {
-    "key": "samroush",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     9.02
-    ],
-    "b": [
-     "Clay",
-     5.3
-    ]
-   },
-   {
-    "key": "keatonmitchell",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.46
-    ],
-    "b": [
-     "Koerner",
-     7.3
-    ]
-   },
-   {
-    "key": "jackendries",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.23
-    ],
-    "b": [
-     "DrRoto",
-     0.53
-    ]
-   },
-   {
-    "key": "cadestover",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     2.52
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "dallasgoedert",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     7.65
-    ],
-    "b": [
-     "DrRoto",
-     4.64
-    ]
-   },
-   {
-    "key": "jatavionsanders",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     2.41
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "daltonkincaid",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     9.94
-    ],
-    "b": [
-     "DrRoto",
-     7.15
-    ]
-   },
-   {
-    "key": "CAR",
-    "pos": "DEF",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.81
-    ],
-    "b": [
-     "Koerner",
-     8.15
-    ]
-   },
-   {
-    "key": "kenyonsadiq",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.8
-    ],
-    "b": [
-     "DrRoto",
-     1.62
-    ]
-   },
-   {
-    "key": "maxklare",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.35
-    ],
-    "b": [
-     "DrRoto",
-     0.72
-    ]
-   },
-   {
-    "key": "mitchellevans",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.05
-    ],
-    "b": [
-     "DrRoto",
-     2.02
-    ]
-   },
-   {
-    "key": "nateboerkircher",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.24
-    ],
-    "b": [
-     "DrRoto",
-     1.9
-    ]
-   },
-   {
-    "key": "jamescook",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     22.66
-    ],
-    "b": [
-     "Koerner",
-     20.36
-    ]
-   },
-   {
-    "key": "brockpurdy",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     25.11
-    ],
-    "b": [
-     "Koerner",
-     23.09
-    ]
-   },
-   {
-    "key": "tjhockenson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     11.54
-    ],
-    "b": [
-     "DrRoto",
-     6.49
-    ]
-   },
-   {
-    "key": "joshcuevas",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     2.38
-    ],
-    "b": [
-     "DrRoto",
-     0.33
-    ]
-   },
-   {
-    "key": "derrickhenry",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     20.95
-    ],
-    "b": [
-     "Koerner",
-     17.56
+     1.43
     ]
    },
    {
@@ -55854,71 +55588,6 @@
     ]
    },
    {
-    "key": "treylonburks",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     7.93
-    ],
-    "b": [
-     "Koerner",
-     5.16
-    ]
-   },
-   {
-    "key": "willshipley",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     6.88
-    ],
-    "b": [
-     "Clay",
-     4.07
-    ]
-   },
-   {
-    "key": "jahmyrgibbs",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     35.33
-    ],
-    "b": [
-     "Koerner",
-     29.52
-    ]
-   },
-   {
-    "key": "emanuelwilson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.12
-    ],
-    "b": [
-     "Koerner",
-     7.68
-    ]
-   },
-   {
-    "key": "mikewashington",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     10.11
-    ],
-    "b": [
-     "Koerner",
-     8.08
-    ]
-   },
-   {
     "key": "rjharvey",
     "pos": "RB",
     "week": "14",
@@ -55932,42 +55601,42 @@
     ]
    },
    {
-    "key": "michaelmayer",
+    "key": "dallasgoedert",
     "pos": "TE",
     "week": "14",
     "a": [
-     "Ratcliffe",
-     6.72
+     "Clay",
+     7.65
     ],
     "b": [
      "DrRoto",
-     4.42
+     4.64
     ]
    },
    {
-    "key": "georgekittle",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     13.58
-    ],
-    "b": [
-     "DrRoto",
-     8.07
-    ]
-   },
-   {
-    "key": "ashtonjeanty",
+    "key": "breecehall",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     19.76
+     15.65
     ],
     "b": [
      "Koerner",
-     17.25
+     13.1
+    ]
+   },
+   {
+    "key": "bhayshultuten",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     17.63
+    ],
+    "b": [
+     "Koerner",
+     0.0
     ]
    },
    {
@@ -55984,6 +55653,123 @@
     ]
    },
    {
+    "key": "brockpurdy",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     25.11
+    ],
+    "b": [
+     "Koerner",
+     23.09
+    ]
+   },
+   {
+    "key": "TEN",
+    "pos": "DEF",
+    "week": "14",
+    "a": [
+     "Koerner",
+     3.01
+    ],
+    "b": [
+     "Clay",
+     0.74
+    ]
+   },
+   {
+    "key": "sethmcgowan",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     4.14
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "mitchellevans",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.05
+    ],
+    "b": [
+     "DrRoto",
+     2.02
+    ]
+   },
+   {
+    "key": "jamescook",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     22.66
+    ],
+    "b": [
+     "Koerner",
+     20.36
+    ]
+   },
+   {
+    "key": "CAR",
+    "pos": "DEF",
+    "week": "14",
+    "a": [
+     "Clay",
+     10.81
+    ],
+    "b": [
+     "Koerner",
+     8.15
+    ]
+   },
+   {
+    "key": "michaelmayer",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     6.72
+    ],
+    "b": [
+     "DrRoto",
+     4.42
+    ]
+   },
+   {
+    "key": "jonathonbrooks",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     6.49
+    ],
+    "b": [
+     "Koerner",
+     3.75
+    ]
+   },
+   {
+    "key": "dandreswift",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     18.53
+    ],
+    "b": [
+     "Koerner",
+     16.05
+    ]
+   },
+   {
     "key": "kennethwalker",
     "pos": "RB",
     "week": "14",
@@ -55997,29 +55783,237 @@
     ]
    },
    {
-    "key": "brockbowers",
+    "key": "calebwilliams",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     25.01
+    ],
+    "b": [
+     "Koerner",
+     22.23
+    ]
+   },
+   {
+    "key": "nateboerkircher",
     "pos": "TE",
     "week": "14",
     "a": [
      "Ratcliffe",
-     19.64
+     4.24
     ],
     "b": [
      "DrRoto",
-     6.1
+     1.9
     ]
    },
    {
-    "key": "travisetienne",
+    "key": "chrisrodriguez",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     9.0
+    ],
+    "b": [
+     "Clay",
+     5.69
+    ]
+   },
+   {
+    "key": "jaylenwarren",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     21.34
+    ],
+    "b": [
+     "Clay",
+     16.53
+    ]
+   },
+   {
+    "key": "joshcuevas",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     2.38
+    ],
+    "b": [
+     "DrRoto",
+     0.33
+    ]
+   },
+   {
+    "key": "stephencarlson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     5.8
+    ],
+    "b": [
+     "DrRoto",
+     2.56
+    ]
+   },
+   {
+    "key": "joemilton",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     20.04
+    ],
+    "b": [
+     "Vegas",
+     17.21
+    ]
+   },
+   {
+    "key": "jaylenwright",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     15.83
+     5.83
     ],
     "b": [
      "Koerner",
-     11.31
+     3.5
+    ]
+   },
+   {
+    "key": "justicehill",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     11.91
+    ],
+    "b": [
+     "Koerner",
+     9.86
+    ]
+   },
+   {
+    "key": "haroldfannin",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     12.0
+    ],
+    "b": [
+     "DrRoto",
+     7.87
+    ]
+   },
+   {
+    "key": "bryceyoung",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     21.17
+    ],
+    "b": [
+     "Koerner",
+     19.1
+    ]
+   },
+   {
+    "key": "cadestover",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     2.52
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "jatavionsanders",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     2.41
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "SF",
+    "pos": "DEF",
+    "week": "14",
+    "a": [
+     "Koerner",
+     9.91
+    ],
+    "b": [
+     "Clay",
+     7.86
+    ]
+   },
+   {
+    "key": "joshwilliams",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     5.13
+    ],
+    "b": [
+     "Koerner",
+     1.48
+    ]
+   },
+   {
+    "key": "samroush",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     9.02
+    ],
+    "b": [
+     "Clay",
+     5.3
+    ]
+   },
+   {
+    "key": "zachcharbonnet",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     22.12
+    ],
+    "b": [
+     "Koerner",
+     19.13
+    ]
+   },
+   {
+    "key": "saquonbarkley",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     16.89
+    ],
+    "b": [
+     "Koerner",
+     14.3
     ]
    }
   ],
@@ -56199,11 +56193,11 @@
  "DKIV": {
   "league": "DK IV",
   "read": {
-   "Clay": "Tue Dec 8 2026 1:36 PM PT",
+   "Clay": "Tue Dec 8 2026 1:46 PM PT",
    "Ratcliffe": "Tue Dec 8 2026 7:05 AM PT",
    "Koerner": "Tue Dec 8 2026 11:34 AM PT",
-   "Vegas": "Tue Dec 8 2026 1:36 PM PT",
-   "RotoBaller": "Tue Dec 8 2026 1:36 PM PT",
+   "Vegas": "Tue Dec 8 2026 1:46 PM PT",
+   "RotoBaller": "Tue Dec 8 2026 1:47 PM PT",
    "DrRoto": "Tue Dec 8 2026 1:19 PM PT",
    "Best Experts": "top two graded experts by position, averaged"
   },
@@ -56231,8 +56225,8 @@
      }
     },
     "filled": [
-     1771,
-     1307
+     1769,
+     1309
     ],
     "own_starters": [
      11,
@@ -56262,8 +56256,8 @@
      }
     },
     "filled": [
-     1575,
-     1503
+     1573,
+     1505
     ],
     "own_starters": [
      11,
@@ -56293,8 +56287,8 @@
      }
     },
     "filled": [
-     1764,
-     1314
+     1762,
+     1316
     ],
     "own_starters": [
      11,
@@ -65341,59 +65335,18 @@
     "nfl": "MIA",
     "acq": "Waivers, clears Dec 9",
     "drop": "DK Metcalf",
-    "by": {
-     "Best Experts": {
-      "playoffs": 0.0,
-      "title": -0.00033333333333335213,
-      "week": 0.0,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 2.1,
-       "16": 2.1,
-       "17": 2.1
-      }
-     },
-     "Ratcliffe": {
-      "playoffs": 0.0,
-      "title": 0.0,
-      "week": 0.0,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 4.2,
-       "16": 4.2,
-       "17": 4.2
-      }
-     },
-     "Clay": {
-      "playoffs": 0.0,
-      "title": -0.010666666666666685,
-      "week": 0.0,
-      "vals": {
-       "12": 0,
-       "13": 0,
-       "14": 0.0,
-       "15": 0.0,
-       "16": 0.0,
-       "17": 0.0
-      }
-     }
-    },
+    "by": {},
     "no_number": [
+     "Best Experts",
+     "Ratcliffe",
+     "Clay",
      "Koerner",
      "Vegas",
      "RotoBaller",
      "DrRoto"
     ],
     "for": [],
-    "against": [
-     "Best Experts",
-     "Ratcliffe",
-     "Clay"
-    ]
+    "against": []
    },
    {
     "add": "Ben Sinnott",
@@ -75267,16 +75220,133 @@
   },
   "best_splits": [
    {
-    "key": "djgiddens",
+    "key": "romeodunze",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     14.15
+    ],
+    "b": [
+     "Koerner",
+     11.96
+    ]
+   },
+   {
+    "key": "ashtonjeanty",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     2.48
+     16.36
     ],
     "b": [
      "Koerner",
-     0.46
+     14.12
+    ]
+   },
+   {
+    "key": "georgekittle",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     13.58
+    ],
+    "b": [
+     "DrRoto",
+     8.07
+    ]
+   },
+   {
+    "key": "brockbowers",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     19.57
+    ],
+    "b": [
+     "DrRoto",
+     6.03
+    ]
+   },
+   {
+    "key": "ricodowdle",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     7.05
+    ],
+    "b": [
+     "Koerner",
+     0.0
+    ]
+   },
+   {
+    "key": "zachertz",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     3.79
+    ],
+    "b": [
+     "Clay",
+     0.44
+    ]
+   },
+   {
+    "key": "lewnichols",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     2.14
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "willshipley",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     5.7
+    ],
+    "b": [
+     "Clay",
+     3.34
+    ]
+   },
+   {
+    "key": "lutherburden",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     14.7
+    ],
+    "b": [
+     "Koerner",
+     12.36
+    ]
+   },
+   {
+    "key": "jackendries",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     4.23
+    ],
+    "b": [
+     "DrRoto",
+     0.53
     ]
    },
    {
@@ -75293,7 +75363,20 @@
     ]
    },
    {
-    "key": "dandreswift",
+    "key": "jahmyrgibbs",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     29.79
+    ],
+    "b": [
+     "Koerner",
+     24.9
+    ]
+   },
+   {
+    "key": "travisetienne",
     "pos": "RB",
     "week": "14",
     "a": [
@@ -75302,24 +75385,297 @@
     ],
     "b": [
      "Koerner",
-     12.8
+     8.44
     ]
    },
    {
-    "key": "cadeotton",
+    "key": "treylonburks",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     7.87
+    ],
+    "b": [
+     "Koerner",
+     5.16
+    ]
+   },
+   {
+    "key": "kenyonsadiq",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.8
+    ],
+    "b": [
+     "DrRoto",
+     1.62
+    ]
+   },
+   {
+    "key": "patfreiermuth",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     7.8
+    ],
+    "b": [
+     "DrRoto",
+     5.71
+    ]
+   },
+   {
+    "key": "omarionhampton",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     15.84
+    ],
+    "b": [
+     "Koerner",
+     13.16
+    ]
+   },
+   {
+    "key": "daltonschultz",
     "pos": "TE",
     "week": "14",
     "a": [
      "DrRoto",
-     8.25
+     9.82
     ],
     "b": [
-     "Ratcliffe",
-     6.13
+     "Clay",
+     5.26
     ]
    },
    {
-    "key": "joshwilliams",
+    "key": "rhamondrestevenson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     16.44
+    ],
+    "b": [
+     "Koerner",
+     13.54
+    ]
+   },
+   {
+    "key": "eliraridon",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     6.77
+    ],
+    "b": [
+     "DrRoto",
+     1.99
+    ]
+   },
+   {
+    "key": "jonathantaylor",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     17.11
+    ],
+    "b": [
+     "Koerner",
+     15.08
+    ]
+   },
+   {
+    "key": "daltonkincaid",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     9.94
+    ],
+    "b": [
+     "DrRoto",
+     7.15
+    ]
+   },
+   {
+    "key": "emanuelwilson",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     8.0
+    ],
+    "b": [
+     "Koerner",
+     5.68
+    ]
+   },
+   {
+    "key": "maxklare",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.35
+    ],
+    "b": [
+     "DrRoto",
+     0.72
+    ]
+   },
+   {
+    "key": "denzelboston",
+    "pos": "WR",
+    "week": "14",
+    "a": [
+     "Vegas",
+     9.46
+    ],
+    "b": [
+     "Koerner",
+     7.46
+    ]
+   },
+   {
+    "key": "chigokonkwo",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     8.97
+    ],
+    "b": [
+     "DrRoto",
+     6.15
+    ]
+   },
+   {
+    "key": "quinshonjudkins",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     14.4
+    ],
+    "b": [
+     "Koerner",
+     11.54
+    ]
+   },
+   {
+    "key": "ameerabdullah",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     8.14
+    ],
+    "b": [
+     "Clay",
+     0.46
+    ]
+   },
+   {
+    "key": "juwanjohnson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     9.5
+    ],
+    "b": [
+     "Clay",
+     4.58
+    ]
+   },
+   {
+    "key": "olliegordon",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     13.78
+    ],
+    "b": [
+     "Koerner",
+     11.32
+    ]
+   },
+   {
+    "key": "tjhockenson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     11.54
+    ],
+    "b": [
+     "DrRoto",
+     6.49
+    ]
+   },
+   {
+    "key": "orondegadsden",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     6.38
+    ],
+    "b": [
+     "Clay",
+     2.0
+    ]
+   },
+   {
+    "key": "isaiahlikely",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     12.46
+    ],
+    "b": [
+     "DrRoto",
+     4.48
+    ]
+   },
+   {
+    "key": "theojohnson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     3.17
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "derrickhenry",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     16.51
+    ],
+    "b": [
+     "Koerner",
+     13.88
+    ]
+   },
+   {
+    "key": "keatonmitchell",
     "pos": "RB",
     "week": "14",
     "a": [
@@ -75384,184 +75740,15 @@
     ]
    },
    {
-    "key": "haroldfannin",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     11.9
-    ],
-    "b": [
-     "DrRoto",
-     7.81
-    ]
-   },
-   {
-    "key": "jonathonbrooks",
+    "key": "djgiddens",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     5.32
+     2.48
     ],
     "b": [
      "Koerner",
-     3.0
-    ]
-   },
-   {
-    "key": "stephencarlson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     5.8
-    ],
-    "b": [
-     "DrRoto",
-     2.56
-    ]
-   },
-   {
-    "key": "lewnichols",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     2.14
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "rhamondrestevenson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     16.44
-    ],
-    "b": [
-     "Koerner",
-     13.54
-    ]
-   },
-   {
-    "key": "olliegordon",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     13.78
-    ],
-    "b": [
-     "Koerner",
-     11.32
-    ]
-   },
-   {
-    "key": "isaiahlikely",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     12.46
-    ],
-    "b": [
-     "DrRoto",
-     4.48
-    ]
-   },
-   {
-    "key": "eliraridon",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     6.77
-    ],
-    "b": [
-     "DrRoto",
-     1.99
-    ]
-   },
-   {
-    "key": "orondegadsden",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     6.38
-    ],
-    "b": [
-     "Clay",
-     2.0
-    ]
-   },
-   {
-    "key": "romeodunze",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     14.15
-    ],
-    "b": [
-     "Koerner",
-     11.96
-    ]
-   },
-   {
-    "key": "sethmcgowan",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     3.16
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "ricodowdle",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     7.05
-    ],
-    "b": [
-     "Koerner",
-     0.0
-    ]
-   },
-   {
-    "key": "elistowers",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.45
-    ],
-    "b": [
-     "Clay",
-     1.43
-    ]
-   },
-   {
-    "key": "ameerabdullah",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     8.14
-    ],
-    "b": [
-     "Clay",
      0.46
     ]
    },
@@ -75579,406 +75766,29 @@
     ]
    },
    {
-    "key": "bhayshultuten",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     13.37
-    ],
-    "b": [
-     "Koerner",
-     0.0
-    ]
-   },
-   {
-    "key": "daltonschultz",
+    "key": "cadeotton",
     "pos": "TE",
     "week": "14",
     "a": [
      "DrRoto",
-     9.82
+     8.25
     ],
     "b": [
-     "Clay",
-     5.26
+     "Ratcliffe",
+     6.13
     ]
    },
    {
-    "key": "chrisrodriguez",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     6.5
-    ],
-    "b": [
-     "Clay",
-     4.25
-    ]
-   },
-   {
-    "key": "jaylenwright",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.56
-    ],
-    "b": [
-     "Koerner",
-     2.5
-    ]
-   },
-   {
-    "key": "quinshonjudkins",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     14.4
-    ],
-    "b": [
-     "Koerner",
-     11.54
-    ]
-   },
-   {
-    "key": "patfreiermuth",
+    "key": "elistowers",
     "pos": "TE",
     "week": "14",
     "a": [
      "Ratcliffe",
-     7.8
-    ],
-    "b": [
-     "DrRoto",
-     5.71
-    ]
-   },
-   {
-    "key": "chigokonkwo",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     8.97
-    ],
-    "b": [
-     "DrRoto",
-     6.15
-    ]
-   },
-   {
-    "key": "juwanjohnson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     9.5
+     4.45
     ],
     "b": [
      "Clay",
-     4.58
-    ]
-   },
-   {
-    "key": "saquonbarkley",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     13.24
-    ],
-    "b": [
-     "Koerner",
-     10.8
-    ]
-   },
-   {
-    "key": "breecehall",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     12.58
-    ],
-    "b": [
-     "Koerner",
-     10.1
-    ]
-   },
-   {
-    "key": "theojohnson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     3.17
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "jaylenwarren",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     16.84
-    ],
-    "b": [
-     "Clay",
-     12.88
-    ]
-   },
-   {
-    "key": "zachcharbonnet",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     17.42
-    ],
-    "b": [
-     "Koerner",
-     14.76
-    ]
-   },
-   {
-    "key": "denzelboston",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     9.46
-    ],
-    "b": [
-     "Koerner",
-     7.46
-    ]
-   },
-   {
-    "key": "lutherburden",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     14.7
-    ],
-    "b": [
-     "Koerner",
-     12.36
-    ]
-   },
-   {
-    "key": "zachertz",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     3.79
-    ],
-    "b": [
-     "Clay",
-     0.44
-    ]
-   },
-   {
-    "key": "calebwilliams",
-    "pos": "QB",
-    "week": "14",
-    "a": [
-     "Vegas",
-     24.17
-    ],
-    "b": [
-     "Koerner",
-     21.97
-    ]
-   },
-   {
-    "key": "samroush",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     9.02
-    ],
-    "b": [
-     "Clay",
-     5.3
-    ]
-   },
-   {
-    "key": "keatonmitchell",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     9.2
-    ],
-    "b": [
-     "Koerner",
-     6.32
-    ]
-   },
-   {
-    "key": "jackendries",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.23
-    ],
-    "b": [
-     "DrRoto",
-     0.53
-    ]
-   },
-   {
-    "key": "cadestover",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     2.52
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "dallasgoedert",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     7.65
-    ],
-    "b": [
-     "DrRoto",
-     4.64
-    ]
-   },
-   {
-    "key": "jatavionsanders",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "DrRoto",
-     2.41
-    ],
-    "b": [
-     "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "daltonkincaid",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     9.94
-    ],
-    "b": [
-     "DrRoto",
-     7.15
-    ]
-   },
-   {
-    "key": "kenyonsadiq",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.8
-    ],
-    "b": [
-     "DrRoto",
-     1.62
-    ]
-   },
-   {
-    "key": "maxklare",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.35
-    ],
-    "b": [
-     "DrRoto",
-     0.72
-    ]
-   },
-   {
-    "key": "mitchellevans",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     4.05
-    ],
-    "b": [
-     "DrRoto",
-     2.02
-    ]
-   },
-   {
-    "key": "nateboerkircher",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     4.24
-    ],
-    "b": [
-     "DrRoto",
-     1.9
-    ]
-   },
-   {
-    "key": "tjhockenson",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     11.54
-    ],
-    "b": [
-     "DrRoto",
-     6.49
-    ]
-   },
-   {
-    "key": "joshcuevas",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Clay",
-     2.38
-    ],
-    "b": [
-     "DrRoto",
-     0.33
-    ]
-   },
-   {
-    "key": "derrickhenry",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     16.51
-    ],
-    "b": [
-     "Koerner",
-     13.88
+     1.43
     ]
    },
    {
@@ -75995,58 +75805,6 @@
     ]
    },
    {
-    "key": "treylonburks",
-    "pos": "WR",
-    "week": "14",
-    "a": [
-     "Vegas",
-     7.87
-    ],
-    "b": [
-     "Koerner",
-     5.16
-    ]
-   },
-   {
-    "key": "willshipley",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Koerner",
-     5.7
-    ],
-    "b": [
-     "Clay",
-     3.34
-    ]
-   },
-   {
-    "key": "jahmyrgibbs",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     29.79
-    ],
-    "b": [
-     "Koerner",
-     24.9
-    ]
-   },
-   {
-    "key": "emanuelwilson",
-    "pos": "RB",
-    "week": "14",
-    "a": [
-     "Clay",
-     8.0
-    ],
-    "b": [
-     "Koerner",
-     5.68
-    ]
-   },
-   {
     "key": "rjharvey",
     "pos": "RB",
     "week": "14",
@@ -76060,42 +75818,42 @@
     ]
    },
    {
-    "key": "michaelmayer",
+    "key": "dallasgoedert",
     "pos": "TE",
     "week": "14",
     "a": [
-     "Ratcliffe",
-     6.72
+     "Clay",
+     7.65
     ],
     "b": [
      "DrRoto",
-     4.42
+     4.64
     ]
    },
    {
-    "key": "georgekittle",
-    "pos": "TE",
-    "week": "14",
-    "a": [
-     "Ratcliffe",
-     13.58
-    ],
-    "b": [
-     "DrRoto",
-     8.07
-    ]
-   },
-   {
-    "key": "ashtonjeanty",
+    "key": "breecehall",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     16.36
+     12.58
     ],
     "b": [
      "Koerner",
-     14.12
+     10.1
+    ]
+   },
+   {
+    "key": "bhayshultuten",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     13.37
+    ],
+    "b": [
+     "Koerner",
+     0.0
     ]
    },
    {
@@ -76112,6 +75870,71 @@
     ]
    },
    {
+    "key": "sethmcgowan",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     3.16
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "mitchellevans",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.05
+    ],
+    "b": [
+     "DrRoto",
+     2.02
+    ]
+   },
+   {
+    "key": "michaelmayer",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     6.72
+    ],
+    "b": [
+     "DrRoto",
+     4.42
+    ]
+   },
+   {
+    "key": "jonathonbrooks",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     5.32
+    ],
+    "b": [
+     "Koerner",
+     3.0
+    ]
+   },
+   {
+    "key": "dandreswift",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     15.21
+    ],
+    "b": [
+     "Koerner",
+     12.8
+    ]
+   },
+   {
     "key": "kennethwalker",
     "pos": "RB",
     "week": "14",
@@ -76125,29 +75948,198 @@
     ]
    },
    {
-    "key": "brockbowers",
+    "key": "calebwilliams",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Vegas",
+     24.17
+    ],
+    "b": [
+     "Koerner",
+     21.97
+    ]
+   },
+   {
+    "key": "nateboerkircher",
     "pos": "TE",
     "week": "14",
     "a": [
      "Ratcliffe",
-     19.57
+     4.24
     ],
     "b": [
      "DrRoto",
-     6.03
+     1.9
     ]
    },
    {
-    "key": "travisetienne",
+    "key": "chrisrodriguez",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     6.5
+    ],
+    "b": [
+     "Clay",
+     4.25
+    ]
+   },
+   {
+    "key": "jaylenwarren",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     16.84
+    ],
+    "b": [
+     "Clay",
+     12.88
+    ]
+   },
+   {
+    "key": "joshcuevas",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     2.38
+    ],
+    "b": [
+     "DrRoto",
+     0.33
+    ]
+   },
+   {
+    "key": "stephencarlson",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Clay",
+     5.8
+    ],
+    "b": [
+     "DrRoto",
+     2.56
+    ]
+   },
+   {
+    "key": "joemilton",
+    "pos": "QB",
+    "week": "14",
+    "a": [
+     "Koerner",
+     19.37
+    ],
+    "b": [
+     "Vegas",
+     17.17
+    ]
+   },
+   {
+    "key": "jaylenwright",
     "pos": "RB",
     "week": "14",
     "a": [
      "Clay",
-     12.3
+     4.56
     ],
     "b": [
      "Koerner",
-     8.44
+     2.5
+    ]
+   },
+   {
+    "key": "haroldfannin",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "Ratcliffe",
+     11.9
+    ],
+    "b": [
+     "DrRoto",
+     7.81
+    ]
+   },
+   {
+    "key": "cadestover",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     2.52
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "jatavionsanders",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     2.41
+    ],
+    "b": [
+     "Clay",
+     0.0
+    ]
+   },
+   {
+    "key": "joshwilliams",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     4.14
+    ],
+    "b": [
+     "Koerner",
+     1.36
+    ]
+   },
+   {
+    "key": "samroush",
+    "pos": "TE",
+    "week": "14",
+    "a": [
+     "DrRoto",
+     9.02
+    ],
+    "b": [
+     "Clay",
+     5.3
+    ]
+   },
+   {
+    "key": "zachcharbonnet",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     17.42
+    ],
+    "b": [
+     "Koerner",
+     14.76
+    ]
+   },
+   {
+    "key": "saquonbarkley",
+    "pos": "RB",
+    "week": "14",
+    "a": [
+     "Clay",
+     13.24
+    ],
+    "b": [
+     "Koerner",
+     10.8
     ]
    }
   ],
