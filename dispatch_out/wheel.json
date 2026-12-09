@@ -1,9 +1,9 @@
 {
- "built": "Tue Dec 8 2026 6:54 PM PT",
+ "built": "Tue Dec 8 2026 7:35 PM PT",
  "test": true,
  "note": "TEST ONLY - runs beside the system; never used for pickups, drops, claims or MUST/HOT tags",
- "pickups_built": "Tue Dec 8 2026 6:54 PM PT",
- "champ_built": "Tue Dec 08 2026 06:35 PM PT",
+ "pickups_built": "Tue Dec 8 2026 7:34 PM PT",
+ "champ_built": "Tue Dec 08 2026 07:23 PM PT",
  "leagues": {
   "1": {
    "base": 0.36,
@@ -181,6 +181,39 @@
    "week_win": 0.268,
    "picks": [
     {
+     "name": "Chiefs DEF",
+     "replaces": "Jaguars DEF",
+     "pos": "DEF",
+     "team": "KC",
+     "tier": "HOT",
+     "grade": 44,
+     "spokes": {
+      "team": 16.8,
+      "consensus": 13.3,
+      "upside": 6.7,
+      "drop": 14.0,
+      "stakes": 10.0
+     },
+     "total": 61,
+     "verdict": "LEAN",
+     "vwhy": "61/100",
+     "why": {
+      "team": "KC defense allows 15.5 a game (#1 of 32); team 75% wins; workload 8/15",
+      "consensus": "+35% vs Jaguars DEF (top-3 average); 1 of 3 sources have him ahead",
+      "upside": "34 pts rest of season; Weeks 15-17 W15 NE (#18), W16 SF (#32), W17 LAC (#2)",
+      "drop": "drop J.J. McCarthy: his loss alone +0.0 playoff odds; a rival would start him (Diddys Booty Butter, Rams house)",
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; this week's game swings the playoff odds 0% to 0%; 6 rivals would start him"
+     },
+     "move": {
+      "drop": "J.J. McCarthy",
+      "d_week": 0.0,
+      "d_playoff": 0.0,
+      "d_title": 0.0,
+      "ppg": -4.9,
+      "games": 3
+     }
+    },
+    {
      "name": "RJ Harvey",
      "replaces": "Chris Rodriguez Jr.",
      "pos": "RB",
@@ -258,9 +291,9 @@
       "consensus": 0.0,
       "upside": 8.3,
       "drop": 14.0,
-      "stakes": 12.0
+      "stakes": 10.0
      },
-     "total": 46,
+     "total": 44,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Experts",
      "why": {
@@ -268,7 +301,7 @@
       "consensus": "-37% vs Travis Kelce (top-3 average); 0 of 8 sources have him ahead",
       "upside": "30 pts rest of season; Weeks 15-17 W15 DEN (#4), W16 TEN (#20), W17 ARI (#5)",
       "drop": "drop J.J. McCarthy: his loss alone +0.0 playoff odds; a rival would start him (Diddys Booty Butter, Rams house)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; this week's game swings the playoff odds 0% to 0%; keeps him from this week's opponent Rated PG-18; 3 rivals would start him"
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; this week's game swings the playoff odds 0% to 0%; keeps him from this week's opponent Rated PG-18; 2 rivals would start him"
      },
      "move": {
       "drop": "J.J. McCarthy",
@@ -301,40 +334,7 @@
       "consensus": "-39% vs Travis Kelce (top-3 average); 0 of 8 sources have him ahead",
       "upside": "29 pts rest of season; Weeks 15-17 W15 PIT (#23), W16 CLE (#12), W17 CIN (#13)",
       "drop": "drop J.J. McCarthy: his loss alone +0.0 playoff odds; a rival would start him (Diddys Booty Butter, Rams house)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; this week's game swings the playoff odds 0% to 0%; keeps him from this week's opponent Rated PG-18; 4 rivals would start him"
-     },
-     "move": {
-      "drop": "J.J. McCarthy",
-      "d_week": 0.0,
-      "d_playoff": 0.0,
-      "d_title": 0.0,
-      "ppg": -5.8,
-      "games": 3
-     }
-    },
-    {
-     "name": "Tyler Higbee",
-     "replaces": "Travis Kelce",
-     "pos": "TE",
-     "team": "LA",
-     "tier": "WATCH",
-     "grade": 38,
-     "spokes": {
-      "team": 14.3,
-      "consensus": 0.0,
-      "upside": 5.9,
-      "drop": 14.0,
-      "stakes": 8.0
-     },
-     "total": 42,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Experts",
-     "why": {
-      "team": "LA offense 23.7 a game (#12), last 3 games 23.3 (#13); team 58% wins; workload 15/15",
-      "consensus": "-41% vs Travis Kelce (top-3 average); 0 of 8 sources have him ahead",
-      "upside": "28 pts rest of season; Weeks 15-17 W15 DAL (#21), W16 SEA (#26), W17 TB (#7)",
-      "drop": "drop J.J. McCarthy: his loss alone +0.0 playoff odds; a rival would start him (Diddys Booty Butter, Rams house)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; this week's game swings the playoff odds 0% to 0%; 2 rivals would start him"
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; this week's game swings the playoff odds 0% to 0%; keeps him from this week's opponent Rated PG-18; 3 rivals would start him"
      },
      "move": {
       "drop": "J.J. McCarthy",
@@ -685,7 +685,7 @@
    105,
    156
   ],
-  "logged": 274,
+  "logged": 275,
   "weeks": [
    10,
    11,
