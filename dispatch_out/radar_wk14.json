@@ -1,48 +1,48 @@
 {
  "week": 14,
- "built": "Wed Dec 9 4:23 AM PT",
- "built_utc": "2026-12-09T12:23:24.513274+00:00",
+ "built": "Wed Dec 9 7:02 AM PT",
+ "built_utc": "2026-12-09T15:02:15.877260+00:00",
  "sources": {
   "rotowire": {
    "label": "RotoWire news",
-   "pulled": "Wed Dec 9 4:08 AM PT",
-   "pulled_ago": "15 min ago",
+   "pulled": "Wed Dec 9 6:51 AM PT",
+   "pulled_ago": "11 min ago",
    "items": 5376,
-   "newest": "10.6 h ago",
-   "warn": null,
+   "newest": "13.3 h ago",
+   "warn": "newest item over 12 h old",
    "failed": null
   },
   "news_extra": {
    "label": "PFT + RotoBaller news",
-   "pulled": "Wed Dec 9 4:08 AM PT",
-   "pulled_ago": "15 min ago",
-   "items": 12267,
-   "newest": "47 min ago",
+   "pulled": "Wed Dec 9 6:51 AM PT",
+   "pulled_ago": "11 min ago",
+   "items": 12275,
+   "newest": "13 min ago",
    "warn": null,
    "failed": null
   },
   "espn_news": {
    "label": "ESPN news",
-   "pulled": "Wed Dec 9 4:08 AM PT",
-   "pulled_ago": "15 min ago",
-   "items": 3021,
-   "newest": "49 min ago",
+   "pulled": "Wed Dec 9 6:51 AM PT",
+   "pulled_ago": "11 min ago",
+   "items": 3028,
+   "newest": "14 min ago",
    "warn": null,
    "failed": null
   },
   "espn_inj": {
    "label": "ESPN injury report",
-   "pulled": "Wed Dec 9 4:08 AM PT",
-   "pulled_ago": "15 min ago",
+   "pulled": "Wed Dec 9 6:51 AM PT",
+   "pulled_ago": "11 min ago",
    "items": 432,
-   "newest": "9.5 h ago",
+   "newest": "12.2 h ago",
    "warn": null,
    "failed": null
   },
   "sleeper_trend": {
    "label": "Sleeper trending adds",
-   "pulled": "Wed Dec 9 4:08 AM PT",
-   "pulled_ago": "15 min ago",
+   "pulled": "Wed Dec 9 6:51 AM PT",
+   "pulled_ago": "11 min ago",
    "items": 50,
    "newest": null,
    "warn": null,
@@ -50,8 +50,8 @@
   },
   "yahoo_rosters": {
    "label": "Yahoo rosters, all 48 teams",
-   "pulled": "Wed Dec 9 4:11 AM PT",
-   "pulled_ago": "12 min ago",
+   "pulled": "Wed Dec 9 6:52 AM PT",
+   "pulled_ago": "9 min ago",
    "items": 757,
    "newest": null,
    "warn": null,
@@ -59,7 +59,7 @@
   },
   "gotham": {
    "label": "Gotham engine",
-   "pulled": "Wed Dec 09 2026 04:12 AM PT",
+   "pulled": "Wed Dec 09 2026 06:53 AM PT",
    "pulled_ago": null,
    "items": 294,
    "newest": null,
@@ -68,15 +68,17 @@
   },
   "sleeper_proj": {
    "label": "Sleeper projections",
-   "pulled": "Wed Dec 9 2:48 AM PT",
-   "pulled_ago": "1.6 h ago",
+   "pulled": "Wed Dec 9 6:45 AM PT",
+   "pulled_ago": "17 min ago",
    "items": 415,
    "newest": null,
    "warn": null,
    "failed": null
   }
  },
- "alarms": [],
+ "alarms": [
+  "RotoWire news: newest item over 12 h old"
+ ],
  "leagues": {
   "DK I": {
    "key": "MOST",
@@ -164,7 +166,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 20.9,
+     "gotham": 21.0,
      "gotham_ros": 21.3,
      "sleeper": 20.1,
      "workload": "43/30/41/47/33/42/53/46/39",
@@ -294,9 +296,9 @@
        "grade": "note"
       }
      ],
-     "gotham": 12.9,
+     "gotham": 12.7,
      "gotham_ros": 12.1,
-     "sleeper": 12.9,
+     "sleeper": 12.8,
      "workload": "5/12/3/4/6/8/7/7/8/8/7",
      "trend": 0.1,
      "snaps": "W10 31% \u00b7 W11 72% \u00b7 W12 79% \u00b7 W13 91%"
@@ -382,7 +384,7 @@
      ],
      "gotham": 13.4,
      "gotham_ros": 18.0,
-     "sleeper": 15.0,
+     "sleeper": 14.9,
      "workload": "24/19/28/31/26/23/29/25/18/16/24/26",
      "trend": 0.05,
      "snaps": "W10 38% \u00b7 W11 68% \u00b7 W12 67% \u00b7 W13 79%"
@@ -423,7 +425,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 7.7,
+     "gotham": 7.8,
      "gotham_ros": 7.1,
      "sleeper": 5.8,
      "workload": "16/9/8/9/6/12/21/11/15/8/4/8",
@@ -552,7 +554,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 11.6,
+     "gotham": 11.8,
      "gotham_ros": 12.5,
      "sleeper": 12.0,
      "workload": "10/8/7/9/8/7/5/11/7/8/5",
@@ -598,7 +600,7 @@
      ],
      "gotham": 10.8,
      "gotham_ros": 15.0,
-     "sleeper": 14.4,
+     "sleeper": 14.5,
      "workload": "4/5/10/6/11/11/11/6/5/13/11/13",
      "trend": 0.42,
      "snaps": "W9 97% \u00b7 W10 82% \u00b7 W12 89% \u00b7 W13 89%"
@@ -653,7 +655,7 @@
      "pos": "QB",
      "team": "CLE",
      "why": [
-      "Sleeper adds #4 (674,792 in 24 h)"
+      "Sleeper adds #4 (658,600 in 24 h)"
      ],
      "marker": {
       "count": 4,
@@ -674,55 +676,17 @@
      ],
      "floor": {
       "name": "Jayden Daniels",
-      "gotham": 20.9
+      "gotham": 21.0
      },
      "beats_floor": false,
      "gotham": 10.7,
      "gotham_ros": 11.0,
-     "sleeper": 15.5,
+     "sleeper": 15.6,
      "workload": "1/2/49/1/41",
      "trend": 0.88,
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
-    },
-    {
-     "name": "Keaton Mitchell",
-     "pos": "RB",
-     "team": "LAC",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sat Dec 5 6:42 AM PT",
-       "src": "rotoballer",
-       "title": "Keaton Mitchell Carries No Injury Designation into Tough Week 13 Matchup",
-       "text": "Los Angeles Chargers running back Keaton Mitchell was removed from the final Week 13 injury report and will play on [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Jaylen Warren",
-      "gotham": 13.4
-     },
-     "beats_floor": false,
-     "gotham": 6.1,
-     "gotham_ros": 6.3,
-     "sleeper": 8.2,
-     "workload": "6/7/16/21/14/4/11/17/5/2/12",
-     "trend": -0.24,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W10 23% \u00b7 W11 3% \u00b7 W12 0% \u00b7 W13 39%"
     },
     {
      "name": "Kendre Miller",
@@ -955,7 +919,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 12.9
+      "gotham": 12.7
      },
      "beats_floor": false,
      "gotham": 6.0,
@@ -1010,7 +974,7 @@
      "pos": "TE",
      "team": "NE",
      "why": [
-      "Sleeper adds #12 (208,201 in 24 h)"
+      "Sleeper adds #13 (216,503 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1031,7 +995,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 12.9
+      "gotham": 12.7
      },
      "beats_floor": false,
      "gotham": 5.6,
@@ -1082,6 +1046,51 @@
      "snaps": "W9 39% \u00b7 W10 25% \u00b7 W12 52% \u00b7 W13 10%"
     },
     {
+     "name": "Jalen McMillan",
+     "pos": "WR",
+     "team": "TB",
+     "why": [
+      "good news"
+     ],
+     "marker": {
+      "count": 3,
+      "recency": 4,
+      "color": "grey",
+      "grades": [
+       "good"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sat Dec 5 1:11 PM PT",
+       "src": "RotoWire news",
+       "title": "Jalen McMillan: Activated from IR",
+       "text": "The Buccaneers activated McMillan (knee) from injured reserve Saturday, but he remains questionable for Sunday's game against the Chargers.",
+       "grade": "good"
+      },
+      {
+       "t": "Sat Dec 5 10:20 AM PT",
+       "src": "rotoballer",
+       "title": "Jalen McMillan to be Activated From Injured Reserve",
+       "text": "The Tampa Bay Buccaneers plan to activate wide receiver Jalen McMillan (knee) from Injured Reserve on Saturday, sources told The [&#8230;]",
+       "grade": "good"
+      }
+     ],
+     "floor": {
+      "name": "Drake London",
+      "gotham": 10.8
+     },
+     "beats_floor": false,
+     "gotham": 5.0,
+     "gotham_ros": 5.0,
+     "sleeper": 3.0,
+     "workload": "1/2",
+     "trend": 0.6,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": "W9 0% \u00b7 W11 0% \u00b7 W12 0% \u00b7 W13 32%"
+    },
+    {
      "name": "Jaylen Wright",
      "pos": "RB",
      "team": "MIA",
@@ -1098,11 +1107,11 @@
      },
      "news": [
       {
-       "t": "Wed Dec 9 3:06 AM PT",
+       "t": "Wed Dec 9 6:39 AM PT",
        "src": "rotoballer",
-       "title": "Mid-Week Waiver Wire Rankings for Week 14 (2026): Fantasy Football Pickups for Jaylen Wright, J.K. Dobbins, Sione Vaki, Pat Bryant, Darren Waller, Shedeur Sanders, more",
-       "text": "<img width=\"135\" height=\"90\" src=\"https://www.rotoballer.com/wp-content/uploads/2025/12/Jaylen-Wright-Fantasy-Football-Rankings-Draft-Sleepers-Waiver-Wire-Pickups-icon-rotoballer.jpeg\" class=\"wp-post-image\" alt=\"Mid-Week Waiver Wire Rankings for Week 14 (2026)",
-       "grade": "mention"
+       "title": "Jaylen Wright Could See Increased Workload with Gordon Injured",
+       "text": "Miami Dolphins running back Jaylen Wright could see an increased workload in Week 14 against the Chicago Bears. In 10 [&#8230;]",
+       "grade": "note"
       }
      ],
      "floor": {
@@ -1112,7 +1121,7 @@
      "beats_floor": false,
      "gotham": 3.4,
      "gotham_ros": 3.7,
-     "sleeper": 5.1,
+     "sleeper": 5.0,
      "workload": "1/4/5/6/10/4/8/5/4/10",
      "trend": 0.42,
      "yahoo": null,
@@ -1207,7 +1216,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 20.9,
+     "gotham": 21.0,
      "gotham_ros": 21.3,
      "sleeper": 20.1,
      "workload": "43/30/41/47/33/42/53/46/39",
@@ -1250,7 +1259,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 15.3,
+     "gotham": 15.1,
      "gotham_ros": 14.2,
      "sleeper": 8.4,
      "workload": "13/6/6/2/11/6/10/8/40/37/26/7",
@@ -1422,9 +1431,9 @@
        "grade": "note"
       }
      ],
-     "gotham": 12.9,
+     "gotham": 12.7,
      "gotham_ros": 12.1,
-     "sleeper": 12.9,
+     "sleeper": 12.8,
      "workload": "5/12/3/4/6/8/7/7/8/8/7",
      "trend": 0.1,
      "snaps": "W10 31% \u00b7 W11 72% \u00b7 W12 79% \u00b7 W13 91%"
@@ -1553,7 +1562,7 @@
      ],
      "gotham": 20.4,
      "gotham_ros": 20.3,
-     "sleeper": 17.4,
+     "sleeper": 17.3,
      "workload": "5/10/13/12/8/17/14/15/9/6/24",
      "trend": 0.57,
      "snaps": "W10 89% \u00b7 W11 97% \u00b7 W12 81% \u00b7 W13 88%"
@@ -1597,7 +1606,7 @@
      ],
      "gotham": 10.8,
      "gotham_ros": 15.0,
-     "sleeper": 14.4,
+     "sleeper": 14.5,
      "workload": "4/5/10/6/11/11/11/6/5/13/11/13",
      "trend": 0.42,
      "snaps": "W9 97% \u00b7 W10 82% \u00b7 W12 89% \u00b7 W13 89%"
@@ -1609,7 +1618,8 @@
      "pos": "WR",
      "team": "MIN",
      "why": [
-      "good news"
+      "good news",
+      "Sleeper adds #25 (129,924 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1648,7 +1658,7 @@
      "team": "LV",
      "why": [
       "opening: Brock Bowers \u2014 questionable/limited (ESPN injury report)",
-      "Sleeper adds #22 (137,673 in 24 h)"
+      "Sleeper adds #22 (133,821 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1669,7 +1679,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 12.9
+      "gotham": 12.7
      },
      "beats_floor": false,
      "gotham": 8.4,
@@ -1710,9 +1720,9 @@
       "gotham": 10.8
      },
      "beats_floor": false,
-     "gotham": 8.4,
+     "gotham": 8.3,
      "gotham_ros": 7.9,
-     "sleeper": 6.6,
+     "sleeper": 6.5,
      "workload": "7/9/2/7/7/6/7/7/3/5/3/4",
      "trend": -0.37,
      "yahoo": null,
@@ -1720,49 +1730,11 @@
      "snaps": "W10 88% \u00b7 W11 65% \u00b7 W12 79% \u00b7 W13 63%"
     },
     {
-     "name": "Keaton Mitchell",
-     "pos": "RB",
-     "team": "LAC",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sat Dec 5 6:42 AM PT",
-       "src": "rotoballer",
-       "title": "Keaton Mitchell Carries No Injury Designation into Tough Week 13 Matchup",
-       "text": "Los Angeles Chargers running back Keaton Mitchell was removed from the final Week 13 injury report and will play on [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "David Montgomery",
-      "gotham": 13.1
-     },
-     "beats_floor": false,
-     "gotham": 6.1,
-     "gotham_ros": 6.3,
-     "sleeper": 8.2,
-     "workload": "6/7/16/21/14/4/11/17/5/2/12",
-     "trend": -0.24,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W10 23% \u00b7 W11 3% \u00b7 W12 0% \u00b7 W13 39%"
-    },
-    {
      "name": "AJ Barner",
      "pos": "TE",
      "team": "SEA",
      "why": [
-      "Sleeper adds #18 (163,800 in 24 h)"
+      "Sleeper adds #20 (153,972 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1783,7 +1755,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 12.9
+      "gotham": 12.7
      },
      "beats_floor": false,
      "gotham": 8.1,
@@ -1922,7 +1894,7 @@
      "pos": "RB",
      "team": "DET",
      "why": [
-      "Sleeper adds #1 (2,360,757 in 24 h)"
+      "Sleeper adds #1 (2,331,217 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1985,7 +1957,7 @@
       "gotham": 10.8
      },
      "beats_floor": false,
-     "gotham": 5.9,
+     "gotham": 5.8,
      "gotham_ros": 5.8,
      "sleeper": 6.0,
      "workload": "4/1/4/7",
@@ -2058,7 +2030,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 12.9
+      "gotham": 12.7
      },
      "beats_floor": false,
      "gotham": 6.0,
@@ -2069,6 +2041,44 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
+    },
+    {
+     "name": "Brian Thomas Jr.",
+     "pos": "WR",
+     "team": "JAX",
+     "why": [
+      "opening: Parker Washington \u2014 questionable/limited (ESPN injury report)"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 1,
+      "color": "gold",
+      "grades": [
+       "opening"
+      ]
+     },
+     "news": [
+      {
+       "t": "Tue Dec 8 8:36 PM PT",
+       "src": "rotoballer",
+       "title": "Brian Thomas Jr.'s Fantasy Value has Hit Rock Bottom",
+       "text": "Fantasy managers who have held onto struggling Jacksonville Jaguars wide receiver Brian Thomas Jr. were hoping that Parker Washington's (shoulder) [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "floor": {
+      "name": "Drake London",
+      "gotham": 10.8
+     },
+     "beats_floor": false,
+     "gotham": 5.9,
+     "gotham_ros": 5.8,
+     "sleeper": 2.8,
+     "workload": "3/8/1/3/4/2/3/4/4/2/3",
+     "trend": -0.23,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": "W10 48% \u00b7 W11 51% \u00b7 W12 69% \u00b7 W13 56%"
     }
    ],
    "opp": [
@@ -2103,7 +2113,7 @@
      ],
      "gotham": 36.5,
      "gotham_ros": 33.0,
-     "sleeper": 31.2,
+     "sleeper": 31.0,
      "workload": "47/37/46/33/46/48/34/30/40/40/37/31",
      "trend": -0.16,
      "snaps": "W10 69% \u00b7 W11 74% \u00b7 W12 75% \u00b7 W13 59%"
@@ -2152,7 +2162,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 20.9,
+     "gotham": 21.0,
      "gotham_ros": 21.3,
      "sleeper": 20.1,
      "workload": "43/30/41/47/33/42/53/46/39",
@@ -2327,7 +2337,7 @@
      ],
      "gotham": 13.3,
      "gotham_ros": 12.1,
-     "sleeper": 13.7,
+     "sleeper": 13.5,
      "workload": "3/4/7/7/10/4/6/6/8/5/10/7",
      "trend": 0.29,
      "snaps": "W9 84% \u00b7 W11 92% \u00b7 W12 99% \u00b7 W13 72%"
@@ -2456,7 +2466,7 @@
      ],
      "gotham": 5.2,
      "gotham_ros": 10.9,
-     "sleeper": 9.7,
+     "sleeper": 9.6,
      "workload": "7/4/4/6/8/8/12/10/6",
      "trend": 0.06,
      "snaps": "W10 84% \u00b7 W11 75% \u00b7 W12 86% \u00b7 W13 70%"
@@ -2583,7 +2593,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 11.0,
+     "gotham": 11.1,
      "gotham_ros": 12.5,
      "sleeper": 10.4,
      "workload": "3/6/10/6/4/3/9/13/2/10/7/9",
@@ -2597,7 +2607,7 @@
      "pos": "RB",
      "team": "SEA",
      "why": [
-      "Sleeper adds #8 (431,010 in 24 h)"
+      "Sleeper adds #8 (430,533 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -2659,9 +2669,9 @@
       "gotham": 5.2
      },
      "beats_floor": true,
-     "gotham": 8.4,
+     "gotham": 8.3,
      "gotham_ros": 7.9,
-     "sleeper": 6.6,
+     "sleeper": 6.5,
      "workload": "7/9/2/7/7/6/7/7/3/5/3/4",
      "trend": -0.37,
      "yahoo": null,
@@ -2782,7 +2792,7 @@
       "gotham": 5.2
      },
      "beats_floor": true,
-     "gotham": 5.9,
+     "gotham": 5.8,
      "gotham_ros": 5.8,
      "sleeper": 6.0,
      "workload": "4/1/4/7",
@@ -2898,7 +2908,7 @@
      "beats_floor": true,
      "gotham": 4.3,
      "gotham_ros": 4.9,
-     "sleeper": 5.5,
+     "sleeper": 5.4,
      "workload": "2/1/7/3/2/4/5/1/4/5/3",
      "trend": 0.12,
      "yahoo": null,
@@ -2910,7 +2920,7 @@
      "pos": "QB",
      "team": "CLE",
      "why": [
-      "Sleeper adds #4 (674,792 in 24 h)"
+      "Sleeper adds #4 (658,600 in 24 h)"
      ],
      "marker": {
       "count": 4,
@@ -2931,12 +2941,12 @@
      ],
      "floor": {
       "name": "Jayden Daniels",
-      "gotham": 20.9
+      "gotham": 21.0
      },
      "beats_floor": false,
      "gotham": 10.7,
      "gotham_ros": 11.0,
-     "sleeper": 15.5,
+     "sleeper": 15.6,
      "workload": "1/2/49/1/41",
      "trend": 0.88,
      "yahoo": null,
@@ -2949,7 +2959,7 @@
      "team": "LV",
      "why": [
       "opening: Brock Bowers \u2014 questionable/limited (ESPN injury report)",
-      "Sleeper adds #22 (137,673 in 24 h)"
+      "Sleeper adds #22 (133,821 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -2970,7 +2980,7 @@
      ],
      "floor": {
       "name": "Harold Fannin Jr.",
-      "gotham": 11.0
+      "gotham": 11.1
      },
      "beats_floor": false,
      "gotham": 8.4,
@@ -3156,10 +3166,96 @@
      ],
      "gotham": 7.5,
      "gotham_ros": 13.6,
-     "sleeper": 10.0,
+     "sleeper": 9.8,
      "workload": "30/18/33/41/27/25/35/19/37",
      "trend": 0.04,
      "snaps": "W10 71% \u00b7 W11 72% \u00b7 W12 84% \u00b7 W13 34%"
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "team": "NE",
+     "slot": "W/R/T",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 9 6:49 AM PT",
+       "src": "rotoballer",
+       "title": "Rhamondre Stevenson Anchoring Patriots Offense Since Maye's Injury",
+       "text": "New England Patriots running back Rhamondre Stevenson has been the focal point of the offense since quarterback Drake Maye's injury. [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Thu Dec 3 10:52 AM PT",
+       "src": "rotoballer",
+       "title": "Josh McDaniels Views Rhamondre Stevenson as an Every-Down Back",
+       "text": "New England Patriots offensive coordinator Josh McDaniels said it is unique for him to have a running back like Rhamondre [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Wed Dec 2 7:50 PM PT",
+       "src": "rotoballer",
+       "title": "How Will Rhamondre Stevenson Follow Up His Massive Performance?",
+       "text": "New England Patriots running back Rhamondre Stevenson rushed 18 times for a season-high 109 yards (6.1 yards per carry), and [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "gotham": 14.1,
+     "gotham_ros": 18.0,
+     "sleeper": 15.2,
+     "workload": "34/11/17/28/28/17/23/30/17/10/43/40",
+     "trend": 0.76,
+     "snaps": "W9 60% \u00b7 W10 44% \u00b7 W12 74% \u00b7 W13 84%"
+    },
+    {
+     "name": "DK Metcalf",
+     "pos": "WR",
+     "team": "PIT",
+     "slot": "BN",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 9 4:08 AM PT",
+       "src": "pft",
+       "title": "Mike McCarthy: We never lost faith in DK Metcalf",
+       "text": "The Steelers have won two straight games since Aaron Rodgers's departure and increased contributions from wide receiver DK Metcalf on offense.",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Dec 6 10:43 PM PT",
+       "src": "rotoballer",
+       "title": "DK Metcalf Again Leads Team in Targets",
+       "text": "Pittsburgh Steelers wide receiver DK Metcalf racked up 59 yards on 4-of-7 receiving in Sunday night's 13-10 win against the [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Sat Dec 5 9:20 AM PT",
+       "src": "rotoballer",
+       "title": "DK Metcalf's Week 13 Outlook Clouded by Weather Concerns",
+       "text": "Pittsburgh Steelers wide receiver DK Metcalf led the team in targets and scored a touchdown in Mason Rudolph's first start [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "gotham": 9.6,
+     "gotham_ros": 10.7,
+     "sleeper": 9.0,
+     "workload": "10/9/6/9/4/16/7/7/6/4/4/7",
+     "trend": -0.21,
+     "snaps": "W10 82% \u00b7 W11 62% \u00b7 W12 79% \u00b7 W13 92%"
     },
     {
      "name": "Zay Flowers",
@@ -3240,9 +3336,9 @@
        "grade": "note"
       }
      ],
-     "gotham": 12.8,
+     "gotham": 12.7,
      "gotham_ros": 12.1,
-     "sleeper": 12.9,
+     "sleeper": 12.8,
      "workload": "5/12/3/4/6/8/7/7/8/8/7",
      "trend": 0.1,
      "snaps": "W10 31% \u00b7 W11 72% \u00b7 W12 79% \u00b7 W13 91%"
@@ -3371,7 +3467,7 @@
      ],
      "gotham": 5.2,
      "gotham_ros": 10.9,
-     "sleeper": 9.7,
+     "sleeper": 9.5,
      "workload": "7/4/4/6/8/8/12/10/6",
      "trend": 0.06,
      "snaps": "W10 84% \u00b7 W11 75% \u00b7 W12 86% \u00b7 W13 70%"
@@ -3414,7 +3510,7 @@
      ],
      "gotham": 23.7,
      "gotham_ros": 21.5,
-     "sleeper": 22.6,
+     "sleeper": 22.5,
      "workload": "42/42/37/52/31/35/29/30/32/34/40/37",
      "trend": 0.04,
      "snaps": null
@@ -3455,7 +3551,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 23.6,
+     "gotham": 23.5,
      "gotham_ros": 22.7,
      "sleeper": 23.4,
      "workload": "41/59/30/34/42/35/31/38/42/35/48/42",
@@ -3500,7 +3596,7 @@
      ],
      "gotham": 17.8,
      "gotham_ros": 16.1,
-     "sleeper": 14.9,
+     "sleeper": 14.8,
      "workload": "30/34/38/28/26/39/36/48/20/22/34/16",
      "trend": -0.28,
      "snaps": "W9 72% \u00b7 W11 46% \u00b7 W12 49% \u00b7 W13 47%"
@@ -3541,9 +3637,9 @@
        "grade": "note"
       }
      ],
-     "gotham": 15.3,
+     "gotham": 15.4,
      "gotham_ros": 20.1,
-     "sleeper": 18.9,
+     "sleeper": 19.2,
      "workload": "48/27/52/36/42/14/40/22/48/38/39/46",
      "trend": 0.18,
      "snaps": "W9 82% \u00b7 W10 71% \u00b7 W12 82% \u00b7 W13 86%"
@@ -3587,96 +3683,10 @@
      ],
      "gotham": 14.8,
      "gotham_ros": 14.5,
-     "sleeper": 8.1,
+     "sleeper": 8.2,
      "workload": "2/1/9/5/4/11/4/7/7/12/10/16",
      "trend": 1.12,
      "snaps": "W10 81% \u00b7 W11 83% \u00b7 W12 88% \u00b7 W13 92%"
-    },
-    {
-     "name": "DK Metcalf",
-     "pos": "WR",
-     "team": "PIT",
-     "slot": "BN",
-     "marker": {
-      "count": 1,
-      "recency": 3,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sun Dec 6 10:43 PM PT",
-       "src": "rotoballer",
-       "title": "DK Metcalf Again Leads Team in Targets",
-       "text": "Pittsburgh Steelers wide receiver DK Metcalf racked up 59 yards on 4-of-7 receiving in Sunday night's 13-10 win against the [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Sat Dec 5 9:20 AM PT",
-       "src": "rotoballer",
-       "title": "DK Metcalf's Week 13 Outlook Clouded by Weather Concerns",
-       "text": "Pittsburgh Steelers wide receiver DK Metcalf led the team in targets and scored a touchdown in Mason Rudolph's first start [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Fri Dec 4 12:46 PM PT",
-       "src": "rotoballer",
-       "title": "DK Metcalf Will Play in Week 13",
-       "text": "Pittsburgh Steelers wide receiver DK Metcalf (groin) is off the injury report and good to go for his team's Week [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "gotham": 9.6,
-     "gotham_ros": 10.7,
-     "sleeper": 8.9,
-     "workload": "10/9/6/9/4/16/7/7/6/4/4/7",
-     "trend": -0.21,
-     "snaps": "W10 82% \u00b7 W11 62% \u00b7 W12 79% \u00b7 W13 92%"
-    },
-    {
-     "name": "Rhamondre Stevenson",
-     "pos": "RB",
-     "team": "NE",
-     "slot": "W/R/T",
-     "marker": {
-      "count": 1,
-      "recency": 6,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Thu Dec 3 10:52 AM PT",
-       "src": "rotoballer",
-       "title": "Josh McDaniels Views Rhamondre Stevenson as an Every-Down Back",
-       "text": "New England Patriots offensive coordinator Josh McDaniels said it is unique for him to have a running back like Rhamondre [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Wed Dec 2 7:50 PM PT",
-       "src": "rotoballer",
-       "title": "How Will Rhamondre Stevenson Follow Up His Massive Performance?",
-       "text": "New England Patriots running back Rhamondre Stevenson rushed 18 times for a season-high 109 yards (6.1 yards per carry), and [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Wed Dec 2 9:07 AM PT",
-       "src": "pft",
-       "title": "Rhamondre Stevenson named the AFC offensive player of the week",
-       "text": "The Patriots got a win in Tommy DeVito's first start at quarterback this season and the support he got from running back Rhamondre Stevenson played a big role in the positive result.",
-       "grade": "note"
-      }
-     ],
-     "gotham": 14.1,
-     "gotham_ros": 18.0,
-     "sleeper": 15.2,
-     "workload": "34/11/17/28/28/17/23/30/17/10/43/40",
-     "trend": 0.76,
-     "snaps": "W9 60% \u00b7 W10 44% \u00b7 W12 74% \u00b7 W13 84%"
     }
    ],
    "in": [
@@ -3709,9 +3719,9 @@
       "gotham": 5.2
      },
      "beats_floor": true,
-     "gotham": 8.4,
+     "gotham": 8.3,
      "gotham_ros": 7.9,
-     "sleeper": 6.6,
+     "sleeper": 6.5,
      "workload": "7/9/2/7/7/6/7/7/3/5/3/4",
      "trend": -0.37,
      "yahoo": null,
@@ -3747,7 +3757,7 @@
       "gotham": 5.2
      },
      "beats_floor": true,
-     "gotham": 7.5,
+     "gotham": 7.6,
      "gotham_ros": 7.0,
      "sleeper": 7.6,
      "workload": "1/7/2/8/3/7/3/7/3/4/1",
@@ -3910,7 +3920,7 @@
      "beats_floor": true,
      "gotham": 4.3,
      "gotham_ros": 4.9,
-     "sleeper": 5.5,
+     "sleeper": 5.4,
      "workload": "2/1/7/3/2/4/5/1/4/5/3",
      "trend": 0.12,
      "yahoo": null,
@@ -3922,7 +3932,7 @@
      "pos": "RB",
      "team": "SEA",
      "why": [
-      "Sleeper adds #8 (431,010 in 24 h)"
+      "Sleeper adds #8 (430,533 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -3960,7 +3970,7 @@
      "pos": "TE",
      "team": "CAR",
      "why": [
-      "Sleeper adds #7 (512,622 in 24 h)"
+      "Sleeper adds #7 (542,574 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3981,12 +3991,12 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 12.8
+      "gotham": 12.7
      },
      "beats_floor": false,
      "gotham": 8.8,
      "gotham_ros": 8.2,
-     "sleeper": 8.0,
+     "sleeper": 8.1,
      "workload": "2/4/8/7/2/2/2/11/5/3/3/4",
      "trend": -0.24,
      "yahoo": null,
@@ -4019,55 +4029,17 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 12.8
+      "gotham": 12.7
      },
      "beats_floor": false,
      "gotham": 5.0,
      "gotham_ros": 8.6,
-     "sleeper": 7.8,
+     "sleeper": 7.9,
      "workload": "6/5/4/6/8/3/4/3/3/6/2/7",
      "trend": 0.12,
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W10 54% \u00b7 W11 58% \u00b7 W12 75% \u00b7 W13 75%"
-    },
-    {
-     "name": "Keaton Mitchell",
-     "pos": "RB",
-     "team": "LAC",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sat Dec 5 6:42 AM PT",
-       "src": "rotoballer",
-       "title": "Keaton Mitchell Carries No Injury Designation into Tough Week 13 Matchup",
-       "text": "Los Angeles Chargers running back Keaton Mitchell was removed from the final Week 13 injury report and will play on [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Rhamondre Stevenson",
-      "gotham": 14.1
-     },
-     "beats_floor": false,
-     "gotham": 4.9,
-     "gotham_ros": 5.1,
-     "sleeper": 6.7,
-     "workload": "7/8/19/26/17/5/14/21/6/3/15",
-     "trend": -0.17,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W10 23% \u00b7 W11 3% \u00b7 W12 0% \u00b7 W13 39%"
     },
     {
      "name": "Tyrone Tracy Jr.",
@@ -4148,6 +4120,44 @@
      "sleeper": null,
      "workload": "12/12/16/16/32/25/7",
      "trend": -0.25,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "team": "NE",
+     "why": [
+      "Sleeper adds #13 (216,503 in 24 h)"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 1,
+      "color": "gold",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Tue Dec 8 8:36 AM PT",
+       "src": "rotoballer",
+       "title": "Eli Raridon Worth a Bench Claim in Deeper Leagues",
+       "text": "New England Patriots tight end Eli Raridon has topped 60 receiving yards in both of Tommy DeVito's starts since the [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "floor": {
+      "name": "Travis Kelce",
+      "gotham": 12.7
+     },
+     "beats_floor": false,
+     "gotham": 5.6,
+     "gotham_ros": 6.2,
+     "sleeper": 5.2,
+     "workload": "2/1/3/6/4/5/4/7/1/3/4",
+     "trend": 0.0,
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
