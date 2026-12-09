@@ -1,5 +1,5 @@
 {
- "built": "Wed Dec 9 2026 12:08 PM PT",
+ "built": "Wed Dec 9 2026 2:11 PM PT",
  "through_week": 13,
  "source": "nflverse snap counts + weekly target share (free); route share is not in a free feed - target share stands in",
  "rule": "riser: free/waiver man, snaps +15 pts (last 2 games vs 2 before, 50%+ and 20+ snaps last game) or target share +7 pts (15%+, 4+ targets); faller: your man, snaps -15 pts and under 65%",
@@ -173,6 +173,31 @@
   "DK II": [
    {
     "kind": "riser",
+    "opening": "Parker Washington",
+    "name": "Josh Cameron",
+    "pos": "WR",
+    "tm": "JAX",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 94% of snaps last game (W13) while Parker Washington fell to 0% from his usual 76%",
+     "snap share up 45 points (W10 33% \u00b7 W11 39% \u00b7 W12 68% \u00b7 W13 94%)"
+    ],
+    "took": "Parker Washington (0% of snaps last game, usually 76%)",
+    "snaps": "W10 33% \u00b7 W11 39% \u00b7 W12 68% \u00b7 W13 94%",
+    "tshare": "W10 9% \u00b7 W11 15% \u00b7 W12 20% \u00b7 W13 16%",
+    "last": 94,
+    "d_s": 45,
+    "d_t": 6,
+    "ratcliffe_wk": 9.2,
+    "ratcliffe_ros": 8.7,
+    "clay_po": [
+     5.7,
+     6.5,
+     5.8
+    ]
+   },
+   {
+    "kind": "riser",
     "opening": "Michael Wilson",
     "name": "Harrison Wallace",
     "pos": "WR",
@@ -293,31 +318,6 @@
      5.3,
      0.0,
      0.0
-    ]
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "Chris Bell",
-    "pos": "WR",
-    "tm": "MIA",
-    "avail": "free agent",
-    "why": [
-     "snap share up 41 points (W10 0% \u00b7 W11 63% \u00b7 W12 71% \u00b7 W13 74%)",
-     "target share up 7 points (W10 0% \u00b7 W11 12% \u00b7 W12 12% \u00b7 W13 13%)"
-    ],
-    "took": "Malik Washington (snaps down 84 points, 0% last game)",
-    "snaps": "W10 0% \u00b7 W11 63% \u00b7 W12 71% \u00b7 W13 74%",
-    "tshare": "W10 0% \u00b7 W11 12% \u00b7 W12 12% \u00b7 W13 13%",
-    "last": 74,
-    "d_s": 41,
-    "d_t": 7,
-    "ratcliffe_wk": 6.0,
-    "ratcliffe_ros": 7.6,
-    "clay_po": [
-     6.4,
-     7.3,
-     6.2
     ]
    },
    {
@@ -1465,12 +1465,6 @@
    "d": -22,
    "dt": -9
   },
-  "josh cameron": {
-   "s": "W10 33% \u00b7 W11 39% \u00b7 W12 68% \u00b7 W13 94%",
-   "t": "W10 9% \u00b7 W11 15% \u00b7 W12 20% \u00b7 W13 16%",
-   "d": 45,
-   "dt": 6
-  },
   "keon coleman": {
    "s": "W10 53% \u00b7 W11 81% \u00b7 W12 49% \u00b7 W13 0%",
    "t": "W10 14% \u00b7 W11 9% \u00b7 W12 5% \u00b7 W13 0%",
@@ -1590,6 +1584,12 @@
    "t": "W9 12% \u00b7 W10 15% \u00b7 W12 14% \u00b7 W13 14%",
    "d": -6,
    "dt": 0
+  },
+  "josh cameron": {
+   "s": "W10 33% \u00b7 W11 39% \u00b7 W12 68% \u00b7 W13 94%",
+   "t": "W10 9% \u00b7 W11 15% \u00b7 W12 20% \u00b7 W13 16%",
+   "d": 45,
+   "dt": 6
   },
   "antonio williams": {
    "s": "W10 86% \u00b7 W11 84% \u00b7 W12 70% \u00b7 W13 0%",
