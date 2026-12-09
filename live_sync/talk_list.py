@@ -3,7 +3,7 @@ absolutely do, so we don't miss them"; "what if they're really 10% but their wor
 "my competitors, for blocking purposes"). One list per league, built every Dispatch build, four kinds:
 
   TALK NOW  - clears Dom's bar: 15%+ AND 2+ points a week better than the weakest starter at the position, in his league's
-              scoring, by ANY ONE expert (Nov 14, Dom): Ratcliffe or Clay rest of season, Draft Sharks or Vegas this week - the row
+              scoring, by ANY ONE expert (Nov 14, Dom): Ratcliffe or Clay rest of season, Koerner or Vegas this week - the row
               names who flagged him - or a Scout pick / before-lock flag. Says free agent or waivers-until.
   WATCH     - 10-15% better, or under the bar but RISING (workload/role news from the alert feed). Cheapest now.
   COVER     - a hole in the next three weeks (bye or injury) the Scout found, with the best fill it priced.
@@ -111,9 +111,9 @@ def clay_ros(lgn, name):
     return round(sum(v) / len(v), 2) if v else None
 def veg(lgn, name):
     r = VEG.get((lgn, nk(name))); return fnum(r["wk"]) if r else None
-EXP = (("Ratcliffe", "rest of season"), ("Clay", f"rest of season, Weeks {W + 1}-17"), ("Draft Sharks", "this week"), ("Vegas", "this week"))
+EXP = (("Ratcliffe", "rest of season"), ("Clay", f"rest of season, Weeks {W + 1}-17"), ("Koerner", "this week"), ("Vegas", "this week"))
 def votes(lgn, name, ros_r):
-    return {"Ratcliffe": ros_r, "Clay": clay_ros(lgn, name), "Draft Sharks": koe(lgn, name), "Vegas": veg(lgn, name)}
+    return {"Ratcliffe": ros_r, "Clay": clay_ros(lgn, name), "Koerner": koe(lgn, name), "Vegas": veg(lgn, name)}
 
 out = {"week": W, "built": M.get("built_pt"), "ratcliffe_read": RAT_AT, "koerner_read": KOE_AT, "leagues": {}}
 brief = []
@@ -198,7 +198,7 @@ for lab, key, lid, lgn, myid in LG:
             if not lead and not rr: continue
             gain, pct = ((lead["gain"], lead["pct"] / 100) if lead else (0.0, 0.0))
         row = dict(name=p["name"], pos=p["pos"], team=p["team"], acq=p["acq"], over=wn, rat_ros=(None if p.get("rat_missing") else round(p["ros"], 1)),
-                   over_ros=(round(wv, 1) if wv else None), pct=round(100 * pct), gain=round(gain, 1), rat_wk=round(p["wk"], 1), koe_wk=mine_v["Draft Sharks"],
+                   over_ros=(round(wv, 1) if wv else None), pct=round(100 * pct), gain=round(gain, 1), rat_wk=round(p["wk"], 1), koe_wk=mine_v["Koerner"],
                    clay_ros=mine_v["Clay"], vegas_wk=mine_v["Vegas"], flagged_by=[f["src"] for f in flags], flags=flags + nears,
                    sharp_po=sharp(p["team"])[0], sharp_rank=sharp(p["team"])[1],
                    rising=(rr or {}).get("what"), scout=nk(p["name"]) in scout_adds)
