@@ -1,5 +1,5 @@
 {
- "built": "Wed Dec 9 2026 7:02 AM PT",
+ "built": "Wed Dec 9 2026 8:30 AM PT",
  "through_week": 13,
  "source": "nflverse snap counts + weekly target share (free); route share is not in a free feed - target share stands in",
  "rule": "riser: free/waiver man, snaps +15 pts (last 2 games vs 2 before, 50%+ and 20+ snaps last game) or target share +7 pts (15%+, 4+ targets); faller: your man, snaps -15 pts and under 65%",
@@ -505,6 +505,31 @@
   "DK IV": [
    {
     "kind": "riser",
+    "opening": "Cam Skattebo",
+    "name": "Devin Singletary",
+    "pos": "RB",
+    "tm": "NYG",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 78% of snaps last game (W13) while Cam Skattebo fell to 0% from his usual 76%",
+     "snap share up 50 points (W10 8% \u00b7 W11 16% \u00b7 W12 46% \u00b7 W13 78%)"
+    ],
+    "took": "Cam Skattebo (0% of snaps last game, usually 76%)",
+    "snaps": "W10 8% \u00b7 W11 16% \u00b7 W12 46% \u00b7 W13 78%",
+    "tshare": "W10 0% \u00b7 W11 3% \u00b7 W12 5% \u00b7 W13 6%",
+    "last": 78,
+    "d_s": 50,
+    "d_t": 4,
+    "ratcliffe_wk": 7.2,
+    "ratcliffe_ros": 6.8,
+    "clay_po": [
+     2.8,
+     2.8,
+     3.4
+    ]
+   },
+   {
+    "kind": "riser",
     "opening": "Michael Wilson",
     "name": "Harrison Wallace",
     "pos": "WR",
@@ -625,31 +650,6 @@
      5.3,
      0.0,
      0.0
-    ]
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "Chris Bell",
-    "pos": "WR",
-    "tm": "MIA",
-    "avail": "free agent",
-    "why": [
-     "snap share up 41 points (W10 0% \u00b7 W11 63% \u00b7 W12 71% \u00b7 W13 74%)",
-     "target share up 7 points (W10 0% \u00b7 W11 12% \u00b7 W12 12% \u00b7 W13 13%)"
-    ],
-    "took": "Malik Washington (snaps down 84 points, 0% last game)",
-    "snaps": "W10 0% \u00b7 W11 63% \u00b7 W12 71% \u00b7 W13 74%",
-    "tshare": "W10 0% \u00b7 W11 12% \u00b7 W12 12% \u00b7 W13 13%",
-    "last": 74,
-    "d_s": 41,
-    "d_t": 7,
-    "ratcliffe_wk": 5.8,
-    "ratcliffe_ros": 7.6,
-    "clay_po": [
-     6.2,
-     7.1,
-     6.1
     ]
    }
   ]
