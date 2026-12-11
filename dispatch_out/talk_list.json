@@ -1,6 +1,6 @@
 {
  "week": 14,
- "built": "Fri Dec 11 2026 05:38 AM PT",
+ "built": "Fri Dec 11 2026 07:53 AM PT",
  "ratcliffe_read": "Fri Dec 11 2026 3:38 AM PT",
  "koerner_read": "",
  "leagues": {
@@ -390,6 +390,19 @@
      "first_seen": "Tue Dec 08 2026 07:38 PM PT"
     },
     {
+     "name": "J.J. McCarthy",
+     "pos": "QB",
+     "team": "NYG",
+     "acq": "Waivers, clears Dec 14",
+     "over": "Sam Darnold",
+     "pct": 28,
+     "gain": 10.5,
+     "note": "Scout pick (rest of season): This week vs your SUPERFLEX Anthony Richardson Sr.: Ratcliffe 14.1 vs 19.4 \u00b7 Koerner 15.4 vs 17.8 \u00b7 Yahoo 14.7 vs 20.2 \u00b7 Gotham not read vs 18.6 - WORSE this week",
+     "scout": true,
+     "id": "watch:jjmccarthy",
+     "first_seen": "Fri Dec 11 2026 07:53 AM PT"
+    },
+    {
      "name": "Mike Washington Jr.",
      "pos": "RB",
      "team": "LV",
@@ -538,48 +551,6 @@
      "scout": false,
      "id": "watch:justintucker",
      "first_seen": "Thu Dec 10 2026 04:59 PM PT"
-    },
-    {
-     "name": "Eddy Pineiro",
-     "pos": "K",
-     "team": "SF",
-     "acq": "free agent",
-     "over": "Dominic Zvada",
-     "rat_ros": 8.2,
-     "over_ros": 8.2,
-     "pct": 0,
-     "gain": 0.0,
-     "rat_wk": 9.9,
-     "koe_wk": 8.31,
-     "clay_ros": 7.6,
-     "vegas_wk": 8.76,
-     "flagged_by": [],
-     "flags": [
-      {
-       "src": "Koerner",
-       "span": "this week",
-       "his": 8.3,
-       "over": "Dominic Zvada",
-       "over_v": 7.0,
-       "pct": 19,
-       "gain": 1.3
-      },
-      {
-       "src": "Vegas",
-       "span": "this week",
-       "his": 8.8,
-       "over": "Dominic Zvada",
-       "over_v": 7.0,
-       "pct": 24,
-       "gain": 1.7
-      }
-     ],
-     "sharp_po": 68.5,
-     "sharp_rank": 15,
-     "rising": null,
-     "scout": false,
-     "id": "watch:eddypineiro",
-     "first_seen": "Fri Dec 11 2026 03:31 AM PT"
     }
    ],
    "cover": [
@@ -611,7 +582,21 @@
      "first_seen": "Tue Dec 08 2026 02:15 PM PT"
     }
    ],
-   "block": [],
+   "block": [
+    {
+     "week": 14,
+     "opp": "Rated PG-18",
+     "name": "J.J. McCarthy",
+     "pos": "QB",
+     "team": "NYG",
+     "acq": "waivers until Dec 14",
+     "would_start_over": "Joe Milton",
+     "rat_ros": 21.2,
+     "their_ros": 18.1,
+     "id": "block:jjmccarthy",
+     "first_seen": "Fri Dec 11 2026 07:53 AM PT"
+    }
+   ],
    "backup": [],
    "fa_tags": {},
    "splits": [
@@ -671,6 +656,37 @@
       }
      ],
      "ros_rank": 35,
+     "ros_rank_at": "12/01"
+    },
+    {
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "team": "Det",
+     "slot": "BN",
+     "splits": [
+      {
+       "span": "this week",
+       "expert": "Koerner",
+       "his": 4.6,
+       "others": 8.3,
+       "note": "Koerner 4.6 vs the others' middle 8.3 this week"
+      },
+      {
+       "span": "this week",
+       "expert": "Vegas",
+       "his": 11.0,
+       "others": 7.2,
+       "note": "Vegas 11.0 vs the others' middle 7.2 this week"
+      },
+      {
+       "span": "rest of season",
+       "expert": "Ratcliffe",
+       "his": 8.7,
+       "others": 3.2,
+       "note": "Ratcliffe 8.7 a game vs Clay 3.2 for the rest of the season"
+      }
+     ],
+     "ros_rank": 51,
      "ros_rank_at": "12/01"
     }
    ]
@@ -973,6 +989,14 @@
        "wk": 10.43,
        "locks": "Sun 10:00 AM",
        "lock_utc": "2026-12-13T18:00:00+00:00"
+      },
+      {
+       "name": "Sione Vaki",
+       "pos": "RB",
+       "team": "DET",
+       "wk": 6.97,
+       "locks": "Sun 10:00 AM",
+       "lock_utc": "2026-12-13T18:00:00+00:00"
       }
      ],
      "fa": [
@@ -1017,14 +1041,6 @@
      "locks": "Mon 5:15 PM",
      "lock_utc": "2026-12-15T01:15:00+00:00",
      "bench": [
-      {
-       "name": "Caleb Douglas",
-       "pos": "WR",
-       "team": "MIA",
-       "wk": 10.0,
-       "locks": "Sun 10:00 AM",
-       "lock_utc": "2026-12-13T18:00:00+00:00"
-      },
       {
        "name": "DK Metcalf",
        "pos": "WR",
@@ -1101,6 +1117,37 @@
       }
      ],
      "ros_rank": 8,
+     "ros_rank_at": "12/01"
+    },
+    {
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "team": "Det",
+     "slot": "BN",
+     "splits": [
+      {
+       "span": "this week",
+       "expert": "Koerner",
+       "his": 3.6,
+       "others": 6.5,
+       "note": "Koerner 3.6 vs the others' middle 6.5 this week"
+      },
+      {
+       "span": "this week",
+       "expert": "Vegas",
+       "his": 9.7,
+       "others": 5.5,
+       "note": "Vegas 9.7 vs the others' middle 5.5 this week"
+      },
+      {
+       "span": "rest of season",
+       "expert": "Ratcliffe",
+       "his": 7.0,
+       "others": 2.6,
+       "note": "Ratcliffe 7.0 a game vs Clay 2.6 for the rest of the season"
+      }
+     ],
+     "ros_rank": 51,
      "ros_rank_at": "12/01"
     }
    ]
