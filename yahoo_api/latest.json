@@ -1,6 +1,6 @@
 {
- "read_pt": "Thu Dec 10 4:59 PM PT",
- "read_utc": "2026-12-11T00:59:38+00:00",
+ "read_pt": "Thu Dec 10 5:18 PM PT",
+ "read_utc": "2026-12-11T01:18:33+00:00",
  "game_key": "470",
  "leagues_read": [
   "DKI",
@@ -8,12 +8,12 @@
   "DKIII",
   "DKIV"
  ],
- "calls": 30,
+ "calls": 39,
  "log": [
-  "DKI TheMostImportantThingInLife: week 14, 12 teams, 186 rostered, 6 matchups, 17 on waivers",
-  "DKII Winners and Sinners: week 14, 12 teams, 195 rostered, 6 matchups, 10 on waivers",
-  "DKIII Hers and His Version 2.0: week 14, 14 teams, 202 rostered, 7 matchups, 5 on waivers",
-  "DKIV Murrieta NextDoor: week 14, 10 teams, 174 rostered, 5 matchups, 5 on waivers"
+  "DKI TheMostImportantThingInLife: week 14, 12 teams, 186 rostered, 6 matchups, 79 on waivers",
+  "DKII Winners and Sinners: week 14, 12 teams, 195 rostered, 6 matchups, 73 on waivers",
+  "DKIII Hers and His Version 2.0: week 14, 14 teams, 202 rostered, 7 matchups, 67 on waivers",
+  "DKIV Murrieta NextDoor: week 14, 10 teams, 174 rostered, 5 matchups, 69 on waivers"
  ],
  "stat_names": {
   "0": "GP",
@@ -918,11 +918,11 @@
      "players": [
       {
        "slot": "QB",
-       "name": "Michael Penix Jr.",
-       "team": "Atl",
+       "name": "Fernando Mendoza",
+       "team": "Lv",
        "pos": "QB",
-       "status": "IR",
-       "key": "470.p.40889"
+       "status": "",
+       "key": "470.p.42623"
       },
       {
        "slot": "RB",
@@ -950,11 +950,11 @@
       },
       {
        "slot": "WR",
-       "name": "Germie Bernard",
-       "team": "Pit",
+       "name": "Jakobi Meyers",
+       "team": "Jax",
        "pos": "WR",
-       "status": "",
-       "key": "470.p.42669"
+       "status": "Q",
+       "key": "470.p.32231"
       },
       {
        "slot": "TE",
@@ -966,19 +966,43 @@
       },
       {
        "slot": "W/R/T",
-       "name": "Jakobi Meyers",
-       "team": "Jax",
-       "pos": "WR",
+       "name": "Brock Bowers",
+       "team": "Lv",
+       "pos": "TE",
        "status": "Q",
-       "key": "470.p.32231"
+       "key": "470.p.40878"
       },
       {
        "slot": "W/R/T",
+       "name": "Zay Flowers",
+       "team": "Bal",
+       "pos": "WR",
+       "status": "",
+       "key": "470.p.40039"
+      },
+      {
+       "slot": "BN",
+       "name": "Germie Bernard",
+       "team": "Pit",
+       "pos": "WR",
+       "status": "",
+       "key": "470.p.42669"
+      },
+      {
+       "slot": "BN",
        "name": "Darren Waller",
        "team": "Car",
        "pos": "TE",
        "status": "Q",
        "key": "470.p.28592"
+      },
+      {
+       "slot": "BN",
+       "name": "Michael Penix Jr.",
+       "team": "Atl",
+       "pos": "QB",
+       "status": "IR",
+       "key": "470.p.40889"
       },
       {
        "slot": "BN",
@@ -990,35 +1014,11 @@
       },
       {
        "slot": "BN",
-       "name": "Zay Flowers",
-       "team": "Bal",
-       "pos": "WR",
-       "status": "",
-       "key": "470.p.40039"
-      },
-      {
-       "slot": "BN",
        "name": "Mike Washington Jr.",
        "team": "Lv",
        "pos": "RB",
        "status": "",
        "key": "470.p.42744"
-      },
-      {
-       "slot": "BN",
-       "name": "Fernando Mendoza",
-       "team": "Lv",
-       "pos": "QB",
-       "status": "",
-       "key": "470.p.42623"
-      },
-      {
-       "slot": "BN",
-       "name": "Brock Bowers",
-       "team": "Lv",
-       "pos": "TE",
-       "status": "Q",
-       "key": "470.p.40878"
       },
       {
        "slot": "K",
@@ -1702,14 +1702,14 @@
        "id": 1,
        "name": "JD",
        "points": "0.00",
-       "proj": "134.64",
+       "proj": "134.65",
        "win_probability": "0.45"
       },
       {
        "id": 9,
        "name": "Mr. Rodgers\u2019 Neighborhood",
        "points": "0.00",
-       "proj": "141.72",
+       "proj": "141.70",
        "win_probability": "0.55"
       }
      ]
@@ -1722,14 +1722,14 @@
        "id": 2,
        "name": "Dark Knight I",
        "points": "0.00",
-       "proj": "142.70",
+       "proj": "142.79",
        "win_probability": "0.45"
       },
       {
        "id": 11,
        "name": "Kraft Beer & TDs",
        "points": "0.00",
-       "proj": "149.78",
+       "proj": "149.29",
        "win_probability": "0.55"
       }
      ]
@@ -1741,16 +1741,16 @@
       {
        "id": 3,
        "name": "DIKFORE",
-       "points": "0.00",
-       "proj": "148.49",
-       "win_probability": "0.6"
+       "points": "17.00",
+       "proj": "148.71",
+       "win_probability": "0.61"
       },
       {
        "id": 4,
        "name": "SkeetSkeetSkeetabooo",
        "points": "0.00",
-       "proj": "133.87",
-       "win_probability": "0.4"
+       "proj": "133.98",
+       "win_probability": "0.39"
       }
      ]
     },
@@ -1762,15 +1762,15 @@
        "id": 5,
        "name": "World Of Pain",
        "points": "0.00",
-       "proj": "160.83",
-       "win_probability": "0.59"
+       "proj": "160.51",
+       "win_probability": "0.6"
       },
       {
        "id": 12,
        "name": "Remember the Tutens",
-       "points": "0.00",
-       "proj": "146.53",
-       "win_probability": "0.41"
+       "points": "0.25",
+       "proj": "145.32",
+       "win_probability": "0.4"
       }
      ]
     },
@@ -1782,14 +1782,14 @@
        "id": 6,
        "name": "Punching Bag",
        "points": "0.00",
-       "proj": "141.32",
+       "proj": "141.34",
        "win_probability": "0.55"
       },
       {
        "id": 10,
        "name": "RoadDogg",
        "points": "0.00",
-       "proj": "134.60",
+       "proj": "134.57",
        "win_probability": "0.45"
       }
      ]
@@ -1802,15 +1802,15 @@
        "id": 7,
        "name": "Raider nation",
        "points": "0.00",
-       "proj": "80.01",
-       "win_probability": "0.17"
+       "proj": "122.64",
+       "win_probability": "0.51"
       },
       {
        "id": 8,
        "name": "Coin Toss Mike",
        "points": "0.00",
-       "proj": "121.24",
-       "win_probability": "0.83"
+       "proj": "121.31",
+       "win_probability": "0.49"
       }
      ]
     }
@@ -2285,6 +2285,21 @@
      "clears": "2026-12-12"
     },
     {
+     "name": "Odell Beckham Jr.",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Carson Wentz",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Brandon Allen",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Sam Darnold",
      "pos": "QB",
      "clears": "2026-12-13"
@@ -2295,9 +2310,59 @@
      "clears": "2026-12-12"
     },
     {
+     "name": "John Wolford",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyler Murray",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "A.J. Brown",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Josh Oliver",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Devin Singletary",
      "pos": "RB",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Antonio Gibson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "DeeJay Dallas",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jauan Jennings",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cody White",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "JaMycal Hasty",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Reggie Gilliam",
+     "pos": "RB",
+     "clears": "2026-12-16"
     },
     {
      "name": "Kyle Pitts Sr.",
@@ -2305,9 +2370,29 @@
      "clears": "2026-12-13"
     },
     {
+     "name": "Dee Eskridge",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Shane Zylstra",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Chig Okonkwo",
      "pos": "TE",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Tanner Conner",
+     "pos": "TE",
+     "clears": "2026-12-16"
     },
     {
      "name": "Tank Dell",
@@ -2315,9 +2400,34 @@
      "clears": "2026-12-13"
     },
     {
+     "name": "Cameron Latu",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Deneric Prince",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Julian Hill",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Ryan Miller",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Brandon Aubrey",
      "pos": "K",
      "clears": "2026-12-13"
+    },
+    {
+     "name": "Drake Maye",
+     "pos": "QB",
+     "clears": "2026-12-16"
     },
     {
      "name": "Jaylen Wright",
@@ -2325,9 +2435,119 @@
      "clears": "2026-12-12"
     },
     {
+     "name": "Devin Culp",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jeshaun Jones",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Dayton Wade",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "John Jiles",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Terrell Jennings",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tai Felton",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyle Williams",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Chimere Dike",
      "pos": "WR",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Andy Borregales",
+     "pos": "K",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Gavin Bartholomew",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Max Brosmer",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Chandler Brayboy",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Bryson Nesbit",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Lan Larison",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Gee Scott",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Efton Chism III",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Marshall Lang",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Myles Price",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Ben Yurosek",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jeremiah Webb",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Mitch Van Vooren",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "clears": "2026-12-16"
     },
     {
      "name": "Emmett Johnson",
@@ -2335,9 +2555,59 @@
      "clears": "2026-12-12"
     },
     {
+     "name": "Max Bredeson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Josh Cameron",
      "pos": "WR",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Demond Claiborne",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Behren Morton",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kejon Owens",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Marcus Sanders Jr.",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Shaleak Knotts",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Luke Wysong",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kobe Prentice",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tanner Arkin",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyle Dixon",
+     "pos": "WR",
+     "clears": "2026-12-16"
     },
     {
      "name": "Dominic Zvada",
@@ -2345,9 +2615,49 @@
      "clears": "2026-12-12"
     },
     {
+     "name": "Michael Briscoe",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Damon Bankston",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cameron Dorner",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Myles Montgomery",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jimmy Kibble",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Drew Stevens",
      "pos": "K",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Trayvon Rudolph",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Terrill Davis",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Patriots",
+     "pos": "DEF",
+     "clears": "2026-12-16"
     },
     {
      "name": "Eagles",
@@ -4008,15 +4318,15 @@
       {
        "id": 1,
        "name": "Daejon Love",
-       "points": "0.00",
-       "proj": "164.05",
+       "points": "10.00",
+       "proj": "164.14",
        "win_probability": "0.87"
       },
       {
        "id": 11,
        "name": "Hector Football",
        "points": "0.00",
-       "proj": "107.04",
+       "proj": "107.07",
        "win_probability": "0.13"
       }
      ]
@@ -4028,16 +4338,16 @@
       {
        "id": 2,
        "name": "Diddys Booty Butter",
-       "points": "0.00",
-       "proj": "151.85",
-       "win_probability": "0.5"
+       "points": "0.25",
+       "proj": "151.68",
+       "win_probability": "0.49"
       },
       {
        "id": 4,
        "name": "FUCKING COWBOYS",
        "points": "0.00",
-       "proj": "152.49",
-       "win_probability": "0.5"
+       "proj": "152.50",
+       "win_probability": "0.51"
       }
      ]
     },
@@ -4049,14 +4359,14 @@
        "id": 3,
        "name": "RFFR",
        "points": "0.00",
-       "proj": "178.00",
+       "proj": "178.09",
        "win_probability": "0.62"
       },
       {
        "id": 8,
        "name": "RAIDER FAN \u2620\ufe0f",
        "points": "0.00",
-       "proj": "158.12",
+       "proj": "158.25",
        "win_probability": "0.38"
       }
      ]
@@ -4069,14 +4379,14 @@
        "id": 5,
        "name": "How \u2018Bout Them Points",
        "points": "0.00",
-       "proj": "146.52",
+       "proj": "146.59",
        "win_probability": "0.91"
       },
       {
        "id": 12,
        "name": "Ground Game evan",
        "points": "0.00",
-       "proj": "82.80",
+       "proj": "82.79",
        "win_probability": "0.09"
       }
      ]
@@ -4089,15 +4399,15 @@
        "id": 6,
        "name": "Trophy Hunter \ud83c\udfc6",
        "points": "0.00",
-       "proj": "146.93",
-       "win_probability": "0.4"
+       "proj": "146.96",
+       "win_probability": "0.41"
       },
       {
        "id": 9,
        "name": "Rams house",
        "points": "0.00",
-       "proj": "160.15",
-       "win_probability": "0.6"
+       "proj": "159.84",
+       "win_probability": "0.59"
       }
      ]
     },
@@ -4109,14 +4419,14 @@
        "id": 7,
        "name": "Dark Knight II",
        "points": "0.00",
-       "proj": "152.53",
+       "proj": "152.62",
        "win_probability": "0.45"
       },
       {
        "id": 10,
        "name": "Rated PG-18",
        "points": "0.00",
-       "proj": "159.33",
+       "proj": "159.27",
        "win_probability": "0.55"
       }
      ]
@@ -4592,9 +4902,74 @@
    ],
    "waivers": [
     {
+     "name": "Odell Beckham Jr.",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Carson Wentz",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Brandon Allen",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "John Wolford",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyler Murray",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "A.J. Brown",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Josh Oliver",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "David Montgomery",
      "pos": "RB",
      "clears": "2026-12-13"
+    },
+    {
+     "name": "Antonio Gibson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "DeeJay Dallas",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jauan Jennings",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cody White",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "JaMycal Hasty",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Reggie Gilliam",
+     "pos": "RB",
+     "clears": "2026-12-16"
     },
     {
      "name": "Kyle Pitts Sr.",
@@ -4602,9 +4977,39 @@
      "clears": "2026-12-13"
     },
     {
+     "name": "Dee Eskridge",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Evan McPherson",
      "pos": "K",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Shane Zylstra",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tanner Conner",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cameron Latu",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "DeMario Douglas",
+     "pos": "WR",
+     "clears": "2026-12-16"
     },
     {
      "name": "Chris Rodriguez Jr.",
@@ -4612,9 +5017,134 @@
      "clears": "2026-12-13"
     },
     {
+     "name": "Deneric Prince",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Julian Hill",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Ryan Miller",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Devin Culp",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jeshaun Jones",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Dayton Wade",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "John Jiles",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Terrell Jennings",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tai Felton",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyle Williams",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Chimere Dike",
      "pos": "WR",
      "clears": "2026-12-13"
+    },
+    {
+     "name": "Andy Borregales",
+     "pos": "K",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Gavin Bartholomew",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Max Brosmer",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Chandler Brayboy",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Bryson Nesbit",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Lan Larison",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Gee Scott",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Efton Chism III",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Marshall Lang",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Corey Kiner",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Myles Price",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Ben Yurosek",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jeremiah Webb",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Mitch Van Vooren",
+     "pos": "TE",
+     "clears": "2026-12-16"
     },
     {
      "name": "Malachi Fields",
@@ -4622,9 +5152,99 @@
      "clears": "2026-12-13"
     },
     {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Max Bredeson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Josh Cameron",
      "pos": "WR",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Demond Claiborne",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Behren Morton",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kejon Owens",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Marcus Sanders Jr.",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Shaleak Knotts",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Luke Wysong",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kobe Prentice",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tanner Arkin",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyle Dixon",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Michael Briscoe",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Damon Bankston",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cameron Dorner",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Myles Montgomery",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jimmy Kibble",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Trayvon Rudolph",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Terrill Davis",
+     "pos": "WR",
+     "clears": "2026-12-16"
     },
     {
      "name": "Bengals",
@@ -4635,6 +5255,11 @@
      "name": "Chiefs",
      "pos": "DEF",
      "clears": "2026-12-11"
+    },
+    {
+     "name": "Patriots",
+     "pos": "DEF",
+     "clears": "2026-12-16"
     },
     {
      "name": "Commanders",
@@ -6359,14 +6984,14 @@
        "id": 1,
        "name": "Benchdad's Beach",
        "points": "0.00",
-       "proj": "142.10",
+       "proj": "142.04",
        "win_probability": "0.75"
       },
       {
        "id": 12,
        "name": "And A Goedert To You Sir",
        "points": "0.00",
-       "proj": "106.28",
+       "proj": "106.33",
        "win_probability": "0.25"
       }
      ]
@@ -6379,14 +7004,14 @@
        "id": 2,
        "name": "Dark Knight III",
        "points": "0.00",
-       "proj": "113.35",
+       "proj": "113.48",
        "win_probability": "0.46"
       },
       {
        "id": 5,
        "name": "Dawg Pound Eric",
-       "points": "0.00",
-       "proj": "117.65",
+       "points": "17.00",
+       "proj": "117.86",
        "win_probability": "0.54"
       }
      ]
@@ -6399,14 +7024,14 @@
        "id": 3,
        "name": "Maly\u2019s Better Half",
        "points": "0.00",
-       "proj": "142.19",
+       "proj": "142.28",
        "win_probability": "0.57"
       },
       {
        "id": 10,
        "name": "Derek\u2019s Better Half",
        "points": "0.00",
-       "proj": "132.89",
+       "proj": "132.98",
        "win_probability": "0.43"
       }
      ]
@@ -6419,14 +7044,14 @@
        "id": 4,
        "name": "Bad and Bougie 2.0",
        "points": "0.00",
-       "proj": "101.06",
+       "proj": "100.65",
        "win_probability": "0.4"
       },
       {
        "id": 7,
        "name": "Press Coverage steph",
        "points": "0.00",
-       "proj": "112.59",
+       "proj": "112.69",
        "win_probability": "0.6"
       }
      ]
@@ -6440,14 +7065,14 @@
        "name": "The Deer Hunter Part Deux",
        "points": "0.00",
        "proj": "134.00",
-       "win_probability": "0.53"
+       "win_probability": "0.54"
       },
       {
        "id": 13,
        "name": "Mr. Bobo",
        "points": "0.00",
-       "proj": "129.87",
-       "win_probability": "0.47"
+       "proj": "128.64",
+       "win_probability": "0.46"
       }
      ]
     },
@@ -6458,15 +7083,15 @@
       {
        "id": 8,
        "name": "Rushin Roulette \ud83c\udfc8",
-       "points": "0.00",
-       "proj": "137.03",
+       "points": "0.25",
+       "proj": "137.05",
        "win_probability": "0.61"
       },
       {
        "id": 9,
        "name": "Dominique by 6",
        "points": "0.00",
-       "proj": "121.61",
+       "proj": "121.53",
        "win_probability": "0.39"
       }
      ]
@@ -6479,14 +7104,14 @@
        "id": 11,
        "name": "Beachmom's Bench",
        "points": "0.00",
-       "proj": "103.88",
+       "proj": "103.78",
        "win_probability": "0.34"
       },
       {
        "id": 14,
        "name": "Mrs. Bobo",
        "points": "0.00",
-       "proj": "123.75",
+       "proj": "123.78",
        "win_probability": "0.66"
       }
      ]
@@ -6800,8 +7425,10 @@
        "pos": "DEF",
        "status": "",
        "key": "470.p.100016",
-       "points": "0.00",
-       "stats": {}
+       "points": "17.00",
+       "stats": {
+        "50": "1"
+       }
       }
      ]
     }
@@ -6964,6 +7591,41 @@
    ],
    "waivers": [
     {
+     "name": "Odell Beckham Jr.",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Carson Wentz",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Brandon Allen",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "John Wolford",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyler Murray",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "A.J. Brown",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Josh Oliver",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Ty Johnson",
      "pos": "RB",
      "clears": "2026-12-12"
@@ -6974,14 +7636,289 @@
      "clears": "2026-12-13"
     },
     {
+     "name": "Antonio Gibson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "DeeJay Dallas",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jauan Jennings",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cody White",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "JaMycal Hasty",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Reggie Gilliam",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Pat Freiermuth",
      "pos": "TE",
      "clears": "2026-12-12"
     },
     {
+     "name": "Dee Eskridge",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Shane Zylstra",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tanner Conner",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Quentin Johnston",
      "pos": "WR",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Cameron Latu",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Deneric Prince",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Julian Hill",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Ryan Miller",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Drake Maye",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Devin Culp",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jeshaun Jones",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Dayton Wade",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "John Jiles",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Terrell Jennings",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tai Felton",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyle Williams",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Gavin Bartholomew",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Max Brosmer",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Chandler Brayboy",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Bryson Nesbit",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Lan Larison",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Gee Scott",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Efton Chism III",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Marshall Lang",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Corey Kiner",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Myles Price",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Ben Yurosek",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jeremiah Webb",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Mitch Van Vooren",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Max Bredeson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Demond Claiborne",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Behren Morton",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kejon Owens",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Marcus Sanders Jr.",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Shaleak Knotts",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Luke Wysong",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kobe Prentice",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tanner Arkin",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyle Dixon",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Michael Briscoe",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Damon Bankston",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cameron Dorner",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Myles Montgomery",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jimmy Kibble",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Trayvon Rudolph",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Terrill Davis",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Patriots",
+     "pos": "DEF",
+     "clears": "2026-12-16"
     },
     {
      "name": "Commanders",
@@ -7334,11 +8271,11 @@
       },
       {
        "slot": "WR",
-       "name": "Malachi Fields",
-       "team": "Nyg",
+       "name": "Jordan Addison",
+       "team": "Min",
        "pos": "WR",
        "status": "",
-       "key": "470.p.42696"
+       "key": "470.p.40042"
       },
       {
        "slot": "TE",
@@ -7366,6 +8303,14 @@
       },
       {
        "slot": "BN",
+       "name": "Malachi Fields",
+       "team": "Nyg",
+       "pos": "WR",
+       "status": "",
+       "key": "470.p.42696"
+      },
+      {
+       "slot": "BN",
        "name": "Sam Darnold",
        "team": "Sea",
        "pos": "QB",
@@ -7379,14 +8324,6 @@
        "pos": "RB",
        "status": "",
        "key": "470.p.40196"
-      },
-      {
-       "slot": "BN",
-       "name": "Jordan Addison",
-       "team": "Min",
-       "pos": "WR",
-       "status": "",
-       "key": "470.p.40042"
       },
       {
        "slot": "BN",
@@ -8458,7 +9395,7 @@
        "id": 1,
        "name": "Brad's Ballers",
        "points": "0.00",
-       "proj": "157.16",
+       "proj": "157.28",
        "win_probability": "0.8"
       },
       {
@@ -8478,14 +9415,14 @@
        "id": 2,
        "name": "Alan's Team",
        "points": "0.00",
-       "proj": "162.55",
+       "proj": "162.53",
        "win_probability": "0.71"
       },
       {
        "id": 4,
        "name": "Lin's Team \ud83c\udfc8",
-       "points": "0.00",
-       "proj": "134.29",
+       "points": "10.00",
+       "proj": "134.17",
        "win_probability": "0.29"
       }
      ]
@@ -8498,15 +9435,15 @@
        "id": 3,
        "name": "Fly Eagles Fly",
        "points": "0.00",
-       "proj": "156.42",
-       "win_probability": "0.52"
+       "proj": "158.65",
+       "win_probability": "0.54"
       },
       {
        "id": 5,
        "name": "Team Other",
        "points": "0.00",
        "proj": "153.58",
-       "win_probability": "0.48"
+       "win_probability": "0.46"
       }
      ]
     },
@@ -8518,15 +9455,15 @@
        "id": 6,
        "name": "Dark Knight IV",
        "points": "0.00",
-       "proj": "171.47",
-       "win_probability": "0.61"
+       "proj": "171.19",
+       "win_probability": "0.6"
       },
       {
        "id": 8,
        "name": "Mr. Irrelevant",
        "points": "0.00",
        "proj": "155.72",
-       "win_probability": "0.39"
+       "win_probability": "0.4"
       }
      ]
     },
@@ -8538,14 +9475,14 @@
        "id": 10,
        "name": "Dream Killers",
        "points": "0.00",
-       "proj": "158.11",
+       "proj": "158.24",
        "win_probability": "0.63"
       },
       {
        "id": 11,
        "name": "Killer Ko-Gees",
        "points": "0.00",
-       "proj": "140.27",
+       "proj": "140.36",
        "win_probability": "0.37"
       }
      ]
@@ -9029,9 +9966,99 @@
    ],
    "waivers": [
     {
+     "name": "Odell Beckham Jr.",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Carson Wentz",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Brandon Allen",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Mack Hollins",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "John Wolford",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyler Murray",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Josh Oliver",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Devin Singletary",
      "pos": "RB",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Antonio Gibson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "DeeJay Dallas",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jauan Jennings",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cody White",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "JaMycal Hasty",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Reggie Gilliam",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Dee Eskridge",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Shane Zylstra",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tanner Conner",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cameron Latu",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "DeMario Douglas",
+     "pos": "WR",
+     "clears": "2026-12-16"
     },
     {
      "name": "Chris Rodriguez Jr.",
@@ -9039,9 +10066,234 @@
      "clears": "2026-12-12"
     },
     {
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Deneric Prince",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Julian Hill",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Ryan Miller",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Drake Maye",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
      "name": "Michael Penix Jr.",
      "pos": "QB",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Devin Culp",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jeshaun Jones",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Dayton Wade",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "John Jiles",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Terrell Jennings",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tai Felton",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyle Williams",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Andy Borregales",
+     "pos": "K",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Gavin Bartholomew",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Max Brosmer",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Chandler Brayboy",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Bryson Nesbit",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Lan Larison",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Gee Scott",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Efton Chism III",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Marshall Lang",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Corey Kiner",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Myles Price",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Ben Yurosek",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jeremiah Webb",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Mitch Van Vooren",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Max Bredeson",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Demond Claiborne",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Behren Morton",
+     "pos": "QB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kejon Owens",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Marcus Sanders Jr.",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Shaleak Knotts",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Luke Wysong",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kobe Prentice",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Tanner Arkin",
+     "pos": "TE",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Kyle Dixon",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Michael Briscoe",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Damon Bankston",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Cameron Dorner",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Myles Montgomery",
+     "pos": "RB",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Jimmy Kibble",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Trayvon Rudolph",
+     "pos": "WR",
+     "clears": "2026-12-16"
+    },
+    {
+     "name": "Terrill Davis",
+     "pos": "WR",
+     "clears": "2026-12-16"
     },
     {
      "name": "Bengals",
@@ -9052,6 +10304,11 @@
      "name": "Packers",
      "pos": "DEF",
      "clears": "2026-12-12"
+    },
+    {
+     "name": "Patriots",
+     "pos": "DEF",
+     "clears": "2026-12-16"
     }
    ]
   }
