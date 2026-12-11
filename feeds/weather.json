@@ -1,27 +1,12 @@
 {
- "pulled_utc": "2026-12-10T23:37:09+00:00",
+ "pulled_utc": "2026-12-11T00:20:37+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
- "roth_games": 13,
- "roth_errors": [],
+ "roth_games": 12,
+ "roth_errors": [
+  "nfl/2026-12-19/sea-phi: HTTPError HTTP Error 404: Not Found",
+  "nfl/2026-12-19/chi-buf: HTTPError HTTP Error 404: Not Found"
+ ],
  "games": [
-  {
-   "game_id": "2026_14_MIN_NE",
-   "gameday": "2026-12-10",
-   "kick_et": "20:15",
-   "stadium": "Gillette Stadium",
-   "roof": "outdoors",
-   "roof_note": null,
-   "source": "Kevin Roth (MySportsWeather, NWS)",
-   "roth_url": "https://mysportsweather.com/nfl/2026-12-10/min-ne",
-   "wind_mph_max": 3,
-   "gust_mph_max": 7,
-   "rain_chance_max": 2,
-   "rain_chance_avg": 1,
-   "precip_in_total_mm": 0.1,
-   "precip_est": true,
-   "kickoff_utc": "2026-12-11T01:15+00:00",
-   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
-  },
   {
    "game_id": "2026_14_TB_BAL",
    "gameday": "2026-12-13",
@@ -261,6 +246,38 @@
    "stadium": "SoFi Stadium",
    "roof": "dome",
    "weather": "indoors \u2014 not pulled"
+  },
+  {
+   "game_id": "2026_15_SEA_PHI",
+   "gameday": "2026-12-19",
+   "kick_et": "17:00",
+   "stadium": "Lincoln Financial Field",
+   "roof": "outdoors",
+   "roof_note": null,
+   "resolved_place": "Philadelphia, Pennsylvania, US",
+   "temp_f_min": 44.5,
+   "wind_mph_max": 5.2,
+   "gust_mph_max": 11.6,
+   "rain_chance_max": 10,
+   "precip_in_total_mm": 0.1,
+   "kickoff_utc": "2026-12-19T22:00+00:00",
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+  },
+  {
+   "game_id": "2026_15_CHI_BUF",
+   "gameday": "2026-12-19",
+   "kick_et": "20:20",
+   "stadium": "Highmark Stadium",
+   "roof": "outdoors",
+   "roof_note": null,
+   "resolved_place": "Orchard Park, New York, US",
+   "temp_f_min": 35.1,
+   "wind_mph_max": 10.3,
+   "gust_mph_max": 11.6,
+   "rain_chance_max": 11,
+   "precip_in_total_mm": 2.4,
+   "kickoff_utc": "2026-12-20T01:20+00:00",
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   }
  ]
 }
