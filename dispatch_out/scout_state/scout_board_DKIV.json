@@ -1,8 +1,8 @@
 {
  "league": "DK IV",
- "run": "2026-12-12T04:13:24.966383-08:00",
- "run_str": "Sat Dec 12, 4:13 AM PT",
- "depth": "Built from real points and workload \u2014 Weeks 1-13 + Week 14 games so far of 2026 data, so read it as a direction \u00b7 rosters Yahoo Sat Dec 12, 4:12 AM PT (API) \u00b7 stats nflverse Sat 4:12 AM PT",
+ "run": "2026-12-12T08:25:23.439076-08:00",
+ "run_str": "Sat Dec 12, 8:25 AM PT",
+ "depth": "Built from real points and workload \u2014 Weeks 1-13 + Week 14 games so far of 2026 data, so read it as a direction \u00b7 rosters Yahoo Sat Dec 12, 8:24 AM PT (API) \u00b7 stats nflverse Sat 8:24 AM PT",
  "gate1": [
   {
    "mark": "red",
@@ -58,7 +58,8 @@
  ],
  "gate3": [],
  "checked": [
-  "Meyers ~16.6 to ~9.9 from Wk 14 \u2014 Parker Washington checked: rostered by Brad's Ballers (IR)"
+  "Meyers ~16.6 to ~9.9 from Wk 14 \u2014 Parker Washington checked: rostered by Brad's Ballers (IR)",
+  "Sampson ~10.8 to ~7.8 from Wk 15 \u2014 Quinshon Judkins checked: rostered by Brad's Ballers"
  ],
  "footer": "Protected (Dom's call): Travis Kelce",
  "open": {
@@ -67,6 +68,54 @@
   "ir": 1
  },
  "adds": [
+  {
+   "guard": [],
+   "rivals": null,
+   "drop": "DK Metcalf",
+   "name": "KC DEF",
+   "team": "KC",
+   "pos": "DEF",
+   "acq": "Free agent",
+   "gain": 4.4,
+   "pgain": 4.4,
+   "now": "This week vs your DEF Buccaneers DEF: Ratcliffe 6.8 vs 7.9 \u00b7 Koerner 7.0 vs 5.6 \u00b7 Yahoo 5.7 vs 5.8 - mixed - Ratcliffe says worse",
+   "rc": "both agree",
+   "rc_why": "Ratcliffe 6.8, engine 5.5 a week",
+   "ko": "Koerner 7.0 vs Ratcliffe 6.8 this week - experts agree",
+   "bar_pct": 71.0
+  },
+  {
+   "guard": [],
+   "rivals": null,
+   "drop": "DK Metcalf",
+   "name": "CLE DEF",
+   "team": "CLE",
+   "pos": "DEF",
+   "acq": "Free agent",
+   "gain": 4.0,
+   "pgain": 2.7,
+   "now": "This week vs your DEF Buccaneers DEF: Ratcliffe 9.2 vs 7.9 \u00b7 Koerner 8.4 vs 5.6 \u00b7 Yahoo 7.5 vs 5.8 - better this week",
+   "rc": "Ratcliffe higher",
+   "rc_why": "Ratcliffe 9.2 a week vs engine 7.5",
+   "ko": "Koerner 8.4 vs Ratcliffe 9.2 this week - experts agree",
+   "bar_pct": 43.0
+  },
+  {
+   "guard": [],
+   "rivals": null,
+   "drop": "DK Metcalf",
+   "name": "BUF DEF",
+   "team": "BUF",
+   "pos": "DEF",
+   "acq": "Free agent",
+   "gain": 3.4,
+   "pgain": 3.4,
+   "now": "This week vs your DEF Buccaneers DEF: Ratcliffe 6.7 vs 7.9 \u00b7 Koerner 5.3 vs 5.6 \u00b7 Yahoo 5.8 vs 5.8 - mixed - Ratcliffe says worse",
+   "rc": "both agree",
+   "rc_why": "Ratcliffe 6.7, engine 5.7 a week",
+   "ko": "Koerner 5.3 vs Ratcliffe 6.7 this week - experts agree",
+   "bar_pct": 55.0
+  },
   {
    "guard": [
     "his role shrinks to ~9.6 from Wk 14 when Deebo Samuel Sr. is back (missed his last game (Shoulder), practicing this week (limited))"
@@ -100,22 +149,6 @@
    "rc_why": "Ratcliffe 12.8 a week vs engine 9.2",
    "ko": "Koerner 10.5 vs Ratcliffe 12.8 this week - experts agree",
    "bar_pct": 14.0
-  },
-  {
-   "guard": [],
-   "rivals": null,
-   "drop": "DK Metcalf",
-   "name": "KC DEF",
-   "team": "KC",
-   "pos": "DEF",
-   "acq": "Free agent",
-   "gain": 1.6,
-   "pgain": 1.6,
-   "now": "This week vs your DEF Buccaneers DEF: Ratcliffe 6.8 vs 7.9 \u00b7 Koerner 7.0 vs 5.6 \u00b7 Yahoo 5.7 vs 5.8 - mixed - Ratcliffe says worse",
-   "rc": "both agree",
-   "rc_why": "Ratcliffe 6.8, engine 5.5 a week",
-   "ko": "Koerner 7.0 vs Ratcliffe 6.8 this week - experts agree",
-   "bar_pct": 17.0
   }
  ],
  "priced": {
@@ -130,35 +163,6 @@
  },
  "qcont": [
   {
-   "name": "D'Andre Swift",
-   "slot": "RB2",
-   "tag": "Q",
-   "val": 13.2,
-   "loss": 3.4,
-   "fills": [
-    {
-     "name": "Dameon Pierce",
-     "team": "CHI",
-     "pos": "RB",
-     "now": 4.8,
-     "nxt": 0.0,
-     "fwd": 13.8,
-     "acq": "Free agent"
-    },
-    {
-     "name": "Dylan Sampson",
-     "team": "CLE",
-     "pos": "RB",
-     "now": 2.5,
-     "nxt": 0.0,
-     "fwd": 8.2,
-     "acq": "Free agent"
-    }
-   ],
-   "ir": true,
-   "bench": false
-  },
-  {
    "name": "Jakobi Meyers",
    "slot": "WR3",
    "tag": "Q",
@@ -170,10 +174,41 @@
   }
  ],
  "moves": [],
- "prekick": [],
+ "prekick": [
+  {
+   "slot": "RB",
+   "starter": "Sione Vaki",
+   "starter_team": "DET",
+   "starter_nums": {
+    "ratcliffe": 6.04,
+    "sleeper": 5.91,
+    "yahoo": null,
+    "gotham": null
+   },
+   "name": "RJ Harvey",
+   "team": "DEN",
+   "pos": "RB",
+   "nums": {
+    "ratcliffe": 8.9,
+    "sleeper": 8.7,
+    "yahoo": 8.8,
+    "gotham": 11.7
+   },
+   "gain": 2.9,
+   "basis": "Ratcliffe only (no Yahoo or Gotham number)",
+   "empty": false,
+   "color": "gold",
+   "deadline_utc": "2026-12-13T18:00:00+00:00",
+   "deadline_pt": "Sun 10:00 AM PT",
+   "ros_gain": null,
+   "news": "NEWS FLAG - check before acting: (RotoBaller, Dec 5): RJ Harvey Activated Off Injured Reserve, Expected to Play vs. Dolphins",
+   "checked": "Sat Dec 12, 8:25 AM PT"
+  }
+ ],
  "watch": [
   "Can't claim: DeMario Douglas (NE WR) - you dropped him, and Yahoo blocks claiming back your own drop while he's on waivers. If nobody claims him he's a free agent after Dec 16 and you can add him then.",
   "Can't claim: Caleb Douglas (MIA WR) - you dropped him, and Yahoo blocks claiming back your own drop while he's on waivers. If nobody claims him he's a free agent after Dec 14 and you can add him then.",
+  "Can't claim: LA defense (LA DEF) - you dropped him, and Yahoo blocks claiming back your own drop while he's on waivers. If nobody claims him he's a free agent after Dec 16 and you can add him then.",
   "Watch: Dameon Pierce (CHI RB) - only the Scout's model has a number on him - no Yahoo or Sleeper projection backs it.",
   "Stash: Mike Washington Jr. (LV RB, free agent) - 36% of the LV backfield's touches the last three games behind Ashton Jeanty (~17.1 a game, 64%); the lead job is his if Jeanty goes down; his own level now ~4.6",
   "Stash: Devin Singletary (NYG RB, free agent) - 31% of the NYG backfield's touches the last three games behind Cam Skattebo (~12.0 a game, 52%); the lead job is his if Skattebo goes down; his own level now ~7.3",
@@ -194,8 +229,8 @@
   ],
   "read": [
    "Ratcliffe Sat Dec 12 2026 3:35 AM PT",
-   "Clay Sat Dec 12 2026 4:12 AM PT",
-   "Dr. Roto Sat Dec 12 2026 3:19 AM PT",
+   "Clay Sat Dec 12 2026 8:24 AM PT",
+   "Dr. Roto Sat Dec 12 2026 8:19 AM PT",
    "Koerner Sat Dec 12 2026 3:40 AM PT"
   ],
   "flags": [
@@ -219,7 +254,7 @@
     },
     "other_experts": {
      "Clay": "this week 11.0 v 6.1, rest of season 10.8 v 2.6",
-     "Dr. Roto": "this week 9.5 v 5.8",
+     "Dr. Roto": "this week 9.5 v 5.9",
      "Koerner": "this week 9.3 v 3.7"
     },
     "talk": true,
@@ -234,53 +269,9 @@
      "Wk17 @ NE (neutral)"
     ],
     "this_week": "Sun 10:00 AM PT @ NYJ",
-    "drop_candidate": "Sione Vaki",
+    "drop_candidate": "Dylan Sampson",
     "notes": [
-     "the man he beats, Sione Vaki, is also your weakest bench player",
      "TALK - experts split: Clay 11.0 vs Ratcliffe 8.9 this week"
-    ],
-    "stops": [],
-    "verdict": "flag - worth analyzing"
-   },
-   {
-    "name": "Dylan Sampson",
-    "pos": "RB",
-    "team": "CLE",
-    "beats": "Sione Vaki",
-    "basis": [
-     "rest of season",
-     "this week"
-    ],
-    "gain": 3.1,
-    "agree": "Ratcliffe",
-    "yes": [
-     "Ratcliffe"
-    ],
-    "no": [],
-    "votes": {
-     "Ratcliffe": "this week 12.3 v 6.0, rest of season 10.0 v 6.9 a game"
-    },
-    "other_experts": {
-     "Clay": "this week 13.3 v 6.1, rest of season 8.6 v 2.6",
-     "Dr. Roto": "this week 9.8 v 5.8",
-     "Koerner": "this week 12.5 v 3.7"
-    },
-    "talk": true,
-    "available": "free agent - instant add",
-    "injury": "",
-    "done": "Wk10 CLE: 4 car 6 tgt, 7.7 pts; Wk12 CLE: 3 car 5 tgt, 6.1 pts; Wk13 CLE: 4 car 2 tgt, 10.1 pts | snaps 51%/58%/32% | season 7.9 a game over 7",
-    "trend": "falling",
-    "bye": [],
-    "playoffs": [
-     "Wk15 @ NYG (neutral)",
-     "Wk16 @ BAL (neutral)",
-     "Wk17 vs IND (easy)"
-    ],
-    "this_week": "Sun 10:00 AM PT vs ATL",
-    "drop_candidate": "Sione Vaki",
-    "notes": [
-     "the man he beats, Sione Vaki, is also your weakest bench player",
-     "TALK - experts split: Dr. Roto 9.8 vs Ratcliffe 12.3 this week"
     ],
     "stops": [],
     "verdict": "flag - worth analyzing"
@@ -304,7 +295,7 @@
     },
     "other_experts": {
      "Clay": "this week 7.0 v 6.1, rest of season 8.6 v 2.6",
-     "Dr. Roto": "this week 6.4 v 5.8",
+     "Dr. Roto": "this week 6.4 v 5.9",
      "Koerner": "this week 6.4 v 3.7"
     },
     "talk": true,
@@ -319,10 +310,9 @@
      "Wk17 @ TEN (neutral)"
     ],
     "this_week": "Mon 5:15 PM PT @ JAX",
-    "drop_candidate": "Sione Vaki",
+    "drop_candidate": "Dylan Sampson",
     "notes": [
      "plays Monday night - once Sunday's games lock, nobody on your bench can replace him",
-     "the man he beats, Sione Vaki, is also your weakest bench player",
      "TALK - experts split: Clay 7.0 vs Ratcliffe 3.7 this week; Dr. Roto 6.4 vs Ratcliffe 3.7 this week; Koerner 6.4 vs Ratcliffe 3.7 this week"
     ],
     "stops": [],
@@ -339,8 +329,8 @@
    "boone": 34,
    "beats": "DK Metcalf",
    "how": "on waivers until Dec 14",
-   "yahoo_ros": 45.0,
-   "line": "Caleb Douglas (WR) - dropped by Dark Knight IV Fri Dec 11 6:00 AM. Experts: Ratcliffe WR34 by points, ahead of your DK Metcalf (WR38). Yahoo rest of season 45. on waivers until Dec 14. VERDICT: BENCH DEPTH only: better than your DK Metcalf (12.4 vs 11.6 a game) but would not start. Ratcliffe 10.0 this week / 12.4 a game rest of season; Koerner 8.6; Yahoo 10.9. Playoffs: Wk15 at GB (Yahoo 10.3), Wk16 vs LAC (Yahoo 12.6), Wk17 vs BUF (Yahoo 11.2)."
+   "yahoo_ros": 45.3,
+   "line": "Caleb Douglas (WR) - dropped by Dark Knight IV Fri Dec 11 6:00 AM. Experts: Ratcliffe WR34 by points, ahead of your DK Metcalf (WR38). Yahoo rest of season 45. on waivers until Dec 14. VERDICT: BENCH DEPTH only: better than your DK Metcalf (12.4 vs 11.6 a game) but would not start. Ratcliffe 10.0 this week / 12.4 a game rest of season; Koerner 8.6; Yahoo 11.2. Playoffs: Wk15 at GB (Yahoo 10.3), Wk16 vs LAC (Yahoo 12.6), Wk17 vs BUF (Yahoo 11.2)."
   }
  ],
  "txn_review": {
