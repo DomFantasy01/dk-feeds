@@ -1,5 +1,5 @@
 {
- "built": "Fri Dec 11 2026 9:44 PM PT",
+ "built": "Sat Dec 12 2026 3:21 AM PT",
  "through_week": 14,
  "source": "nflverse snap counts + weekly target share (free); route share is not in a free feed - target share stands in",
  "rule": "riser: free/waiver man, snaps +15 pts (last 2 games vs 2 before, 50%+ and 20+ snaps last game) or target share +7 pts (15%+, 4+ targets); faller: your man, snaps -15 pts and under 65%",
@@ -7,36 +7,11 @@
   "DK I": [
    {
     "kind": "riser",
-    "opening": "Cam Skattebo",
-    "name": "Devin Singletary",
-    "pos": "RB",
-    "tm": "NYG",
-    "avail": "waivers",
-    "why": [
-     "injury opening: 78% of snaps last game (W13) while Cam Skattebo fell to 0% from his usual 76%",
-     "snap share up 50 points (W10 8% \u00b7 W11 16% \u00b7 W12 46% \u00b7 W13 78%)"
-    ],
-    "took": "Cam Skattebo (0% of snaps last game, usually 76%)",
-    "snaps": "W10 8% \u00b7 W11 16% \u00b7 W12 46% \u00b7 W13 78%",
-    "tshare": "W10 0% \u00b7 W11 3% \u00b7 W12 5% \u00b7 W13 6%",
-    "last": 78,
-    "d_s": 50,
-    "d_t": 4,
-    "ratcliffe_wk": 7.7,
-    "ratcliffe_ros": 8.9,
-    "clay_po": [
-     3.4,
-     3.3,
-     4.0
-    ]
-   },
-   {
-    "kind": "riser",
     "opening": "Parker Washington",
     "name": "Josh Cameron",
     "pos": "WR",
     "tm": "JAX",
-    "avail": "waivers",
+    "avail": "free agent",
     "why": [
      "injury opening: 94% of snaps last game (W13) while Parker Washington fell to 0% from his usual 76%",
      "snap share up 45 points (W10 33% \u00b7 W11 39% \u00b7 W12 68% \u00b7 W13 94%)"
@@ -155,6 +130,31 @@
     ]
    },
    {
+    "kind": "riser",
+    "opening": null,
+    "name": "Stephen Carlson",
+    "pos": "TE",
+    "tm": "CHI",
+    "avail": "free agent",
+    "why": [
+     "snap share up 38 points (W9 21% \u00b7 W11 7% \u00b7 W12 47% \u00b7 W13 58%)",
+     "target share up 11 points (W9 0% \u00b7 W11 0% \u00b7 W12 9% \u00b7 W13 14%)"
+    ],
+    "took": "Colston Loveland (snaps down 86 points, 0% last game)",
+    "snaps": "W9 21% \u00b7 W11 7% \u00b7 W12 47% \u00b7 W13 58%",
+    "tshare": "W9 0% \u00b7 W11 0% \u00b7 W12 9% \u00b7 W13 14%",
+    "last": 58,
+    "d_s": 38,
+    "d_t": 11,
+    "ratcliffe_wk": 4.3,
+    "ratcliffe_ros": 2.7,
+    "clay_po": [
+     5.3,
+     0.0,
+     0.0
+    ]
+   },
+   {
     "kind": "faller",
     "name": "Kaelon Black",
     "pos": "RB",
@@ -177,7 +177,7 @@
     "name": "Josh Cameron",
     "pos": "WR",
     "tm": "JAX",
-    "avail": "waivers",
+    "avail": "free agent",
     "why": [
      "injury opening: 94% of snaps last game (W13) while Parker Washington fell to 0% from his usual 76%",
      "snap share up 45 points (W10 33% \u00b7 W11 39% \u00b7 W12 68% \u00b7 W13 94%)"
@@ -509,7 +509,7 @@
     "name": "Devin Singletary",
     "pos": "RB",
     "tm": "NYG",
-    "avail": "waivers",
+    "avail": "free agent",
     "why": [
      "injury opening: 78% of snaps last game (W13) while Cam Skattebo fell to 0% from his usual 76%",
      "snap share up 50 points (W10 8% \u00b7 W11 16% \u00b7 W12 46% \u00b7 W13 78%)"
@@ -1135,11 +1135,11 @@
    "d": 8,
    "dt": 0
   },
-  "justice hill": {
-   "s": "W9 52% \u00b7 W10 48% \u00b7 W11 55% \u00b7 W12 44%",
-   "t": "W9 19% \u00b7 W10 15% \u00b7 W11 14% \u00b7 W12 14%",
-   "d": 0,
-   "dt": -3
+  "kyren williams": {
+   "s": "W9 64% \u00b7 W10 51% \u00b7 W12 49% \u00b7 W13 57%",
+   "t": "W9 10% \u00b7 W10 19% \u00b7 W12 24% \u00b7 W13 10%",
+   "d": -4,
+   "dt": 2
   },
   "nico collins": {
    "s": "W10 85% \u00b7 W11 89% \u00b7 W12 91% \u00b7 W13 83%",
@@ -1171,29 +1171,29 @@
    "d": -87,
    "dt": -11
   },
+  "justice hill": {
+   "s": "W9 52% \u00b7 W10 48% \u00b7 W11 55% \u00b7 W12 44%",
+   "t": "W9 19% \u00b7 W10 15% \u00b7 W11 14% \u00b7 W12 14%",
+   "d": 0,
+   "dt": -3
+  },
   "will shipley": {
    "s": "W9 0% \u00b7 W11 36% \u00b7 W12 83% \u00b7 W13 49%",
    "t": "W9 0% \u00b7 W11 0% \u00b7 W12 3% \u00b7 W13 4%",
    "d": 48,
    "dt": 4
   },
-  "corey kiner": {
-   "s": "W10 42% \u00b7 W12 25% \u00b7 W13 17% \u00b7 W14 10%",
-   "t": "W10 0% \u00b7 W12 0% \u00b7 W13 0% \u00b7 W14 0%",
-   "d": -20,
-   "dt": 0
+  "emmett johnson": {
+   "s": "W10 88% \u00b7 W11 82% \u00b7 W12 96% \u00b7 W13 42%",
+   "t": "W10 21% \u00b7 W11 11% \u00b7 W12 14% \u00b7 W13 7%",
+   "d": -16,
+   "dt": -5
   },
-  "chris godwin": {
-   "s": "W9 91% \u00b7 W11 87% \u00b7 W12 87% \u00b7 W13 52%",
-   "t": "W9 10% \u00b7 W11 10% \u00b7 W12 18% \u00b7 W13 20%",
-   "d": -20,
-   "dt": 9
-  },
-  "kyren williams": {
-   "s": "W9 64% \u00b7 W10 51% \u00b7 W12 49% \u00b7 W13 57%",
-   "t": "W9 10% \u00b7 W10 19% \u00b7 W12 24% \u00b7 W13 10%",
-   "d": -4,
-   "dt": 2
+  "devin singletary": {
+   "s": "W10 8% \u00b7 W11 16% \u00b7 W12 46% \u00b7 W13 78%",
+   "t": "W10 0% \u00b7 W11 3% \u00b7 W12 5% \u00b7 W13 6%",
+   "d": 50,
+   "dt": 4
   },
   "chuba hubbard": {
    "s": "W10 84% \u00b7 W11 82% \u00b7 W12 90% \u00b7 W13 84%",
@@ -1453,6 +1453,12 @@
    "d": 12,
    "dt": 1
   },
+  "chris godwin": {
+   "s": "W9 91% \u00b7 W11 87% \u00b7 W12 87% \u00b7 W13 52%",
+   "t": "W9 10% \u00b7 W11 10% \u00b7 W12 18% \u00b7 W13 20%",
+   "d": -20,
+   "dt": 9
+  },
   "jonathon brooks": {
    "s": "W10 0% \u00b7 W11 0% \u00b7 W12 0% \u00b7 W13 16%",
    "t": "W10 0% \u00b7 W11 0% \u00b7 W12 0% \u00b7 W13 6%",
@@ -1483,12 +1489,6 @@
    "d": -78,
    "dt": -8
   },
-  "emmett johnson": {
-   "s": "W10 88% \u00b7 W11 82% \u00b7 W12 96% \u00b7 W13 42%",
-   "t": "W10 21% \u00b7 W11 11% \u00b7 W12 14% \u00b7 W13 7%",
-   "d": -16,
-   "dt": -5
-  },
   "xavier hutchinson": {
    "s": "W10 76% \u00b7 W11 82% \u00b7 W12 79% \u00b7 W13 80%",
    "t": "W10 25% \u00b7 W11 12% \u00b7 W12 8% \u00b7 W13 18%",
@@ -1512,12 +1512,6 @@
    "t": "W10 11% \u00b7 W11 0% \u00b7 W12 0% \u00b7 W13 0%",
    "d": -18,
    "dt": -5
-  },
-  "devin singletary": {
-   "s": "W10 8% \u00b7 W11 16% \u00b7 W12 46% \u00b7 W13 78%",
-   "t": "W10 0% \u00b7 W11 3% \u00b7 W12 5% \u00b7 W13 6%",
-   "d": 50,
-   "dt": 4
   },
   "tank dell": {
    "s": "W10 49% \u00b7 W11 44% \u00b7 W12 47% \u00b7 W13 38%",
