@@ -26,7 +26,11 @@ except Exception:
     PT = __import__("zoneinfo").ZoneInfo("America/Los_Angeles")
 
 LEAGUES = [("DK I", 1, "269381", 2), ("DK II", 2, "1519795", 7), ("DK III", 3, "1507991", 2), ("DK IV", 4, "864215", 6)]
-POS = ("QB", "RB", "WR", "TE")
+POS = ("QB", "RB", "WR", "TE", "K", "DEF")   # Dec 13 (Dom): kickers and defenses too - every player, every check
+NICK = {"ARI":"Cardinals","ATL":"Falcons","BAL":"Ravens","BUF":"Bills","CAR":"Panthers","CHI":"Bears","CIN":"Bengals","CLE":"Browns","DAL":"Cowboys","DEN":"Broncos","DET":"Lions","GB":"Packers","HOU":"Texans","IND":"Colts","JAX":"Jaguars","JAC":"Jaguars","KC":"Chiefs","LV":"Raiders","LAC":"Chargers","LAR":"Rams","LA":"Rams","MIA":"Dolphins","MIN":"Vikings","NE":"Patriots","NO":"Saints","NYG":"Giants","NYJ":"Jets","PHI":"Eagles","PIT":"Steelers","SF":"49ers","SEA":"Seahawks","TB":"Buccaneers","TEN":"Titans","WAS":"Commanders","WSH":"Commanders"}
+def dname(name, team, pos):
+    """Defenses: the experts write 'TB DEF', Yahoo rosters write 'Buccaneers' - use the nickname so they meet."""
+    return NICK.get(str(team).upper(), name) if pos in ("DST", "DEF") else name
 
 import unicodedata as _ud   # Nov 12: accents stripped - "Audric Estimé" showed as a free agent while rostered as "Audric Estime"
 def norm(n):
@@ -59,7 +63,7 @@ def load_boone(R):
     fp = os.path.join(R, "dispatch_out", "ftn_scored.csv"); rows, read = [], "?"
     if os.path.exists(fp):
         for r in csv.DictReader(open(fp)):
-            if r.get("lg") != "1" or r.get("pos") not in ("QB", "RB", "WR", "TE"): continue
+            if r.get("lg") != "1" or r.get("pos") not in ("QB", "RB", "WR", "TE", "K", "DST", "DEF"): continue
             v = None
             for c in ("ros_pg", "wk"):
                 try:
@@ -67,9 +71,9 @@ def load_boone(R):
                 except Exception: v = None
                 if v is not None: break
             if v is None: continue
-            rows.append((r["pos"], v, r["name"], r.get("team", ""))); read = r.get("read_pt") or read
+            rows.append(("DEF" if r["pos"] in ("DST", "DEF") else r["pos"], v, dname(r["name"], r.get("team", ""), r["pos"]), r.get("team", ""))); read = r.get("read_pt") or read
     B = {}
-    for pos in ("QB", "RB", "WR", "TE"):
+    for pos in POS:
         for i, (_, v, name, team) in enumerate(sorted((x for x in rows if x[0] == pos), key=lambda x: -x[1]), 1):
             B[norm(name)] = dict(name=name, pos=pos, rank=i, team=team, by="R", pts=round(v, 1))
     return B, f"Ratcliffe's point projections (rest of season per game), ranked by position, read live {str(read).replace(' PT', '')} PT"
@@ -191,8 +195,8 @@ def _fl(v):
     except Exception: return None
 def expert_nums(R):
     RAT, KOR = {}, {}
-    for r in _ldcsv(R, "ftn_scored.csv"): RAT[(str(r.get("lg")), norm(r.get("name")))] = (_fl(r.get("wk")), _fl(r.get("ros_pg")))
-    for r in _ldcsv(R, "koerner_scored.csv"): KOR[(str(r.get("lg")), norm(r.get("name")))] = _fl(r.get("wk"))
+    for r in _ldcsv(R, "ftn_scored.csv"): RAT[(str(r.get("lg")), norm(dname(r.get("name"), r.get("team"), r.get("pos"))))] = (_fl(r.get("wk")), _fl(r.get("ros_pg")))
+    for r in _ldcsv(R, "koerner_scored.csv"): KOR[(str(r.get("lg")), norm(dname(r.get("name"), r.get("team"), r.get("pos"))))] = _fl(r.get("wk"))
     return RAT, KOR
 def yahoo_weeks(R, n):
     f = f"{R}/yahoo_drop/scout/yproj_dk{n}.txt"; Y = {}
@@ -291,7 +295,7 @@ def run(R, since, asof, out_dir, write_brief):
         def verdict(nm, pos, t=None):
             """One line: worth this week / rest of season, Weeks 15-17, vs the man he'd replace on Dom's roster, flagged or not."""
             k = norm(nm); rw, rr = RAT.get((str(n), k), (None, None)); kw = KOR.get((str(n), k)); yw = (YW.get(k) or {})
-            elig = {"QB": {"QB"}, "RB": {"RB"}, "WR": {"WR"}, "TE": {"TE"}}[pos]
+            elig = {"QB": {"QB"}, "RB": {"RB"}, "WR": {"WR"}, "TE": {"TE"}, "K": {"K"}, "DEF": {"DEF"}}[pos]
             flexok = pos in ("RB", "WR", "TE")
             st = [p for p in mine if posof(p) == pos or (flexok and posof(p) in ("RB", "WR", "TE") and slots.get(norm(p), "BN") in ("W/R/T", "W/R", "W/T"))]
             st = [p for p in st if slots.get(norm(p), "BN") not in ("BN", "IR")]

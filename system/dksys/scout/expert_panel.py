@@ -29,7 +29,8 @@ except Exception:
     PT = __import__("zoneinfo").ZoneInfo("America/Los_Angeles")
 
 LEAGUES = [("DK I", 1, "269381", 2), ("DK II", 2, "1519795", 7), ("DK III", 3, "1507991", 2), ("DK IV", 4, "864215", 6)]
-POS = ("QB", "RB", "WR", "TE")
+POS = ("QB", "RB", "WR", "TE", "K", "DEF")   # Dec 13 (Dom): kickers and defenses too
+NICK = {"ARI":"Cardinals","ATL":"Falcons","BAL":"Ravens","BUF":"Bills","CAR":"Panthers","CHI":"Bears","CIN":"Bengals","CLE":"Browns","DAL":"Cowboys","DEN":"Broncos","DET":"Lions","GB":"Packers","HOU":"Texans","IND":"Colts","JAX":"Jaguars","JAC":"Jaguars","KC":"Chiefs","LV":"Raiders","LAC":"Chargers","LAR":"Rams","LA":"Rams","MIA":"Dolphins","MIN":"Vikings","NE":"Patriots","NO":"Saints","NYG":"Giants","NYJ":"Jets","PHI":"Eagles","PIT":"Steelers","SF":"49ers","SEA":"Seahawks","TB":"Buccaneers","TEN":"Titans","WAS":"Commanders","WSH":"Commanders"}
 PANEL = ["Jeff Ratcliffe", "Sean Koerner"]   # Nov 4: Brenton, Ciallela, Orginski, Thorman and Jahnke removed (Dom, Nov 3: "all useless")   # was:   # Oct 29 (Dom): Orginski added; Oct 31: Brenton (2026 accuracy #1) added
 BACKUP = None   # Nov 4: Jahnke removed with the other four ranking experts
 SHOW = {"Paul Brenton": "Brenton", "Mick Ciallela": "Ciallela", "Tyler Orginski": "Orginski", "Jeff Ratcliffe": "Ratcliffe", "Patrick Thorman": "Thorman", "Sean Koerner": "Koerner", "Nathan Jahnke": "Jahnke"}
@@ -235,6 +236,7 @@ def load_points(R):
     import csv
     D, reads = {}, {}
     def put(n, name, team, pos, who, wk, ros):
+        if pos in ("DST", "DEF"): name, pos = NICK.get(str(team).upper(), name), "DEF"   # Yahoo rosters name defenses by nickname
         if pos not in POS or not name: return
         d = D.setdefault(int(n), {}).setdefault(K(name), {"_name": name, "_pos": pos, "_team": TEAM_FIX.get(str(team).upper(), str(team).upper())})
         d[who] = (wk, ros)
