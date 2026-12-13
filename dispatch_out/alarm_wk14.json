@@ -1,19 +1,22 @@
 {
  "week": 14,
- "built_pt": "Sun Dec 13 2026 09:22 AM PT",
+ "built_pt": "Sun Dec 13 2026 09:47 AM PT",
  "alarms": [],
  "lineup": [],
  "notes": [
   "DK I: Gotham 31.5 vs Yahoo 20.2 / Sleeper 20.1 on Zach Charbonnet - check role/news",
   "DK II: Gotham 4.7 vs Yahoo 19.6 / Sleeper 17.1 on Sione Vaki - check role/news",
+  "DK II: experts split on your RB Sione Vaki - Ratcliffe 6.1 vs Koerner 21.1 (Yahoo 19.6)",
   "DK II: Gotham 31.5 vs Yahoo 20.4 / Sleeper 20.1 on Zach Charbonnet - check role/news",
-  "DK III: Gotham 4.7 vs Yahoo 19.5 / Sleeper 17.1 on Sione Vaki - check role/news"
+  "DK III: Gotham 4.7 vs Yahoo 19.5 / Sleeper 17.1 on Sione Vaki - check role/news",
+  "DK III: experts split on your RB Sione Vaki - Ratcliffe 6.1 vs Koerner 21.1 (Yahoo 19.5)",
+  "DK IV: experts split on your RB Sione Vaki - Ratcliffe 4.8 vs Koerner 17.1 (Yahoo 15.7)"
  ],
  "sources": {
   "nfl_schedule": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/games.csv",
-   "pulled_pt": "Sun Dec 13 09:21 AM PT",
+   "pulled_pt": "Sun Dec 13 09:47 AM PT",
    "age_h": 0.0,
    "rows": 15,
    "need": 15,
@@ -22,7 +25,7 @@
   "yahoo_matchups": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk14/dom_matchups_api.txt",
-   "pulled_pt": "Sun Dec 13 09:21 AM PT",
+   "pulled_pt": "Sun Dec 13 09:46 AM PT",
    "age_h": 0.0,
    "rows": 41,
    "need": 41,
@@ -31,7 +34,7 @@
   "yahoo_all_teams": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk14/league_windows_api.txt",
-   "pulled_pt": "Sun Dec 13 09:21 AM PT",
+   "pulled_pt": "Sun Dec 13 09:46 AM PT",
    "age_h": 0.0,
    "rows": 48,
    "need": 48,
@@ -41,7 +44,7 @@
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk14/standings_sun0852.txt",
    "pulled_pt": "Sun Dec 13 08:52 AM PT",
-   "age_h": 0.5,
+   "age_h": 0.9,
    "rows": 48,
    "need": 48,
    "note": "rank, division rank, points for"
@@ -49,58 +52,58 @@
   "gotham": {
    "status": "OK",
    "path": "/home/claude/dksys/engine/gotham_status.json",
-   "pulled_pt": "Sun Dec 13 09:22 AM PT",
+   "pulled_pt": "Sun Dec 13 09:47 AM PT",
    "age_h": 0.0,
    "rows": 14,
    "need": 14,
-   "note": "Gotham run Sun Dec 13 2026 09:22 AM PT for week 14"
+   "note": "Gotham run Sun Dec 13 2026 09:47 AM PT for week 14"
   },
   "ratcliffe": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/ftn_scored.csv",
    "pulled_pt": "Sat Dec 12 2026 7:36 PM PT",
-   "age_h": 13.8,
+   "age_h": 14.2,
    "rows": 2234,
    "note": "Jeff Ratcliffe (FTN), scored in each league's rules"
   },
   "koerner": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/koerner_scored.csv",
-   "pulled_pt": "Sat Dec 12 2026 7:40 PM PT",
-   "age_h": 13.7,
-   "rows": 2730,
+   "pulled_pt": "Sun Dec 13 2026 9:37 AM PT",
+   "age_h": 0.2,
+   "rows": 2734,
    "note": "Sean Koerner (FantasyLabs), scored in each league's rules"
   },
   "gimino": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/gimino_scored.csv",
-   "pulled_pt": "Sat Dec 12 2026 7:40 PM PT",
-   "age_h": 13.7,
-   "rows": 2730,
+   "pulled_pt": "Sun Dec 13 2026 9:37 AM PT",
+   "age_h": 0.2,
+   "rows": 2734,
    "note": "Chris Gimino (FantasyLabs), QB and kicker check, scored in each league's rules"
   },
   "sleeper_skill": {
    "status": "OK",
    "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper/wk14_2026-12-13T1644Z.csv",
    "pulled_pt": "Sun Dec 13 08:44 AM PT",
-   "age_h": 0.6,
+   "age_h": 1.1,
    "rows": 3117,
    "need": 400,
-   "note": "GitHub job checked 0.6 h ago (saved 3117 rows)"
+   "note": "GitHub job checked 1.1 h ago (saved 3117 rows)"
   },
   "sleeper_kdef": {
    "status": "OK",
    "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper_kdef/wk14_2026-12-13T1644Z.csv",
    "pulled_pt": "Sun Dec 13 08:44 AM PT",
-   "age_h": 0.6,
+   "age_h": 1.1,
    "rows": 187,
    "need": 60,
-   "note": "GitHub job checked 0.6 h ago (saved 187 rows)"
+   "note": "GitHub job checked 1.1 h ago (saved 187 rows)"
   },
   "yahoo_rosters": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk14/dom_rosters.json",
-   "pulled_pt": "Sun Dec 13 09:21 AM PT",
+   "pulled_pt": "Sun Dec 13 09:46 AM PT",
    "age_h": 0.0,
    "rows": 65,
    "need": null,
