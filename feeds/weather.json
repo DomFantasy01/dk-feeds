@@ -1,10 +1,11 @@
 {
- "pulled_utc": "2026-12-14T01:40:50+00:00",
+ "pulled_utc": "2026-12-14T01:58:40+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
- "roth_games": 3,
+ "roth_games": 2,
  "roth_errors": [
+  "nfl/2026-12-19/chi-buf: HTTPError HTTP Error 404: Not Found",
   "nfl/2026-12-20/cin-car: page read but table not found (16152 bytes; precip=False wind=False gusts=False; sample=' ')",
-  "/nfl/2026-12-20/mia-gb: page read but table not found (16084 bytes; precip=False wind=False gusts=False; sample=' ')",
+  "/nfl/2026-12-20/mia-gb: HTTPError HTTP Error 404: Not Found",
   "nfl/2026-12-20/jax-hou: page read but table not found (16319 bytes; precip=False wind=False gusts=False; sample=' ')",
   "nfl/2026-12-20/jac-hou: HTTPError HTTP Error 404: Not Found",
   "nfl/2026-12-20/cle-nyg: page read but table not found (16105 bytes; precip=False wind=False gusts=False; sample=' ')",
@@ -68,16 +69,14 @@
    "stadium": "Highmark Stadium",
    "roof": "outdoors",
    "roof_note": null,
-   "source": "Kevin Roth (MySportsWeather, NWS)",
-   "roth_url": "https://mysportsweather.com/nfl/2026-12-19/chi-buf",
-   "wind_mph_max": 6,
-   "gust_mph_max": 13,
-   "rain_chance_max": 16,
-   "rain_chance_avg": 16,
-   "precip_in_total_mm": 1.3,
-   "precip_est": true,
+   "resolved_place": "Orchard Park, New York, US",
+   "temp_f_min": 24.9,
+   "wind_mph_max": 5.0,
+   "gust_mph_max": 5.4,
+   "rain_chance_max": 10,
+   "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-20T01:20+00:00",
-   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_15_CIN_CAR",
