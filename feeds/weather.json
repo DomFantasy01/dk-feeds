@@ -1,9 +1,8 @@
 {
- "pulled_utc": "2026-12-14T10:41:15+00:00",
+ "pulled_utc": "2026-12-14T11:06:56+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
- "roth_games": 11,
+ "roth_games": 12,
  "roth_errors": [
-  "nfl/2026-12-20/nyj-ari: page read but table not found (16327 bytes; precip=False wind=False gusts=False; sample=' ')",
   "m/nfl/2026-12-21/ne-kc: page read but table not found (16197 bytes; precip=False wind=False gusts=False; sample=' ')"
  ],
  "games": [
@@ -80,8 +79,8 @@
    "roth_url": "https://mysportsweather.com/nfl/2026-12-20/cin-car",
    "wind_mph_max": 8,
    "gust_mph_max": 16,
-   "rain_chance_max": 9,
-   "rain_chance_avg": 7,
+   "rain_chance_max": 6,
+   "rain_chance_avg": 6,
    "precip_in_total_mm": 0.5,
    "precip_est": true,
    "kickoff_utc": "2026-12-20T18:00+00:00",
@@ -98,7 +97,7 @@
    "roth_url": "https://mysportsweather.com/nfl/2026-12-20/mia-gb",
    "wind_mph_max": 12,
    "gust_mph_max": 25,
-   "rain_chance_max": 7,
+   "rain_chance_max": 6,
    "rain_chance_avg": 6,
    "precip_in_total_mm": 0.5,
    "precip_est": true,
@@ -116,9 +115,9 @@
    "roth_url": "https://mysportsweather.com/nfl/2026-12-20/jax-hou",
    "wind_mph_max": 5,
    "gust_mph_max": 12,
-   "rain_chance_max": 18,
-   "rain_chance_avg": 14,
-   "precip_in_total_mm": 1.1,
+   "rain_chance_max": 12,
+   "rain_chance_avg": 12,
+   "precip_in_total_mm": 1.0,
    "precip_est": true,
    "kickoff_utc": "2026-12-20T18:00+00:00",
    "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
@@ -153,8 +152,8 @@
    "wind_mph_max": 13,
    "gust_mph_max": 20,
    "rain_chance_max": 7,
-   "rain_chance_avg": 6,
-   "precip_in_total_mm": 0.5,
+   "rain_chance_avg": 7,
+   "precip_in_total_mm": 0.6,
    "precip_est": true,
    "kickoff_utc": "2026-12-20T18:00+00:00",
    "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
@@ -220,14 +219,16 @@
    "stadium": "State Farm Stadium",
    "roof": "retractable/unknown",
    "roof_note": "retractable \u2014 roof may be closed",
-   "resolved_place": "Glendale, Arizona, US",
-   "temp_f_min": 70.2,
-   "wind_mph_max": 0.9,
-   "gust_mph_max": 2.2,
+   "source": "Kevin Roth (MySportsWeather, NWS)",
+   "roth_url": "https://mysportsweather.com/nfl/2026-12-20/nyj-ari",
+   "wind_mph_max": 2,
+   "gust_mph_max": 5,
    "rain_chance_max": 0,
+   "rain_chance_avg": 0,
    "precip_in_total_mm": 0.0,
+   "precip_est": true,
    "kickoff_utc": "2026-12-20T21:05+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
   },
   {
    "game_id": "2026_15_DAL_LA",
