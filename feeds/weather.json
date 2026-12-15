@@ -1,10 +1,8 @@
 {
- "pulled_utc": "2026-12-15T14:37:41+00:00",
+ "pulled_utc": "2026-12-15T15:35:28+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
- "roth_games": 11,
- "roth_errors": [
-  "m/nfl/2026-12-21/ne-kc: page read but table not found (16199 bytes; precip=False wind=False gusts=False; sample=' ')"
- ],
+ "roth_games": 12,
+ "roth_errors": [],
  "games": [
   {
    "game_id": "2026_15_SF_LAC",
@@ -243,15 +241,16 @@
    "stadium": "GEHA Field at Arrowhead Stadium",
    "roof": "outdoors",
    "roof_note": null,
-   "resolved_place": "Kansas City, Missouri, US",
-   "temp_f_min": 57.0,
-   "wind_mph_max": 19.7,
-   "gust_mph_max": 48.3,
+   "source": "Kevin Roth (MySportsWeather, NWS)",
+   "roth_url": "https://mysportsweather.com/nfl/2026-12-21/ne-kc",
+   "wind_mph_max": 14,
+   "gust_mph_max": 23,
    "rain_chance_max": 0,
+   "rain_chance_avg": 0,
    "precip_in_total_mm": 0.0,
+   "precip_est": true,
    "kickoff_utc": "2026-12-22T01:15+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-15T13:35:23+00:00"
+   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
   }
  ]
 }
