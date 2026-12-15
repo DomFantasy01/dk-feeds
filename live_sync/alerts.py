@@ -1220,6 +1220,14 @@ while _sz(doc) > LIMIT:
     _gs = [i for i, x in enumerate(doc["items"]) if x.get("color") == "grey" and x.get("kind") in ("sweep", "split", "news", "feed")]
     if not _gs: break
     doc["items"].pop(min(_gs, key=lambda i: doc["items"][i].get("first_seen") or "")); _gdrop += 1
+# Dec 15 2026 (Dom): leagues out of the playoffs are no longer reported - only DK IV
+_ACT = {"DK IV"}
+try:
+    import os as _os
+    for _cp in (_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "config", "active_leagues.json"), "config/active_leagues.json"):
+        if _os.path.exists(_cp): _ACT = set(json.load(open(_cp))["active"]); break
+except Exception: pass
+doc["items"] = [x for x in doc["items"] if not x.get("lg") or x.get("lg") in _ACT or x.get("lg") not in ("DK I", "DK II", "DK III", "DK IV")]
 json.dump(doc, open(out_f, "w"), separators=(",", ":"))
 SIZE_NOTE = f"size {_sz(doc):,} bytes" + (f", {_dropped} oldest archived cards dropped to fit" if _dropped else "") + (f", {_trimmed} grey cards shortened" if _trimmed else "") + (f", {_gdrop} oldest grey cards dropped" if _gdrop else "") + (" - STILL OVER THE LIMIT" if _sz(doc) > 262144 else "")
 act = [x for x in out if x.get("active")]

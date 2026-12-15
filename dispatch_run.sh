@@ -86,7 +86,8 @@ echo "== 5b THE SCOUT, all four leagues"
 # Oct 24: a Scout crash used to pass silently (the old board was copied back as if new). Now it is logged loudly and
 # written to dispatch_out/SCOUT_FAILED.txt, which a good run clears.
 rm -f "$REPO/dispatch_out/SCOUT_FAILED.txt"
-for L in DKI DKII DKIII DKIV; do
+ACTIVE_L=$(python3 -c "import json;print(' '.join(x.replace(' ','') for x in json.load(open('$REPO/config/active_leagues.json'))['active']))" 2>/dev/null || echo "DKI DKII DKIII DKIV")   # Dec 15 (Dom): only leagues still playing
+for L in $ACTIVE_L; do
   if (cd "$ROOT/dksys/scout" && python3 scout_engine.py $L --quiet) > "$ROOT/scout_$L.log" 2>&1; then echo "   Scout $L ok"
   else echo "!! SCOUT $L FAILED - its board is the last good one"; tail -4 "$ROOT/scout_$L.log"; { echo "Scout $L failed at $(date -u +%FT%TZ):"; tail -4 "$ROOT/scout_$L.log"; } >> "$REPO/dispatch_out/SCOUT_FAILED.txt"; fi
 done
@@ -234,4 +235,5 @@ python3 "$REPO/live_sync/championship.py" "$REPO" || echo "!! ROAD TO THE CHAMPI
 python3 "$REPO/live_sync/wire_budget.py" "$REPO" || echo "!! wire budget (FAAB / waiver order) not read"   # Nov 11 (Dom): FAAB on Live
 python3 "$REPO/live_sync/wheel.py" "$REPO" "$ROOT/dksys/gate/fresh/games.csv" > "$ROOT/wheel.log" 2>&1 && echo "   the wheel (TEST) scored every Diamonds pick" || { echo "!! THE WHEEL (test) skipped"; tail -5 "$ROOT/wheel.log"; }   # Nov 10 (Dom): five-spoke wheel, test only - never decides a move
 python3 "$REPO/live_sync/expert_card.py" "$REPO" || echo "!! EXPERT CARDS skipped"   # Oct 31 (Dom): every expert, points and ranks, on every player that matters
+python3 "$REPO/live_sync/active_filter.py" "$REPO" || echo "!! active-league filter skipped"   # Dec 15 (Dom): only DK IV is still playing
 echo "DONE week $W"
