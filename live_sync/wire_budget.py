@@ -15,7 +15,7 @@ fs = sorted(glob.glob(os.path.join(R, 'yahoo_drop/_inbox/pull_*.json')))
 for f in reversed(fs):
     try: d = json.load(open(f))
     except Exception: continue
-    sk = [k for k in (d.get('files') or {}) if '/standings_' in k]
+    sk = [k for k in (d.get('files') or {}) if '/standings_' in k and '^' in d['files'][k]]   # Dec 15: skip playoff "#NONE" reads
     if not sk: continue
     for line in d['files'][sk[-1]].splitlines():
         if line.startswith('#') or '#' not in line: continue

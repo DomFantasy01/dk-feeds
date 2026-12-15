@@ -1025,8 +1025,10 @@ _ststamp0=f"{_st0:%a} {_st0.hour%12 or 12}:{_st0:%M} {'AM' if _st0.hour<12 else 
 _REC=CF["record"]
 try:
     import glob as _g0
-    _sf0=sorted(_g0.glob(f"{L}/yahoo/wk{NOW}/standings_*.txt"),key=os.path.getmtime)
     _lid0={"DKI":"269381","DKII":"1519795","DKIII":"1507991","DKIV":"864215"}[LGK]
+    # Dec 15: playoff weeks have no standings table on Yahoo's league home ("<league>#NONE") - use the newest read that has rows
+    _sf0=[f for f in sorted(_g0.glob(f"{L}/yahoo/wk*/standings_*.txt"),key=lambda q:(int(re.search(r"wk(\d+)",q).group(1)),os.path.getmtime(q)))
+          if any(l.startswith(_lid0+"#") and "^" in l for l in open(f))]
     for _ln0 in (open(_sf0[-1]) if _sf0 else []):
         if _ln0.startswith(_lid0+"#"):
             _rows0=[r.split("^") for r in _ln0.split("#",1)[1].strip().split("|")]
@@ -1184,9 +1186,11 @@ def guard(e):
     return out
 _STAND={}
 try:
-    _sf=sorted(_glb.glob(f"{L}/yahoo/wk{NOW}/standings_*.txt"))
+    _lid={"DKI":"269381","DKII":"1519795","DKIII":"1507991","DKIV":"864215"}[LGK]
+    # Dec 15: skip standings reads with no rows for this league (playoff weeks read "<league>#NONE")
+    _sf=[f for f in sorted(_glb.glob(f"{L}/yahoo/wk*/standings_*.txt"),key=lambda q:(int(re.search(r"wk(\d+)",q).group(1)),q))
+         if any(l.startswith(_lid+"#") and "^" in l for l in open(f))]
     if _sf:
-        _lid={"DKI":"269381","DKII":"1519795","DKIII":"1507991","DKIV":"864215"}[LGK]
         for _ln in open(_sf[-1]):
             if not _ln.startswith(_lid+"#"): continue
             for _row in _ln.split("#",1)[1].strip().split("|"):

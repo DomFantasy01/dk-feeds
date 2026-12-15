@@ -129,9 +129,21 @@ if WF:
 stamp('yahoo_all_teams', WF, 26, rows=len(YWIN), need=48, note='every team in all four leagues: Yahoo win %, record')
 # standings: league rank, division rank, points for
 STAND = {}
+# Dec 15: in the playoffs Yahoo's league home page has no standings table, so the 3:26 AM read wrote "<league>#NONE" for all four
+# and the empty table crashed the build. A league with no rows now takes its rows from the newest standings read that has them
+# (this week's, else an earlier week's - the regular season's final table).
+def _stand_lines():
+    have = {}
+    fs = sorted(glob.glob(ROOT + 'yahoo/wk*/standings_*.txt'), key=lambda q: (int(re.search(r'wk(\d+)', q).group(1)), file_time(q) or dt.datetime.fromtimestamp(os.path.getmtime(q), PT)))
+    if SF and SF in fs: fs.remove(SF); fs.append(SF)
+    for f in reversed(fs):
+        for line in open(f):
+            if line.startswith('#') or '#' not in line or '^' not in line: continue
+            lg = line.split('#', 1)[0]
+            if lg not in have: have[lg] = line
+    return list(have.values())
 if SF:
-    for line in open(SF):
-        if line.startswith('#') or '#' not in line: continue
+    for line in _stand_lines():
         lg, rest = line.rstrip('\n').split('#', 1); div = None; pos_in_div = 0; tbl = []
         for it in rest.split('|'):
             f = it.split('^')
@@ -140,6 +152,7 @@ if SF:
             nd = lg == '864215'
             tbl.append(dict(rank=int(re.sub(r'\D', '', f[0]) or 0), clinched=f[0].strip().startswith('*'), team=f[1], rec=f[2], div=div, div_rank=pos_in_div if div else None,
                             pf=float(f[3] if nd else f[4]), pa=float(f[4] if nd else f[5])))
+        if not tbl: continue
         tb = pd.DataFrame(tbl); tb['pf_rank'] = tb.pf.rank(ascending=False, method='min').astype(int)
         STAND[lg] = tb
 stamp('yahoo_standings', SF, 30, rows=sum(len(v) for v in STAND.values()), need=48, note='rank, division rank, points for')

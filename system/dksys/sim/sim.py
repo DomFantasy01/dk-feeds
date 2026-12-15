@@ -157,7 +157,8 @@ def latest_pull(need=None):
     # had no standings and every team read 0-0. With `need`, take the newest pull that actually has that file.
     for f in reversed(sorted(glob.glob(f"{REPO}/yahoo_drop/_inbox/pull_*.json"))):
         d = json.load(open(f))
-        if need is None or any(need in k for k in d.get("files", {})): return d
+        # Dec 15: a playoff-week standings read is "<league>#NONE" with no rows - it does not count as having standings
+        if need is None or any(need in k and "^" in v for k, v in d.get("files", {}).items()): return d
     return None
 
 def standings(lid, names):
