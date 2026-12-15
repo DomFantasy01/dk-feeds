@@ -1,5 +1,5 @@
 {
- "run": "Mon Dec 14, 8:02 PM PT",
+ "run": "Mon Dec 14, 8:19 PM PT",
  "sims": 10000,
  "noise": {
   "QB": {
@@ -26,119 +26,37 @@
  "leagues": {
   "DKI": {
    "league": "DK I",
-   "week": 14,
+   "week": 15,
    "standings_read": "Sun Dec 13 8:52 PM PT",
-   "week_win": 0.1185,
-   "playoff": 0.1185,
-   "wins": 7.1185,
+   "week_win": NaN,
+   "playoff": 0.0,
+   "wins": 7.0,
    "first": 0.0,
-   "opp": "Kraft Beer & TDs",
+   "opp": null,
    "scores": {
     "me": [
-     154.56233515707214,
-     158.1717622589555,
-     162.75407999455805
+     0,
+     0,
+     0
     ],
     "opp": [
-     158.83678542031,
-     164.5930730842391,
-     170.98471405620955
+     0,
+     0,
+     0
     ]
    },
-   "weeks": {
-    "14": 0.1185
-   },
+   "weeks": {},
    "swaps": [],
    "tests": [
-    {
-     "add": "CAR defense",
-     "pos": "DEF",
-     "nfl": "CAR",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
-     "playoff": 0.1162,
-     "d_playoff": -0.0022999999999999965,
-     "d_week": -0.0022999999999999965
-    },
-    {
-     "add": "Anthony Richardson",
-     "pos": "QB",
-     "nfl": "IND",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
-    },
     {
      "add": "Shedeur Sanders",
      "pos": "QB",
      "nfl": "CLE",
      "acq": "Waivers, clears Dec 16",
      "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
-    },
-    {
-     "add": "Justin Herbert",
-     "pos": "QB",
-     "nfl": "LAC",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
-    },
-    {
-     "add": "Jacoby Brissett",
-     "pos": "QB",
-     "nfl": "BAL",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
-    },
-    {
-     "add": "Sam Darnold",
-     "pos": "QB",
-     "nfl": "SEA",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
-    },
-    {
-     "add": "Spencer Rattler",
-     "pos": "QB",
-     "nfl": "NO",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
-    },
-    {
-     "add": "Geno Smith",
-     "pos": "QB",
-     "nfl": "NYJ",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
-    },
-    {
-     "add": "Matthew Stafford",
-     "pos": "QB",
-     "nfl": "LA",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
     },
     {
      "add": "J.J. McCarthy",
@@ -146,9 +64,89 @@
      "nfl": "NYG",
      "acq": "Waivers, clears Dec 16",
      "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Anthony Richardson",
+     "pos": "QB",
+     "nfl": "IND",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jayden Daniels",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Jacoby Brissett",
+     "pos": "QB",
+     "nfl": "BAL",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jayden Daniels",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Geno Smith",
+     "pos": "QB",
+     "nfl": "NYJ",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jayden Daniels",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Spencer Rattler",
+     "pos": "QB",
+     "nfl": "NO",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jayden Daniels",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Malik Willis",
+     "pos": "QB",
+     "nfl": "MIA",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jayden Daniels",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Sam Darnold",
+     "pos": "QB",
+     "nfl": "SEA",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jayden Daniels",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Justin Herbert",
+     "pos": "QB",
+     "nfl": "LAC",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jayden Daniels",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Matthew Stafford",
+     "pos": "QB",
+     "nfl": "LA",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jayden Daniels",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
     },
     {
      "add": "Mason Rudolph",
@@ -156,19 +154,19 @@
      "nfl": "PIT",
      "acq": "Waivers, clears Dec 16",
      "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
     },
     {
-     "add": "Andy Dalton",
+     "add": "Kedon Slovis",
      "pos": "QB",
-     "nfl": "ATL",
+     "nfl": "ARI",
      "acq": "Waivers, clears Dec 16",
      "drop": "Jayden Daniels",
-     "playoff": 0.1134,
-     "d_playoff": -0.005099999999999993,
-     "d_week": -0.005099999999999993
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
     }
    ],
    "set_lineup_win": null,
@@ -176,67 +174,61 @@
     {
      "name": "JD",
      "playoff": 1.0,
-     "wins": 9.0,
+     "wins": 8.0,
      "first": 0.0
     },
     {
      "name": "DIKFORE",
      "playoff": 1.0,
-     "wins": 10.7721,
+     "wins": 10.0,
      "first": 1.0
+    },
+    {
+     "name": "World Of Pain",
+     "playoff": 1.0,
+     "wins": 7.0,
+     "first": 0.0
     },
     {
      "name": "Punching Bag",
      "playoff": 1.0,
-     "wins": 9.0,
+     "wins": 8.0,
+     "first": 0.0
+    },
+    {
+     "name": "Mr. Rodgers\u2019 Neighborhood",
+     "playoff": 1.0,
+     "wins": 7.0,
      "first": 0.0
     },
     {
      "name": "Remember the Tutens",
      "playoff": 1.0,
-     "wins": 9.4437,
-     "first": 0.0
-    },
-    {
-     "name": "Mr. Rodgers\u2019 Neighborhood",
-     "playoff": 0.9256,
-     "wins": 7.0,
-     "first": 0.0
-    },
-    {
-     "name": "World Of Pain",
-     "playoff": 0.5563,
-     "wins": 7.5563,
-     "first": 0.0
-    },
-    {
-     "name": "Kraft Beer & TDs",
-     "playoff": 0.3996,
-     "wins": 6.8815,
+     "wins": 9.0,
      "first": 0.0
     },
     {
      "name": "Dark Knight I",
-     "playoff": 0.1185,
-     "wins": 7.1185,
+     "playoff": 0.0,
+     "wins": 7.0,
      "first": 0.0
     },
     {
      "name": "Rolling With Romo",
      "playoff": 0.0,
-     "wins": 5.2279,
+     "wins": 5.0,
      "first": 0.0
     },
     {
      "name": "Raider nation",
      "playoff": 0.0,
-     "wins": 1.0488,
+     "wins": 1.0,
      "first": 0.0
     },
     {
      "name": "Coin Toss Mike",
      "playoff": 0.0,
-     "wins": 6.9512,
+     "wins": 6.0,
      "first": 0.0
     },
     {
@@ -244,33 +236,37 @@
      "playoff": 0.0,
      "wins": 4.0,
      "first": 0.0
+    },
+    {
+     "name": "Kraft Beer & TDs",
+     "playoff": 0.0,
+     "wins": 6.0,
+     "first": 0.0
     }
    ]
   },
   "DKII": {
    "league": "DK II",
-   "week": 14,
+   "week": 15,
    "standings_read": "Sun Dec 13 8:52 PM PT",
-   "week_win": 1.0,
+   "week_win": NaN,
    "playoff": 0.0,
-   "wins": 6.0,
+   "wins": 5.0,
    "first": 0.0,
-   "opp": "Rated PG-18",
+   "opp": null,
    "scores": {
     "me": [
-     192.57293844824548,
-     195.75122710362166,
-     198.8901041953298
+     0,
+     0,
+     0
     ],
     "opp": [
-     164.19903477792423,
-     169.61158471539682,
-     175.69885196664202
+     0,
+     0,
+     0
     ]
    },
-   "weeks": {
-    "14": 1.0
-   },
+   "weeks": {},
    "swaps": [],
    "tests": [
     {
@@ -278,120 +274,120 @@
      "pos": "QB",
      "nfl": "BAL",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Sam Darnold",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Andy Dalton",
+     "add": "Malik Willis",
      "pos": "QB",
-     "nfl": "ATL",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Sam Darnold",
-     "playoff": 0.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Jaylen Wright",
-     "pos": "RB",
      "nfl": "MIA",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Emmett Johnson",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Evan McPherson",
-     "pos": "K",
-     "nfl": "CIN",
+     "add": "Tyler Shough",
+     "pos": "QB",
+     "nfl": "NO",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Justin Tucker",
-     "pos": "K",
-     "nfl": "KC",
+     "add": "Kedon Slovis",
+     "pos": "QB",
+     "nfl": "ARI",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Jason Myers",
-     "pos": "K",
-     "nfl": "SEA",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
-     "playoff": 0.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "CLE defense",
-     "pos": "DEF",
+     "add": "Raheim Sanders",
+     "pos": "RB",
      "nfl": "CLE",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
+     "drop": "Travis Etienne Jr.",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
+    },
+    {
+     "add": "Harrison Wallace III",
+     "pos": "WR",
+     "nfl": "ARI",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Ja'Marr Chase",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Malachi Fields",
+     "pos": "WR",
+     "nfl": "NYG",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Ja'Marr Chase",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Mike Washington Jr.",
+     "pos": "RB",
+     "nfl": "LV",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Travis Etienne Jr.",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Audric Estime",
+     "pos": "RB",
+     "nfl": "NO",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Travis Etienne Jr.",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Ted Hurst III",
+     "pos": "WR",
+     "nfl": "TB",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Ja'Marr Chase",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
     },
     {
      "add": "Jason Sanders",
      "pos": "K",
      "nfl": "NYJ",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Eddy Pineiro",
-     "pos": "K",
-     "nfl": "SF",
+     "add": "AJ Barner",
+     "pos": "TE",
+     "nfl": "SEA",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
+     "drop": "Travis Kelce",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Ryan Fitzgerald",
-     "pos": "K",
-     "nfl": "CAR",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
-     "playoff": 0.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Kyle McCord",
-     "pos": "QB",
-     "nfl": "MIA",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Sam Darnold",
-     "playoff": 0.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Riley Patterson",
-     "pos": "K",
-     "nfl": "BAL",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
-     "playoff": 0.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     }
    ],
    "set_lineup_win": null,
@@ -399,13 +395,13 @@
     {
      "name": "Daejon Love",
      "playoff": 1.0,
-     "wins": 12.0,
+     "wins": 11.0,
      "first": 1.0
     },
     {
      "name": "Diddys Booty Butter",
      "playoff": 1.0,
-     "wins": 9.0,
+     "wins": 8.0,
      "first": 0.0
     },
     {
@@ -415,21 +411,21 @@
      "first": 0.0
     },
     {
-     "name": "How \u2018Bout Them Points",
-     "playoff": 1.0,
-     "wins": 8.0,
-     "first": 0.0
-    },
-    {
      "name": "Trophy Hunter \ud83c\udfc6",
      "playoff": 1.0,
-     "wins": 11.0,
+     "wins": 10.0,
      "first": 0.0
     },
     {
      "name": "RAIDER FAN \u2620\ufe0f",
      "playoff": 1.0,
-     "wins": 9.0,
+     "wins": 8.0,
+     "first": 0.0
+    },
+    {
+     "name": "Rated PG-18",
+     "playoff": 1.0,
+     "wins": 7.0,
      "first": 0.0
     },
     {
@@ -439,21 +435,21 @@
      "first": 0.0
     },
     {
+     "name": "How \u2018Bout Them Points",
+     "playoff": 0.0,
+     "wins": 7.0,
+     "first": 0.0
+    },
+    {
      "name": "Dark Knight II",
      "playoff": 0.0,
-     "wins": 6.0,
+     "wins": 5.0,
      "first": 0.0
     },
     {
      "name": "Rams house",
      "playoff": 0.0,
      "wins": 1.0,
-     "first": 0.0
-    },
-    {
-     "name": "Rated PG-18",
-     "playoff": 0.0,
-     "wins": 7.0,
      "first": 0.0
     },
     {
@@ -472,28 +468,26 @@
   },
   "DKIII": {
    "league": "DK III",
-   "week": 14,
+   "week": 15,
    "standings_read": "Sun Dec 13 8:52 PM PT",
-   "week_win": 0.0,
+   "week_win": NaN,
    "playoff": 0.0,
    "wins": 6.0,
    "first": 0.0,
-   "opp": "Dawg Pound Eric",
+   "opp": null,
    "scores": {
     "me": [
-     110.61,
-     110.61,
-     110.61
+     0,
+     0,
+     0
     ],
     "opp": [
-     163.04,
-     163.04,
-     163.04
+     0,
+     0,
+     0
     ]
    },
-   "weeks": {
-    "14": 0.0
-   },
+   "weeks": {},
    "swaps": [],
    "tests": [
     {
@@ -501,100 +495,80 @@
      "pos": "QB",
      "nfl": "CLE",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Fernando Mendoza",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
      "add": "Jacoby Brissett",
      "pos": "QB",
      "nfl": "BAL",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Fernando Mendoza",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Spencer Rattler",
-     "pos": "QB",
-     "nfl": "NO",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Fernando Mendoza",
-     "playoff": 0.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
      "add": "Geno Smith",
      "pos": "QB",
      "nfl": "NYJ",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Fernando Mendoza",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
+    },
+    {
+     "add": "Spencer Rattler",
+     "pos": "QB",
+     "nfl": "NO",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jayden Daniels",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
     },
     {
      "add": "Tommy DeVito",
      "pos": "QB",
      "nfl": "NE",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Fernando Mendoza",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
      "add": "Mason Rudolph",
      "pos": "QB",
      "nfl": "PIT",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Fernando Mendoza",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Andy Dalton",
+     "add": "Tyler Shough",
      "pos": "QB",
-     "nfl": "ATL",
+     "nfl": "NO",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Fernando Mendoza",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "PHI defense",
-     "pos": "DEF",
-     "nfl": "PHI",
+     "add": "Kedon Slovis",
+     "pos": "QB",
+     "nfl": "ARI",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
+     "drop": "Jayden Daniels",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "ATL defense",
-     "pos": "DEF",
-     "nfl": "ATL",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
-     "playoff": 0.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "BAL defense",
-     "pos": "DEF",
-     "nfl": "BAL",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Buccaneers",
-     "playoff": 0.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
      "add": "Brenton Strange",
@@ -604,17 +578,37 @@
      "drop": "T.J. Hockenson",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Kyle McCord",
-     "pos": "QB",
-     "nfl": "MIA",
+     "add": "Harrison Wallace III",
+     "pos": "WR",
+     "nfl": "ARI",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Fernando Mendoza",
+     "drop": "Jaylen Waddle",
      "playoff": 0.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
+    },
+    {
+     "add": "Ted Hurst III",
+     "pos": "WR",
+     "nfl": "TB",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jaylen Waddle",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Kaytron Allen",
+     "pos": "RB",
+     "nfl": "MIA",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jonah Coleman",
+     "playoff": 0.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
     }
    ],
    "set_lineup_win": null,
@@ -622,13 +616,13 @@
     {
      "name": "The Deer Hunter Part Deux",
      "playoff": 1.0,
-     "wins": 11.0,
+     "wins": 10.0,
      "first": 1.0
     },
     {
      "name": "Rushin Roulette \ud83c\udfc8",
      "playoff": 1.0,
-     "wins": 8.0,
+     "wins": 7.0,
      "first": 0.0
     },
     {
@@ -640,7 +634,7 @@
     {
      "name": "Derek\u2019s Better Half",
      "playoff": 1.0,
-     "wins": 9.5462,
+     "wins": 9.0,
      "first": 0.0
     },
     {
@@ -650,21 +644,15 @@
      "first": 0.0
     },
     {
-     "name": "Dawg Pound Eric",
-     "playoff": 0.5462,
+     "name": "Mrs. Bobo",
+     "playoff": 1.0,
      "wins": 7.0,
-     "first": 0.0
-    },
-    {
-     "name": "Maly\u2019s Better Half",
-     "playoff": 0.4538,
-     "wins": 6.4538,
      "first": 0.0
     },
     {
      "name": "Benchdad's Beach",
      "playoff": 0.0,
-     "wins": 4.0,
+     "wins": 3.0,
      "first": 0.0
     },
     {
@@ -674,9 +662,21 @@
      "first": 0.0
     },
     {
+     "name": "Maly\u2019s Better Half",
+     "playoff": 0.0,
+     "wins": 6.0,
+     "first": 0.0
+    },
+    {
      "name": "Bad and Bougie 2.0",
      "playoff": 0.0,
-     "wins": 7.0,
+     "wins": 6.0,
+     "first": 0.0
+    },
+    {
+     "name": "Dawg Pound Eric",
+     "playoff": 0.0,
+     "wins": 6.0,
      "first": 0.0
     },
     {
@@ -688,7 +688,7 @@
     {
      "name": "Beachmom's Bench",
      "playoff": 0.0,
-     "wins": 6.0,
+     "wins": 5.0,
      "first": 0.0
     },
     {
@@ -696,160 +696,152 @@
      "playoff": 0.0,
      "wins": 6.0,
      "first": 0.0
-    },
-    {
-     "name": "Mrs. Bobo",
-     "playoff": 0.0,
-     "wins": 7.0,
-     "first": 0.0
     }
    ]
   },
   "DKIV": {
    "league": "DK IV",
-   "week": 14,
+   "week": 15,
    "standings_read": "Sun Dec 13 8:52 PM PT",
-   "week_win": 0.0038,
+   "week_win": NaN,
    "playoff": 1.0,
-   "wins": 16.0038,
+   "wins": 15.0,
    "first": 0.0,
-   "opp": "Mr. Irrelevant",
+   "opp": null,
    "scores": {
     "me": [
-     171.65504306768935,
-     174.8547050691352,
-     178.9890705136646
+     0,
+     0,
+     0
     ],
     "opp": [
-     182.39816206895088,
-     184.5756284381326,
-     186.75068399866635
+     0,
+     0,
+     0
     ]
    },
-   "weeks": {
-    "14": 0.0038
-   },
+   "weeks": {},
    "swaps": [],
    "tests": [
+    {
+     "add": "Malik Willis",
+     "pos": "QB",
+     "nfl": "MIA",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jared Goff",
+     "playoff": 1.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
     {
      "add": "Tommy DeVito",
      "pos": "QB",
      "nfl": "NE",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Dak Prescott",
+     "drop": "Jared Goff",
      "playoff": 1.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Andy Dalton",
+     "add": "Tyler Shough",
      "pos": "QB",
-     "nfl": "ATL",
+     "nfl": "NO",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Dak Prescott",
+     "drop": "Jared Goff",
      "playoff": 1.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
+    },
+    {
+     "add": "Kedon Slovis",
+     "pos": "QB",
+     "nfl": "ARI",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jared Goff",
+     "playoff": 1.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
+    },
+    {
+     "add": "Harrison Wallace III",
+     "pos": "WR",
+     "nfl": "ARI",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Justin Jefferson",
+     "playoff": 1.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
     },
     {
      "add": "RJ Harvey",
      "pos": "RB",
      "nfl": "DEN",
      "acq": "Waivers, clears Dec 16",
-     "drop": "D'Andre Swift",
+     "drop": "Bijan Robinson",
      "playoff": 1.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Kyle McCord",
-     "pos": "QB",
-     "nfl": "MIA",
+     "add": "Ted Hurst III",
+     "pos": "WR",
+     "nfl": "TB",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Dak Prescott",
+     "drop": "Justin Jefferson",
      "playoff": 1.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Wil Lutz",
-     "pos": "K",
-     "nfl": "DEN",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "D'Andre Swift",
-     "playoff": 1.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Spencer Shrader",
-     "pos": "K",
-     "nfl": "IND",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "D'Andre Swift",
-     "playoff": 1.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Justin Tucker",
-     "pos": "K",
-     "nfl": "KC",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "D'Andre Swift",
-     "playoff": 1.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
-    },
-    {
-     "add": "Jason Myers",
-     "pos": "K",
-     "nfl": "SEA",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "D'Andre Swift",
-     "playoff": 1.0,
-     "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
      "add": "Jason Sanders",
      "pos": "K",
      "nfl": "NYJ",
      "acq": "Waivers, clears Dec 16",
-     "drop": "D'Andre Swift",
+     "drop": "Jared Goff",
      "playoff": 1.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Eddy Pineiro",
-     "pos": "K",
-     "nfl": "SF",
+     "add": "Tre Tucker",
+     "pos": "WR",
+     "nfl": "LV",
      "acq": "Waivers, clears Dec 16",
-     "drop": "D'Andre Swift",
+     "drop": "Justin Jefferson",
      "playoff": 1.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Ryan Fitzgerald",
-     "pos": "K",
-     "nfl": "CAR",
+     "add": "Raheim Sanders",
+     "pos": "RB",
+     "nfl": "CLE",
      "acq": "Waivers, clears Dec 16",
-     "drop": "D'Andre Swift",
+     "drop": "Bijan Robinson",
      "playoff": 1.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
     },
     {
-     "add": "Riley Patterson",
-     "pos": "K",
-     "nfl": "BAL",
+     "add": "Xavier Hutchinson",
+     "pos": "WR",
+     "nfl": "HOU",
      "acq": "Waivers, clears Dec 16",
-     "drop": "D'Andre Swift",
+     "drop": "Justin Jefferson",
      "playoff": 1.0,
      "d_playoff": 0.0,
-     "d_week": 0.0
+     "d_week": NaN
+    },
+    {
+     "add": "Germie Bernard",
+     "pos": "WR",
+     "nfl": "PIT",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Justin Jefferson",
+     "playoff": 1.0,
+     "d_playoff": 0.0,
+     "d_week": NaN
     }
    ],
    "set_lineup_win": null,
@@ -858,12 +850,12 @@
      "name": "Brad's Ballers",
      "playoff": 1.0,
      "wins": 17.0,
-     "first": 0.0
+     "first": 1.0
     },
     {
      "name": "Alan's Team",
      "playoff": 1.0,
-     "wins": 15.871,
+     "wins": 14.0,
      "first": 0.0
     },
     {
@@ -875,43 +867,43 @@
     {
      "name": "Dark Knight IV",
      "playoff": 1.0,
-     "wins": 16.0038,
+     "wins": 15.0,
      "first": 0.0
     },
     {
      "name": "Mr. Irrelevant",
      "playoff": 1.0,
-     "wins": 18.9962,
-     "first": 1.0
+     "wins": 17.0,
+     "first": 0.0
     },
     {
      "name": "Dream Killers",
      "playoff": 1.0,
-     "wins": 16.7263,
+     "wins": 16.0,
      "first": 0.0
     },
     {
      "name": "Fly Eagles Fly",
      "playoff": 0.0,
-     "wins": 14.0,
+     "wins": 12.0,
      "first": 0.0
     },
     {
      "name": "Lin's Team \ud83c\udfc8",
      "playoff": 0.0,
-     "wins": 8.129,
+     "wins": 7.0,
      "first": 0.0
     },
     {
      "name": "Bad and Boujee",
      "playoff": 0.0,
-     "wins": 6.0,
+     "wins": 5.0,
      "first": 0.0
     },
     {
      "name": "Killer Ko-Gees",
      "playoff": 0.0,
-     "wins": 11.2737,
+     "wins": 11.0,
      "first": 0.0
     }
    ]
