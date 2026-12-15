@@ -1,7 +1,8 @@
 {
  "week": 14,
- "built_pt": "Mon Dec 14 2026 09:33 PM PT",
+ "built_pt": "Tue Dec 15 2026 12:15 AM PT",
  "alarms": [
+  "yahoo_all_teams: STALE - 27.4 h old (limit 26 h)",
   "koerner: STALE - FantasyLabs read unknown (None h old, limit 36 h)"
  ],
  "lineup": [],
@@ -10,7 +11,7 @@
   "nfl_schedule": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/games.csv",
-   "pulled_pt": "Mon Dec 14 09:33 PM PT",
+   "pulled_pt": "Tue Dec 15 12:15 AM PT",
    "age_h": 0.0,
    "rows": 15,
    "need": 15,
@@ -18,18 +19,18 @@
   },
   "yahoo_matchups": {
    "status": "OK",
-   "path": "/home/claude/dksys/data/latest/yahoo/wk14/dom_matchups_api.txt",
-   "pulled_pt": "Mon Dec 14 09:33 PM PT",
-   "age_h": 0.0,
+   "path": "/home/claude/dksys/data/latest/yahoo/wk14/dom_matchups_mon2126.txt",
+   "pulled_pt": "Mon Dec 14 09:26 PM PT",
+   "age_h": 2.8,
    "rows": 41,
    "need": 41,
    "note": "Dom's four matchup pages, both sides, Yahoo proj + points"
   },
   "yahoo_all_teams": {
-   "status": "OK",
-   "path": "/home/claude/dksys/data/latest/yahoo/wk14/league_windows_api.txt",
-   "pulled_pt": "Mon Dec 14 09:33 PM PT",
-   "age_h": 0.0,
+   "status": "STALE",
+   "path": "/home/claude/dksys/data/latest/yahoo/wk14/league_windows_sun2052.txt",
+   "pulled_pt": "Sun Dec 13 08:52 PM PT",
+   "age_h": 27.4,
    "rows": 48,
    "need": 48,
    "note": "every team in all four leagues: Yahoo win %, record"
@@ -38,7 +39,7 @@
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk14/standings_sun2052.txt",
    "pulled_pt": "Sun Dec 13 08:52 PM PT",
-   "age_h": 24.7,
+   "age_h": 27.4,
    "rows": 48,
    "need": 48,
    "note": "rank, division rank, points for"
@@ -46,17 +47,17 @@
   "gotham": {
    "status": "OK",
    "path": "/home/claude/dksys/engine/gotham_status.json",
-   "pulled_pt": "Mon Dec 14 09:33 PM PT",
+   "pulled_pt": "Tue Dec 15 12:15 AM PT",
    "age_h": 0.0,
    "rows": 14,
    "need": 14,
-   "note": "Gotham run Mon Dec 14 2026 09:33 PM PT for week 14"
+   "note": "Gotham run Tue Dec 15 2026 12:15 AM PT for week 14"
   },
   "ratcliffe": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/ftn_scored.csv",
    "pulled_pt": "Mon Dec 14 2026 7:40 PM PT",
-   "age_h": 1.9,
+   "age_h": 4.6,
    "rows": 2258,
    "note": "Jeff Ratcliffe (FTN), scored in each league's rules"
   },
@@ -80,25 +81,25 @@
    "status": "OK",
    "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper/wk14_2026-12-15T0251Z.csv",
    "pulled_pt": "Mon Dec 14 06:51 PM PT",
-   "age_h": 2.7,
+   "age_h": 5.4,
    "rows": 3117,
    "need": 400,
-   "note": "GitHub job checked 0.7 h ago (unchanged 3117 rows)"
+   "note": "GitHub job checked 0.5 h ago ()"
   },
   "sleeper_kdef": {
    "status": "OK",
    "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper_kdef/wk14_2026-12-15T0148Z.csv",
    "pulled_pt": "Mon Dec 14 05:48 PM PT",
-   "age_h": 3.8,
+   "age_h": 6.5,
    "rows": 187,
    "need": 60,
-   "note": "GitHub job checked 0.7 h ago (unchanged 187 rows)"
+   "note": "GitHub job checked 0.5 h ago ()"
   },
   "yahoo_rosters": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk14/dom_rosters.json",
-   "pulled_pt": "Mon Dec 14 09:33 PM PT",
-   "age_h": 0.0,
+   "pulled_pt": "Sun Dec 13 08:52 PM PT",
+   "age_h": 27.4,
    "rows": 65,
    "need": null,
    "note": "Dom's four rosters"
