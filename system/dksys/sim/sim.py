@@ -200,6 +200,15 @@ def load_league(lgk):
     # for every man he projects. Only a man he doesn't list takes the meter's Gotham/Yahoo average (Sleeper is off).
     now = int(S["now"]); me = str(S["me"]); used = 0
     mf = next((f for f in (os.path.join(os.environ.get("DK_METER", ""), f"meter_wk{now}.json"), f"{REPO}/dispatch_out/meter_wk{now}.json") if f and os.path.exists(f)), None)
+    # Dec 15 (playoffs): the schedule file stops at Week 14, so a playoff week had no game for Dom and every number came out NaN.
+    # Dom's playoff opponent comes from the live matchup read (the meter's "opp" name) and is added as this week's only game.
+    if mf and not any(me in g for g in sched.get(now, [])):
+        try:
+            _on = (json.load(open(mf))["leagues"].get(LAB[lgk]) or {}).get("opp")
+            _inv = {v.replace("’", "'"): k for k, v in names.items()}
+            _oid = _inv.get((_on or "").replace("’", "'"))
+            if _oid: sched[now] = [(me, str(_oid))]
+        except Exception: pass
     if mf:
         M = json.load(open(mf))["leagues"].get(LAB[lgk])
         opp = next((b if a == me else a for a, b in sched.get(now, []) if me in (a, b)), None)
@@ -276,7 +285,7 @@ def season(L, noise, n=N, seed=7, rosters=None, lineups_override=None):
     W = {t: np.full(n, L["rec"].get(t, {}).get("w", 0), float) for t in teams}
     PF = {t: np.full(n, L["rec"].get(t, {}).get("pf", 0.0)) for t in teams}
     out = dict(week_win={}, week_scores={}, lineups={})
-    for wk in range(now, REG_LAST + 1):
+    for wk in range(now, max(REG_LAST, now) + 1):   # Dec 15: a playoff week is played too (Dom's game only)
         tf = {k: v for k, v in zip(nfl_teams, rng.standard_normal((len(nfl_teams), n)))}
         score = {}
         for t in teams:
@@ -374,13 +383,16 @@ def main():
     stamp = f"{now_pt:%a %b} {now_pt.day}, {now_pt.hour % 12 or 12}:{now_pt:%M} {'AM' if now_pt.hour < 12 else 'PM'} PT"
     J = dict(run=stamp, sims=N, noise={p: dict(a=round(a, 2), b=round(b, 3), n=noise.n[p]) for p, (a, b) in noise.fit.items()}, leagues={})
     T = [f"THE SIMULATOR - {stamp} - {N:,} seasons per league, best lineups for everyone, misses drawn from {sum(noise.n.values())} graded projections"]
-    for lgk in LG:
+    try: _ACT = {x.replace(" ", "") for x in json.load(open(f"{REPO}/config/active_leagues.json"))["active"]}   # Dec 15 (Dom): only leagues still playing
+    except Exception: _ACT = set(LG)
+    for lgk in [k for k in LG if k in _ACT]:
         try: L = load_league(lgk)
         except Exception as e:
             T.append(f"\n{LAB[lgk]}: NOT RUN - {e}"); continue
         S = L["S"]; me = str(S["me"]); now = int(S["now"])
         base = season(L, noise)
         mt = base["teams"][me]; ws = base["week_scores"]
+        if now > REG_LAST and any(me in g for g in L["sched"].get(now, [])): mt = dict(mt, playoff=1.0)   # Dec 15: a playoff game means he is in
         wk_win = base["week_win"].get(now, float("nan"))
         p10, p50, p90 = (np.percentile(ws["me"], q) for q in (10, 50, 90)) if ws else (0, 0, 0)
         o10, o50, o90 = (np.percentile(ws["opp"], q) for q in (10, 50, 90)) if ws else (0, 0, 0)
