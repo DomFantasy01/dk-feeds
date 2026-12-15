@@ -265,13 +265,17 @@ if res: row("Checks", "Projection grading", "green" if (res.get("actuals_through
 
 # ---------- 7. the Scout (runs inside every Dispatch build, all four leagues) ----------
 sc_ok = 0
-for lg, lab in (("DKI", "DK I"), ("DKII", "DK II"), ("DKIII", "DK III"), ("DKIV", "DK IV")):
+# Dec 15 (Dom): leagues out of the playoffs are switched off in config/active_leagues.json - the Scout no longer runs them
+try: _ACT = json.load(open(os.path.join(F, "config", "active_leagues.json")))["active"]
+except Exception: _ACT = ["DK I", "DK II", "DK III", "DK IV"]
+_SCL = [(lg, lab) for lg, lab in (("DKI", "DK I"), ("DKII", "DK II"), ("DKIII", "DK III"), ("DKIV", "DK IV")) if lab in _ACT]
+for lg, lab in _SCL:
     b = load(f"dispatch_out/scout_state/scout_board_{lg}.json")
     t = iso(b.get("run")) if b else None
     linked = t and build_t and abs((t - build_t).total_seconds()) <= 1800
     sc_ok += bool(linked)
     if not linked: row("Scout", f"Scout {lab}", "red", "no board from the latest build" if b else "board missing", t)
-row("Scout", "Scout ran in the latest build", "green" if sc_ok == 4 else "red", f"{sc_ok} of 4 leagues", build_t)
+row("Scout", "Scout ran in the latest build", "green" if sc_ok == len(_SCL) else "red", f"{sc_ok} of {len(_SCL)} leagues still playing", build_t)
 ros = text("yahoo_drop/scout/dk1_rosters_live.txt")
 rt = ptstr(ros.splitlines()[0]) if ros else None
 row("Scout", "Scout rosters + waiver lists", "green" if rt and read_t and abs((rt - read_t).total_seconds()) <= 1800 else "yellow",
