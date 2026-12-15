@@ -27,11 +27,26 @@ python3 - "$REPO" "$ROOT" <<'PYIN'
 # the scheduled Yahoo read (Oct 8) commits one bundle per read to yahoo_drop/_inbox/ - unpack them oldest first so the newest wins
 import sys, json, glob, os
 R, ROOT = sys.argv[1], sys.argv[2]; fs = sorted(glob.glob(R + "/yahoo_drop/_inbox/pull_*.json"))
+# Dec 15: in the playoffs Yahoo's league home has no standings table, so a read saves "<league>#NONE". Every reader
+# (meter, Scout, sim, front page, field position) expects rows, so a league with none keeps the rows of the newest
+# earlier read that had them (the final regular-season table - Yahoo freezes it for the playoffs) and says so.
+rows = {}; filled = []
 for f in fs:
     d = json.load(open(f))
     for p, c in d["files"].items():
         if ".." in p or p.startswith("/"): continue
+        if "standings_" in os.path.basename(p):
+            out = []
+            for ln in c.splitlines():
+                if not ln.startswith("#") and "#" in ln:
+                    lid = ln.split("#", 1)[0]
+                    if "^" in ln: rows[lid] = (ln, d.get("read_pt"))
+                    elif lid in rows: ln = rows[lid][0]; filled.append((p, lid, rows[lid][1]))
+                out.append(ln)
+            c = "\n".join(out) + ("\n" if c.endswith("\n") else "")
         o = os.path.join(ROOT, "dksys/data/latest/yahoo", p); os.makedirs(os.path.dirname(o), exist_ok=True); open(o, "w").write(c)
+for p, lid, rd in filled[-8:]:
+    print(f"   standings {p}: league {lid} had no table (playoffs) - kept the rows read {rd}")
 if fs: print("   scheduled Yahoo reads unpacked:", len(fs), "| newest", os.path.basename(fs[-1]), "read", json.load(open(fs[-1])).get("read_pt"))
 PYIN
 echo "== 0c the named experts' rankings (Oct 25, Dom): pulled fresh every build - on game days they update after the inactives"
