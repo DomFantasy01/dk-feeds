@@ -1,3 +1,4 @@
+import re
 # CALLS REPORT CARD (Nov 28 2026, Dom: "two different ranks ... what they're actually posting from a projection standpoint, and the
 # other resources we're checking - other calls that they're making, on how accurate they are"). The expert report card grades
 # point projections; this one grades CALLS - start/sit, sleeper/bust, add/drop, "role growing" - from every source that makes them:
@@ -69,7 +70,13 @@ if CALLS and os.path.exists(CALLS):
 rows = []
 for c in calls:
     call = str(c["call"]).lower().strip(); pos = (c.get("pos") or "").upper(); k = norm(c["who"])
-    made = pd.Timestamp(c.get("made") or c.get("made_at")); made = made.tz_localize("UTC") if made.tzinfo is None else made
+    m0 = c.get("made") or c.get("made_at")
+    try: made = pd.Timestamp(m0)
+    except Exception:
+        mm = re.match(r"\s*(\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2})?)?)", str(m0 or ""))
+        if not mm: continue
+        made = pd.Timestamp(mm.group(1))
+    made = made.tz_localize("UTC") if made.tzinfo is None else made
     team = c.get("team") or next((r.team for (kk, w), r in G.items() if kk == k), None)
     res, wk_txt, pts = "waiting", "", []
     if pos in ("K", "DEF", "DST") or call not in UP | DOWN | UP2 | DOWN2: res = "not graded"
