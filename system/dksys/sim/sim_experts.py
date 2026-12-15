@@ -208,7 +208,7 @@ def season_full(L, noise, rosters, n=N, seed=7):
                 # Dec 4: Yahoo's "points left" no longer overrides the experts (rule 10.2)
                 sc[t] = LV["pts"][t] + left + dev
         return sc
-    for wk in range(now, sim.REG_LAST + 1):
+    for wk in range(now, max(sim.REG_LAST, now) + 1):   # Dec 15: playoff week too
         tf = {k: v for k, v in zip(nfl, rng.standard_normal((len(nfl), n)))}
         sc = scores(wk, tf, wk == now)
         med = np.median(np.vstack([sc[t] for t in teams]), axis=0) if L["cfg"]["median"] else None
@@ -344,7 +344,9 @@ def run_league(lgk, noise, n=N, scan=True, top=None):
 if __name__ == "__main__":
     noise = sim.Noise(f"{REPO}/dispatch_out/scoreboard/graded.csv")
     out = {}
-    for lgk in sys.argv[1:] or ["DKI", "DKII", "DKIII", "DKIV"]:
+    try: _ACT = [x.replace(" ", "") for x in json.load(open(f"{REPO}/config/active_leagues.json"))["active"]]   # Dec 15 (Dom): only leagues still playing
+    except Exception: _ACT = ["DKI", "DKII", "DKIII", "DKIV"]
+    for lgk in sys.argv[1:] or _ACT:
         out[lgk] = run_league(lgk, noise)
     od = f"{REPO}/dispatch_out/sim"; os.makedirs(od, exist_ok=True)
     json.dump(out, open(f"{od}/sim_experts_latest.json", "w"), indent=1, default=str)
