@@ -546,7 +546,15 @@ for _step in (6, 12):
     print(f'size guard: odds history thinned to one per {_step} h (last 48 h kept whole) ->', _size(cur))
 if _size(cur) > CAP: print('SIZE WARNING: live/models still', _size(cur), 'bytes')
 print('live/models size:', _size(cur), 'bytes (cap 262144)')
-json.dump(cur, open(sys.argv[3], 'w'), ensure_ascii=False, separators=(',', ':'))
+# Dec 15: in the playoffs the sim has no regular-season game this week, so its week_win is NaN - not valid JSON, and the
+# Live database refuses the whole document. Any NaN/inf becomes null on the way out.
+def _nonan(o):
+    if isinstance(o, float) and (o != o or o in (float('inf'), float('-inf'))): return None
+    if isinstance(o, dict): return {k: _nonan(v) for k, v in o.items()}
+    if isinstance(o, list): return [_nonan(v) for v in o]
+    return o
+cur = _nonan(cur)
+json.dump(cur, open(sys.argv[3], 'w'), ensure_ascii=False, separators=(',', ':'), allow_nan=False)
 print('synced', {k: len(v) for k, v in pm.items()}, 'built', M['built_pt'], '| health', {k: v for k, v in H.items() if k != 'checked'})
 # ---- ONE YAHOO READER (Oct 13): Live's live/state from the Dispatch's read, when that read is newer
 if len(sys.argv) >= 7:
@@ -579,5 +587,5 @@ if len(sys.argv) >= 7:
             ls['trail_srv'] = sorted(_tr8 + [_e8], key=lambda x: x['t'])[-40:]
             print('trail_srv:', len(ls['trail_srv']), 'reads this week')
         except Exception as _e8x: print('trail_srv skipped:', str(_e8x)[:120])
-        json.dump(ls, open(sys.argv[6], 'w'), ensure_ascii=False)
+        json.dump(_nonan(ls), open(sys.argv[6], 'w'), ensure_ascii=False)
         print(f'STATE WRITE - week {new_w} read {new_t} replaces week {old_w} read {old_t}')
