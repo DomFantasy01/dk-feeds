@@ -96,6 +96,7 @@ c.showPage()
 
 # ---------------------------------------------------------------- a page per league
 for lab, L in R['leagues'].items():
+    if not L.get('opponent'): continue   # Dec 15 2026: out of the playoffs (no opponent this week) - no page; its empty opponent crashed the Radar
     col = LC[lab]; page_bg()
     head(f'{lab} · THE RADAR', f"{L['key']} · opponent this week: {L['opponent']}" + (f" · unread team pages: {', '.join(str(t) for t in L['unread'])}" if L['unread'] else ''), col)
     y = Ht - 96
