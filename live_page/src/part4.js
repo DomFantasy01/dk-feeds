@@ -5,7 +5,10 @@ function xGrade(s2){ try { const nm = {r: "ratcliffe", o: "drroto", d: "draftsha
   const ws = Object.keys(wk).map(Number).sort((a, b) => a - b); if (!ws.length) return null; const w = ws[ws.length - 1]; return {w, miss: wk[String(w)][0], n: wk[String(w)][1]}; } catch (e) { return null; } }
 /* Dark Knight Live - rebuilt Nov 4-5 2026 after the old page was lost. Nov 5: needs-you panel, alert preview + finder, deadline chips, deep links, keys. Source of truth: dk-feeds/live_page/dark_knight_live.html */
 "use strict";
-const KEYS = ["MOST", "WINNERS", "HERS&HIS", "NEXTDOOR"];
+/* Dec 16 1:47 PM (Dom: "Fix DK Live. I'm only playing DK4"): DK1, DK2 and DK3 are out of the playoffs - the page shows DK4 only.
+   KEYS_ALL keeps the four for anything that still needs the full list; the Yahoo read's other leagues are dropped as it arrives. */
+const KEYS_ALL = ["MOST", "WINNERS", "HERS&HIS", "NEXTDOOR"], KEYS = ["NEXTDOOR"];
+try { document.getElementById("meters").classList.toggle("solo", KEYS.length === 1); } catch(_){}
 const DK = {MOST: "DK1", WINNERS: "DK2", "HERS&HIS": "DK3", NEXTDOOR: "DK4"};
 const DKP = {MOST: "DK I", WINNERS: "DK II", "HERS&HIS": "DK III", NEXTDOOR: "DK IV"};          /* printed form, as the alerts carry it */
 const LGN = {MOST: "Most Important", WINNERS: "Winners & Sinners", "HERS&HIS": "Hers His Ver 2.0", NEXTDOOR: "Murrieta NextDoor"};
@@ -151,6 +154,9 @@ function splitFlags(){ const BP = bestPicks(), out = []; if (!Object.keys(BP).le
   return out.sort((x, y) => y.d - x.d); }
 function posOf(L, p){ const s = String(p.pos || "").toUpperCase(); if (["QB", "RB", "WR", "TE", "K", "DEF"].includes(s)) return s;
   const x = ((lgM(L.key).xp || {}).players || {})[p.name]; if (x && x.pos) return String(x.pos).toUpperCase().replace("DST", "DEF");
+  /* Dec 16: the starters list often carries no position for a flex/superflex man (George Pickens, Caleb Williams) - take it from the
+     full roster read (L.box), so he gets his position's two best experts instead of Ratcliffe alone */
+  for (const sd of ["me", "op"]){ const q = ((L.box || {})[sd] || []).find(r => norm(r.name) === norm(p.name)); if (q && q.pos){ const z = String(q.pos).toUpperCase().replace("DST", "DEF"); if (["QB", "RB", "WR", "TE", "K", "DEF"].includes(z)) return z; } }
   const sl = String(p.slot || "").toUpperCase(); return ["QB", "RB", "WR", "TE", "K", "DEF"].includes(sl) ? sl : ""; }
 /* Dec 5 (Dom): the Best Experts number for every man on both sides, as one model row (index 7 = SRCI.x) - shared by bestModel and the battle chart */
 function bestPm(L){ const pm = (M && M.pm && M.pm[L.key]) || {}, PO = (M && M.pmown && M.pmown[L.key]) || {}, BP = bestPicks();
@@ -208,7 +214,9 @@ function sideList(L, side){ const base = side === "me" ? L.players : L.oppPlayer
   for (const [o, inn, v, tm, pos] of sw){ if (tm && teamKo(tm) && Date.now() >= teamKo(tm)) continue;
     const nu = {name: inn, tm: tm || "", pos: pos || "", slot: "", proj: v, actual: null, when: "", status: "", best: true};
     const i = out.findIndex(p => norm(p.name) === norm(o));
-    if (i >= 0){ const p = out[i]; if (isDone(p) || isLive(p) || (teamKo(p.tm) && Date.now() >= teamKo(p.tm))) continue; out[i] = Object.assign(nu, {slot: p.slot}); }
+    /* Dec 16 (Dom: "the numbers need to be checked"): an EMPTY seat is always filled by the best bench man - an "(Empty)" row reads as
+       a finished Bye, so the old guard skipped it and Arnold's kicker seat (Shrader on his bench) counted as 0 */
+    if (i >= 0){ const p = out[i]; if (!/^\(Empty/i.test(p.name || "") && (isDone(p) || isLive(p) || (teamKo(p.tm) && Date.now() >= teamKo(p.tm)))) continue; out[i] = Object.assign(nu, {slot: p.slot}); }
     else if (/^\(Empty/i.test(o) || !o) out.push(nu); }
   return out; }
 function liveModel(L, src, pmo){
@@ -1139,7 +1147,7 @@ function meters(){
           const pg = Math.round(F.me - F.op), pz = Math.abs(pg) < 3 ? "mid" : pg > 0 ? "win" : "lose", sg = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v);
           if (goNow && !done) return `<div title="${esc(tip + ` · projected final (Best Experts + weather): ${f1(F.me)} to ${f1(F.op)}`)}"><span>PROJ EDGE</span><b class="z-${pz}">${sg(pg)}</b></div>`;
           return `<div title="${esc(tip)}"><span>${done ? "FINAL" : "PROJ EDGE"}</span><b class="z-${mz}">${sg(mt)}</b></div>`; })()}
-          <div title="${BS ? `Playoff odds for the season - Best Experts simulator (top two graded experts by position, averaged)${BS.ratcliffe != null ? ` · Ratcliffe alone ${pcs(BS.ratcliffe)}` : ""}${BS.title != null ? ` · title ${pcs(BS.title)}` : ""}` : "Playoff odds for the season (championship simulator)"}"><span>PLAYOFFS</span><b class="z-${PZ}">${pcs(po)}</b></div>${(() => { /* Nov 25 (Dom: "move all three things in that one box"): FAAB/waiver is now the third cell. Nov 11 3 PM (Dom): FAAB left on the front page; DK IV has no FAAB - it runs on waiver order */
+          ${S && +S.week >= 15 && BS && BS.title != null ? `<div title="${esc(`In the playoffs: chance to win the title - Best Experts simulator${BS.final != null ? ` · reach the final ${pcs(BS.final)}` : ""}`)}"><span>TITLE</span><b>${pcs(BS.title)}</b></div>` : `<div title="${BS ? `Playoff odds for the season - Best Experts simulator (top two graded experts by position, averaged)${BS.ratcliffe != null ? ` · Ratcliffe alone ${pcs(BS.ratcliffe)}` : ""}${BS.title != null ? ` · title ${pcs(BS.title)}` : ""}` : "Playoff odds for the season (championship simulator)"}"><span>PLAYOFFS</span><b class="z-${PZ}">${pcs(po)}</b></div>`}${(() => { /* Nov 25 (Dom: "move all three things in that one box"): FAAB/waiver is now the third cell. Nov 11 3 PM (Dom): FAAB left on the front page; DK IV has no FAAB - it runs on waiver order */
           const wb = m.wire; if (!wb) return ""; const at = wb.read ? " · Yahoo read " + esc(wb.read) : "";
           return wb.faab !== null && wb.faab !== undefined
             ? `<div class="sgfa" title="FAAB budget left${wb.wp ? " · waiver order #" + wb.wp + " of " + wb.n : ""}${at}"><span>FAAB</span><b>$${wb.faab}</b></div>`
@@ -1236,6 +1244,7 @@ function brNext(){ const now = Date.now(), runs = [];
   return new Date(n).toLocaleString("en-US", {weekday: "short", hour: "numeric", minute: "2-digit", timeZone: "America/Los_Angeles"}); }
 function byeRaceCard(){
   const b = BR; if (!b || !b.rows) return "";
+  if (S && +S.week >= 15) return "";   /* Dec 16: the playoffs are on (Week 15+) - the bye race is settled, so the panel is gone */
   const pc = (v) => v === null || v === undefined || isNaN(v) ? "-" : Math.round(+v * 100) + "%";
   const stc = {WIN: "#3DDC84", LOSS: "#FF4D57", PLAYING: "#F7B32B"};
   const rows = b.rows.map(r => { const st = (r.status || "NOT STARTED").toUpperCase(), good = r.good === undefined ? null : r.good;
@@ -2644,7 +2653,7 @@ setInterval(() => { renderStatus(); if (!S) return;
   watch("live/health", v => { H = v || null; renderStatus(); renderHealth(); });
   watch("live/alerts", v => { A = v || null; renderStatus(); if (S) renderAll(); });
   watch("live/models", v => { if (v){ M = v; if (S){ renderAll(); trailAdd(); } } });
-  watch("live/state", v => { if (v && v.leagues){ clearTimeout(tm); S = v; renderAll(); if (M) trailAdd();
+  watch("live/state", v => { if (v && v.leagues){ clearTimeout(tm); S = Object.assign({}, v, {leagues: v.leagues.filter(L => KEYS.includes(L.key))}); renderAll(); if (M) trailAdd();
     if (!HASHED){ HASHED = true; const h = location.hash.slice(1); if (/^dk[1-4]$/.test(h)) setTimeout(() => document.getElementById(h)?.scrollIntoView({block: "start"}), 60); } } });
 })();
 

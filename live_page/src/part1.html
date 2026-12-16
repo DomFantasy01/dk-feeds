@@ -2491,4 +2491,15 @@ html.settled *:not(#_c),html.settled *:not(#_c)::before,html.settled *:not(#_c):
 @keyframes qsheen{0%,70%{opacity:0;transform:skewX(-20deg) translateX(0)}75%{opacity:.18}100%{opacity:0;transform:skewX(-20deg) translateX(560px)}}
 @keyframes qfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 html.calm .qpall *{animation:none !important}
+
+/* Dec 16 (Dom: "I'm only playing DK4"): one league - the scoreboard and the win probability sit side by side, each tile full width of its box */
+#meters.solo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:10px;align-items:stretch}
+#meters.solo > .msec{grid-column:1 / -1;margin-top:14px}
+#meters.solo > #msScore,#meters.solo > #msWin{grid-column:auto}
+#meters.solo .mgrid,#meters.solo .mgrid.g-b{grid-template-columns:minmax(0,1fr) !important}
+#meters.solo .mx .bdl,#meters.solo .mx svg.bdl{max-width:190px}
+@media (max-width:520px){#meters.solo{grid-template-columns:minmax(0,1fr)}}
+
+/* Dec 16: PROJ / LEFT under the score dial overlapped ("160·160LEFT") - smaller type so both fit */
+html body .sgauge .gpj{font-size:9px !important}
 </style>
