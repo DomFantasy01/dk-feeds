@@ -11,6 +11,12 @@ import numpy as np, pandas as pd
 from zoneinfo import ZoneInfo
 REPO, STATS, GAMES = sys.argv[1], sys.argv[2], sys.argv[3]
 FIRST, TOP = 8, 250
+# Dec 15 2026 (Dom): grade on the LAST THREE completed weeks only (rolling), so the report card follows who is right now
+try:
+    import pandas as _pd
+    _g = _pd.read_csv(GAMES, low_memory=False); _g = _g[(_g.season == 2026) & (_g.game_type == "REG") & _g.result.notna()]
+    FIRST = int(os.environ.get("DK_GRADE_FIRST") or max(1, int(_g.week.max()) - 2))
+except Exception: pass
 sys.path.insert(0, os.path.join(REPO, "system/dksys/gather")); from names import norm
 SC = {1: dict(ptd=6, it=-2, ra=.25), 4: dict(ptd=6, it=-1, ra=0.0)}      # same pricing as the forecast model (checked to the cent against Yahoo)
 def price(d, p):

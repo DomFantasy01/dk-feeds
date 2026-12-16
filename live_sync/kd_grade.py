@@ -12,6 +12,12 @@ import sys, os, io, json, subprocess, datetime as dt
 import pandas as pd, numpy as np
 REPO, PBP, GAMES = sys.argv[1], sys.argv[2], sys.argv[3]
 FIRST = 8
+# Dec 15 2026 (Dom): grade on the LAST THREE completed weeks only (rolling), so the report card follows who is right now
+try:
+    import pandas as _pd
+    _g = _pd.read_csv(GAMES, low_memory=False); _g = _g[(_g.season == 2026) & (_g.game_type == "REG") & _g.result.notna()]
+    FIRST = int(os.environ.get("DK_GRADE_FIRST") or max(1, int(_g.week.max()) - 2))
+except Exception: pass
 sys.path.insert(0, os.path.join(REPO, "system/dksys/gather")); from names import norm
 CF = {1: dict(kick="flat", dfn="dk"), 2: dict(kick="dist", dfn="std"), 3: dict(kick=None, dfn="dk"), 4: dict(kick="dist", dfn="std")}
 EX = {"Ratcliffe": "ftn", "Clay": "clay", "Koerner": "koerner", "Vegas": "vegas", "RotoBaller": "rotoballer", "Dr. Roto": "drroto"}
