@@ -2761,7 +2761,34 @@ function chance(L, src){
 /* Nov 29 8 AM (Dom: "I thought we were already doing that"): rule 19 all week, not just before the first kickoff - each side plays its
    BEST legal lineup. The build lists the swaps (M.best[key].swap, with locking); a swap stands only while both men's games are
    still ahead (a starter already playing or done stays; a bench man whose game kicked off can't come in). */
+/* Dec 16 1:55 PM (Dom: "use the best players for win probability. 53% is off with S. Tucker on my team"): the best lineup is
+   now picked on the page with the BEST EXPERTS number (top two graded experts at each position, averaged) - the same number the
+   simulator uses - for both sides, from the full roster read. Until now the page took its swaps from the build's RATCLIFFE lineup,
+   so the projections benched Tucker (Ratcliffe 4.5) while the dial's simulator started him (Clay 14.2 + Vegas 12.9). A man whose
+   game has started stays where he is; a bench man whose game has started can't come in. Falls back to the build's swaps. */
+const SLOTOK = (slot, pos) => { const s = String(slot || "").toUpperCase(), P = String(pos || "").toUpperCase();
+  if (["QB", "RB", "WR", "TE", "K", "DEF"].includes(s)) return s === P;
+  if (s.includes("/")){ const m = {Q: "QB", W: "WR", R: "RB", T: "TE"}; return s.split("/").map(c => m[c]).includes(P); } return false; };
+function bxVal(L, p){ const pm = (M && M.pm && M.pm[L.key]) || {}, PO = (M && M.pmown && M.pmown[L.key]) || {}, BP = bestPicks(), k = norm(p.name), a = pm[k];
+  if (a){ const names = BP[posOf(L, p)] || ["Ratcliffe"], own = PO[k] || 0;
+    const vals = names.map(n => BXI[n]).filter(i => (own & (1 << i)) && a[i] !== null && a[i] !== undefined).map(i => +a[i]);
+    if (vals.length) return vals.reduce((x, y) => x + y, 0) / vals.length; if (a[0] !== null && a[0] !== undefined) return +a[0]; }
+  return +(p.yp ?? p.proj ?? p.rp ?? 0) || 0; }
+function bestSide(L, side){ const base = side === "me" ? L.players : L.oppPlayers, box = ((L.box || {})[side] || []);
+  if (!box.length || !Object.keys(bestPicks()).length) return null;
+  const locked = (p) => isDone(p) || isLive(p) || (teamKo(p.tm) && Date.now() >= teamKo(p.tm));
+  const asRow = (q) => { const st = base.find(b => norm(b.name) === norm(q.name));
+    return st ? st : {name: q.name, tm: q.tm || "", pos: q.pos || "", slot: "", proj: +(q.yp ?? q.rp ?? 0) || 0, actual: q.gs && q.gs !== "pre" ? +q.pts || 0 : null, when: q.when || "", status: q.status || "", best: true}; };
+  const seats = base.map(b => ({slot: b.slot, cur: b})), used = new Set(), out = new Array(seats.length).fill(null);
+  seats.forEach((st, i) => { const b = st.cur; if (!/^\(Empty/i.test(b.name || "") && locked(b)){ out[i] = b; used.add(norm(b.name)); } });
+  const pool = box.filter(q => !/^(IR|IR\+|NA)$/i.test(q.slot || "") && !/^\(Empty/i.test(q.name || "") && !isOut(q) && !used.has(norm(q.name)) && !(q.slot === "BN" && locked(q)))
+    .map(q => ({q, v: bxVal(L, q), pos: String(q.pos || "").toUpperCase().replace("DST", "DEF")}));
+  const order = seats.map((st, i) => i).filter(i => out[i] === null).sort((a, b) => (String(seats[a].slot).includes("/") ? 1 : 0) - (String(seats[b].slot).includes("/") ? 1 : 0) || String(seats[a].slot).length - String(seats[b].slot).length);
+  for (const i of order){ const c = pool.filter(x => !used.has(norm(x.q.name)) && SLOTOK(seats[i].slot, x.pos)).sort((a, b) => b.v - a.v)[0];
+    if (c){ used.add(norm(c.q.name)); out[i] = Object.assign({}, asRow(c.q), {slot: seats[i].slot}); } else out[i] = seats[i].cur; }
+  return out; }
 function sideList(L, side){ const base = side === "me" ? L.players : L.oppPlayers;
+  try { const bs = bestSide(L, side); if (bs) return bs; } catch(_){}
   const sw = (((M && M.best && M.best[L.key]) || {}).swap || {})[side] || []; if (!sw.length) return base;
   const out = base.slice();
   for (const [o, inn, v, tm, pos] of sw){ if (tm && teamKo(tm) && Date.now() >= teamKo(tm)) continue;
