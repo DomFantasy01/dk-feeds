@@ -1,48 +1,48 @@
 {
  "week": 15,
- "built": "Wed Dec 16 5:32 AM PT",
- "built_utc": "2026-12-16T13:32:51.019190+00:00",
+ "built": "Wed Dec 16 8:29 AM PT",
+ "built_utc": "2026-12-16T16:29:24.629082+00:00",
  "sources": {
   "rotowire": {
    "label": "RotoWire news",
-   "pulled": "Wed Dec 16 5:28 AM PT",
-   "pulled_ago": "4 min ago",
+   "pulled": "Wed Dec 16 8:20 AM PT",
+   "pulled_ago": "9 min ago",
    "items": 6089,
-   "newest": "11.3 h ago",
-   "warn": null,
+   "newest": "14.3 h ago",
+   "warn": "newest item over 12 h old",
    "failed": null
   },
   "news_extra": {
    "label": "PFT + RotoBaller news",
-   "pulled": "Wed Dec 16 5:28 AM PT",
-   "pulled_ago": "4 min ago",
-   "items": 13587,
-   "newest": "8 min ago",
+   "pulled": "Wed Dec 16 8:20 AM PT",
+   "pulled_ago": "9 min ago",
+   "items": 13614,
+   "newest": "16 min ago",
    "warn": null,
    "failed": null
   },
   "espn_news": {
    "label": "ESPN news",
-   "pulled": "Wed Dec 16 5:28 AM PT",
-   "pulled_ago": "4 min ago",
-   "items": 3343,
-   "newest": "4 min ago",
+   "pulled": "Wed Dec 16 8:20 AM PT",
+   "pulled_ago": "9 min ago",
+   "items": 3355,
+   "newest": "9 min ago",
    "warn": null,
    "failed": null
   },
   "espn_inj": {
    "label": "ESPN injury report",
-   "pulled": "Wed Dec 16 5:28 AM PT",
-   "pulled_ago": "4 min ago",
-   "items": 432,
-   "newest": "32 min ago",
+   "pulled": "Wed Dec 16 8:20 AM PT",
+   "pulled_ago": "9 min ago",
+   "items": 433,
+   "newest": "18 min ago",
    "warn": null,
    "failed": null
   },
   "sleeper_trend": {
    "label": "Sleeper trending adds",
-   "pulled": "Wed Dec 16 5:28 AM PT",
-   "pulled_ago": "4 min ago",
+   "pulled": "Wed Dec 16 8:20 AM PT",
+   "pulled_ago": "9 min ago",
    "items": 50,
    "newest": null,
    "warn": null,
@@ -50,8 +50,8 @@
   },
   "yahoo_rosters": {
    "label": "Yahoo rosters, all 48 teams",
-   "pulled": "Wed Dec 16 5:30 AM PT",
-   "pulled_ago": "2 min ago",
+   "pulled": "Wed Dec 16 8:22 AM PT",
+   "pulled_ago": "7 min ago",
    "items": 755,
    "newest": null,
    "warn": null,
@@ -59,7 +59,7 @@
   },
   "gotham": {
    "label": "Gotham engine",
-   "pulled": "Wed Dec 16 2026 05:30 AM PT",
+   "pulled": "Wed Dec 16 2026 08:22 AM PT",
    "pulled_ago": null,
    "items": 294,
    "newest": null,
@@ -68,15 +68,17 @@
   },
   "sleeper_proj": {
    "label": "Sleeper projections",
-   "pulled": "Wed Dec 16 2:45 AM PT",
-   "pulled_ago": "2.8 h ago",
+   "pulled": "Wed Dec 16 7:43 AM PT",
+   "pulled_ago": "46 min ago",
    "items": 441,
    "newest": null,
    "warn": null,
    "failed": null
   }
  },
- "alarms": [],
+ "alarms": [
+  "RotoWire news: newest item over 12 h old"
+ ],
  "leagues": {
   "DK I": {
    "key": "MOST",
@@ -84,10 +86,10 @@
    "unread": [],
    "own": [
     {
-     "name": "Tyler Shough",
-     "pos": "QB",
-     "team": "NO",
-     "slot": "IR",
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "team": "KC",
+     "slot": "TE",
      "marker": {
       "count": 1,
       "recency": 0,
@@ -97,6 +99,56 @@
       ]
      },
      "news": [
+      {
+       "t": "Wed Dec 16 7:53 AM PT",
+       "src": "rotoballer",
+       "title": "Travis Kelce Finding His Rhythm Ahead of Playoffs",
+       "text": "Kansas City Chiefs tight end Travis Kelce caught seven of 10 targets for 100 yards and a touchdown in Sunday's [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Dec 13 3:40 PM PT",
+       "src": "ESPN news",
+       "title": "Why Travis Kelce still has weekly upside in fantasy",
+       "text": "Why Travis Kelce still has weekly upside in fantasy",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Dec 13 11:52 AM PT",
+       "src": "pft",
+       "title": "Travis Kelce's 91st career touchdown ties things up in Cincinnati",
+       "text": "Travis Kelce went to college in Cincinnati and the Chiefs tight end scored a touchdown in his return to town on Sunday.",
+       "grade": "note"
+      }
+     ],
+     "gotham": 13.2,
+     "gotham_ros": 12.8,
+     "sleeper": 10.8,
+     "workload": "5/12/3/4/6/8/7/7/8/8/7/11",
+     "trend": 0.45,
+     "snaps": "W11 72% \u00b7 W12 79% \u00b7 W13 91% \u00b7 W14 87%"
+    },
+    {
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "team": "NO",
+     "slot": "IR",
+     "marker": {
+      "count": 2,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 16 6:30 AM PT",
+       "src": "rotoballer",
+       "title": "Tyler Shough's Shoulder Progressing Well, Still Targeting Return This Season",
+       "text": "New Orleans Saints quarterback Tyler Shough (shoulder) is progressing well and working to return to the field this season. Shough [&#8230;]",
+       "grade": "note"
+      },
       {
        "t": "Wed Dec 16 5:24 AM PT",
        "src": "pft",
@@ -109,13 +161,6 @@
        "src": "ESPN news",
        "title": "Saints QB Tyler Shough says shoulder responding well, mum on return",
        "text": "Saints QB Tyler Shough said his shoulder has been responding well to treatment but its too early to say if he can avoid getting season-ending surgery.",
-       "grade": "note"
-      },
-      {
-       "t": "Mon Dec 14 1:54 PM PT",
-       "src": "pft",
-       "title": "Saints rule out Tyler Shough for Week 15",
-       "text": "Spencer Rattler will be behind center for the Saints for at least another week.",
        "grade": "note"
       }
      ],
@@ -162,7 +207,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 15.7,
+     "gotham": 16.1,
      "gotham_ros": 17.4,
      "sleeper": 15.8,
      "workload": "24/19/28/31/26/23/29/25/18/16/24/26/22",
@@ -299,49 +344,6 @@
      "snaps": "W11 44% \u00b7 W12 39% \u00b7 W13 40% \u00b7 W14 59%"
     },
     {
-     "name": "Travis Kelce",
-     "pos": "TE",
-     "team": "KC",
-     "slot": "TE",
-     "marker": {
-      "count": 2,
-      "recency": 3,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sun Dec 13 3:40 PM PT",
-       "src": "ESPN news",
-       "title": "Why Travis Kelce still has weekly upside in fantasy",
-       "text": "Why Travis Kelce still has weekly upside in fantasy",
-       "grade": "note"
-      },
-      {
-       "t": "Sun Dec 13 11:52 AM PT",
-       "src": "pft",
-       "title": "Travis Kelce's 91st career touchdown ties things up in Cincinnati",
-       "text": "Travis Kelce went to college in Cincinnati and the Chiefs tight end scored a touchdown in his return to town on Sunday.",
-       "grade": "note"
-      },
-      {
-       "t": "Fri Dec 11 12:52 PM PT",
-       "src": "rotoballer",
-       "title": "Travis Kelce Seeking A Bounce-Back Performance At Cincinnati",
-       "text": "Kansas City Chiefs tight end Travis Kelce caught three passes for 14 yards on seven targets in last week's 17-10 [&#8230;]",
-       "grade": "note"
-      }
-     ],
-     "gotham": 13.3,
-     "gotham_ros": 12.8,
-     "sleeper": 10.8,
-     "workload": "5/12/3/4/6/8/7/7/8/8/7/11",
-     "trend": 0.45,
-     "snaps": "W11 72% \u00b7 W12 79% \u00b7 W13 91% \u00b7 W14 87%"
-    },
-    {
      "name": "Drake London",
      "pos": "WR",
      "team": "ATL",
@@ -377,7 +379,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 12.1,
+     "gotham": 12.0,
      "gotham_ros": 15.8,
      "sleeper": 17.7,
      "workload": "4/5/10/6/11/11/11/6/5/13/11/13/15",
@@ -608,7 +610,7 @@
      "why": [
       "good news",
       "opening: Quinshon Judkins \u2014 questionable/limited (ESPN injury report)",
-      "Sleeper adds #3 (1,327,616 in 24 h)"
+      "Sleeper adds #3 (1,244,872 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -642,11 +644,42 @@
      "snaps": "W10 0% \u00b7 W12 0% \u00b7 W13 7% \u00b7 W14 51%"
     },
     {
+     "name": "Isaiah Davis",
+     "pos": "RB",
+     "team": "NYJ",
+     "why": [
+      "opening: Breece Hall \u2014 questionable/limited (rotoballer)",
+      "opening: Braelon Allen \u2014 questionable/limited (rotoballer)"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "gold",
+      "grades": [
+       "opening"
+      ]
+     },
+     "news": [],
+     "floor": {
+      "name": "Jaylen Wright",
+      "gotham": 5.5
+     },
+     "beats_floor": true,
+     "gotham": 5.6,
+     "gotham_ros": 5.5,
+     "sleeper": 0.5,
+     "workload": "0/0/0/6/12/8/7/0/0/0/0/0",
+     "trend": -1.0,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
+    },
+    {
      "name": "Matthew Stafford",
      "pos": "QB",
      "team": "LA",
      "why": [
-      "Sleeper adds #23 (95,220 in 24 h)"
+      "Sleeper adds #22 (97,479 in 24 h)"
      ],
      "marker": {
       "count": 3,
@@ -685,11 +718,11 @@
      "pos": "QB",
      "team": "CLE",
      "why": [
-      "Sleeper adds #18 (134,272 in 24 h)"
+      "Sleeper adds #17 (134,720 in 24 h)"
      ],
      "marker": {
-      "count": 3,
-      "recency": 1,
+      "count": 1,
+      "recency": 0,
       "color": "gold",
       "grades": [
        "note"
@@ -697,10 +730,10 @@
      },
      "news": [
       {
-       "t": "Tue Dec 15 5:30 PM PT",
-       "src": "pft",
-       "title": "Deion Sanders fires back at critics after Shedeur's 2026 success",
-       "text": "In the two games since Browns quarterback Deshaun Watson suffered a season-ending ACL tear, quarterback Shedeur Sanders has been stellar.",
+       "t": "Wed Dec 16 6:06 AM PT",
+       "src": "ESPN news",
+       "title": "Should the Browns look to build around Shedeur Sanders?",
+       "text": "Should the Browns look to build around Shedeur Sanders?",
        "grade": "note"
       }
      ],
@@ -761,7 +794,7 @@
      "pos": "WR",
      "team": "HOU",
      "why": [
-      "Sleeper adds #13 (194,229 in 24 h)"
+      "Sleeper adds #14 (189,623 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -782,7 +815,7 @@
      ],
      "floor": {
       "name": "Drake London",
-      "gotham": 12.1
+      "gotham": 12.0
      },
      "beats_floor": false,
      "gotham": 9.2,
@@ -799,7 +832,7 @@
      "pos": "TE",
      "team": "LA",
      "why": [
-      "Sleeper adds #10 (215,298 in 24 h)"
+      "Sleeper adds #11 (196,398 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -820,7 +853,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 13.3
+      "gotham": 13.2
      },
      "beats_floor": false,
      "gotham": 8.6,
@@ -858,7 +891,7 @@
      ],
      "floor": {
       "name": "Drake London",
-      "gotham": 12.1
+      "gotham": 12.0
      },
      "beats_floor": false,
      "gotham": 8.5,
@@ -875,7 +908,7 @@
      "pos": "WR",
      "team": "TB",
      "why": [
-      "Sleeper adds #4 (799,770 in 24 h)"
+      "Sleeper adds #4 (800,934 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -896,7 +929,7 @@
      ],
      "floor": {
       "name": "Drake London",
-      "gotham": 12.1
+      "gotham": 12.0
      },
      "beats_floor": false,
      "gotham": 8.1,
@@ -935,7 +968,7 @@
      ],
      "floor": {
       "name": "Drake London",
-      "gotham": 12.1
+      "gotham": 12.0
      },
      "beats_floor": false,
      "gotham": 6.0,
@@ -973,7 +1006,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 13.3
+      "gotham": 13.2
      },
      "beats_floor": false,
      "gotham": 5.8,
@@ -1011,7 +1044,7 @@
      ],
      "floor": {
       "name": "Drake London",
-      "gotham": 12.1
+      "gotham": 12.0
      },
      "beats_floor": false,
      "gotham": 6.8,
@@ -1022,44 +1055,6 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
-    },
-    {
-     "name": "Brian Thomas Jr.",
-     "pos": "WR",
-     "team": "JAX",
-     "why": [
-      "opening: Parker Washington \u2014 questionable/limited (ESPN injury report)"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 1,
-      "color": "gold",
-      "grades": [
-       "opening"
-      ]
-     },
-     "news": [
-      {
-       "t": "Tue Dec 15 9:41 AM PT",
-       "src": "RotoWire news",
-       "title": "Brian Thomas: Just one catch in Week 14 win",
-       "text": "Thomas finished with a 10-yard reception on four targets during Monday's 27-9 win over the Steelers.",
-       "grade": "note"
-      }
-     ],
-     "floor": {
-      "name": "Drake London",
-      "gotham": 12.1
-     },
-     "beats_floor": false,
-     "gotham": 5.4,
-     "gotham_ros": 5.7,
-     "sleeper": 2.7,
-     "workload": "3/8/1/3/4/2/3/4/4/2/3/4",
-     "trend": 0.08,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W11 51% \u00b7 W12 69% \u00b7 W13 56% \u00b7 W14 61%"
     }
    ],
    "opp": []
@@ -1112,6 +1107,49 @@
      "workload": "5/3/8/4/6/1/13/7/8/4/13/13/12",
      "trend": 0.77,
      "snaps": "W11 22% \u00b7 W12 25% \u00b7 W13 38% \u00b7 W14 42%"
+    },
+    {
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "team": "KC",
+     "slot": "TE",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 16 7:53 AM PT",
+       "src": "rotoballer",
+       "title": "Travis Kelce Finding His Rhythm Ahead of Playoffs",
+       "text": "Kansas City Chiefs tight end Travis Kelce caught seven of 10 targets for 100 yards and a touchdown in Sunday's [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Dec 13 3:40 PM PT",
+       "src": "ESPN news",
+       "title": "Why Travis Kelce still has weekly upside in fantasy",
+       "text": "Why Travis Kelce still has weekly upside in fantasy",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Dec 13 11:52 AM PT",
+       "src": "pft",
+       "title": "Travis Kelce's 91st career touchdown ties things up in Cincinnati",
+       "text": "Travis Kelce went to college in Cincinnati and the Chiefs tight end scored a touchdown in his return to town on Sunday.",
+       "grade": "note"
+      }
+     ],
+     "gotham": 13.2,
+     "gotham_ros": 12.8,
+     "sleeper": 10.8,
+     "workload": "5/12/3/4/6/8/7/7/8/8/7/11",
+     "trend": 0.45,
+     "snaps": "W11 72% \u00b7 W12 79% \u00b7 W13 91% \u00b7 W14 87%"
     },
     {
      "name": "Jacory Croskey-Merritt",
@@ -1235,7 +1273,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 8.3,
+     "gotham": 8.4,
      "gotham_ros": 9.2,
      "sleeper": 8.3,
      "workload": "8/6/5/7/12/6/12/21/15/19/18/15/11",
@@ -1372,49 +1410,6 @@
      "snaps": "W11 44% \u00b7 W12 39% \u00b7 W13 40% \u00b7 W14 59%"
     },
     {
-     "name": "Travis Kelce",
-     "pos": "TE",
-     "team": "KC",
-     "slot": "TE",
-     "marker": {
-      "count": 2,
-      "recency": 3,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sun Dec 13 3:40 PM PT",
-       "src": "ESPN news",
-       "title": "Why Travis Kelce still has weekly upside in fantasy",
-       "text": "Why Travis Kelce still has weekly upside in fantasy",
-       "grade": "note"
-      },
-      {
-       "t": "Sun Dec 13 11:52 AM PT",
-       "src": "pft",
-       "title": "Travis Kelce's 91st career touchdown ties things up in Cincinnati",
-       "text": "Travis Kelce went to college in Cincinnati and the Chiefs tight end scored a touchdown in his return to town on Sunday.",
-       "grade": "note"
-      },
-      {
-       "t": "Fri Dec 11 12:52 PM PT",
-       "src": "rotoballer",
-       "title": "Travis Kelce Seeking A Bounce-Back Performance At Cincinnati",
-       "text": "Kansas City Chiefs tight end Travis Kelce caught three passes for 14 yards on seven targets in last week's 17-10 [&#8230;]",
-       "grade": "note"
-      }
-     ],
-     "gotham": 13.3,
-     "gotham_ros": 12.8,
-     "sleeper": 10.8,
-     "workload": "5/12/3/4/6/8/7/7/8/8/7/11",
-     "trend": 0.45,
-     "snaps": "W11 72% \u00b7 W12 79% \u00b7 W13 91% \u00b7 W14 87%"
-    },
-    {
      "name": "Drake London",
      "pos": "WR",
      "team": "ATL",
@@ -1450,7 +1445,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 12.1,
+     "gotham": 12.0,
      "gotham_ros": 15.8,
      "sleeper": 17.7,
      "workload": "4/5/10/6/11/11/11/6/5/13/11/13/15",
@@ -1536,7 +1531,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 8.3,
+     "gotham": 8.2,
      "gotham_ros": 8.0,
      "sleeper": 8.0,
      "workload": "13/6/6/2/11/6/10/8/40/37/26/7/1",
@@ -1546,51 +1541,13 @@
    ],
    "in": [
     {
-     "name": "Tyrone Tracy Jr.",
-     "pos": "RB",
-     "team": "NYG",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sat Dec 12 6:25 AM PT",
-       "src": "rotoballer",
-       "title": "Tyrone Tracy Could Be Activated Ahead of Tough Matchup Against Seahawks",
-       "text": "New York Giants running back Tyrone Tracy Jr. (hamstring) is listed as questionable for Week 14 against the Seattle Seahawks. [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Sione Vaki",
-      "gotham": 4.2
-     },
-     "beats_floor": true,
-     "gotham": null,
-     "gotham_ros": null,
-     "sleeper": 10.7,
-     "workload": null,
-     "trend": null,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W11 0% \u00b7 W12 0% \u00b7 W13 0% \u00b7 W14 45%"
-    },
-    {
      "name": "Raheim Sanders",
      "pos": "RB",
      "team": "CLE",
      "why": [
       "good news",
       "opening: Quinshon Judkins \u2014 questionable/limited (ESPN injury report)",
-      "Sleeper adds #3 (1,327,616 in 24 h)"
+      "Sleeper adds #3 (1,244,872 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1622,6 +1579,37 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W10 0% \u00b7 W12 0% \u00b7 W13 7% \u00b7 W14 51%"
+    },
+    {
+     "name": "Isaiah Davis",
+     "pos": "RB",
+     "team": "NYJ",
+     "why": [
+      "opening: Breece Hall \u2014 questionable/limited (rotoballer)",
+      "opening: Braelon Allen \u2014 questionable/limited (rotoballer)"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "gold",
+      "grades": [
+       "opening"
+      ]
+     },
+     "news": [],
+     "floor": {
+      "name": "Sione Vaki",
+      "gotham": 4.2
+     },
+     "beats_floor": true,
+     "gotham": 5.6,
+     "gotham_ros": 5.5,
+     "sleeper": 0.5,
+     "workload": "0/0/0/6/12/8/7/0/0/0/0/0",
+     "trend": -1.0,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
     },
     {
      "name": "Tank Bigsby",
@@ -1749,7 +1737,7 @@
      "pos": "TE",
      "team": "TB",
      "why": [
-      "Sleeper adds #5 (712,824 in 24 h)"
+      "Sleeper adds #5 (693,288 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1770,7 +1758,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 13.3
+      "gotham": 13.2
      },
      "beats_floor": false,
      "gotham": 8.4,
@@ -1787,7 +1775,7 @@
      "pos": "WR",
      "team": "TB",
      "why": [
-      "Sleeper adds #4 (799,770 in 24 h)"
+      "Sleeper adds #4 (800,934 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -1888,9 +1876,9 @@
       "gotham": 10.6
      },
      "beats_floor": false,
-     "gotham": 7.5,
+     "gotham": 7.4,
      "gotham_ros": 7.9,
-     "sleeper": 7.2,
+     "sleeper": 7.1,
      "workload": "3/1/5/5/3/4/7/9",
      "trend": 0.96,
      "yahoo": null,
@@ -1923,7 +1911,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 13.3
+      "gotham": 13.2
      },
      "beats_floor": false,
      "gotham": 5.8,
@@ -2023,7 +2011,7 @@
      "name": "Caleb Douglas",
      "pos": "WR",
      "team": "MIA",
-     "slot": "WR",
+     "slot": "BN",
      "marker": {
       "count": 3,
       "recency": 2,
@@ -2056,9 +2044,9 @@
        "grade": "note"
       }
      ],
-     "gotham": 5.6,
+     "gotham": 5.5,
      "gotham_ros": 10.9,
-     "sleeper": 10.2,
+     "sleeper": 9.9,
      "workload": "7/4/4/6/8/8/12/10/6/5",
      "trend": -0.28,
      "snaps": "W11 75% \u00b7 W12 86% \u00b7 W13 70% \u00b7 W14 53%"
@@ -2067,7 +2055,7 @@
      "name": "Sione Vaki",
      "pos": "RB",
      "team": "DET",
-     "slot": "RB",
+     "slot": "BN",
      "marker": {
       "count": 2,
       "recency": 2,
@@ -2106,6 +2094,49 @@
      "workload": "5/3/8/4/6/1/13/7/8/4/13/13/12",
      "trend": 0.77,
      "snaps": "W11 22% \u00b7 W12 25% \u00b7 W13 38% \u00b7 W14 42%"
+    },
+    {
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "team": "DEN",
+     "slot": "RB",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 16 7:46 AM PT",
+       "src": "rotoballer",
+       "title": "Jonah Coleman Maintaining Fantasy Value in Denver",
+       "text": "Denver Broncos running back Jonah Coleman has scored a rushing touchdown in consecutive games despite facing increased competition for touches [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Dec 13 7:22 PM PT",
+       "src": "rotoballer",
+       "title": "Jonah Coleman Salvages his Value with a Touchdown",
+       "text": "Denver Broncos running back Jonah Coleman has been mostly successful since taking over as the lead back. However, the rookie [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Fri Dec 11 7:39 AM PT",
+       "src": "rotoballer",
+       "title": "Jonah Coleman Has Emerged as a High-End Running Back Option",
+       "text": "Denver Broncos rookie running back Jonah Coleman's 2026 season got off to a slow start, as he suffered an ankle [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "gotham": 22.4,
+     "gotham_ros": 20.8,
+     "sleeper": 18.8,
+     "workload": "0/19/13/28/28/39/34/23/18",
+     "trend": -0.12,
+     "snaps": "W11 85% \u00b7 W12 66% \u00b7 W13 55% \u00b7 W14 46%"
     },
     {
      "name": "T.J. Hockenson",
@@ -2229,7 +2260,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 17.4,
+     "gotham": 17.5,
      "gotham_ros": 18.9,
      "sleeper": 19.1,
      "workload": "40/44/29/37",
@@ -2272,55 +2303,12 @@
        "grade": "note"
       }
      ],
-     "gotham": 15.1,
+     "gotham": 15.0,
      "gotham_ros": 14.2,
      "sleeper": 6.6,
      "workload": "2/32/11/32/27/16/28/18/12",
      "trend": -0.31,
      "snaps": "W10 0% \u00b7 W12 0% \u00b7 W13 32% \u00b7 W14 27%"
-    },
-    {
-     "name": "Jonah Coleman",
-     "pos": "RB",
-     "team": "DEN",
-     "slot": "RB",
-     "marker": {
-      "count": 1,
-      "recency": 3,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sun Dec 13 7:22 PM PT",
-       "src": "rotoballer",
-       "title": "Jonah Coleman Salvages his Value with a Touchdown",
-       "text": "Denver Broncos running back Jonah Coleman has been mostly successful since taking over as the lead back. However, the rookie [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Fri Dec 11 7:39 AM PT",
-       "src": "rotoballer",
-       "title": "Jonah Coleman Has Emerged as a High-End Running Back Option",
-       "text": "Denver Broncos rookie running back Jonah Coleman's 2026 season got off to a slow start, as he suffered an ankle [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Wed Dec 9 3:00 AM PT",
-       "src": "ESPN news",
-       "title": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
-       "text": "Second-year players Pat Bryant and RJ Harvey and rookie Jonah Coleman will be key in the Broncos' push for the No. 1 seed.",
-       "grade": "note"
-      }
-     ],
-     "gotham": 22.1,
-     "gotham_ros": 20.8,
-     "sleeper": 18.8,
-     "workload": "0/19/13/28/28/39/34/23/18",
-     "trend": -0.12,
-     "snaps": "W11 85% \u00b7 W12 66% \u00b7 W13 55% \u00b7 W14 46%"
     },
     {
      "name": "Jayden Daniels",
@@ -2401,7 +2389,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 11.0,
+     "gotham": 11.2,
      "gotham_ros": 10.5,
      "sleeper": 11.5,
      "workload": "3/11/7/7/6/7/8/7/7/8/6/4",
@@ -2455,7 +2443,7 @@
      "name": "Jaylen Wright",
      "pos": "RB",
      "team": "MIA",
-     "slot": "W/R/T",
+     "slot": "BN",
      "marker": {
       "count": 2,
       "recency": 3,
@@ -2583,49 +2571,11 @@
    ],
    "in": [
     {
-     "name": "Tyrone Tracy Jr.",
-     "pos": "RB",
-     "team": "NYG",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sat Dec 12 6:25 AM PT",
-       "src": "rotoballer",
-       "title": "Tyrone Tracy Could Be Activated Ahead of Tough Matchup Against Seahawks",
-       "text": "New York Giants running back Tyrone Tracy Jr. (hamstring) is listed as questionable for Week 14 against the Seattle Seahawks. [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Sione Vaki",
-      "gotham": 4.2
-     },
-     "beats_floor": true,
-     "gotham": 6.8,
-     "gotham_ros": 6.8,
-     "sleeper": 10.7,
-     "workload": "2/0/1/1/10/15/9/6",
-     "trend": 0.32,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W11 0% \u00b7 W12 0% \u00b7 W13 0% \u00b7 W14 45%"
-    },
-    {
      "name": "Quentin Johnston",
      "pos": "WR",
      "team": "LAC",
      "why": [
-      "Sleeper adds #6 (464,275 in 24 h)"
+      "Sleeper adds #7 (486,423 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -2646,7 +2596,7 @@
      ],
      "floor": {
       "name": "Caleb Douglas",
-      "gotham": 5.6
+      "gotham": 5.5
      },
      "beats_floor": true,
      "gotham": 8.6,
@@ -2663,7 +2613,7 @@
      "pos": "WR",
      "team": "TB",
      "why": [
-      "Sleeper adds #4 (799,770 in 24 h)"
+      "Sleeper adds #4 (800,934 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -2684,7 +2634,7 @@
      ],
      "floor": {
       "name": "Caleb Douglas",
-      "gotham": 5.6
+      "gotham": 5.5
      },
      "beats_floor": true,
      "gotham": 8.1,
@@ -2722,7 +2672,7 @@
      ],
      "floor": {
       "name": "Caleb Douglas",
-      "gotham": 5.6
+      "gotham": 5.5
      },
      "beats_floor": true,
      "gotham": 6.8,
@@ -2730,6 +2680,37 @@
      "sleeper": 5.8,
      "workload": "6/3/9/5/4/3/8/5/2/9/3",
      "trend": -0.01,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
+    },
+    {
+     "name": "Isaiah Davis",
+     "pos": "RB",
+     "team": "NYJ",
+     "why": [
+      "opening: Breece Hall \u2014 questionable/limited (rotoballer)",
+      "opening: Braelon Allen \u2014 questionable/limited (rotoballer)"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "gold",
+      "grades": [
+       "opening"
+      ]
+     },
+     "news": [],
+     "floor": {
+      "name": "Sione Vaki",
+      "gotham": 4.2
+     },
+     "beats_floor": true,
+     "gotham": 5.6,
+     "gotham_ros": 5.5,
+     "sleeper": 0.5,
+     "workload": "0/0/0/6/12/8/7/0/0/0/0/0",
+     "trend": -1.0,
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
@@ -2784,11 +2765,11 @@
      "pos": "QB",
      "team": "CLE",
      "why": [
-      "Sleeper adds #18 (134,272 in 24 h)"
+      "Sleeper adds #17 (134,720 in 24 h)"
      ],
      "marker": {
-      "count": 3,
-      "recency": 1,
+      "count": 1,
+      "recency": 0,
       "color": "gold",
       "grades": [
        "note"
@@ -2796,10 +2777,10 @@
      },
      "news": [
       {
-       "t": "Tue Dec 15 5:30 PM PT",
-       "src": "pft",
-       "title": "Deion Sanders fires back at critics after Shedeur's 2026 success",
-       "text": "In the two games since Browns quarterback Deshaun Watson suffered a season-ending ACL tear, quarterback Shedeur Sanders has been stellar.",
+       "t": "Wed Dec 16 6:06 AM PT",
+       "src": "ESPN news",
+       "title": "Should the Browns look to build around Shedeur Sanders?",
+       "text": "Should the Browns look to build around Shedeur Sanders?",
        "grade": "note"
       }
      ],
@@ -2843,7 +2824,7 @@
      ],
      "floor": {
       "name": "Caleb Douglas",
-      "gotham": 5.6
+      "gotham": 5.5
      },
      "beats_floor": false,
      "gotham": 5.4,
@@ -2919,7 +2900,7 @@
      ],
      "floor": {
       "name": "Caleb Douglas",
-      "gotham": 5.6
+      "gotham": 5.5
      },
      "beats_floor": false,
      "gotham": 4.0,
@@ -2957,7 +2938,7 @@
      ],
      "floor": {
       "name": "Caleb Douglas",
-      "gotham": 5.6
+      "gotham": 5.5
      },
      "beats_floor": false,
      "gotham": null,
@@ -2987,7 +2968,7 @@
      "news": [],
      "floor": {
       "name": "Caleb Douglas",
-      "gotham": 5.6
+      "gotham": 5.5
      },
      "beats_floor": false,
      "gotham": 0.0,
@@ -3043,12 +3024,55 @@
        "grade": "bad"
       }
      ],
-     "gotham": 17.4,
+     "gotham": 17.3,
      "gotham_ros": 16.1,
      "sleeper": 13.3,
      "workload": "30/34/38/28/26/39/36/48/20/22/34/16",
      "trend": -0.28,
      "snaps": "W11 46% \u00b7 W12 49% \u00b7 W13 47% \u00b7 W14 0%"
+    },
+    {
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "team": "KC",
+     "slot": "TE",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 16 7:53 AM PT",
+       "src": "rotoballer",
+       "title": "Travis Kelce Finding His Rhythm Ahead of Playoffs",
+       "text": "Kansas City Chiefs tight end Travis Kelce caught seven of 10 targets for 100 yards and a touchdown in Sunday's [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Dec 13 3:40 PM PT",
+       "src": "ESPN news",
+       "title": "Why Travis Kelce still has weekly upside in fantasy",
+       "text": "Why Travis Kelce still has weekly upside in fantasy",
+       "grade": "note"
+      },
+      {
+       "t": "Sun Dec 13 11:52 AM PT",
+       "src": "pft",
+       "title": "Travis Kelce's 91st career touchdown ties things up in Cincinnati",
+       "text": "Travis Kelce went to college in Cincinnati and the Chiefs tight end scored a touchdown in his return to town on Sunday.",
+       "grade": "note"
+      }
+     ],
+     "gotham": 13.1,
+     "gotham_ros": 12.8,
+     "sleeper": 10.8,
+     "workload": "5/12/3/4/6/8/7/7/8/8/7/11",
+     "trend": 0.45,
+     "snaps": "W11 72% \u00b7 W12 79% \u00b7 W13 91% \u00b7 W14 87%"
     },
     {
      "name": "DK Metcalf",
@@ -3086,12 +3110,55 @@
        "grade": "note"
       }
      ],
-     "gotham": 9.3,
+     "gotham": 9.6,
      "gotham_ros": 10.8,
      "sleeper": 9.8,
      "workload": "10/9/6/9/4/16/7/7/6/4/4/7/6",
      "trend": -0.13,
      "snaps": "W11 62% \u00b7 W12 79% \u00b7 W13 92% \u00b7 W14 95%"
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "team": "NE",
+     "slot": "BN",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Wed Dec 16 7:20 AM PT",
+       "src": "rotoballer",
+       "title": "Rhamondre Stevenson Eyes Bounceback Performance After Week 14 Struggle",
+       "text": "New England running back Rhamondre Stevenson was held in check by a tough Vikings' defense in 14, and things won't [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Fri Dec 11 6:25 AM PT",
+       "src": "rotoballer",
+       "title": "Rhamondre Stevenson Fights Through Injury Against Tough Vikings Defense",
+       "text": "New England Patriots running back Rhamondre Stevenson struggled on Thursday night against the elite Minnesota Vikings defense. Stevenson managed just [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Wed Dec 9 10:26 AM PT",
+       "src": "rotoballer",
+       "title": "Rhamondre Stevenson a Fringe Must-Start RB Despite Tough Matchup",
+       "text": "New England Patriots running back Rhamondre Stevenson faces a very strong Minnesota Vikings defense on Thursday Night Football in Week [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "gotham": 9.3,
+     "gotham_ros": 15.6,
+     "sleeper": 12.8,
+     "workload": "34/11/17/28/28/17/23/30/17/10/43/40/26",
+     "trend": 0.29,
+     "snaps": "W10 44% \u00b7 W12 74% \u00b7 W13 84% \u00b7 W14 77%"
     },
     {
      "name": "Bijan Robinson",
@@ -3223,49 +3290,6 @@
      "snaps": null
     },
     {
-     "name": "Travis Kelce",
-     "pos": "TE",
-     "team": "KC",
-     "slot": "TE",
-     "marker": {
-      "count": 2,
-      "recency": 3,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sun Dec 13 3:40 PM PT",
-       "src": "ESPN news",
-       "title": "Why Travis Kelce still has weekly upside in fantasy",
-       "text": "Why Travis Kelce still has weekly upside in fantasy",
-       "grade": "note"
-      },
-      {
-       "t": "Sun Dec 13 11:52 AM PT",
-       "src": "pft",
-       "title": "Travis Kelce's 91st career touchdown ties things up in Cincinnati",
-       "text": "Travis Kelce went to college in Cincinnati and the Chiefs tight end scored a touchdown in his return to town on Sunday.",
-       "grade": "note"
-      },
-      {
-       "t": "Fri Dec 11 12:52 PM PT",
-       "src": "rotoballer",
-       "title": "Travis Kelce Seeking A Bounce-Back Performance At Cincinnati",
-       "text": "Kansas City Chiefs tight end Travis Kelce caught three passes for 14 yards on seven targets in last week's 17-10 [&#8230;]",
-       "grade": "note"
-      }
-     ],
-     "gotham": 13.3,
-     "gotham_ros": 12.8,
-     "sleeper": 10.8,
-     "workload": "5/12/3/4/6/8/7/7/8/8/7/11",
-     "trend": 0.45,
-     "snaps": "W11 72% \u00b7 W12 79% \u00b7 W13 91% \u00b7 W14 87%"
-    },
-    {
      "name": "Zay Flowers",
      "pos": "WR",
      "team": "BAL",
@@ -3301,7 +3325,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 11.4,
+     "gotham": 11.8,
      "gotham_ros": 15.1,
      "sleeper": 16.5,
      "workload": "11/10/11/12/5/6/7/12/8/9",
@@ -3390,7 +3414,7 @@
      ],
      "gotham": 22.9,
      "gotham_ros": 22.7,
-     "sleeper": 21.0,
+     "sleeper": 20.7,
      "workload": "41/59/30/34/42/35/31/38/42/35/48/42/53",
      "trend": 0.22,
      "snaps": null
@@ -3439,49 +3463,6 @@
      "snaps": "W11 81% \u00b7 W12 89% \u00b7 W13 91% \u00b7 W14 90%"
     },
     {
-     "name": "Rhamondre Stevenson",
-     "pos": "RB",
-     "team": "NE",
-     "slot": "BN",
-     "marker": {
-      "count": 1,
-      "recency": 5,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Fri Dec 11 6:25 AM PT",
-       "src": "rotoballer",
-       "title": "Rhamondre Stevenson Fights Through Injury Against Tough Vikings Defense",
-       "text": "New England Patriots running back Rhamondre Stevenson struggled on Thursday night against the elite Minnesota Vikings defense. Stevenson managed just [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Wed Dec 9 10:26 AM PT",
-       "src": "rotoballer",
-       "title": "Rhamondre Stevenson a Fringe Must-Start RB Despite Tough Matchup",
-       "text": "New England Patriots running back Rhamondre Stevenson faces a very strong Minnesota Vikings defense on Thursday Night Football in Week [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Wed Dec 9 6:49 AM PT",
-       "src": "rotoballer",
-       "title": "Rhamondre Stevenson Anchoring Patriots Offense Since Maye's Injury",
-       "text": "New England Patriots running back Rhamondre Stevenson has been the focal point of the offense since quarterback Drake Maye's injury. [&#8230;]",
-       "grade": "note"
-      }
-     ],
-     "gotham": 9.6,
-     "gotham_ros": 15.6,
-     "sleeper": 12.8,
-     "workload": "34/11/17/28/28/17/23/30/17/10/43/40/26",
-     "trend": 0.29,
-     "snaps": "W10 44% \u00b7 W12 74% \u00b7 W13 84% \u00b7 W14 77%"
-    },
-    {
      "name": "RJ Harvey",
      "pos": "RB",
      "team": "DEN",
@@ -3517,7 +3498,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 12.4,
+     "gotham": 12.6,
      "gotham_ros": 11.8,
      "sleeper": 10.0,
      "workload": "14/24/34/7/20/8/18/21",
@@ -3531,7 +3512,7 @@
      "pos": "WR",
      "team": "NYJ",
      "why": [
-      "Sleeper adds #24 (93,008 in 24 h)",
+      "Sleeper adds #25 (92,896 in 24 h)",
       "snaps: snap share up 38 points (W10 1% \u00b7 W11 0% \u00b7 W12 0% \u00b7 W14 77%); target share up 7 points (W10 0% \u00b7 W11 0% \u00b7 W12 0% \u00b7 W14 13%) - taking work from Sterling Shepard (snaps down 18 points, 0% last game)"
      ],
      "marker": {
@@ -3553,7 +3534,7 @@
      ],
      "floor": {
       "name": "DK Metcalf",
-      "gotham": 9.3
+      "gotham": 9.6
      },
      "beats_floor": true,
      "gotham": 14.0,
@@ -3564,6 +3545,44 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W10 1% \u00b7 W11 0% \u00b7 W12 0% \u00b7 W14 77%"
+    },
+    {
+     "name": "Emanuel Wilson",
+     "pos": "RB",
+     "team": "SEA",
+     "why": [
+      "Sleeper adds #24 (93,051 in 24 h)"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 2,
+      "color": "gold",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Mon Dec 14 11:06 AM PT",
+       "src": "rotoballer",
+       "title": "Emanuel Wilson Emerging as Valuable Fantasy Playoff Stash",
+       "text": "Seattle Seahawks running back Emanuel Wilson had an efficient Week 14 game against the New York Giants. Wilson carried the [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "floor": {
+      "name": "Rhamondre Stevenson",
+      "gotham": 9.3
+     },
+     "beats_floor": true,
+     "gotham": 11.1,
+     "gotham_ros": 10.4,
+     "sleeper": 5.1,
+     "workload": "2/37/12/37/30/17/30/20/13",
+     "trend": -0.32,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": "W10 0% \u00b7 W12 0% \u00b7 W13 32% \u00b7 W14 27%"
     },
     {
      "name": "Malik Willis",
@@ -3596,7 +3615,7 @@
      "beats_floor": false,
      "gotham": 0.0,
      "gotham_ros": 16.4,
-     "sleeper": 14.0,
+     "sleeper": 13.9,
      "workload": "35/26/48/20/37/31/33/28",
      "trend": -0.09,
      "yahoo": null,
@@ -3608,7 +3627,7 @@
      "pos": "WR",
      "team": "HOU",
      "why": [
-      "Sleeper adds #13 (194,229 in 24 h)"
+      "Sleeper adds #14 (189,623 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3629,7 +3648,7 @@
      ],
      "floor": {
       "name": "DK Metcalf",
-      "gotham": 9.3
+      "gotham": 9.6
      },
      "beats_floor": false,
      "gotham": 9.2,
@@ -3642,49 +3661,11 @@
      "snaps": "W11 82% \u00b7 W12 79% \u00b7 W13 80% \u00b7 W14 62%"
     },
     {
-     "name": "Tyrone Tracy Jr.",
-     "pos": "RB",
-     "team": "NYG",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sat Dec 12 6:25 AM PT",
-       "src": "rotoballer",
-       "title": "Tyrone Tracy Could Be Activated Ahead of Tough Matchup Against Seahawks",
-       "text": "New York Giants running back Tyrone Tracy Jr. (hamstring) is listed as questionable for Week 14 against the Seattle Seahawks. [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Rhamondre Stevenson",
-      "gotham": 9.6
-     },
-     "beats_floor": false,
-     "gotham": null,
-     "gotham_ros": null,
-     "sleeper": 8.7,
-     "workload": null,
-     "trend": null,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W11 0% \u00b7 W12 0% \u00b7 W13 0% \u00b7 W14 45%"
-    },
-    {
      "name": "Quentin Johnston",
      "pos": "WR",
      "team": "LAC",
      "why": [
-      "Sleeper adds #6 (464,275 in 24 h)"
+      "Sleeper adds #7 (486,423 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3705,7 +3686,7 @@
      ],
      "floor": {
       "name": "DK Metcalf",
-      "gotham": 9.3
+      "gotham": 9.6
      },
      "beats_floor": false,
      "gotham": 8.6,
@@ -3723,7 +3704,7 @@
      "team": "DET",
      "why": [
       "good news",
-      "Sleeper adds #14 (192,872 in 24 h)"
+      "Sleeper adds #15 (183,848 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -3751,7 +3732,7 @@
      ],
      "floor": {
       "name": "Rhamondre Stevenson",
-      "gotham": 9.6
+      "gotham": 9.3
      },
      "beats_floor": false,
      "gotham": 8.3,
@@ -3768,7 +3749,7 @@
      "pos": "WR",
      "team": "TB",
      "why": [
-      "Sleeper adds #4 (799,770 in 24 h)"
+      "Sleeper adds #4 (800,934 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -3789,7 +3770,7 @@
      ],
      "floor": {
       "name": "DK Metcalf",
-      "gotham": 9.3
+      "gotham": 9.6
      },
      "beats_floor": false,
      "gotham": 8.1,
@@ -3828,7 +3809,7 @@
      ],
      "floor": {
       "name": "DK Metcalf",
-      "gotham": 9.3
+      "gotham": 9.6
      },
      "beats_floor": false,
      "gotham": null,
@@ -3866,12 +3847,12 @@
      ],
      "floor": {
       "name": "DK Metcalf",
-      "gotham": 9.3
+      "gotham": 9.6
      },
      "beats_floor": false,
      "gotham": 7.4,
      "gotham_ros": 7.9,
-     "sleeper": 7.2,
+     "sleeper": 7.1,
      "workload": "3/1/5/5/3/4/7/9",
      "trend": 0.96,
      "yahoo": null,
@@ -3885,7 +3866,7 @@
      "why": [
       "good news",
       "opening: Quinshon Judkins \u2014 questionable/limited (ESPN injury report)",
-      "Sleeper adds #3 (1,327,616 in 24 h)"
+      "Sleeper adds #3 (1,244,872 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3906,7 +3887,7 @@
      ],
      "floor": {
       "name": "Rhamondre Stevenson",
-      "gotham": 9.6
+      "gotham": 9.3
      },
      "beats_floor": false,
      "gotham": 7.0,
@@ -3944,7 +3925,7 @@
      ],
      "floor": {
       "name": "Travis Kelce",
-      "gotham": 13.3
+      "gotham": 13.1
      },
      "beats_floor": false,
      "gotham": 5.8,
@@ -3982,7 +3963,7 @@
      ],
      "floor": {
       "name": "DK Metcalf",
-      "gotham": 9.3
+      "gotham": 9.6
      },
      "beats_floor": false,
      "gotham": 6.8,
