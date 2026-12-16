@@ -202,6 +202,18 @@ def load_league(lgk):
     mf = next((f for f in (os.path.join(os.environ.get("DK_METER", ""), f"meter_wk{now}.json"), f"{REPO}/dispatch_out/meter_wk{now}.json") if f and os.path.exists(f)), None)
     # Dec 15 (playoffs): the schedule file stops at Week 14, so a playoff week had no game for Dom and every number came out NaN.
     # Dom's playoff opponent comes from the live matchup read (the meter's "opp" name) and is added as this week's only game.
+    # Dec 15 (Dom: "fix the simulator" - DK4 Week 15 was simmed vs Killer Ko-Gees, Yahoo has Team Other): the Yahoo API
+    # scoreboard is the truth for this week's game and goes first; the meter's name is only the fallback.
+    try:
+        _A = json.load(open(f"{REPO}/yahoo_api/latest.json"))["leagues"]
+        _AL = next((x for x in _A.values() if str(x.get("league_key", "")).split(".")[-1] == LG[lgk]), None)
+        _m = next((m for m in (_AL or {}).get("scoreboard") or [] if str(m.get("week")) == str(now)
+                   and any(str(t.get("id")) == me for t in m["teams"])), None)
+        if _m:
+            _oid = next(str(t["id"]) for t in _m["teams"] if str(t.get("id")) != me)
+            if now > REG_LAST or not any(me in g for g in sched.get(now, [])):
+                sched[now] = [g for g in sched.get(now, []) if me not in g and _oid not in g] + [(me, _oid)]
+    except Exception as _e: print(f"{lgk}: Yahoo API opponent check skipped ({_e})")
     if mf and not any(me in g for g in sched.get(now, [])):
         try:
             _on = (json.load(open(mf))["leagues"].get(LAB[lgk]) or {}).get("opp")

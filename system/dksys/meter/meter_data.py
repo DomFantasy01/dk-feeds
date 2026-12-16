@@ -125,7 +125,28 @@ if WF:
     for i in range(0, len(rows) - 1, 2):
         a, b = rows[i], rows[i + 1]
         for x, y in ((a, b), (b, a)):
-            YWIN[(x[0], x[1])] = (int(x[3]) if x[3].strip() else None); OPP[(x[0], x[1])] = y[1]; REC[(x[0], x[1])] = x[2]
+            # Dec 15 (Dom: "fix the simulator" - DK4 Week 15 showed Killer Ko-Gees instead of Team Other): in the playoffs Yahoo's
+            # sweep adds blank bye rows and repeats "Dark Knight IV" further down, so a later pair overwrote Dom's real opponent.
+            # First pair wins; a blank row is never anyone's opponent or a team. The Yahoo API scoreboard then overrides below.
+            if x[0] != y[0] or not x[1].strip(): continue
+            YWIN.setdefault((x[0], x[1]), int(x[3]) if x[3].strip() else None); REC.setdefault((x[0], x[1]), x[2])
+            if y[1].strip(): OPP.setdefault((x[0], x[1]), y[1])
+# Dec 15: Dom's opponent from the Yahoo API scoreboard (Yahoo's truth) when it is for this week; a week with no matchup for Dom
+# (eliminated / bye) means no opponent at all rather than a leftover pair from the sweep.
+try:
+    _api = json.load(open(os.path.join(os.environ.get('DK_REPO') or os.path.dirname(FEEDS.rstrip('/')), 'yahoo_api/latest.json')))
+    for _lab, _L in (_api.get('leagues') or {}).items():
+        _cfg = next((c for c in LEAGUES.values() if c['id'] == str(_L.get('league_key', '')).split('.')[-1]), None)
+        _sb = [m for m in _L.get('scoreboard') or [] if str(m.get('week')) == str(WEEK)]
+        if not _cfg or not _sb: continue
+        _mine = next((m for m in _sb if any(str(t.get('id')) == str(_L.get('me')) for t in m['teams'])), None)
+        _key = (_cfg['id'], _cfg['me'])
+        if _mine:
+            _op = next(t['name'] for t in _mine['teams'] if str(t.get('id')) != str(_L.get('me')))
+            if OPP.get(_key) not in (None, _op): print(f"OPPONENT FIX {_cfg['me']}: sweep said {OPP.get(_key)}, Yahoo API says {_op}")
+            OPP[_key] = _op
+        else: OPP.pop(_key, None)
+except Exception as _e: print(f"opponent check vs Yahoo API skipped: {_e}")
 stamp('yahoo_all_teams', WF, 26, rows=len(YWIN), need=48, note='every team in all four leagues: Yahoo win %, record')
 # standings: league rank, division rank, points for
 STAND = {}
