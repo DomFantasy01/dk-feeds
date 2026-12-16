@@ -333,7 +333,7 @@ else:
     nc = iso(al.get("news_checked")); ns = al.get("news_sources") or {}
     # Dec 3: the sweep moved to 3:40, 8:40, 11:40 AM, 1:40, 4:40, 7:40 PM PT on Nov 30 - this still checked the old
     # 4/10 AM/2/7 PM times, so a missed 8:40 or 11:40 run never showed late.
-    _sl = [dt.datetime(NPT.year, NPT.month, NPT.day, h, m, tzinfo=PT) - dt.timedelta(days=dd) for dd in (0, 1) for h, m in ((3, 40), (8, 40), (11, 40), (13, 40), (16, 40), (19, 40))]
+    _sl = [dt.datetime(NPT.year, NPT.month, NPT.day, h, m, tzinfo=PT) - dt.timedelta(days=dd) for dd in (0, 1) for h, m in ((3, 40), (13, 40), (19, 40))]   # Dec 15: the sweep fires 6x a day but only READS at 3:40 AM, 1:40 PM, 7:40 PM (plus pre-game); the other runs skip by design
     _due = max([t for t in _sl if t + dt.timedelta(minutes=50) <= NPT], default=None)
     _late = nc is None or (_due is not None and nc < _due.astimezone(dt.timezone.utc) - dt.timedelta(minutes=10))
     _bad = {k: v for k, v in ns.items() if (v.get("status") if isinstance(v, dict) else str(v)) not in ("read", "nothing new")}

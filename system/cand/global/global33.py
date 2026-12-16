@@ -3062,6 +3062,20 @@ import json as _jm2, glob as _gm2, os as _om2, datetime as _dtm2
 _MFS=sorted(_gm2.glob("/home/claude/dksys/data/latest/meter/meter_wk*.json"),key=lambda p:int(p.split("_wk")[1].split(".")[0]))
 _MFP=(f"/home/claude/dksys/data/latest/meter/meter_wk{_om2.environ['DK_WEEK']}.json" if _om2.environ.get("DK_WEEK") else _MFS[-1])
 MTR=_jm2.load(open(_MFP)); MW=MTR["week"]
+# Dec 15 2026 (Dom): only leagues still playing are drawn. A league switched off in config/active_leagues.json, or one
+# with no opponent this week (out of the playoffs / a playoff bye), has no card - its empty opponent crashed the page.
+def _active_set():
+    for _p in ("/home/claude/domfantasy01/dk-feeds/config/active_leagues.json", _om2.environ.get("GITHUB_WORKSPACE","")+"/config/active_leagues.json"):
+        try: return set(_jm2.load(open(_p))["active"])
+        except Exception: pass
+    return None
+_ACTL=_active_set()
+_KEEP={k:v for k,v in MTR["leagues"].items() if (_ACTL is None or k in _ACTL) and v.get("opp")}
+if _KEEP:
+    _drop=[k for k in MTR["leagues"] if k not in _KEEP]
+    if _drop: print("front page: skipping", ", ".join(_drop), "(not playing this week)")
+    MTR["leagues"]=_KEEP
+LG={k:v for k,v in LG.items() if k in MTR["leagues"]}
 EXL="CLAY" if all((L["needles"].get("clay") is not None) for L in MTR["leagues"].values()) else "GOTHAM"   # Oct 31 2:50 PM (Dom): Mike Clay (ESPN) in the third slot; Brenton is ranking-only
 YMISS={}                                                    # Oct 9: Yahoo's posted win % missing for a league -> the dial uses the win %
 for _lb,_L in MTR["leagues"].items():                       # implied by Yahoo's own projected totals, and the card says so
