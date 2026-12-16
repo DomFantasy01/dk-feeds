@@ -1,5 +1,5 @@
 {
- "built": "Tue Dec 15 2026 7:28 PM PT",
+ "built": "Tue Dec 15 2026 7:40 PM PT",
  "weeks": "Weeks 12-14",
  "pool": "top 250 QB/RB/WR/TE each week",
  "scoring": "your leagues' scoring (DK1-DK3 share one, DK4 its own - both counted)",
@@ -697,6 +697,95 @@
    "naive_miss": 4.02,
    "games": 161
   },
+  "K": {
+   "experts": [
+    {
+     "name": "Vegas",
+     "n": 89,
+     "weeks": [
+      12,
+      13,
+      14
+     ],
+     "miss": 3.31,
+     "bias": -0.47,
+     "fact": 3.21,
+     "fact_n": 80,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Koerner",
+     "n": 89,
+     "weeks": [
+      12,
+      13,
+      14
+     ],
+     "miss": 3.37,
+     "bias": -0.46,
+     "fact": 3.29,
+     "fact_n": 80,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Ratcliffe",
+     "n": 80,
+     "weeks": [
+      12,
+      13,
+      14
+     ],
+     "miss": 3.4,
+     "bias": 0.72,
+     "fact": 3.4,
+     "fact_n": 80,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "Clay",
+     "n": 89,
+     "weeks": [
+      12,
+      13,
+      14
+     ],
+     "miss": 3.48,
+     "bias": 0.09,
+     "fact": 3.42,
+     "fact_n": 80,
+     "ok": true,
+     "why": []
+    },
+    {
+     "name": "RotoBaller",
+     "n": 89,
+     "weeks": [
+      12,
+      13,
+      14
+     ],
+     "miss": 3.56,
+     "bias": -0.82,
+     "fact": 3.47,
+     "fact_n": 80,
+     "ok": true,
+     "why": []
+    }
+   ],
+   "averaged": [
+    "Vegas",
+    "Koerner"
+   ],
+   "pool": 80,
+   "weeks": [
+    12,
+    13,
+    14
+   ]
+  },
   "DEF": {
    "experts": [
     {
@@ -863,5 +952,5 @@
  },
  "position_rule": "An expert counts at a position with 50+ graded games there, beating the simple guess (the player's own last-4-game average), no more than 0.30 points a player worse than the best expert on the same players, and not running more than 1.5 points high or low.",
  "kd_note": "Kickers: Vegas + Koerner averaged (graded on 80 shared kicker games per league, Weeks 12-14); Defenses: Clay + Koerner averaged (graded on 79 shared defense games per league, Weeks 12-14)",
- "kd_built": "Tue Dec 15 2026 7:33 PM PT"
+ "kd_built": "Tue Dec 15 2026 7:40 PM PT"
 }
