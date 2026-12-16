@@ -158,7 +158,7 @@ def league8(lab, MT):
     D["rec1"] = (f"{wl[0] + (D['result'] == 'WON')}–{wl[1] + (D['result'] == 'LOST')}" + (f"–{wl[2] + (D['result'] == 'TIED')}" if wl[2] or D["result"] == "TIED" else "")) if settled else None
     D["after"], D["after_t"] = after_stand8(L["league_id"], w) if settled else (None, None)
     return D
-def rec8(r): return (r[:-2] if r.endswith("-0") and r.count("-") == 2 else r).replace("-", "–")
+def rec8(r): r = "" if r is None else str(r); return (r[:-2] if r.endswith("-0") and r.count("-") == 2 else r).replace("-", "–")
 
 # ================================================================ THE CARDS
 _CTOP8 = MH8_BOT - 14; _GH8 = 256

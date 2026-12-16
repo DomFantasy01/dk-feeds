@@ -312,6 +312,18 @@ for _lab,_L in MTR["leagues"].items():
     _CMP[_lab]=dict(me_board=_bm,op_board=_bo,all_pct=round(100*(_bm+_bo)/(_pm+_po)) if _pm+_po else 0)
 LEAGUES=(("DK I",12,dict(QB=1,RB=2,WR=2,TE=1,FLEX=2)),("DK II",12,dict(QB=1,RB=2,WR=3,TE=1,FLEX=1,SF=1)),
          ("DK III",14,dict(QB=1,RB=2,WR=2,TE=1,FLEX=2)),("DK IV",10,dict(QB=1,RB=2,WR=3,TE=1,FLEX=1,SF=1)))
+# Dec 16 2026: same rule as the front page and the Radar - a league with no opponent this week (out of the playoffs) or
+# switched off in config/active_leagues.json gets no Field Report; DK I's empty opponent record crashed rec8 and the build.
+def _fp_active():
+    import json as _j
+    for _p in ("/home/claude/domfantasy01/dk-feeds/config/active_leagues.json", os.environ.get("GITHUB_WORKSPACE","")+"/config/active_leagues.json"):
+        try: return set(_j.load(open(_p))["active"])
+        except Exception: pass
+    return None
+_ACTF=_fp_active()
+_LKEEP=tuple(t for t in LEAGUES if t[0] in MTR["leagues"] and MTR["leagues"][t[0]].get("opp") and (_ACTF is None or t[0] in _ACTF))
+if _LKEEP and len(_LKEEP)<len(LEAGUES): print("field report: skipping", ", ".join(t[0] for t in LEAGUES if t not in _LKEEP), "(not playing this week)")
+LEAGUES=_LKEEP or tuple(t for t in LEAGUES if t[0] in MTR["leagues"] and MTR["leagues"][t[0]].get("opp")) or LEAGUES
 from reportlab.pdfgen import canvas as _cv
 c=_cv.Canvas(_OUT10,pagesize=letter)
 for _f_ in list(globals().values()):
