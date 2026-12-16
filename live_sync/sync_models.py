@@ -19,7 +19,8 @@ def norm(n):
 o = lambda n: f"{n}{'th' if 10 <= n % 100 <= 20 else {1:'st',2:'nd',3:'rd'}.get(n % 10, 'th')}"
 pm = {}; pmown = {}
 for lab, k in KEY.items():
-    L = M['leagues'][lab]; d = {}; own = {}
+    L = M['leagues'].get(lab) or {}; d = {}; own = {}
+    if not L.get('opp'): continue   # Dec 15: league out of the playoffs - no opponent, nothing to sync (Live keeps its last panel)
     for s in L['starters']['me'] + L['starters']['op']:
         # Oct 28 (Dom): Ratcliffe leads. pm = [RATCLIFFE, GOTHAM] - slot 0 drives the page's lead needle, slot 1 the second.
         # Sleeper is off the meters. K and DEF use Ratcliffe in both (Gotham has no kicker/defense model).
