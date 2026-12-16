@@ -46,3 +46,9 @@
 
 <footer id="foot"></footer>
 <div class="top" id="topBtns"><button type="button" id="goNext" aria-label="Next league">NEXT</button><button type="button" id="goTop" aria-label="Back to top">TOP</button></div>
+<style>
+/* Dec 16 (Dom: "Only dk4 is in play"): one league - its tiles sit centered at a readable width instead of a quarter of the row */
+html.one .meters,html.one .mgrid,html body.one .mgrid.g-b,html.one .mgrid.g-a,html.one .mgrid.g-c{grid-template-columns:minmax(0,250px) !important;justify-content:center}
+html.one body .mgrid.g-b{grid-template-columns:minmax(0,250px) !important}
+html.one .sch,html.one .pkcs,html.one .whtabs{grid-template-columns:minmax(0,250px) !important;justify-content:center}
+</style>

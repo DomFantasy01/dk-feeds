@@ -2492,14 +2492,6 @@ html.settled *:not(#_c),html.settled *:not(#_c)::before,html.settled *:not(#_c):
 @keyframes qfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 html.calm .qpall *{animation:none !important}
 
-/* Dec 16 (Dom: "I'm only playing DK4"): one league - the scoreboard and the win probability sit side by side, each tile full width of its box */
-#meters.solo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:10px;align-items:stretch}
-#meters.solo > .msec{grid-column:1 / -1;margin-top:14px}
-#meters.solo > #msScore,#meters.solo > #msWin{grid-column:auto}
-#meters.solo .mgrid,#meters.solo .mgrid.g-b{grid-template-columns:minmax(0,1fr) !important}
-#meters.solo .mx .bdl,#meters.solo .mx svg.bdl{max-width:190px}
-@media (max-width:520px){#meters.solo{grid-template-columns:minmax(0,1fr)}}
-
 /* Dec 16: PROJ / LEFT under the score dial overlapped ("160·160LEFT") - smaller type so both fit */
 html body .sgauge .gpj{font-size:9px !important}
 </style>
@@ -2551,6 +2543,12 @@ html body .sgauge .gpj{font-size:9px !important}
 
 <footer id="foot"></footer>
 <div class="top" id="topBtns"><button type="button" id="goNext" aria-label="Next league">NEXT</button><button type="button" id="goTop" aria-label="Back to top">TOP</button></div>
+<style>
+/* Dec 16 (Dom: "Only dk4 is in play"): one league - its tiles sit centered at a readable width instead of a quarter of the row */
+html.one .meters,html.one .mgrid,html body.one .mgrid.g-b,html.one .mgrid.g-a,html.one .mgrid.g-c{grid-template-columns:minmax(0,250px) !important;justify-content:center}
+html.one body .mgrid.g-b{grid-template-columns:minmax(0,250px) !important}
+html.one .sch,html.one .pkcs,html.one .whtabs{grid-template-columns:minmax(0,250px) !important;justify-content:center}
+</style>
 <script>
 
 var XACC = {r: {rk: 4, lead: true}, k: {rk: 2}, c: {}, v: {}, b: {test: true}}, XACC_ASOF = "Nov 8, 9:10 PM PT";
@@ -2559,10 +2557,7 @@ function xGrade(s2){ try { const nm = {r: "ratcliffe", o: "drroto", d: "draftsha
   const ws = Object.keys(wk).map(Number).sort((a, b) => a - b); if (!ws.length) return null; const w = ws[ws.length - 1]; return {w, miss: wk[String(w)][0], n: wk[String(w)][1]}; } catch (e) { return null; } }
 /* Dark Knight Live - rebuilt Nov 4-5 2026 after the old page was lost. Nov 5: needs-you panel, alert preview + finder, deadline chips, deep links, keys. Source of truth: dk-feeds/live_page/dark_knight_live.html */
 "use strict";
-/* Dec 16 1:47 PM (Dom: "Fix DK Live. I'm only playing DK4"): DK1, DK2 and DK3 are out of the playoffs - the page shows DK4 only.
-   KEYS_ALL keeps the four for anything that still needs the full list; the Yahoo read's other leagues are dropped as it arrives. */
-const KEYS_ALL = ["MOST", "WINNERS", "HERS&HIS", "NEXTDOOR"], KEYS = ["NEXTDOOR"];
-try { document.getElementById("meters").classList.toggle("solo", KEYS.length === 1); } catch(_){}
+const KEYS = ["MOST", "WINNERS", "HERS&HIS", "NEXTDOOR"];
 const DK = {MOST: "DK1", WINNERS: "DK2", "HERS&HIS": "DK3", NEXTDOOR: "DK4"};
 const DKP = {MOST: "DK I", WINNERS: "DK II", "HERS&HIS": "DK III", NEXTDOOR: "DK IV"};          /* printed form, as the alerts carry it */
 const LGN = {MOST: "Most Important", WINNERS: "Winners & Sinners", "HERS&HIS": "Hers His Ver 2.0", NEXTDOOR: "Murrieta NextDoor"};
@@ -2601,7 +2596,11 @@ const dueMin = (iso) => (new Date(iso).getTime() - Date.now()) / 6e4;
 const DUE = (iso) => { const m = Math.round(dueMin(iso)); if (!(m > 0)) return "now"; const d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60), mi = m % 60;
   return d ? d + "d " + h + "h" : h ? h + "h " + mi + "m" : mi + "m"; };
 const KEYOF = {dk1: "MOST", dk2: "WINNERS", dk3: "HERS&HIS", dk4: "NEXTDOOR"};
-const lgS = (k) => S && S.leagues ? S.leagues.find(L => L.key === k) : null;
+/* Dec 16 (Dom: "Only dk4 is in play"): DK1-DK3 are out of the playoffs, so the page shows DK4 only.
+   To show a league again, add its key back to LIVE_K. */
+const LIVE_K = ["NEXTDOOR"], LIVE_N = LIVE_K.map(k => String(KEYS.indexOf(k) + 1));
+if (LIVE_K.length === 1) document.documentElement.classList.add("one");
+const lgS = (k) => S && S.leagues && LIVE_K.includes(k) ? S.leagues.find(L => L.key === k) : null;
 const lgM = (k) => (M && M.leagues && M.leagues[k]) || {};
 
 
@@ -3797,8 +3796,7 @@ function brNext(){ const now = Date.now(), runs = [];
   const n = runs.find(t => t > now); if (!n) return "after Week 14 is set";
   return new Date(n).toLocaleString("en-US", {weekday: "short", hour: "numeric", minute: "2-digit", timeZone: "America/Los_Angeles"}); }
 function byeRaceCard(){
-  const b = BR; if (!b || !b.rows) return "";
-  if (S && +S.week >= 15) return "";   /* Dec 16: the playoffs are on (Week 15+) - the bye race is settled, so the panel is gone */
+  const b = BR; if (!b || !b.rows || (S && +S.week >= 15)) return "";   /* Dec 16: the bye race ended with Week 14 - DK4 is in the playoffs, so the box is gone */
   const pc = (v) => v === null || v === undefined || isNaN(v) ? "-" : Math.round(+v * 100) + "%";
   const stc = {WIN: "#3DDC84", LOSS: "#FF4D57", PLAYING: "#F7B32B"};
   const rows = b.rows.map(r => { const st = (r.status || "NOT STARTED").toUpperCase(), good = r.good === undefined ? null : r.good;
@@ -4881,9 +4879,9 @@ document.addEventListener("toggle", (e) => { const d = e.target; if (!d.matches 
 /* ---------- Nov 9 (Dom): TOP 5 PICKUPS moving forward - why, potential points rest of season, grade out of 100, built for EACH team ----------
    Built by live_sync/pickups.py into live/pickups. One tab per league (remembered). Grade = value 45 + workload 20 +
    playoff schedule 15 + team record 10 + path to the job 10; every part and every source carries its time. */
-let PKL = store.get("pkl") || "1";
+let PKL = store.get("pkl") || "4"; if (!LIVE_N.includes(PKL)) PKL = LIVE_N[0];
 /* Nov 9 8:55 AM (Dom): four boxes across, an icon instead of the word, everything else folded under them; tap a box = that league opens */
-let PKOPEN = store.get("pkopen") || "";
+let PKOPEN = store.get("pkopen") || ""; if (PKOPEN && !LIVE_N.includes(PKOPEN)) PKOPEN = "";
 const PKI = {MUST: "&#128680;", HOT: "&#128293;", STASH: "&#128230;", WATCH: "&#128064;"};
 const PKW = {MUST: "must pick up", HOT: "hot", STASH: "stash", WATCH: "watch"};
 /* Nov 9 10:11 AM (Dom): "D. Achane" - first initial and last name; a defense stays "Vikings DEF" */
@@ -4998,14 +4996,14 @@ function wheelBox(n, p){
    every pick in all four leagues, the wheel's call beside the Diamonds tag, and its graded record once the games are played */
 const WYES = {GO: 1, LEAN: 1, MUST: 1, HOT: 1}, WNO = {PASS: 1, "NO MOVE": 1, WATCH: 1};
 const wAgree = (t, v) => (t === "STASH" || v === "STASH") ? t === v : !!WYES[t] === !!WYES[v];
-let WHL = store.get("whl") || "1", WHP = 0;
+let WHL = store.get("whl") || "4", WHP = 0; if (!LIVE_N.includes(WHL)) WHL = LIVE_N[0];
 function renderWheel(){
   const el = $("#wheel"); if (!el) return;
   const W = M && M.wheel; if (!W || !W.leagues){ el.innerHTML = ""; return; }
   const all = Object.values(W.leagues).flatMap(L => L.picks || []), ag = all.filter(w => wAgree(w.tier, w.verdict)).length;
   const R = W.record || {}, rec = (a) => a && a[1] ? `${a[0]}-${a[1] - a[0]} <em>(${Math.round(100 * a[0] / a[1])}%)</em>` : `<em>–</em>`;
   const cnt = (v) => all.filter(w => w.verdict === v).length;
-  const tabs = ["1", "2", "3", "4"].map(n => { const P = (W.leagues[n] || {}).picks || []; const best = P.slice().sort((a, b) => b.total - a.total)[0];
+  const tabs = LIVE_N.map(n => { const P = (W.leagues[n] || {}).picks || []; const best = P.slice().sort((a, b) => b.total - a.total)[0];
     return `<button type="button" class="whtab${n === WHL ? " on" : ""}" style="--lc:${LCOL[KEYS[+n - 1]]}" data-whl="${n}"><b>DK${n}</b>${best ? `<span class="whv v-${best.verdict.replace(" ", "")}">${esc(best.verdict)}</span><small>${esc(pkShort(best))} ${best.total}</small>` : "<small>none</small>"}</button>`; }).join("");
   const L = W.leagues[WHL] || {picks: []}, P = L.picks || [];
   if (WHP >= P.length) WHP = 0;
@@ -5048,17 +5046,17 @@ function renderPickups(){
   { const mine = (n) => { const k = KEYS[+n - 1], L = lgS(k), out = new Set();
       for (const r of ((M && M.rosters && M.rosters.t && M.rosters.t[DKP[k]]) || [])) out.add(norm(r[0]).toLowerCase());
       if (L) for (const q of L.players) out.add(norm(q.name).toLowerCase()); return out; };
-    for (const n of ["1", "2", "3", "4"]){ const Lp = P.leagues[n]; if (!Lp || !Lp.top) continue; const own = mine(n);
+    for (const n of LIVE_N){ const Lp = P.leagues[n]; if (!Lp || !Lp.top) continue; const own = mine(n);
       if (Lp.top.some(q => own.has(norm(q.name).toLowerCase()))) P.leagues[n] = Object.assign({}, Lp, {top: Lp.top.filter(q => !own.has(norm(q.name).toLowerCase()))}); } }
-  const CHG = Object.fromEntries(["1", "2", "3", "4"].map(n => [n, pkChanged(n, (P.leagues[n] || {}).top)]));
+  const CHG = Object.fromEntries(LIVE_N.map(n => [n, pkChanged(n, (P.leagues[n] || {}).top)]));
   /* top line: each league's best pickup by tier - MUST blinks (Dom, Nov 9: "blink ... pick up asap") */
   {
-    const chips = ["1", "2", "3", "4"].map(n => { const BO = {BUILD: 0, CLIMBING: 1}, t = ((P.leagues[n] || {}).top || []).slice().sort((a, b) => ((BO[a.build] ?? 2) - (BO[b.build] ?? 2)) || TO[tierOf(a)] - TO[tierOf(b)] || b.grade - a.grade)[0];
+    const chips = LIVE_N.map(n => { const BO = {BUILD: 0, CLIMBING: 1}, t = ((P.leagues[n] || {}).top || []).slice().sort((a, b) => ((BO[a.build] ?? 2) - (BO[b.build] ?? 2)) || TO[tierOf(a)] - TO[tierOf(b)] || b.grade - a.grade)[0];
       if (!t) return `<button type="button" class="pkc${n === PKOPEN ? " on" : ""}" style="--lc:${LCOL[KEYS[+n - 1]]}" data-pkgo="${n}"><span class="r1"><span class="lg">DK${n}</span></span><span class="who none">none</span></button>`;
       const more = ((P.leagues[n] || {}).top || []).filter(x => tierOf(x) === tierOf(t)).length - 1;
       const nmT = t.pos === "DEF" || /DEF$/.test(t.name) ? (t.name.endsWith("DEF") ? t.name : t.team + " DEF") : t.name.replace(/ (Jr\.|Sr\.|II|III|IV)$/, "");
       return `<button type="button" class="pkc t-${tierOf(t)}${Object.keys(CHG[n]).length ? " chg" : ""}${n === PKOPEN ? " on" : ""}" style="--lc:${LCOL[KEYS[+n - 1]]}" aria-expanded="${n === PKOPEN}" data-pkgo="${n}" title="${esc(PKW[tierOf(t)] + ": " + (t.tier_why || ""))}" aria-label="DK${n} ${esc(PKW[tierOf(t)])}: ${esc(nmT)}"><span class="r1"><span class="lg">DK${n}</span><span class="ic">${PKI[tierOf(t)]}</span></span><span class="r2"><span class="who">${esc(pkShort(t))}</span>${pkOrb(t.grade)}</span></button>`; }).join("");
-    const nm = ["1", "2", "3", "4"].reduce((a, n) => a + ((P.leagues[n] || {}).top || []).filter(x => tierOf(x) === "MUST").length, 0);
+    const nm = LIVE_N.reduce((a, n) => a + ((P.leagues[n] || {}).top || []).filter(x => tierOf(x) === "MUST").length, 0);
     /* Nov 9 8:21 AM (Dom): one Diamonds in the Rough, down with the list - the league chips ARE the tabs */
     TOP.innerHTML = ""; PKCHIPS = `<div class="pktop${nm ? " hasmust" : ""}"><div class="pkcs">${chips}</div></div>`;
   }
@@ -5207,7 +5205,7 @@ setInterval(() => { renderStatus(); if (!S) return;
   watch("live/health", v => { H = v || null; renderStatus(); renderHealth(); });
   watch("live/alerts", v => { A = v || null; renderStatus(); if (S) renderAll(); });
   watch("live/models", v => { if (v){ M = v; if (S){ renderAll(); trailAdd(); } } });
-  watch("live/state", v => { if (v && v.leagues){ clearTimeout(tm); S = Object.assign({}, v, {leagues: v.leagues.filter(L => KEYS.includes(L.key))}); renderAll(); if (M) trailAdd();
+  watch("live/state", v => { if (v && v.leagues){ clearTimeout(tm); S = v; renderAll(); if (M) trailAdd();
     if (!HASHED){ HASHED = true; const h = location.hash.slice(1); if (/^dk[1-4]$/.test(h)) setTimeout(() => document.getElementById(h)?.scrollIntoView({block: "start"}), 60); } } });
 })();
 
