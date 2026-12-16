@@ -214,8 +214,10 @@ def season_full(L, noise, rosters, n=N, seed=7):
         med = np.median(np.vstack([sc[t] for t in teams]), axis=0) if L["cfg"]["median"] else None
         for a, b in L["sched"].get(wk, []):
             if a not in sc or b not in sc: continue
-            wa = (sc[a] > sc[b]).astype(float) + .5 * (sc[a] == sc[b]); W[a] += wa; W[b] += 1 - wa
+            wa = (sc[a] > sc[b]).astype(float) + .5 * (sc[a] == sc[b])
+            if wk <= sim.REG_LAST: W[a] += wa; W[b] += 1 - wa   # Dec 15: a playoff week never changes the seeds (they're set)
             if me in (a, b): mw = (wa if a == me else 1 - wa); week_win[wk] = float(mw.mean()); mywin[wk] = mw
+        if wk > sim.REG_LAST: continue
         if med is not None:
             for t in teams: W[t] += (sc[t] > med).astype(float)
         for t in teams: PF[t] += sc[t]
@@ -236,6 +238,14 @@ def season_full(L, noise, rosters, n=N, seed=7):
             if len(picked) >= 6: break
             if i not in picked: picked.append(i)
         seeds[:, c] = picked[:6]
+    # Dec 15 (Dom): once the playoffs start the seeds are FACT - read them from config/playoff_seeds.json, not the sim's records
+    RESEED = True
+    try:
+        _ps = json.load(open(f"{REPO}/config/playoff_seeds.json")).get(L.get("lgk", ""))
+        if _ps and now > sim.REG_LAST:
+            for s_, t_ in enumerate(_ps["seeds"][:6]): seeds[s_, :] = teams.index(str(t_))
+            RESEED = bool(_ps.get("reseed", True))
+    except Exception as _e: print("  (playoff seeds not read:", _e, ")")
     mi = teams.index(me)
     made = (seeds == mi).any(axis=0)
     # playoff weeks
@@ -251,6 +261,7 @@ def season_full(L, noise, rosters, n=N, seed=7):
     seedpos = np.full((len(teams), n), 9)
     for s in range(6): seedpos[seeds[s], cols] = s
     lo = np.where(seedpos[w36, cols] > seedpos[w45, cols], w36, w45); hi = np.where(lo == w36, w45, w36)
+    if not RESEED: lo, hi = w45, w36      # fixed bracket: seed 1 gets the 4/5 winner, seed 2 the 3/6 winner
     f1 = game(16, seeds[0], lo); f2 = game(16, seeds[1], hi)
     champ = game(17, f1, f2)
     final = (f1 == mi) | (f2 == mi)

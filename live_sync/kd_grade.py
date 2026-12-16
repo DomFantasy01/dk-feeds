@@ -41,6 +41,7 @@ kname = {}
 for i, n in zip(kk.kicker_player_id, kk.kicker_player_name): kname[i] = n
 # full kicker names from the weekly stats file next to the pbp, when present (pbp carries "J.Tucker")
 _st = os.path.join(os.path.dirname(PBP), "stats_player_week_2026.csv")
+if not os.path.exists(_st): _st = os.path.join(os.path.dirname(PBP), "stats.csv")   # Dec 15: same file under its short name
 if os.path.exists(_st):
     s = pd.read_csv(_st, low_memory=False); kname.update(s[s.position == "K"].drop_duplicates("player_id").set_index("player_id").player_display_name.to_dict())
 fin = pbp.groupby(["game_id", "week", "home_team", "away_team"]).agg(hs=("total_home_score", "max"), as_=("total_away_score", "max")).reset_index()
