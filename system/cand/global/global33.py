@@ -3075,7 +3075,12 @@ if _KEEP:
     _drop=[k for k in MTR["leagues"] if k not in _KEEP]
     if _drop: print("front page: skipping", ", ".join(_drop), "(not playing this week)")
     MTR["leagues"]=_KEEP
-LG={k:v for k,v in LG.items() if k in MTR["leagues"]}
+LG={k:v for k,v in LG.items() if k in MTR["leagues"] and MTR["leagues"][k].get("opp")}   # Dec 15 (playoffs): a league with no game this week (out of the playoffs) is left off the page
+try:
+    import json as _js, os as _os
+    _ACT=_js.load(open(_os.path.join(_os.environ.get("GITHUB_WORKSPACE") or _os.environ.get("DK_REPO") or _os.getcwd(),"config","active_leagues.json")))["active"]
+    LG={k:v for k,v in LG.items() if k in _ACT} or LG
+except Exception: pass
 EXL="CLAY" if all((L["needles"].get("clay") is not None) for L in MTR["leagues"].values()) else "GOTHAM"   # Oct 31 2:50 PM (Dom): Mike Clay (ESPN) in the third slot; Brenton is ranking-only
 YMISS={}                                                    # Oct 9: Yahoo's posted win % missing for a league -> the dial uses the win %
 for _lb,_L in MTR["leagues"].items():                       # implied by Yahoo's own projected totals, and the card says so
