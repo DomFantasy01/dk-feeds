@@ -203,6 +203,26 @@ for lab, k in KEY.items():
                 _sw[_side].append([mv.get('out') or '', _in, round(float(rc or mv.get('in_v') or 0), 2), _TEAM_OF.get(_n, ''), _POS_OF.get(_n, '')])
         ent['swap'] = _sw
     except Exception as _e: print('best-lineup swaps not passed to Live:', str(_e)[:120])
+    # Dec 17 (Dom: "make sure DK4 in DK Live is all posted correctly"): the page now picks each side's best lineup itself from the
+    # Best Experts number, so it needs every expert's number for EVERY rostered man, bench included - not only the starters and the
+    # Ratcliffe-lineup swaps. Swift was benched in Yahoo (Dom's decoy) and had no row, so the page fell back to Yahoo for him.
+    try:
+        _lsx = json.load(open(sys.argv[5])) if len(sys.argv) > 5 else {}
+        _Lx = next((x for x in (_lsx.get('leagues') or []) if x.get('key') == k), None)
+        _lg = {'DK I': '1', 'DK II': '2', 'DK III': '3', 'DK IV': '4'}[lab]; _added = 0
+        for _side in ('me', 'op'):
+            for _q in ((_Lx or {}).get('box') or {}).get(_side, []):
+                _n = norm(_q.get('name') or '')
+                if not _n or _n.startswith('(empty') or _n in pm[k]: continue
+                v = {e: _XS(e).get((_lg, _n)) for e in ('ftn', 'clay', 'koerner', 'vegas', 'rotoballer', 'drroto')}
+                if all(x is None for x in v.values()): continue
+                rc = v['ftn'] if v['ftn'] is not None else next(x for x in (v['clay'], v['vegas'], v['koerner'], v['rotoballer'], v['drroto']) if x is not None)
+                pm[k][_n] = [rc, v['clay'] if v['clay'] is not None else rc, v['koerner'], v['vegas'] if v['vegas'] is not None else rc,
+                             v['rotoballer'] if v['rotoballer'] is not None else rc, None, v['drroto'] if v['drroto'] is not None else rc]
+                pmown[k][_n] = sum(1 << i for i, x in enumerate((v['ftn'], v['clay'], v['koerner'], v['vegas'], v['rotoballer'], None, v['drroto'])) if x is not None)
+                _added += 1
+        if _added: print(f'{lab}: bench rows added for the page best lineup: {_added}')
+    except Exception as _e: print('bench rows not added:', str(_e)[:120])
     best[k] = ent
 cur['best'] = best
 # stamp = when the Dispatch built these numbers (Pacific text in meter -> UTC ISO)
