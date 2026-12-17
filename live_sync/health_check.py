@@ -282,11 +282,11 @@ row("Scout", "Scout rosters + waiver lists", "green" if rt and read_t and abs((r
     "read with the Yahoo read" if rt else "missing", rt)
 # Oct 16 (Dom): the Yahoo weekly projections read (its own scheduled task) had silently not saved since Wed Oct 14 -
 # the task "succeeded" without reaching Chrome - and nothing flagged it. The Scout only uses a file under 36 hours old.
-yp = text("yahoo_drop/scout/yproj_dk1.txt")
+yp = text("yahoo_drop/scout/yproj_dk4.txt")
 if not yp:
     try:
         import urllib.request as _ur
-        yp = _ur.urlopen("https://raw.githubusercontent.com/DomFantasy01/dk-feeds/main/yahoo_drop/scout/yproj_dk1.txt", timeout=20).read().decode()
+        yp = _ur.urlopen("https://raw.githubusercontent.com/DomFantasy01/dk-feeds/main/yahoo_drop/scout/yproj_dk4.txt", timeout=20).read().decode()
     except Exception: yp = None
 ypt = ptstr(yp.splitlines()[0]) if yp else None
 yph = (NOW - ypt).total_seconds() / 3600 if ypt else None

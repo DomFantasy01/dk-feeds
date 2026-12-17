@@ -4,7 +4,8 @@
 // The scheduled task trig_01McJ1wDB3tJxdNghu1TqWRt carries this same code inline.
 // Nov 3 (Dom): also reads THIS WEEK's opponent's whole roster (rows tagged OPP) so the Yahoo needle can set his best lineup too.
 // The opponent comes from the Yahoo API read (yahoo_api/latest.json); if that can't be fetched the OPP rows are skipped and said so.
-window.DKP={L:[[1,'DK I','269381',2],[2,'DK II','1519795',7],[3,'DK III','1507991',2],[4,'DK IV','864215',6]],
+// Dec 17 (Dom): DK I-III are out of the playoffs - read DK IV only.
+window.DKP={L:[[4,'DK IV','864215',6]],
 sl:ms=>new Promise(r=>setTimeout(r,ms)),
 async opp(){try{const r=await fetch('https://raw.githubusercontent.com/DomFantasy01/dk-feeds/main/yahoo_api/latest.json?t='+Date.now());const j=await r.json();const o={};for(const v of Object.values(j.leagues||{})){const lid=String(v.league_key||'').split('.l.')[1];if(lid&&v.matchup&&v.matchup.op&&v.matchup.op.id)o[lid]={id:v.matchup.op.id,week:Number(v.week)}}return o}catch(e){return {}}},
 async pg(u){for(let k=0;k<3;k++){try{const r=await fetch(u,{credentials:'include'});if(r.status===999){this.blocked=true;return null}if(r.ok)return new DOMParser().parseFromString(await r.text(),'text/html')}catch(e){}await this.sl(1500)}return null},
