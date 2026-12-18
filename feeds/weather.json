@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-17T23:08:22+00:00",
+ "pulled_utc": "2026-12-18T00:07:50+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
  "roth_games": 12,
  "roth_errors": [
@@ -7,17 +7,10 @@
   "/nfl/2026-12-25/gb-chi: HTTPError HTTP Error 404: Not Found",
   "nfl/2026-12-25/buf-den: HTTPError HTTP Error 404: Not Found",
   "nfl/2026-12-25/lar-sea: HTTPError HTTP Error 404: Not Found",
-  "/nfl/2026-12-25/la-sea: HTTPError HTTP Error 404: Not Found"
+  "/nfl/2026-12-25/la-sea: HTTPError HTTP Error 404: Not Found",
+  "nfl/2026-12-26/cin-ind: HTTPError HTTP Error 404: Not Found"
  ],
  "games": [
-  {
-   "game_id": "2026_15_SF_LAC",
-   "gameday": "2026-12-17",
-   "kick_et": "20:15",
-   "stadium": "SoFi Stadium",
-   "roof": "dome",
-   "weather": "indoors \u2014 not pulled"
-  },
   {
    "game_id": "2026_15_SEA_PHI",
    "gameday": "2026-12-19",
@@ -266,14 +259,13 @@
    "roof": "outdoors",
    "roof_note": null,
    "resolved_place": "Philadelphia, Pennsylvania, US",
-   "temp_f_min": 66.7,
-   "wind_mph_max": 26.3,
+   "temp_f_min": 59.5,
+   "wind_mph_max": 7.2,
    "gust_mph_max": 63.3,
    "rain_chance_max": 43,
-   "precip_in_total_mm": 2.0,
+   "precip_in_total_mm": 2.4,
    "kickoff_utc": "2026-12-25T01:15+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-17T22:26:13+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_GB_CHI",
@@ -283,14 +275,13 @@
    "roof": "outdoors",
    "roof_note": null,
    "resolved_place": "Chicago, Illinois, US",
-   "temp_f_min": 30.7,
-   "wind_mph_max": 18.0,
+   "temp_f_min": 35.0,
+   "wind_mph_max": 19.5,
    "gust_mph_max": 36.0,
    "rain_chance_max": 3,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-25T18:00+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-17T22:26:13+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_BUF_DEN",
@@ -300,14 +291,13 @@
    "roof": "outdoors",
    "roof_note": null,
    "resolved_place": "Denver, Colorado, US",
-   "temp_f_min": 32.7,
-   "wind_mph_max": 9.5,
+   "temp_f_min": 31.8,
+   "wind_mph_max": 9.3,
    "gust_mph_max": 26.2,
    "rain_chance_max": 0,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-25T21:30+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-17T22:26:13+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_LA_SEA",
@@ -317,14 +307,37 @@
    "roof": "outdoors",
    "roof_note": null,
    "resolved_place": "Seattle, Washington, US",
-   "temp_f_min": 35.9,
-   "wind_mph_max": 1.0,
+   "temp_f_min": 37.8,
+   "wind_mph_max": 3.8,
    "gust_mph_max": 12.3,
    "rain_chance_max": 37,
-   "precip_in_total_mm": 5.9,
+   "precip_in_total_mm": 4.0,
    "kickoff_utc": "2026-12-26T01:15+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-17T22:26:13+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+  },
+  {
+   "game_id": "2026_16_CIN_IND",
+   "gameday": "2026-12-26",
+   "kick_et": "16:30",
+   "stadium": "Lucas Oil Stadium",
+   "roof": "retractable/unknown",
+   "roof_note": "retractable \u2014 roof may be closed",
+   "resolved_place": "Indianapolis, Indiana, US",
+   "temp_f_min": 40.0,
+   "wind_mph_max": 9.4,
+   "gust_mph_max": 22.6,
+   "rain_chance_max": 4,
+   "precip_in_total_mm": 0.0,
+   "kickoff_utc": "2026-12-26T21:30+00:00",
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+  },
+  {
+   "game_id": "2026_16_WAS_MIN",
+   "gameday": "2026-12-26",
+   "kick_et": "20:00",
+   "stadium": "U.S. Bank Stadium",
+   "roof": "dome",
+   "weather": "indoors \u2014 not pulled"
   }
  ]
 }
