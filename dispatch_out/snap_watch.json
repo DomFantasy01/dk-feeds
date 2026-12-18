@@ -1,5 +1,5 @@
 {
- "built": "Thu Dec 17 2026 8:56 PM PT",
+ "built": "Thu Dec 17 2026 9:38 PM PT",
  "through_week": 14,
  "source": "nflverse snap counts + weekly target share (free); route share is not in a free feed - target share stands in",
  "rule": "riser: free/waiver man, snaps +15 pts (last 2 games vs 2 before, 50%+ and 20+ snaps last game) or target share +7 pts (15%+, 4+ targets); faller: your man, snaps -15 pts and under 65%",
@@ -360,26 +360,6 @@
    {
     "kind": "riser",
     "opening": null,
-    "name": "Tommy Tremble",
-    "pos": "TE",
-    "tm": "CAR",
-    "avail": "free agent",
-    "why": [
-     "target share up 14 points (W11 3% \u00b7 W12 7% \u00b7 W13 14% \u00b7 W14 24%)"
-    ],
-    "took": "Darren Waller (snaps down 18 points, 0% last game)",
-    "snaps": "W11 83% \u00b7 W12 80% \u00b7 W13 78% \u00b7 W14 91%",
-    "tshare": "W11 3% \u00b7 W12 7% \u00b7 W13 14% \u00b7 W14 24%",
-    "last": 91,
-    "d_s": 3,
-    "d_t": 14,
-    "ratcliffe_wk": 8.5,
-    "ratcliffe_ros": 6.3,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
     "name": "Jawhar Jordan",
     "pos": "RB",
     "tm": "HOU",
@@ -394,6 +374,26 @@
     "d_s": 25,
     "d_t": 3,
     "ratcliffe_wk": 8.9,
+    "ratcliffe_ros": 1.0,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
+    "opening": null,
+    "name": "Tutu Atwell",
+    "pos": "WR",
+    "tm": "LA",
+    "avail": "free agent",
+    "why": [
+     "snap share up 18 points (W10 21% \u00b7 W12 8% \u00b7 W13 9% \u00b7 W14 56%)"
+    ],
+    "took": "CJ Daniels (snaps down 16 points, 32% last game)",
+    "snaps": "W10 21% \u00b7 W12 8% \u00b7 W13 9% \u00b7 W14 56%",
+    "tshare": "W10 8% \u00b7 W12 0% \u00b7 W13 5% \u00b7 W14 15%",
+    "last": 56,
+    "d_s": 18,
+    "d_t": 6,
+    "ratcliffe_wk": 5.5,
     "ratcliffe_ros": 1.0,
     "clay_po": null
    },
@@ -1673,6 +1673,12 @@
    "t": "W11 0% \u00b7 W12 0% \u00b7 W13 0% \u00b7 W14 6%",
    "d": 25,
    "dt": 3
+  },
+  "tutu atwell": {
+   "s": "W10 21% \u00b7 W12 8% \u00b7 W13 9% \u00b7 W14 56%",
+   "t": "W10 8% \u00b7 W12 0% \u00b7 W13 5% \u00b7 W14 15%",
+   "d": 18,
+   "dt": 6
   }
  }
 }

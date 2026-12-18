@@ -1,5 +1,5 @@
 {
- "built": "Thu Dec 17 2026 8:56 PM PT",
+ "built": "Thu Dec 17 2026 9:41 PM PT",
  "panel": {
   "order": [
    "Ratcliffe",
@@ -11,10 +11,10 @@
    "RotoBaller"
   ],
   "check": [
-   "Vegas",
    "Koerner",
    "Clay",
-   "Dr. Roto"
+   "RotoBaller",
+   "Vegas"
   ],
   "check_po": [
    "Ratcliffe",
@@ -23,8 +23,7 @@
   "by_pos": {
    "QB": {
     "lineup": [
-     "Vegas",
-     "Koerner"
+     "RotoBaller"
     ],
     "pickups": [
      "Ratcliffe",
@@ -34,8 +33,8 @@
    },
    "RB": {
     "lineup": [
-     "Clay",
-     "Vegas"
+     "Vegas",
+     "Clay"
     ],
     "pickups": [
      "Ratcliffe",
@@ -46,7 +45,7 @@
    "WR": {
     "lineup": [
      "Koerner",
-     "Vegas"
+     "RotoBaller"
     ],
     "pickups": [
      "Ratcliffe",
@@ -56,8 +55,9 @@
    },
    "TE": {
     "lineup": [
-     "Dr. Roto",
-     "Clay"
+     "Clay",
+     "Koerner",
+     "Dr. Roto"
     ],
     "pickups": [
      "Ratcliffe",
@@ -67,8 +67,8 @@
    },
    "K": {
     "lineup": [
-     "Vegas",
-     "Koerner"
+     "Koerner",
+     "Vegas"
     ],
     "pickups": [
      "Ratcliffe"
@@ -77,8 +77,8 @@
    },
    "DEF": {
     "lineup": [
-     "Clay",
-     "Koerner"
+     "Koerner",
+     "Clay"
     ],
     "pickups": [
      "Ratcliffe"
@@ -130,14 +130,14 @@
   "notes": [],
   "others": [],
   "reads": {
-   "Vegas": "Thu Dec 17 2026 8:52 PM PT",
    "Koerner": "Thu Dec 17 2026 7:40 PM PT",
-   "Clay": "Thu Dec 17 2026 8:52 PM PT",
-   "Dr. Roto": "Thu Dec 17 2026 7:19 PM PT",
+   "Clay": "Thu Dec 17 2026 9:35 PM PT",
+   "RotoBaller": "Thu Dec 17 2026 9:35 PM PT",
+   "Vegas": "Thu Dec 17 2026 9:35 PM PT",
    "Ratcliffe": "Thu Dec 17 2026 7:40 PM PT",
    "Yahoo": "Thu Dec 17 2026 6:11 PM PT",
-   "Gotham": "Thu Dec 17 2026 08:52 PM PT",
-   "RotoBaller": "Thu Dec 17 2026 8:52 PM PT",
+   "Gotham": "Thu Dec 17 2026 09:34 PM PT",
+   "Dr. Roto": "Thu Dec 17 2026 7:19 PM PT",
    "Draft Sharks": ""
   }
  },
@@ -145,19 +145,19 @@
   "ratcliffe_read": "Thu Dec 17 2026 7:40 PM PT",
   "expert_reads": {
    "Ratcliffe": "Thu Dec 17 2026 7:40 PM PT",
-   "Clay": "Thu Dec 17 2026 8:52 PM PT",
+   "Clay": "Thu Dec 17 2026 9:35 PM PT",
    "Koerner": "Thu Dec 17 2026 7:40 PM PT",
-   "Vegas": "Thu Dec 17 2026 8:52 PM PT",
-   "RotoBaller": "Thu Dec 17 2026 8:52 PM PT",
+   "Vegas": "Thu Dec 17 2026 9:35 PM PT",
+   "RotoBaller": "Thu Dec 17 2026 9:35 PM PT",
    "Dr. Roto": "Thu Dec 17 2026 7:19 PM PT"
   },
-  "nflverse_through_week": 14,
+  "nflverse_through_week": 15,
   "standings": "nflverse schedule, 209 games scored",
   "rank_note": "#1 = best matchup: the defense that gives up the most to his position (RB/WR/TE), the offense that scores the least (DEF), the defense that allows the most points (K)"
  },
  "leagues": {
   "1": {
-   "read": "Thu Dec 17 8:51 PM PT",
+   "read": "Thu Dec 17 9:34 PM PT",
    "top": [
     {
      "tier": "WATCH",
@@ -180,7 +180,7 @@
      "why": [
       "20 pts rest of season in DK1 scoring (Ratcliffe + Clay average 9.96 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 9.9 a game - climbing toward it (snaps up 10+ points in 3 games)",
-      "Team: QB last game Geno Smith \u00b7 WR2 on his team: 33% of the WR targets last 3 games \u00b7 offense 20.5 a game (#24 of 32), last 3 games 24.0 - rising \u00b7 Week 16 vs NE (#4 matchup)",
+      "Team: QB last game Geno Smith \u00b7 WR2 on his team: 32% of the WR targets last 3 games \u00b7 offense 20.5 a game (#24 of 32), last 3 games 24.0 - rising \u00b7 Week 16 vs NE (#4 matchup)",
       "Fills your missing piece: A reliable second flex (RB or WR) (short Weeks 14; he plays all of them)",
       "vs your weakest WR starter Stefon Diggs (Ratcliffe + Clay average: 12.1 a game vs 10.0): -18% - under the 10% MUST bar",
       "Workload last 3 games: touches 3 > 4 > 6, snaps 62% > 65% > 84%",
@@ -198,16 +198,6 @@
       "of": 7,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "8.5 vs Stefon Diggs 11.9 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -223,18 +213,28 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "9.1 vs Stefon Diggs 9.2 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "7.6 vs Stefon Diggs 11.1 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "7.4 vs Stefon Diggs 11.5 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "8.5 vs Stefon Diggs 11.9 (this week)",
         "ok": false
        },
        {
@@ -263,18 +263,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "9.1 vs Stefon Diggs 12.2 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "7.6 vs Stefon Diggs 11.1 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "7.4 vs Stefon Diggs 11.5 (this week)",
         "ok": false
        },
        {
@@ -297,12 +297,12 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Geno Smith",
-      "role": "WR2 on his team: 33% of the WR targets last 3 games",
+      "role": "WR2 on his team: 32% of the WR targets last 3 games",
       "offense": "offense 20.5 a game (#24 of 32), last 3 games 24.0 - rising",
       "week": "Week 16 vs NE (#4 matchup)",
       "short": "WR2 \u00b7 QB Smith \u00b7 vs NE"
      },
-     "status": "Waivers until Dec 19 (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Waivers until Dec 19 (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "STASH",
@@ -325,7 +325,7 @@
      "why": [
       "16 pts rest of season in DK1 scoring (Ratcliffe + Clay average 8.12 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 7.7 a game",
-      "Team: QB last game Bo Nix \u00b7 WR3 on his team: 23% of the WR targets last 3 games \u00b7 offense 23.5 a game (#14 of 32), last 3 games 23.3 \u00b7 Week 16 vs BUF (#17 matchup)",
+      "Team: QB last game Bo Nix \u00b7 WR3 on his team: 17% of the WR targets last 3 games \u00b7 offense 23.5 a game (#14 of 32), last 3 games 23.3 \u00b7 Week 16 vs BUF (#17 matchup)",
       "Fills your missing piece: A reliable second flex (RB or WR) (short Weeks 14; he plays all of them)",
       "vs your weakest WR starter Stefon Diggs (Ratcliffe + Clay average: 12.1 a game vs 8.1): -33% - under the 10% MUST bar",
       "Workload last 3 games: touches 2 > 8 > 6, snaps 67% > 70% > 73%",
@@ -344,16 +344,6 @@
       "of": 7,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -369,19 +359,29 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "7.3 vs Stefon Diggs 9.2 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "5.3 vs Stefon Diggs 11.1 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "8.1 vs Stefon Diggs 11.5 (this week)",
-        "ok": false
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "no number for him",
+        "ok": null
        },
        {
         "ex": "Ratcliffe",
@@ -409,18 +409,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "8.0 vs Stefon Diggs 12.2 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "5.3 vs Stefon Diggs 11.1 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "8.1 vs Stefon Diggs 11.5 (this week)",
         "ok": false
        },
        {
@@ -443,12 +443,12 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Bo Nix",
-      "role": "WR3 on his team: 23% of the WR targets last 3 games",
+      "role": "WR3 on his team: 17% of the WR targets last 3 games",
       "offense": "offense 23.5 a game (#14 of 32), last 3 games 23.3",
       "week": "Week 16 vs BUF (#17 matchup)",
       "short": "WR3 \u00b7 QB Nix \u00b7 vs BUF"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -471,7 +471,7 @@
      "why": [
       "20 pts rest of season in DK1 scoring (Ratcliffe + Clay average 10.00 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 9.0 a game",
-      "Team: QB last game C.J. Stroud \u00b7 WR2 on his team: 26% of the WR targets last 3 games \u00b7 offense 24.2 a game (#11 of 32), last 3 games 18.3 - falling \u00b7 Week 16 vs PHI (#2 matchup)",
+      "Team: QB last game C.J. Stroud \u00b7 WR1 on his team: 30% of the WR targets last 3 games \u00b7 offense 24.2 a game (#11 of 32), last 3 games 18.3 - falling \u00b7 Week 16 vs PHI (#2 matchup)",
       "Fills your missing piece: A reliable second flex (RB or WR) (short Weeks 14; he plays all of them)",
       "vs your weakest WR starter Stefon Diggs (Ratcliffe + Clay average: 12.1 a game vs 10.0): -17% - under the 10% MUST bar",
       "Workload last 3 games: touches 3 > 7 > 10, snaps 79% > 80% > 62%",
@@ -489,16 +489,6 @@
       "of": 8,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "7.5 vs Stefon Diggs 11.9 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -514,18 +504,28 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "8.8 vs Stefon Diggs 9.2 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "8.7 vs Stefon Diggs 11.1 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "7.8 vs Stefon Diggs 11.5 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "7.5 vs Stefon Diggs 11.9 (this week)",
         "ok": false
        },
        {
@@ -554,18 +554,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "9.2 vs Stefon Diggs 12.2 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "8.7 vs Stefon Diggs 11.1 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "7.8 vs Stefon Diggs 11.5 (this week)",
         "ok": false
        },
        {
@@ -588,12 +588,12 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game C.J. Stroud",
-      "role": "WR2 on his team: 26% of the WR targets last 3 games",
+      "role": "WR1 on his team: 30% of the WR targets last 3 games",
       "offense": "offense 24.2 a game (#11 of 32), last 3 games 18.3 - falling",
       "week": "Week 16 vs PHI (#2 matchup)",
-      "short": "WR2 \u00b7 QB Stroud \u00b7 vs PHI"
+      "short": "WR1 \u00b7 QB Stroud \u00b7 vs PHI"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -616,7 +616,7 @@
      "why": [
       "9 pts rest of season in DK1 scoring (Ratcliffe + Clay average 4.46 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 4.5 a game",
-      "Team: QB last game Joe Burrow \u00b7 WR2 on his team: 15% of the WR targets last 3 games \u00b7 offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling \u00b7 Week 16 vs IND (#20 matchup)",
+      "Team: QB last game Joe Burrow \u00b7 WR2 on his team: 12% of the WR targets last 3 games \u00b7 offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling \u00b7 Week 16 vs IND (#20 matchup)",
       "Fills your missing piece: A reliable second flex (RB or WR) (short Weeks 14; he plays all of them)",
       "vs your weakest WR starter Stefon Diggs (Ratcliffe + Clay average: 12.1 a game vs 4.5): -63% - under the 10% MUST bar",
       "Workload last 3 games: touches 1 > 3 > 6, snaps 53% > 61% > 88%",
@@ -634,16 +634,6 @@
       "of": 5,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -659,19 +649,29 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "3.0 vs Stefon Diggs 9.2 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "2.6 vs Stefon Diggs 11.1 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "1.8 vs Stefon Diggs 11.5 (this week)",
-        "ok": false
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "no number for him",
+        "ok": null
        },
        {
         "ex": "Ratcliffe",
@@ -699,18 +699,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "no number for him",
         "ok": null
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "2.6 vs Stefon Diggs 11.1 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "1.8 vs Stefon Diggs 11.5 (this week)",
         "ok": false
        },
        {
@@ -733,119 +733,69 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Joe Burrow",
-      "role": "WR2 on his team: 15% of the WR targets last 3 games",
+      "role": "WR2 on his team: 12% of the WR targets last 3 games",
       "offense": "offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling",
       "week": "Week 16 vs IND (#20 matchup)",
       "short": "WR2 \u00b7 QB Burrow \u00b7 vs IND"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
-     "tier_why": "grade 40; not yet an upgrade worth a roster spot",
-     "gain": -44,
-     "key": "laquon treadwell",
-     "name": "Laquon Treadwell",
-     "team": "IND",
-     "pos": "WR",
-     "pts": 13.6,
-     "grade": 40,
+     "tier_why": "grade 41; not yet an upgrade worth a roster spot",
+     "gain": 0,
+     "key": "raheim sanders",
+     "name": "Raheim Sanders",
+     "team": "CLE",
+     "pos": "RB",
+     "pts": 13.9,
+     "grade": 41,
      "parts": {
       "value": 4,
       "fit": 12,
       "workload": 15,
       "playoffs": 7,
-      "team": 2,
+      "team": 3,
       "path": 0
      },
      "why": [
-      "14 pts rest of season in DK1 scoring (Ratcliffe + Clay average 6.78 a game x 2 games)",
-      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 6.8 a game",
-      "Team: QB last game Anthony Richardson (2 starts) \u00b7 WR1 on his team: 38% of the WR targets last 3 games \u00b7 offense 20.6 a game (#22 of 32), last 3 games 20.0 \u00b7 Week 16 vs CIN (#24 matchup)",
+      "14 pts rest of season in DK1 scoring (Ratcliffe + Clay average 6.94 a game x 2 games)",
+      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 7.0 a game",
+      "Team: QB last game Shedeur Sanders (3 starts) \u00b7 RB1: 52% of the carries last 3 games \u00b7 offense 19.6 a game (#26 of 32), last 3 games 22.3 \u00b7 Week 16 vs BAL (#22 matchup)",
       "Fills your missing piece: A reliable second flex (RB or WR) (short Weeks 14; he plays all of them)",
-      "vs your weakest WR starter Stefon Diggs (Ratcliffe + Clay average: 12.1 a game vs 6.8): -44% - under the 10% MUST bar",
-      "Workload last 3 games: touches 1 > 3 > 7, snaps 80% > 77% > 83%",
-      "Playoffs: W15 TEN (#1), W16 CIN (#24), W17 CLE (#25)",
-      "IND 4-9",
-      "Playoff offense (Sharp betting totals, Weeks 15-17): IND 64.2 points, #20 of 32",
-      "Rest-of-season check: Ratcliffe 7.0 a game \u00b7 Clay 6.6 (Weeks 16-17) - check agrees",
-      "Playoff check: Ratcliffe rest of season 7.0 a game \u00b7 Clay Weeks 15-17 6.6 - check agrees",
-      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 7.0 \u00b7 Clay 6.6 \u00b7 Yahoo 6.8 - average 6.8 - they agree",
-      "This week: Ratcliffe 7.1 \u00b7 Clay 6.6 - checks agree"
+      "vs your weakest RB starter Jaylen Wright (Ratcliffe + Clay average: 6.9 a game vs 6.9): +0% - under the 10% MUST bar",
+      "Workload last 3 games: touches 4 > 4 > 24, snaps 29% > 7% > 51%",
+      "Playoffs: W15 NYG (#21), W16 BAL (#22), W17 IND (#12)",
+      "CLE 8-5",
+      "Playoff offense (Sharp betting totals, Weeks 15-17): CLE 57.5 points, #29 of 32 - bottom-8 offense, a caution",
+      "Rest-of-season check: Ratcliffe 12.3 a game \u00b7 Clay 1.6 (Weeks 16-17) - STOP AND TALK: Clay lower by 10.7",
+      "Playoff check: Ratcliffe rest of season 12.3 a game \u00b7 Clay Weeks 15-17 1.6 - STOP AND TALK: Clay lower by 10.7",
+      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 12.3 \u00b7 Clay 1.6 - only 2 of 3 have him - average 7.0 - STOP AND TALK: 10.7 apart",
+      "This week: Ratcliffe 8.4 \u00b7 Clay 1.6 - Clay lower by 6.8"
      ],
      "experts": {
-      "verdict": "0 of 7 sources have him ahead of Stefon Diggs",
-      "agree": 0,
-      "of": 7,
+      "verdict": "2 of 6 sources have him ahead of Jaylen Wright",
+      "agree": 2,
+      "of": 6,
       "lines": [
-       {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
        {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 1,
+        "check": false,
+        "role": null,
         "po": null,
         "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "7.0 vs Stefon Diggs 13.0 (this week)",
+        "txt": "4.9 vs Jaylen Wright 8.9 (this week)",
         "ok": false
        },
        {
         "ex": "Clay",
         "rank": "#3 (6.31 missed a player, Wks 11-14)",
         "check": true,
-        "role": null,
+        "role": 2,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "6.6 vs Stefon Diggs 9.2 (Wks 16-17)",
-        "ok": false
-       },
-       {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "8.0 vs Stefon Diggs 11.5 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Ratcliffe",
-        "rank": "#1 (6.19 missed a player, Wks 11-14)",
-        "check": true,
-        "role": null,
-        "po": 1,
-        "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "7.0 vs Stefon Diggs 15.1 (rest of season)",
-        "ok": false
-       },
-       {
-        "ex": "Yahoo",
-        "rank": "#2 (6.26 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 6:11 PM PT",
-        "txt": "6.6 vs Stefon Diggs 12.4 (Wks 16-17)",
-        "ok": false
-       },
-       {
-        "ex": "Gotham",
-        "rank": "#5 (6.32 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
-        "txt": "4.5 vs Stefon Diggs 12.2 (a game ahead)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "1.6 vs Jaylen Wright 5.5 (Wks 16-17)",
         "ok": false
        },
        {
@@ -854,8 +804,58 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "8.5 vs Stefon Diggs 11.1 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "3.5 vs Jaylen Wright 7.3 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 1,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "7.1 (this week; no number for Jaylen Wright)",
+        "ok": null
+       },
+       {
+        "ex": "Ratcliffe",
+        "rank": "#1 (6.19 missed a player, Wks 11-14)",
+        "check": true,
+        "role": null,
+        "po": 1,
+        "read": "Thu Dec 17 2026 7:40 PM PT",
+        "txt": "12.3 vs Jaylen Wright 8.3 (rest of season)",
+        "ok": true
+       },
+       {
+        "ex": "Yahoo",
+        "rank": "#2 (6.26 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 6:11 PM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
+        "ex": "Gotham",
+        "rank": "#5 (6.32 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 09:34 PM PT",
+        "txt": "9.6 vs Jaylen Wright 6.1 (a game ahead)",
+        "ok": true
+       },
+       {
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "7.2 vs Jaylen Wright 7.5 (this week)",
         "ok": false
        },
        {
@@ -870,26 +870,26 @@
        }
       ]
      },
-     "replaces": "Stefon Diggs",
+     "replaces": "Jaylen Wright",
      "build": null,
-     "po": 6.8,
+     "po": 7.0,
      "flags": [],
-     "check_stop": false,
-     "week_stop": false,
+     "check_stop": true,
+     "week_stop": true,
      "teamctx": {
-      "qb": "QB last game Anthony Richardson (2 starts)",
-      "role": "WR1 on his team: 38% of the WR targets last 3 games",
-      "offense": "offense 20.6 a game (#22 of 32), last 3 games 20.0",
-      "week": "Week 16 vs CIN (#24 matchup)",
-      "short": "WR1 \u00b7 QB Richardson \u00b7 vs CIN"
+      "qb": "QB last game Shedeur Sanders (3 starts)",
+      "role": "RB1: 52% of the carries last 3 games",
+      "offense": "offense 19.6 a game (#26 of 32), last 3 games 22.3",
+      "week": "Week 16 vs BAL (#22 matchup)",
+      "short": "RB1 \u00b7 QB Sanders \u00b7 vs BAL"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     }
    ],
    "needs": [
     "A reliable second flex (RB or WR) (short Weeks 14)"
    ],
-   "pieces_built": "Thu Dec 17 8:52 PM PT",
+   "pieces_built": "Thu Dec 17 9:35 PM PT",
    "kicker_slot": true,
    "pool": {
     "adonai mitchell": [
@@ -908,9 +908,17 @@
      44,
      "Andrei Iosivas"
     ],
+    "raheim sanders": [
+     41,
+     "Raheim Sanders"
+    ],
     "laquon treadwell": [
      40,
      "Laquon Treadwell"
+    ],
+    "kalif raymond": [
+     39,
+     "Kalif Raymond"
     ],
     "josh cameron": [
      39,
@@ -919,6 +927,10 @@
     "xavier restrepo": [
      38,
      "Xavier Restrepo"
+    ],
+    "rashid shaheed": [
+     38,
+     "Rashid Shaheed"
     ],
     "zachariah branch": [
      38,
@@ -940,6 +952,10 @@
      37,
      "Jalen McMillan"
     ],
+    "cyrus allen": [
+     37,
+     "Cyrus Allen"
+    ],
     "jalen tolbert": [
      37,
      "Jalen Tolbert"
@@ -952,17 +968,9 @@
      36,
      "Devaughn Vele"
     ],
-    "cyrus allen": [
-     36,
-     "Cyrus Allen"
-    ],
     "elic ayomanor": [
      35,
      "Elic Ayomanor"
-    ],
-    "kalif raymond": [
-     35,
-     "Kalif Raymond"
     ],
     "reggie virgil": [
      35,
@@ -1036,6 +1044,10 @@
      32,
      "Zavion Thomas"
     ],
+    "van jefferson": [
+     32,
+     "Van Jefferson"
+    ],
     "xavier gipson": [
      32,
      "Xavier Gipson"
@@ -1068,6 +1080,10 @@
      31,
      "Tahj Brooks"
     ],
+    "jordan james": [
+     31,
+     "Jordan James"
+    ],
     "tank dell": [
      31,
      "Tank Dell"
@@ -1076,17 +1092,9 @@
      31,
      "Treylon Burks"
     ],
-    "rashid shaheed": [
-     31,
-     "Rashid Shaheed"
-    ],
     "jahan dotson": [
      31,
      "Jahan Dotson"
-    ],
-    "derius davis": [
-     31,
-     "Derius Davis"
     ],
     "dohnte meyers": [
      31,
@@ -1100,9 +1108,13 @@
      31,
      "Roman Wilson"
     ],
-    "david njoku": [
+    "britain covey": [
      31,
-     "David Njoku"
+     "Britain Covey"
+    ],
+    "andrew armstrong": [
+     31,
+     "Andrew Armstrong"
     ],
     "ne def": [
      31,
@@ -1115,14 +1127,6 @@
     "ty johnson": [
      30,
      "Ty Johnson"
-    ],
-    "britain covey": [
-     30,
-     "Britain Covey"
-    ],
-    "andrew armstrong": [
-     30,
-     "Andrew Armstrong"
     ],
     "chig okonkwo": [
      30,
@@ -1200,6 +1204,10 @@
      28,
      "Mike Gesicki"
     ],
+    "charlie kolar": [
+     28,
+     "Charlie Kolar"
+    ],
     "ari def": [
      28,
      "Cardinals DEF"
@@ -1212,10 +1220,6 @@
      28,
      "Lil'Jordan Humphrey"
     ],
-    "tank bigsby": [
-     27,
-     "Tank Bigsby"
-    ],
     "dj giddens": [
      27,
      "DJ Giddens"
@@ -1223,6 +1227,10 @@
     "deejay dallas": [
      27,
      "DeeJay Dallas"
+    ],
+    "derius davis": [
+     27,
+     "Derius Davis"
     ],
     "travis hunter": [
      27,
@@ -1240,6 +1248,10 @@
      27,
      "Colby Parkinson"
     ],
+    "tank bigsby": [
+     26,
+     "Tank Bigsby"
+    ],
     "salvon ahmed": [
      26,
      "Salvon Ahmed"
@@ -1251,14 +1263,6 @@
     "adam prentice": [
      26,
      "Adam Prentice"
-    ],
-    "jordan james": [
-     26,
-     "Jordan James"
-    ],
-    "van jefferson": [
-     26,
-     "Van Jefferson"
     ],
     "cj daniels": [
      26,
@@ -1276,13 +1280,13 @@
      26,
      "Tory Horton"
     ],
-    "jonathan mingo": [
-     26,
-     "Jonathan Mingo"
-    ],
     "darnell washington": [
      26,
      "Darnell Washington"
+    ],
+    "zach ertz": [
+     26,
+     "Zach Ertz"
     ],
     "ben yurosek": [
      26,
@@ -1356,6 +1360,10 @@
      25,
      "Tez Johnson"
     ],
+    "jonathan mingo": [
+     25,
+     "Jonathan Mingo"
+    ],
     "malachi corley": [
      25,
      "Malachi Corley"
@@ -1363,14 +1371,6 @@
     "sam roush": [
      25,
      "Sam Roush"
-    ],
-    "jack endries": [
-     25,
-     "Jack Endries"
-    ],
-    "zach ertz": [
-     25,
-     "Zach Ertz"
     ],
     "nate adkins": [
      25,
@@ -1400,10 +1400,6 @@
      25,
      "Brandin Cooks"
     ],
-    "jawhar jordan": [
-     24,
-     "Jawhar Jordan"
-    ],
     "isaac teslaa": [
      24,
      "Isaac TeSlaa"
@@ -1411,6 +1407,10 @@
     "tai felton": [
      24,
      "Tai Felton"
+    ],
+    "drew sample": [
+     24,
+     "Drew Sample"
     ],
     "la def": [
      24,
@@ -1452,6 +1452,10 @@
      24,
      "Connor Heyward"
     ],
+    "velus jones": [
+     24,
+     "Velus Jones Jr."
+    ],
     "dj herman": [
      24,
      "DJ Herman"
@@ -1484,6 +1488,10 @@
      23,
      "Calvin Ridley"
     ],
+    "keandre lambert smith": [
+     23,
+     "KeAndre Lambert-Smith"
+    ],
     "tyrell shavers": [
      23,
      "Tyrell Shavers"
@@ -1500,6 +1508,10 @@
      23,
      "Brevyn Spann-Ford"
     ],
+    "tanner koziol": [
+     23,
+     "Tanner Koziol"
+    ],
     "jaydon blue": [
      23,
      "Jaydon Blue"
@@ -1511,10 +1523,6 @@
     "tim patrick": [
      23,
      "Tim Patrick"
-    ],
-    "velus jones": [
-     23,
-     "Velus Jones Jr."
     ],
     "rachaad white": [
      22,
@@ -1552,17 +1560,13 @@
      22,
      "Mason Taylor"
     ],
-    "mitchell evans": [
-     22,
-     "Mitchell Evans"
-    ],
     "jonnu smith": [
      22,
      "Jonnu Smith"
     ],
-    "kenyon sadiq": [
+    "josh cuevas": [
      22,
-     "Kenyon Sadiq"
+     "Josh Cuevas"
     ],
     "daniel bellinger": [
      22,
@@ -1584,10 +1588,6 @@
      22,
      "Skyler Bell"
     ],
-    "keaton mitchell": [
-     21,
-     "Keaton Mitchell"
-    ],
     "ronnie rivers": [
      21,
      "Ronnie Rivers"
@@ -1600,17 +1600,13 @@
      21,
      "Olamide Zaccheaus"
     ],
-    "drew sample": [
+    "eli stowers": [
      21,
-     "Drew Sample"
+     "Eli Stowers"
     ],
     "austin hooper": [
      21,
      "Austin Hooper"
-    ],
-    "tanner koziol": [
-     21,
-     "Tanner Koziol"
     ],
     "ben sauls": [
      21,
@@ -1631,6 +1627,14 @@
     "jamaal pritchett": [
      21,
      "Jamaal Pritchett"
+    ],
+    "keaton mitchell": [
+     20,
+     "Keaton Mitchell"
+    ],
+    "will shipley": [
+     20,
+     "Will Shipley"
     ],
     "rasheen ali": [
      20,
@@ -1656,13 +1660,9 @@
      20,
      "Kyle Williams"
     ],
-    "dawson knox": [
+    "oronde gadsden": [
      20,
-     "Dawson Knox"
-    ],
-    "eli stowers": [
-     20,
-     "Eli Stowers"
+     "Oronde Gadsden"
     ],
     "thomas fidone": [
      20,
@@ -1696,9 +1696,9 @@
      19,
      "Trevor Etienne"
     ],
-    "keandre lambert smith": [
+    "dawson knox": [
      19,
-     "KeAndre Lambert-Smith"
+     "Dawson Knox"
     ],
     "chris manhertz": [
      19,
@@ -1707,10 +1707,6 @@
     "charlie smyth": [
      19,
      "Charlie Smyth"
-    ],
-    "alec ingold": [
-     19,
-     "Alec Ingold"
     ],
     "darren waller": [
      19,
@@ -1728,13 +1724,9 @@
      18,
      "Elijah Sarratt"
     ],
-    "josh cuevas": [
+    "david njoku": [
      18,
-     "Josh Cuevas"
-    ],
-    "charlie kolar": [
-     18,
-     "Charlie Kolar"
+     "David Njoku"
     ],
     "noah fant": [
      18,
@@ -1776,6 +1768,10 @@
      18,
      "Jake Moody"
     ],
+    "alec ingold": [
+     18,
+     "Alec Ingold"
+    ],
     "theo johnson": [
      18,
      "Theo Johnson"
@@ -1787,10 +1783,6 @@
     "evan engram": [
      17,
      "Evan Engram"
-    ],
-    "oronde gadsden": [
-     17,
-     "Oronde Gadsden"
     ],
     "hunter long": [
      17,
@@ -1815,6 +1807,14 @@
     "joey slye": [
      17,
      "Joey Slye"
+    ],
+    "kendre miller": [
+     16,
+     "Kendre Miller"
+    ],
+    "jack endries": [
+     16,
+     "Jack Endries"
     ],
     "marlin klein": [
      16,
@@ -1843,14 +1843,6 @@
     "qadir ismail": [
      16,
      "Qadir Ismail"
-    ],
-    "kendre miller": [
-     15,
-     "Kendre Miller"
-    ],
-    "matt hibner": [
-     15,
-     "Matt Hibner"
     ],
     "nate boerkircher": [
      15,
@@ -1884,9 +1876,17 @@
      15,
      "Israel Abanikanda"
     ],
+    "dallas goedert": [
+     15,
+     "Dallas Goedert"
+    ],
     "aj barner": [
      14,
      "AJ Barner"
+    ],
+    "matt hibner": [
+     14,
+     "Matt Hibner"
     ],
     "max klare": [
      14,
@@ -1904,17 +1904,25 @@
      14,
      "Drew Stevens"
     ],
-    "dallas goedert": [
-     14,
-     "Dallas Goedert"
+    "mitchell evans": [
+     13,
+     "Mitchell Evans"
     ],
     "noah gray": [
      13,
      "Noah Gray"
     ],
+    "kenyon sadiq": [
+     13,
+     "Kenyon Sadiq"
+    ],
     "jatavion sanders": [
      13,
      "Ja'Tavion Sanders"
+    ],
+    "johnny mundt": [
+     13,
+     "Johnny Mundt"
     ],
     "kylen granson": [
      13,
@@ -1943,10 +1951,6 @@
     "tyler conklin": [
      12,
      "Tyler Conklin"
-    ],
-    "johnny mundt": [
-     12,
-     "Johnny Mundt"
     ],
     "jake elliott": [
      12,
@@ -1988,10 +1992,6 @@
      5,
      "Cade Stover"
     ],
-    "raheim sanders": [
-     41,
-     "Raheim Sanders"
-    ],
     "sione vaki": [
      29,
      "Sione Vaki"
@@ -2000,19 +2000,19 @@
      28,
      "Devin Singletary"
     ],
+    "jawhar jordan": [
+     24,
+     "Jawhar Jordan"
+    ],
     "kimani vidal": [
      22,
      "Kimani Vidal"
-    ],
-    "will shipley": [
-     20,
-     "Will Shipley"
     ]
    },
    "best": {
     "RB": {
-     "name": "Evan Hull",
-     "grade": 37
+     "name": "Raheim Sanders",
+     "grade": 41
     },
     "WR": {
      "name": "Adonai Mitchell",
@@ -2033,8 +2033,152 @@
    }
   },
   "2": {
-   "read": "Thu Dec 17 8:51 PM PT",
+   "read": "Thu Dec 17 9:34 PM PT",
    "top": [
+    {
+     "tier": "HOT",
+     "tier_why": "+50% over Sione Vaki, 6 of 6 sources agree",
+     "gain": 50,
+     "key": "mike washington",
+     "name": "Mike Washington Jr.",
+     "team": "LV",
+     "pos": "RB",
+     "pts": 19.3,
+     "grade": 36,
+     "parts": {
+      "value": 6,
+      "fit": 10,
+      "workload": 9,
+      "playoffs": 10,
+      "team": 2,
+      "path": 0
+     },
+     "why": [
+      "19 pts rest of season in DK2 scoring (Ratcliffe + Clay average 9.64 a game x 2 games)",
+      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 8.9 a game",
+      "Team: QB last game Fernando Mendoza \u00b7 RB2: 32% of the carries last 3 games \u00b7 offense 23.8 a game (#12 of 32), last 3 games 19.3 - falling \u00b7 Week 16 vs TEN (#11 matchup)",
+      "vs your weakest RB starter Sione Vaki (Ratcliffe + Clay average: 6.4 a game vs 9.6): +50% - clears the 10% MUST bar",
+      "Workload last 3 games: touches 9 > 10 > 8, snaps 21% > 33% > 21%",
+      "Playoffs: W15 DEN (#16), W16 TEN (#11), W17 ARI (#10)",
+      "LV 5-8",
+      "Playoff offense (Sharp betting totals, Weeks 15-17): LV 66.2 points, #16 of 32",
+      "Rest-of-season check: Ratcliffe 10.2 a game \u00b7 Clay 9.1 (Weeks 16-17) - check agrees",
+      "Playoff check: Ratcliffe rest of season 10.2 a game \u00b7 Clay Weeks 15-17 9.1 - check agrees",
+      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 10.2 \u00b7 Clay 9.1 \u00b7 Yahoo 7.5 - average 8.9 - they agree",
+      "This week: Ratcliffe 6.7 \u00b7 Clay 9.1 - Clay higher by 2.4"
+     ],
+     "experts": {
+      "verdict": "6 of 6 sources have him ahead of Sione Vaki",
+      "agree": 6,
+      "of": 6,
+      "lines": [
+       {
+        "ex": "Koerner",
+        "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 7:40 PM PT",
+        "txt": "6.9 (this week; no number for Sione Vaki)",
+        "ok": null
+       },
+       {
+        "ex": "Clay",
+        "rank": "#3 (6.31 missed a player, Wks 11-14)",
+        "check": true,
+        "role": 2,
+        "po": 2,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "9.1 vs Sione Vaki 3.6 (Wks 16-17)",
+        "ok": true
+       },
+       {
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "5.8 vs Sione Vaki 1.5 (this week)",
+        "ok": true
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 1,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "6.8 (this week; no number for Sione Vaki)",
+        "ok": null
+       },
+       {
+        "ex": "Ratcliffe",
+        "rank": "#1 (6.19 missed a player, Wks 11-14)",
+        "check": true,
+        "role": null,
+        "po": 1,
+        "read": "Thu Dec 17 2026 7:40 PM PT",
+        "txt": "10.2 vs Sione Vaki 9.3 (rest of season)",
+        "ok": true
+       },
+       {
+        "ex": "Yahoo",
+        "rank": "#2 (6.26 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 6:11 PM PT",
+        "txt": "7.6 vs Sione Vaki 4.5 (Wks 16-17)",
+        "ok": true
+       },
+       {
+        "ex": "Gotham",
+        "rank": "#5 (6.32 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 09:34 PM PT",
+        "txt": "6.5 vs Sione Vaki 4.5 (a game ahead)",
+        "ok": true
+       },
+       {
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "6.6 vs Sione Vaki 4.6 (this week)",
+        "ok": true
+       },
+       {
+        "ex": "Draft Sharks",
+        "rank": "not graded yet",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "",
+        "txt": "no number for him",
+        "ok": null
+       }
+      ]
+     },
+     "replaces": "Sione Vaki",
+     "build": null,
+     "po": 8.9,
+     "flags": [],
+     "check_stop": false,
+     "week_stop": true,
+     "teamctx": {
+      "qb": "QB last game Fernando Mendoza",
+      "role": "RB2: 32% of the carries last 3 games",
+      "offense": "offense 23.8 a game (#12 of 32), last 3 games 19.3 - falling",
+      "week": "Week 16 vs TEN (#11 matchup)",
+      "short": "RB2 \u00b7 QB Mendoza \u00b7 vs TEN"
+     },
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
+    },
     {
      "tier": "STASH",
      "tier_why": "the starter ahead of him is fading or a coach has talked up his role - worth a bench spot before he breaks out",
@@ -2056,7 +2200,7 @@
      "why": [
       "21 pts rest of season in DK2 scoring (Ratcliffe + Clay average 10.40 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 9.8 a game",
-      "Team: QB last game Andy Dalton (2 starts) \u00b7 TE1 on his team: 75% of the TE targets last 3 games \u00b7 offense 18.5 a game (#30 of 32), last 3 games 13.0 - falling \u00b7 Week 16 vs TB (#6 matchup)",
+      "Team: QB last game Andy Dalton (2 starts) \u00b7 TE1 on his team: 76% of the TE targets last 3 games \u00b7 offense 18.5 a game (#30 of 32), last 3 games 13.0 - falling \u00b7 Week 16 vs TB (#6 matchup)",
       "Depth: 0 healthy TE on your bench",
       "vs your weakest TE starter Travis Kelce (Ratcliffe + Clay average: 13.3 a game vs 10.4): -22% - under the 10% MUST bar",
       "Workload last 3 games: touches 5 > 6 > 7, snaps 84% > 74% > 78%",
@@ -2075,20 +2219,10 @@
       "of": 8,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "8.5 vs Travis Kelce 10.1 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 2,
         "po": null,
         "read": "Thu Dec 17 2026 7:40 PM PT",
         "txt": "8.1 vs Travis Kelce 10.6 (this week)",
@@ -2098,20 +2232,30 @@
         "ex": "Clay",
         "rank": "#3 (6.31 missed a player, Wks 11-14)",
         "check": true,
-        "role": 2,
+        "role": 1,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "8.3 vs Travis Kelce 11.6 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
-        "check": true,
-        "role": 1,
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "4.0 vs Travis Kelce 10.6 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "7.5 vs Travis Kelce 9.2 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "8.5 vs Travis Kelce 10.1 (this week)",
         "ok": false
        },
        {
@@ -2140,18 +2284,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "8.4 vs Travis Kelce 12.8 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
+        "check": true,
+        "role": 3,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "7.5 vs Travis Kelce 9.2 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "4.0 vs Travis Kelce 10.6 (this week)",
         "ok": false
        },
        {
@@ -2174,157 +2318,12 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Andy Dalton (2 starts)",
-      "role": "TE1 on his team: 75% of the TE targets last 3 games",
+      "role": "TE1 on his team: 76% of the TE targets last 3 games",
       "offense": "offense 18.5 a game (#30 of 32), last 3 games 13.0 - falling",
       "week": "Week 16 vs TB (#6 matchup)",
       "short": "TE1 \u00b7 QB Dalton \u00b7 vs TB"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
-    },
-    {
-     "tier": "WATCH",
-     "tier_why": "grade 37; not yet an upgrade worth a roster spot",
-     "gain": -38,
-     "key": "michael mayer",
-     "name": "Michael Mayer",
-     "team": "LV",
-     "pos": "TE",
-     "pts": 16.4,
-     "grade": 37,
-     "parts": {
-      "value": 5,
-      "fit": 5,
-      "workload": 15,
-      "playoffs": 11,
-      "team": 2,
-      "path": 0
-     },
-     "why": [
-      "16 pts rest of season in DK2 scoring (Ratcliffe + Clay average 8.20 a game x 2 games)",
-      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 7.8 a game",
-      "Team: QB last game Fernando Mendoza \u00b7 TE1 on his team: 52% of the TE targets last 3 games \u00b7 offense 23.8 a game (#12 of 32), last 3 games 19.3 - falling \u00b7 Week 16 vs TEN (#21 matchup)",
-      "Depth: 0 healthy TE on your bench",
-      "vs your weakest TE starter Travis Kelce (Ratcliffe + Clay average: 13.3 a game vs 8.2): -38% - under the 10% MUST bar",
-      "Workload last 3 games: touches 4 > 5 > 6, snaps 67% > 76% > 75%",
-      "Playoffs: W15 DEN (#4), W16 TEN (#21), W17 ARI (#5)",
-      "LV 5-8",
-      "Playoff offense (Sharp betting totals, Weeks 15-17): LV 66.2 points, #16 of 32",
-      "Rest-of-season check: Ratcliffe 9.3 a game \u00b7 Clay 7.1 (Weeks 16-17) - check agrees",
-      "Playoff check: Ratcliffe rest of season 9.3 a game \u00b7 Clay Weeks 15-17 7.1 - check agrees",
-      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 9.3 \u00b7 Clay 7.1 \u00b7 Yahoo 7.0 - average 7.8 - they agree",
-      "This week: Ratcliffe 6.9 \u00b7 Clay 7.1 - checks agree"
-     ],
-     "experts": {
-      "verdict": "0 of 8 sources have him ahead of Travis Kelce",
-      "agree": 0,
-      "of": 8,
-      "lines": [
-       {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "6.6 vs Travis Kelce 10.1 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Koerner",
-        "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "6.8 vs Travis Kelce 10.6 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Clay",
-        "rank": "#3 (6.31 missed a player, Wks 11-14)",
-        "check": true,
-        "role": 2,
-        "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "7.1 vs Travis Kelce 11.6 (Wks 16-17)",
-        "ok": false
-       },
-       {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
-        "check": true,
-        "role": 1,
-        "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "6.2 vs Travis Kelce 10.6 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Ratcliffe",
-        "rank": "#1 (6.19 missed a player, Wks 11-14)",
-        "check": true,
-        "role": null,
-        "po": 1,
-        "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "9.3 vs Travis Kelce 15.0 (rest of season)",
-        "ok": false
-       },
-       {
-        "ex": "Yahoo",
-        "rank": "#2 (6.26 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 6:11 PM PT",
-        "txt": "7.2 vs Travis Kelce 12.4 (Wks 16-17)",
-        "ok": false
-       },
-       {
-        "ex": "Gotham",
-        "rank": "#5 (6.32 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
-        "txt": "8.1 vs Travis Kelce 12.8 (a game ahead)",
-        "ok": false
-       },
-       {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "6.0 vs Travis Kelce 9.2 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Draft Sharks",
-        "rank": "not graded yet",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "",
-        "txt": "no number for him",
-        "ok": null
-       }
-      ]
-     },
-     "replaces": "Travis Kelce",
-     "build": null,
-     "po": 7.8,
-     "flags": [],
-     "check_stop": false,
-     "week_stop": false,
-     "teamctx": {
-      "qb": "QB last game Fernando Mendoza",
-      "role": "TE1 on his team: 52% of the TE targets last 3 games",
-      "offense": "offense 23.8 a game (#12 of 32), last 3 games 19.3 - falling",
-      "week": "Week 16 vs TEN (#21 matchup)",
-      "short": "TE1 \u00b7 QB Mendoza \u00b7 vs TEN"
-     },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -2347,11 +2346,11 @@
      "why": [
       "16 pts rest of season in DK2 scoring (Ratcliffe + Clay average 8.01 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 7.5 a game",
-      "Team: QB last game Spencer Rattler (2 starts) \u00b7 TE1 on his team: 50% of the TE targets last 3 games \u00b7 offense 21.5 a game (#21 of 32), last 3 games 21.3 \u00b7 Week 16 vs ARI (#5 matchup)",
+      "Team: QB last game Spencer Rattler (2 starts) \u00b7 TE1 on his team: 67% of the TE targets last 3 games \u00b7 offense 21.5 a game (#21 of 32), last 3 games 21.3 \u00b7 Week 16 vs ARI (#5 matchup)",
       "Depth: 0 healthy TE on your bench",
       "vs your weakest TE starter Travis Kelce (Ratcliffe + Clay average: 13.3 a game vs 8.0): -40% - under the 10% MUST bar",
       "Workload last 3 games: touches 1 > 2 > 8, snaps 38% > 33% > 62%",
-      "Playoffs: W15 TB (#6), W16 ARI (#5), W17 ATL (#14)",
+      "Playoffs: W15 TB (#6), W16 ARI (#5), W17 ATL (#15)",
       "NO 3-10",
       "Playoff offense (Sharp betting totals, Weeks 15-17): NO 63.2 points, #23 of 32",
       "Rest-of-season check: Ratcliffe 8.8 a game \u00b7 Clay 7.2 (Weeks 16-17) - check agrees",
@@ -2365,20 +2364,10 @@
       "of": 8,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "6.4 vs Travis Kelce 10.1 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 2,
         "po": null,
         "read": "Thu Dec 17 2026 7:40 PM PT",
         "txt": "5.6 vs Travis Kelce 10.6 (this week)",
@@ -2388,20 +2377,30 @@
         "ex": "Clay",
         "rank": "#3 (6.31 missed a player, Wks 11-14)",
         "check": true,
-        "role": 2,
+        "role": 1,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "7.2 vs Travis Kelce 11.6 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
-        "check": true,
-        "role": 1,
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "7.4 vs Travis Kelce 10.6 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "5.7 vs Travis Kelce 9.2 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "6.4 vs Travis Kelce 10.1 (this week)",
         "ok": false
        },
        {
@@ -2430,18 +2429,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "8.9 vs Travis Kelce 12.8 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
+        "check": true,
+        "role": 3,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "5.7 vs Travis Kelce 9.2 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "7.4 vs Travis Kelce 10.6 (this week)",
         "ok": false
        },
        {
@@ -2464,23 +2463,168 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Spencer Rattler (2 starts)",
-      "role": "TE1 on his team: 50% of the TE targets last 3 games",
+      "role": "TE1 on his team: 67% of the TE targets last 3 games",
       "offense": "offense 21.5 a game (#21 of 32), last 3 games 21.3",
       "week": "Week 16 vs ARI (#5 matchup)",
       "short": "TE1 \u00b7 QB Rattler \u00b7 vs ARI"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
-     "tier_why": "grade 35; not yet an upgrade worth a roster spot",
+     "tier_why": "grade 34; not yet an upgrade worth a roster spot",
+     "gain": -69,
+     "key": "andrei iosivas",
+     "name": "Andrei Iosivas",
+     "team": "CIN",
+     "pos": "WR",
+     "pts": 8.9,
+     "grade": 34,
+     "parts": {
+      "value": 3,
+      "fit": 2,
+      "workload": 15,
+      "playoffs": 10,
+      "team": 3,
+      "path": 0
+     },
+     "why": [
+      "9 pts rest of season in DK2 scoring (Ratcliffe + Clay average 4.46 a game x 2 games)",
+      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 4.8 a game",
+      "Team: QB last game Joe Burrow \u00b7 WR2 on his team: 12% of the WR targets last 3 games \u00b7 offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling \u00b7 Week 16 vs IND (#20 matchup)",
+      "Depth: 1 healthy WR on your bench",
+      "vs your weakest WR starter Ladd McConkey (Ratcliffe + Clay average: 14.2 a game vs 4.5): -69% - under the 10% MUST bar",
+      "Workload last 3 games: touches 1 > 3 > 6, snaps 53% > 61% > 88%",
+      "Playoffs: W15 CAR (#5), W16 IND (#20), W17 BAL (#6)",
+      "CIN 9-4",
+      "Playoff offense (Sharp betting totals, Weeks 15-17): CIN 84.5 points, #1 of 32 - top-8 offense",
+      "Rest-of-season check: Ratcliffe 5.9 a game \u00b7 Clay 3.0 (Weeks 16-17) - check agrees",
+      "Playoff check: Ratcliffe rest of season 5.9 a game \u00b7 Clay Weeks 15-17 3.0 - check agrees",
+      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 5.9 \u00b7 Clay 3.0 \u00b7 Yahoo 5.6 - average 4.8 - they agree",
+      "This week: Ratcliffe 2.6 \u00b7 Clay 3.0 - checks agree"
+     ],
+     "experts": {
+      "verdict": "0 of 7 sources have him ahead of Ladd McConkey",
+      "agree": 0,
+      "of": 7,
+      "lines": [
+       {
+        "ex": "Koerner",
+        "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 1,
+        "po": null,
+        "read": "Thu Dec 17 2026 7:40 PM PT",
+        "txt": "2.3 vs Ladd McConkey 14.8 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Clay",
+        "rank": "#3 (6.31 missed a player, Wks 11-14)",
+        "check": true,
+        "role": null,
+        "po": 2,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "3.0 vs Ladd McConkey 12.7 (Wks 16-17)",
+        "ok": false
+       },
+       {
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "2.6 vs Ladd McConkey 13.0 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
+        "ex": "Ratcliffe",
+        "rank": "#1 (6.19 missed a player, Wks 11-14)",
+        "check": true,
+        "role": null,
+        "po": 1,
+        "read": "Thu Dec 17 2026 7:40 PM PT",
+        "txt": "5.9 vs Ladd McConkey 15.7 (rest of season)",
+        "ok": false
+       },
+       {
+        "ex": "Yahoo",
+        "rank": "#2 (6.26 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 6:11 PM PT",
+        "txt": "5.6 vs Ladd McConkey 12.9 (Wks 16-17)",
+        "ok": false
+       },
+       {
+        "ex": "Gotham",
+        "rank": "#5 (6.32 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 09:34 PM PT",
+        "txt": "5.8 vs Ladd McConkey 12.0 (a game ahead)",
+        "ok": false
+       },
+       {
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "1.8 vs Ladd McConkey 13.4 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Draft Sharks",
+        "rank": "not graded yet",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "",
+        "txt": "no number for him",
+        "ok": null
+       }
+      ]
+     },
+     "replaces": "Ladd McConkey",
+     "build": null,
+     "po": 4.8,
+     "flags": [],
+     "check_stop": false,
+     "week_stop": false,
+     "teamctx": {
+      "qb": "QB last game Joe Burrow",
+      "role": "WR2 on his team: 12% of the WR targets last 3 games",
+      "offense": "offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling",
+      "week": "Week 16 vs IND (#20 matchup)",
+      "short": "WR2 \u00b7 QB Burrow \u00b7 vs IND"
+     },
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
+    },
+    {
+     "tier": "WATCH",
+     "tier_why": "grade 34; not yet an upgrade worth a roster spot",
      "gain": -34,
      "key": "cade otton",
      "name": "Cade Otton",
      "team": "TB",
      "pos": "TE",
      "pts": 17.5,
-     "grade": 35,
+     "grade": 34,
      "parts": {
       "value": 5,
       "fit": 5,
@@ -2492,11 +2636,11 @@
      "why": [
       "18 pts rest of season in DK2 scoring (Ratcliffe + Clay average 8.75 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 8.2 a game",
-      "Team: QB last game Baker Mayfield \u00b7 TE1 on his team: 70% of the TE targets last 3 games \u00b7 offense 22.8 a game (#17 of 32), last 3 games 24.3 \u00b7 Week 16 vs ATL (#14 matchup)",
+      "Team: QB last game Baker Mayfield \u00b7 TE1 on his team: 72% of the TE targets last 3 games \u00b7 offense 22.8 a game (#17 of 32), last 3 games 24.3 \u00b7 Week 16 vs ATL (#15 matchup)",
       "Depth: 0 healthy TE on your bench",
       "vs your weakest TE starter Travis Kelce (Ratcliffe + Clay average: 13.3 a game vs 8.8): -34% - under the 10% MUST bar",
       "Workload last 3 games: touches 8 > 4 > 9, snaps 83% > 91% > 90%",
-      "Playoffs: W15 NO (#7), W16 ATL (#14), W17 LA (#29)",
+      "Playoffs: W15 NO (#7), W16 ATL (#15), W17 LA (#29)",
       "TB 5-8",
       "Playoff offense (Sharp betting totals, Weeks 15-17): TB 67.2 points, #15 of 32",
       "Rest-of-season check: Ratcliffe 8.9 a game \u00b7 Clay 8.6 (Weeks 16-17) - check agrees",
@@ -2510,20 +2654,10 @@
       "of": 8,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "8.2 vs Travis Kelce 10.1 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "check": true,
+        "role": 2,
         "po": null,
         "read": "Thu Dec 17 2026 7:40 PM PT",
         "txt": "8.5 vs Travis Kelce 10.6 (this week)",
@@ -2533,20 +2667,30 @@
         "ex": "Clay",
         "rank": "#3 (6.31 missed a player, Wks 11-14)",
         "check": true,
-        "role": 2,
+        "role": 1,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "8.6 vs Travis Kelce 11.6 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
-        "check": true,
-        "role": 1,
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "8.5 vs Travis Kelce 10.6 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "7.7 vs Travis Kelce 9.2 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "8.2 vs Travis Kelce 10.1 (this week)",
         "ok": false
        },
        {
@@ -2575,18 +2719,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "8.1 vs Travis Kelce 12.8 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
+        "check": true,
+        "role": 3,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "7.7 vs Travis Kelce 9.2 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "8.5 vs Travis Kelce 10.6 (this week)",
         "ok": false
        },
        {
@@ -2609,186 +2753,37 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Baker Mayfield",
-      "role": "TE1 on his team: 70% of the TE targets last 3 games",
+      "role": "TE1 on his team: 72% of the TE targets last 3 games",
       "offense": "offense 22.8 a game (#17 of 32), last 3 games 24.3",
-      "week": "Week 16 vs ATL (#14 matchup)",
+      "week": "Week 16 vs ATL (#15 matchup)",
       "short": "TE1 \u00b7 QB Mayfield \u00b7 vs ATL"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
-    },
-    {
-     "tier": "WATCH",
-     "tier_why": "grade 34; not yet an upgrade worth a roster spot",
-     "gain": -69,
-     "key": "andrei iosivas",
-     "name": "Andrei Iosivas",
-     "team": "CIN",
-     "pos": "WR",
-     "pts": 8.9,
-     "grade": 34,
-     "parts": {
-      "value": 3,
-      "fit": 2,
-      "workload": 15,
-      "playoffs": 10,
-      "team": 3,
-      "path": 0
-     },
-     "why": [
-      "9 pts rest of season in DK2 scoring (Ratcliffe + Clay average 4.46 a game x 2 games)",
-      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 4.8 a game",
-      "Team: QB last game Joe Burrow \u00b7 WR2 on his team: 15% of the WR targets last 3 games \u00b7 offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling \u00b7 Week 16 vs IND (#20 matchup)",
-      "Depth: 1 healthy WR on your bench",
-      "vs your weakest WR starter Ladd McConkey (Ratcliffe + Clay average: 14.2 a game vs 4.5): -69% - under the 10% MUST bar",
-      "Workload last 3 games: touches 1 > 3 > 6, snaps 53% > 61% > 88%",
-      "Playoffs: W15 CAR (#5), W16 IND (#20), W17 BAL (#6)",
-      "CIN 9-4",
-      "Playoff offense (Sharp betting totals, Weeks 15-17): CIN 84.5 points, #1 of 32 - top-8 offense",
-      "Rest-of-season check: Ratcliffe 5.9 a game \u00b7 Clay 3.0 (Weeks 16-17) - check agrees",
-      "Playoff check: Ratcliffe rest of season 5.9 a game \u00b7 Clay Weeks 15-17 3.0 - check agrees",
-      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 5.9 \u00b7 Clay 3.0 \u00b7 Yahoo 5.6 - average 4.8 - they agree",
-      "This week: Ratcliffe 2.6 \u00b7 Clay 3.0 - checks agree"
-     ],
-     "experts": {
-      "verdict": "0 of 7 sources have him ahead of Ladd McConkey",
-      "agree": 0,
-      "of": 7,
-      "lines": [
-       {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
-        "ex": "Koerner",
-        "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 1,
-        "po": null,
-        "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "2.3 vs Ladd McConkey 14.8 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Clay",
-        "rank": "#3 (6.31 missed a player, Wks 11-14)",
-        "check": true,
-        "role": null,
-        "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "3.0 vs Ladd McConkey 12.7 (Wks 16-17)",
-        "ok": false
-       },
-       {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "1.8 vs Ladd McConkey 13.4 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Ratcliffe",
-        "rank": "#1 (6.19 missed a player, Wks 11-14)",
-        "check": true,
-        "role": null,
-        "po": 1,
-        "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "5.9 vs Ladd McConkey 15.7 (rest of season)",
-        "ok": false
-       },
-       {
-        "ex": "Yahoo",
-        "rank": "#2 (6.26 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 6:11 PM PT",
-        "txt": "5.6 vs Ladd McConkey 12.9 (Wks 16-17)",
-        "ok": false
-       },
-       {
-        "ex": "Gotham",
-        "rank": "#5 (6.32 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
-        "txt": "5.8 vs Ladd McConkey 12.5 (a game ahead)",
-        "ok": false
-       },
-       {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "2.6 vs Ladd McConkey 13.0 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Draft Sharks",
-        "rank": "not graded yet",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "",
-        "txt": "no number for him",
-        "ok": null
-       }
-      ]
-     },
-     "replaces": "Ladd McConkey",
-     "build": null,
-     "po": 4.8,
-     "flags": [],
-     "check_stop": false,
-     "week_stop": false,
-     "teamctx": {
-      "qb": "QB last game Joe Burrow",
-      "role": "WR2 on his team: 15% of the WR targets last 3 games",
-      "offense": "offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling",
-      "week": "Week 16 vs IND (#20 matchup)",
-      "short": "WR2 \u00b7 QB Burrow \u00b7 vs IND"
-     },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     }
    ],
    "needs": [],
-   "pieces_built": "Thu Dec 17 8:52 PM PT",
+   "pieces_built": "Thu Dec 17 9:35 PM PT",
    "kicker_slot": true,
    "pool": {
+    "mike washington": [
+     36,
+     "Mike Washington Jr."
+    ],
     "kyle pitts": [
      46,
      "Kyle Pitts Sr."
-    ],
-    "michael mayer": [
-     37,
-     "Michael Mayer"
     ],
     "juwan johnson": [
      37,
      "Juwan Johnson"
     ],
-    "cade otton": [
-     35,
-     "Cade Otton"
-    ],
     "andrei iosivas": [
      34,
      "Andrei Iosivas"
     ],
-    "david njoku": [
+    "cade otton": [
      34,
-     "David Njoku"
+     "Cade Otton"
     ],
     "germie bernard": [
      33,
@@ -2798,13 +2793,13 @@
      33,
      "Gunnar Helm"
     ],
-    "eli raridon": [
-     33,
-     "Eli Raridon"
-    ],
     "adam trautman": [
      33,
      "Adam Trautman"
+    ],
+    "raheim sanders": [
+     32,
+     "Raheim Sanders"
     ],
     "marvin harrison": [
      32,
@@ -2814,13 +2809,29 @@
      32,
      "Tommy Tremble"
     ],
+    "eli raridon": [
+     32,
+     "Eli Raridon"
+    ],
     "no def": [
      32,
      "Saints DEF"
     ],
+    "michael mayer": [
+     31,
+     "Michael Mayer"
+    ],
+    "charlie kolar": [
+     31,
+     "Charlie Kolar"
+    ],
     "malachi fields": [
      30,
      "Malachi Fields"
+    ],
+    "kalif raymond": [
+     30,
+     "Kalif Raymond"
     ],
     "josh cameron": [
      30,
@@ -2846,6 +2857,10 @@
      28,
      "Romeo Doubs"
     ],
+    "rashid shaheed": [
+     28,
+     "Rashid Shaheed"
+    ],
     "zachariah branch": [
      28,
      "Zachariah Branch"
@@ -2865,6 +2880,10 @@
     "darnell washington": [
      28,
      "Darnell Washington"
+    ],
+    "zach ertz": [
+     28,
+     "Zach Ertz"
     ],
     "buf def": [
      28,
@@ -2890,17 +2909,9 @@
      27,
      "Chris Blair"
     ],
-    "mark andrews": [
+    "drew sample": [
      27,
-     "Mark Andrews"
-    ],
-    "jack endries": [
-     27,
-     "Jack Endries"
-    ],
-    "zach ertz": [
-     27,
-     "Zach Ertz"
+     "Drew Sample"
     ],
     "nate adkins": [
      27,
@@ -2934,10 +2945,6 @@
      25,
      "Elic Ayomanor"
     ],
-    "kalif raymond": [
-     25,
-     "Kalif Raymond"
-    ],
     "anthony gould": [
      25,
      "Anthony Gould"
@@ -2946,13 +2953,13 @@
      25,
      "Brian Thomas Jr."
     ],
-    "mitchell evans": [
-     25,
-     "Mitchell Evans"
-    ],
     "jonnu smith": [
      25,
      "Jonnu Smith"
+    ],
+    "josh cuevas": [
+     25,
+     "Josh Cuevas"
     ],
     "bauer sharp": [
      25,
@@ -2961,6 +2968,10 @@
     "ian thomas": [
      25,
      "Ian Thomas"
+    ],
+    "tanner koziol": [
+     25,
+     "Tanner Koziol"
     ],
     "xavier smith": [
      24,
@@ -2978,25 +2989,17 @@
      24,
      "Mason Taylor"
     ],
-    "kenyon sadiq": [
-     24,
-     "Kenyon Sadiq"
-    ],
     "daniel bellinger": [
      24,
      "Daniel Bellinger"
     ],
-    "drew sample": [
+    "eli stowers": [
      24,
-     "Drew Sample"
+     "Eli Stowers"
     ],
     "austin hooper": [
      24,
      "Austin Hooper"
-    ],
-    "tanner koziol": [
-     24,
-     "Tanner Koziol"
     ],
     "atl def": [
      24,
@@ -3014,9 +3017,13 @@
      23,
      "Zavion Thomas"
     ],
-    "eli stowers": [
+    "van jefferson": [
      23,
-     "Eli Stowers"
+     "Van Jefferson"
+    ],
+    "oronde gadsden": [
+     23,
+     "Oronde Gadsden"
     ],
     "cin def": [
      23,
@@ -3034,17 +3041,9 @@
      22,
      "Treylon Burks"
     ],
-    "rashid shaheed": [
-     22,
-     "Rashid Shaheed"
-    ],
     "jahan dotson": [
      22,
      "Jahan Dotson"
-    ],
-    "derius davis": [
-     22,
-     "Derius Davis"
     ],
     "dareke young": [
      22,
@@ -3102,13 +3101,13 @@
      21,
      "Andrew Armstrong"
     ],
+    "david njoku": [
+     21,
+     "David Njoku"
+    ],
     "noah fant": [
      21,
      "Noah Fant"
-    ],
-    "elijah higgins": [
-     21,
-     "Elijah Higgins"
     ],
     "chris manhertz": [
      21,
@@ -3146,37 +3145,17 @@
      20,
      "Max Hurleman"
     ],
-    "isaiah bond": [
-     20,
-     "Isaiah Bond"
-    ],
     "evan engram": [
      20,
      "Evan Engram"
     ],
-    "josh cuevas": [
+    "elijah higgins": [
      20,
-     "Josh Cuevas"
-    ],
-    "charlie kolar": [
-     20,
-     "Charlie Kolar"
-    ],
-    "oronde gadsden": [
-     20,
-     "Oronde Gadsden"
+     "Elijah Higgins"
     ],
     "will kacmarek": [
      20,
      "Will Kacmarek"
-    ],
-    "hunter long": [
-     20,
-     "Hunter Long"
-    ],
-    "oscar delp": [
-     20,
-     "Oscar Delp"
     ],
     "charlie woerner": [
      20,
@@ -3185,10 +3164,6 @@
     "john bates": [
      20,
      "John Bates"
-    ],
-    "jackson hawes": [
-     20,
-     "Jackson Hawes"
     ],
     "eddy pineiro": [
      20,
@@ -3222,6 +3197,10 @@
      19,
      "Tahj Brooks"
     ],
+    "jordan james": [
+     19,
+     "Jordan James"
+    ],
     "savion williams": [
      19,
      "Savion Williams"
@@ -3234,17 +3213,33 @@
      19,
      "Troy Franklin"
     ],
+    "isaiah bond": [
+     19,
+     "Isaiah Bond"
+    ],
     "marlin klein": [
      19,
      "Marlin Klein"
+    ],
+    "hunter long": [
+     19,
+     "Hunter Long"
     ],
     "luke farrell": [
      19,
      "Luke Farrell"
     ],
+    "oscar delp": [
+     19,
+     "Oscar Delp"
+    ],
     "blake whiteheart": [
      19,
      "Blake Whiteheart"
+    ],
+    "jackson hawes": [
+     19,
+     "Jackson Hawes"
     ],
     "keleki latu": [
      19,
@@ -3274,6 +3269,10 @@
      18,
      "Ty Johnson"
     ],
+    "derius davis": [
+     18,
+     "Derius Davis"
+    ],
     "darnell mooney": [
      18,
      "Darnell Mooney"
@@ -3285,6 +3284,14 @@
     "jonathan mingo": [
      18,
      "Jonathan Mingo"
+    ],
+    "mark andrews": [
+     18,
+     "Mark Andrews"
+    ],
+    "jack endries": [
+     18,
+     "Jack Endries"
     ],
     "nate boerkircher": [
      18,
@@ -3374,17 +3381,9 @@
      16,
      "Khalil Herbert"
     ],
-    "van jefferson": [
-     16,
-     "Van Jefferson"
-    ],
     "cj daniels": [
      16,
      "CJ Daniels"
-    ],
-    "tylan wallace": [
-     16,
-     "Tylan Wallace"
     ],
     "demarcus robinson": [
      16,
@@ -3398,9 +3397,13 @@
      16,
      "Tory Horton"
     ],
-    "malachi corley": [
+    "mitchell evans": [
      16,
-     "Malachi Corley"
+     "Mitchell Evans"
+    ],
+    "noah gray": [
+     16,
+     "Noah Gray"
     ],
     "max klare": [
      16,
@@ -3434,10 +3437,6 @@
      16,
      "Jacob Cowing"
     ],
-    "tank bigsby": [
-     15,
-     "Tank Bigsby"
-    ],
     "dj giddens": [
      15,
      "DJ Giddens"
@@ -3466,6 +3465,10 @@
      15,
      "Isaac TeSlaa"
     ],
+    "tylan wallace": [
+     15,
+     "Tylan Wallace"
+    ],
     "tez johnson": [
      15,
      "Tez Johnson"
@@ -3474,13 +3477,17 @@
      15,
      "Tai Felton"
     ],
+    "malachi corley": [
+     15,
+     "Malachi Corley"
+    ],
     "greg dulcich": [
      15,
      "Greg Dulcich"
     ],
-    "noah gray": [
+    "kenyon sadiq": [
      15,
-     "Noah Gray"
+     "Kenyon Sadiq"
     ],
     "brock wright": [
      15,
@@ -3510,6 +3517,10 @@
      15,
      "Dolphins DEF"
     ],
+    "tre harris": [
+     15,
+     "Tre' Harris"
+    ],
     "donte thornton": [
      15,
      "Dont'e Thornton Jr."
@@ -3526,6 +3537,10 @@
      15,
      "Will Mallory"
     ],
+    "tank bigsby": [
+     14,
+     "Tank Bigsby"
+    ],
     "salvon ahmed": [
      14,
      "Salvon Ahmed"
@@ -3537,10 +3552,6 @@
     "adam prentice": [
      14,
      "Adam Prentice"
-    ],
-    "jordan james": [
-     14,
-     "Jordan James"
     ],
     "simi fehoko": [
      14,
@@ -3570,10 +3581,6 @@
      14,
      "Eli Heidenreich"
     ],
-    "tre harris": [
-     14,
-     "Tre' Harris"
-    ],
     "bryce lance": [
      14,
      "Bryce Lance"
@@ -3585,10 +3592,6 @@
     "josh williams": [
      13,
      "Josh Williams"
-    ],
-    "isiah pacheco": [
-     13,
-     "Isiah Pacheco"
     ],
     "alvin kamara": [
      13,
@@ -3622,6 +3625,10 @@
      13,
      "Calvin Ridley"
     ],
+    "keandre lambert smith": [
+     13,
+     "KeAndre Lambert-Smith"
+    ],
     "tyrell shavers": [
      13,
      "Tyrell Shavers"
@@ -3649,14 +3656,6 @@
     "tim patrick": [
      13,
      "Tim Patrick"
-    ],
-    "jawhar jordan": [
-     12,
-     "Jawhar Jordan"
-    ],
-    "ameer abdullah": [
-     12,
-     "Ameer Abdullah"
     ],
     "demario douglas": [
      12,
@@ -3697,6 +3696,10 @@
     "connor heyward": [
      12,
      "Connor Heyward"
+    ],
+    "velus jones": [
+     12,
+     "Velus Jones Jr."
     ],
     "dj herman": [
      12,
@@ -3742,10 +3745,6 @@
      11,
      "Skyy Moore"
     ],
-    "velus jones": [
-     11,
-     "Velus Jones Jr."
-    ],
     "emari demercado": [
      10,
      "Emari Demercado"
@@ -3757,10 +3756,6 @@
     "julius chestnut": [
      10,
      "Julius Chestnut"
-    ],
-    "keandre lambert smith": [
-     10,
-     "KeAndre Lambert-Smith"
     ],
     "j michael sturdivant": [
      10,
@@ -3782,10 +3777,6 @@
      10,
      "Michael Carter"
     ],
-    "keaton mitchell": [
-     9,
-     "Keaton Mitchell"
-    ],
     "ronnie rivers": [
      9,
      "Ronnie Rivers"
@@ -3801,6 +3792,14 @@
     "kene nwangwu": [
      9,
      "Kene Nwangwu"
+    ],
+    "keaton mitchell": [
+     8,
+     "Keaton Mitchell"
+    ],
+    "will shipley": [
+     8,
+     "Will Shipley"
     ],
     "rasheen ali": [
      8,
@@ -3830,17 +3829,17 @@
      7,
      "Trevor Etienne"
     ],
+    "kendre miller": [
+     6,
+     "Kendre Miller"
+    ],
     "alec ingold": [
-     7,
+     6,
      "Alec Ingold"
     ],
     "aj dillon": [
      6,
      "AJ Dillon"
-    ],
-    "kendre miller": [
-     5,
-     "Kendre Miller"
     ],
     "jashaun corbin": [
      5,
@@ -3854,35 +3853,35 @@
      38,
      "Jaylen Wright"
     ],
-    "raheim sanders": [
-     32,
-     "Raheim Sanders"
-    ],
     "kaytron allen": [
      30,
      "Kaytron Allen"
-    ],
-    "mike washington": [
-     27,
-     "Mike Washington Jr."
     ],
     "audric estime": [
      26,
      "Audric Estime"
     ],
+    "isiah pacheco": [
+     13,
+     "Isiah Pacheco"
+    ],
+    "jawhar jordan": [
+     12,
+     "Jawhar Jordan"
+    ],
+    "ameer abdullah": [
+     12,
+     "Ameer Abdullah"
+    ],
     "kimani vidal": [
      10,
      "Kimani Vidal"
-    ],
-    "will shipley": [
-     8,
-     "Will Shipley"
     ]
    },
    "best": {
     "RB": {
-     "name": "Evan Hull",
-     "grade": 27
+     "name": "Mike Washington Jr.",
+     "grade": 36
     },
     "WR": {
      "name": "Andrei Iosivas",
@@ -3903,7 +3902,7 @@
    }
   },
   "3": {
-   "read": "Thu Dec 17 8:51 PM PT",
+   "read": "Thu Dec 17 9:34 PM PT",
    "top": [
     {
      "tier": "WATCH",
@@ -3926,7 +3925,7 @@
      "why": [
       "9 pts rest of season in DK3 scoring (Ratcliffe + Clay average 4.46 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 4.8 a game",
-      "Team: QB last game Joe Burrow \u00b7 WR2 on his team: 15% of the WR targets last 3 games \u00b7 offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling \u00b7 Week 16 vs IND (#20 matchup)",
+      "Team: QB last game Joe Burrow \u00b7 WR2 on his team: 12% of the WR targets last 3 games \u00b7 offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling \u00b7 Week 16 vs IND (#20 matchup)",
       "Fills your missing piece: A second wide receiver (short Weeks 14; he plays all of them)",
       "vs your weakest WR starter Jaylen Waddle (Ratcliffe + Clay average: 10.2 a game vs 4.5): -56% - under the 10% MUST bar",
       "Workload last 3 games: touches 1 > 3 > 6, snaps 53% > 61% > 88%",
@@ -3944,16 +3943,6 @@
       "of": 7,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -3969,19 +3958,29 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "3.0 vs Jaylen Waddle 8.4 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "2.6 vs Jaylen Waddle 9.4 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "1.8 vs Jaylen Waddle 10.3 (this week)",
-        "ok": false
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "no number for him",
+        "ok": null
        },
        {
         "ex": "Ratcliffe",
@@ -4009,18 +4008,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "5.8 vs Jaylen Waddle 10.5 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "2.6 vs Jaylen Waddle 9.4 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "1.8 vs Jaylen Waddle 10.3 (this week)",
         "ok": false
        },
        {
@@ -4043,12 +4042,12 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Joe Burrow",
-      "role": "WR2 on his team: 15% of the WR targets last 3 games",
+      "role": "WR2 on his team: 12% of the WR targets last 3 games",
       "offense": "offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling",
       "week": "Week 16 vs IND (#20 matchup)",
       "short": "WR2 \u00b7 QB Burrow \u00b7 vs IND"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -4071,7 +4070,7 @@
      "why": [
       "21 pts rest of season in DK3 scoring (Ratcliffe + Clay average 10.45 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 10.2 a game",
-      "Team: QB last game Kedon Slovis (1 starts) \u00b7 WR1 on his team: 50% of the WR targets last 3 games \u00b7 offense 19.0 a game (#28 of 32), last 3 games 21.0 \u00b7 Week 16 vs NO (#22 matchup)",
+      "Team: QB last game Kedon Slovis (1 starts) \u00b7 WR1 on his team: 62% of the WR targets last 3 games \u00b7 offense 19.0 a game (#28 of 32), last 3 games 21.0 \u00b7 Week 16 vs NO (#22 matchup)",
       "Fills your missing piece: A second wide receiver (short Weeks 14; he misses some)",
       "vs your weakest WR starter Jaylen Waddle (Ratcliffe + Clay average: 10.2 a game vs 10.4): +3% - under the 10% MUST bar",
       "Workload last 3 games: touches 7 > 5 > 10, snaps 64% > 33% > 73%",
@@ -4089,16 +4088,6 @@
       "of": 7,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "9.7 vs Jaylen Waddle 10.3 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -4114,19 +4103,29 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "9.1 vs Jaylen Waddle 8.4 (Wks 16-17)",
         "ok": true
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "8.9 vs Jaylen Waddle 9.4 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "12.1 vs Jaylen Waddle 10.3 (this week)",
-        "ok": true
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "9.7 vs Jaylen Waddle 10.3 (this week)",
+        "ok": false
        },
        {
         "ex": "Ratcliffe",
@@ -4154,19 +4153,19 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "no number for him",
         "ok": null
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "8.9 vs Jaylen Waddle 9.4 (this week)",
-        "ok": false
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "12.1 vs Jaylen Waddle 10.3 (this week)",
+        "ok": true
        },
        {
         "ex": "Draft Sharks",
@@ -4188,12 +4187,12 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Kedon Slovis (1 starts)",
-      "role": "WR1 on his team: 50% of the WR targets last 3 games",
+      "role": "WR1 on his team: 62% of the WR targets last 3 games",
       "offense": "offense 19.0 a game (#28 of 32), last 3 games 21.0",
       "week": "Week 16 vs NO (#22 matchup)",
       "short": "WR1 \u00b7 QB Slovis \u00b7 vs NO"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -4216,7 +4215,7 @@
      "why": [
       "14 pts rest of season in DK3 scoring (Ratcliffe + Clay average 6.78 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 6.8 a game",
-      "Team: QB last game Anthony Richardson (2 starts) \u00b7 WR1 on his team: 38% of the WR targets last 3 games \u00b7 offense 20.6 a game (#22 of 32), last 3 games 20.0 \u00b7 Week 16 vs CIN (#24 matchup)",
+      "Team: QB last game Anthony Richardson (2 starts) \u00b7 WR1 on his team: 41% of the WR targets last 3 games \u00b7 offense 20.6 a game (#22 of 32), last 3 games 20.0 \u00b7 Week 16 vs CIN (#24 matchup)",
       "Fills your missing piece: A second wide receiver (short Weeks 14; he plays all of them)",
       "vs your weakest WR starter Jaylen Waddle (Ratcliffe + Clay average: 10.2 a game vs 6.8): -33% - under the 10% MUST bar",
       "Workload last 3 games: touches 1 > 3 > 7, snaps 80% > 77% > 83%",
@@ -4234,16 +4233,6 @@
       "of": 7,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -4259,19 +4248,29 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "6.6 vs Jaylen Waddle 8.4 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "8.5 vs Jaylen Waddle 9.4 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "8.0 vs Jaylen Waddle 10.3 (this week)",
-        "ok": false
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "no number for him",
+        "ok": null
        },
        {
         "ex": "Ratcliffe",
@@ -4299,18 +4298,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "4.5 vs Jaylen Waddle 10.5 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "8.5 vs Jaylen Waddle 9.4 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "8.0 vs Jaylen Waddle 10.3 (this week)",
         "ok": false
        },
        {
@@ -4333,61 +4332,196 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Anthony Richardson (2 starts)",
-      "role": "WR1 on his team: 38% of the WR targets last 3 games",
+      "role": "WR1 on his team: 41% of the WR targets last 3 games",
       "offense": "offense 20.6 a game (#22 of 32), last 3 games 20.0",
       "week": "Week 16 vs CIN (#24 matchup)",
       "short": "WR1 \u00b7 QB Richardson \u00b7 vs CIN"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
+    },
+    {
+     "tier": "WATCH",
+     "tier_why": "grade 39; not yet an upgrade worth a roster spot",
+     "gain": -25,
+     "key": "kalif raymond",
+     "name": "Kalif Raymond",
+     "team": "CHI",
+     "pos": "WR",
+     "pts": 15.3,
+     "grade": 39,
+     "parts": {
+      "value": 5,
+      "fit": 12,
+      "workload": 9,
+      "playoffs": 10,
+      "team": 4,
+      "path": 0
+     },
+     "why": [
+      "15 pts rest of season in DK3 scoring (Ratcliffe + Clay average 7.67 a game x 2 games)",
+      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 7.4 a game",
+      "Team: QB last game Caleb Williams \u00b7 WR2 on his team: 29% of the WR targets last 3 games \u00b7 offense 27.5 a game (#7 of 32), last 3 games 31.7 - rising \u00b7 Week 16 vs GB (#8 matchup)",
+      "Fills your missing piece: A second wide receiver (short Weeks 14; he plays all of them)",
+      "vs your weakest WR starter Jaylen Waddle (Ratcliffe + Clay average: 10.2 a game vs 7.7): -25% - under the 10% MUST bar",
+      "Workload last 3 games: touches 5 > 4 > 8, snaps 56% > 45% > 48%",
+      "Playoffs: W15 BUF (#17), W16 GB (#8), W17 DET (#11)",
+      "CHI 11-2",
+      "Playoff offense (Sharp betting totals, Weeks 15-17): CHI 81.0 points, #3 of 32 - top-8 offense",
+      "Rest-of-season check: Ratcliffe 7.4 a game \u00b7 Clay 8.0 (Weeks 16-17) - check agrees",
+      "Playoff check: Ratcliffe rest of season 7.4 a game \u00b7 Clay Weeks 15-17 8.0 - check agrees",
+      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 7.4 \u00b7 Clay 8.0 \u00b7 Yahoo 6.8 - average 7.4 - they agree",
+      "This week: Ratcliffe 7.9 \u00b7 Clay 8.0 - checks agree"
+     ],
+     "experts": {
+      "verdict": "0 of 8 sources have him ahead of Jaylen Waddle",
+      "agree": 0,
+      "of": 8,
+      "lines": [
+       {
+        "ex": "Koerner",
+        "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 1,
+        "po": null,
+        "read": "Thu Dec 17 2026 7:40 PM PT",
+        "txt": "8.0 vs Jaylen Waddle 11.0 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Clay",
+        "rank": "#3 (6.31 missed a player, Wks 11-14)",
+        "check": true,
+        "role": null,
+        "po": 2,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "8.0 vs Jaylen Waddle 8.4 (Wks 16-17)",
+        "ok": false
+       },
+       {
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "6.5 vs Jaylen Waddle 9.4 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "8.6 vs Jaylen Waddle 10.3 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Ratcliffe",
+        "rank": "#1 (6.19 missed a player, Wks 11-14)",
+        "check": true,
+        "role": null,
+        "po": 1,
+        "read": "Thu Dec 17 2026 7:40 PM PT",
+        "txt": "7.4 vs Jaylen Waddle 12.0 (rest of season)",
+        "ok": false
+       },
+       {
+        "ex": "Yahoo",
+        "rank": "#2 (6.26 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 6:11 PM PT",
+        "txt": "6.8 vs Jaylen Waddle 10.7 (Wks 16-17)",
+        "ok": false
+       },
+       {
+        "ex": "Gotham",
+        "rank": "#5 (6.32 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 09:34 PM PT",
+        "txt": "7.2 vs Jaylen Waddle 10.5 (a game ahead)",
+        "ok": false
+       },
+       {
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "9.2 vs Jaylen Waddle 10.3 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Draft Sharks",
+        "rank": "not graded yet",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "",
+        "txt": "no number for him",
+        "ok": null
+       }
+      ]
+     },
+     "replaces": "Jaylen Waddle",
+     "build": null,
+     "po": 7.4,
+     "flags": [],
+     "check_stop": false,
+     "week_stop": false,
+     "teamctx": {
+      "qb": "QB last game Caleb Williams",
+      "role": "WR2 on his team: 29% of the WR targets last 3 games",
+      "offense": "offense 27.5 a game (#7 of 32), last 3 games 31.7 - rising",
+      "week": "Week 16 vs GB (#8 matchup)",
+      "short": "WR2 \u00b7 QB Williams \u00b7 vs GB"
+     },
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
      "tier_why": "grade 38; not yet an upgrade worth a roster spot",
-     "gain": -68,
-     "key": "zachariah branch",
-     "name": "Zachariah Branch",
-     "team": "ATL",
+     "gain": -39,
+     "key": "rashid shaheed",
+     "name": "Rashid Shaheed",
+     "team": "SEA",
      "pos": "WR",
-     "pts": 6.6,
+     "pts": 12.5,
      "grade": 38,
      "parts": {
-      "value": 2,
+      "value": 4,
       "fit": 12,
-      "workload": 15,
-      "playoffs": 8,
-      "team": 1,
+      "workload": 9,
+      "playoffs": 10,
+      "team": 3,
       "path": 0
      },
      "why": [
-      "7 pts rest of season in DK3 scoring (Ratcliffe + Clay average 3.29 a game x 2 games)",
-      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 3.3 a game",
-      "Team: QB last game Andy Dalton (2 starts) \u00b7 WR2 on his team: 19% of the WR targets last 3 games \u00b7 offense 18.5 a game (#30 of 32), last 3 games 13.0 - falling \u00b7 Week 16 vs TB (#18 matchup)",
+      "12 pts rest of season in DK3 scoring (Ratcliffe + Clay average 6.25 a game x 2 games)",
+      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 6.4 a game",
+      "Team: QB last game Sam Darnold \u00b7 WR2 on his team: 26% of the WR targets last 3 games \u00b7 offense 24.2 a game (#10 of 32), last 3 games 30.3 - rising \u00b7 Week 16 vs LA (#29 matchup)",
       "Fills your missing piece: A second wide receiver (short Weeks 14; he plays all of them)",
-      "vs your weakest WR starter Jaylen Waddle (Ratcliffe + Clay average: 10.2 a game vs 3.3): -68% - under the 10% MUST bar",
-      "Workload last 3 games: touches 0 > 7 > 5, snaps 9% > 55% > 59%",
-      "Playoffs: W15 WAS (#9), W16 TB (#18), W17 NO (#22)",
-      "ATL 3-10",
-      "Playoff offense (Sharp betting totals, Weeks 15-17): ATL 63.5 points, #22 of 32",
-      "Rest-of-season check: Ratcliffe 0.2 a game \u00b7 Clay 6.4 (Weeks 16-17) - STOP AND TALK: Clay higher by 6.2",
-      "Playoff check: Ratcliffe rest of season 0.2 a game \u00b7 Clay Weeks 15-17 6.4 - STOP AND TALK: Clay higher by 6.2",
-      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 0.2 \u00b7 Clay 6.4 - only 2 of 3 have him - average 3.3 - STOP AND TALK: 6.2 apart",
-      "This week: Ratcliffe 6.0 \u00b7 Clay 6.4 - checks agree"
+      "vs your weakest WR starter Jaylen Waddle (Ratcliffe + Clay average: 10.2 a game vs 6.2): -39% - under the 10% MUST bar",
+      "Workload last 3 games: touches 1 > 3 > 2, snaps 69% > 52% > 61%",
+      "Playoffs: W15 PHI (#2), W16 LA (#29), W17 CAR (#5)",
+      "SEA 8-5",
+      "Playoff offense (Sharp betting totals, Weeks 15-17): SEA 72.5 points, #10 of 32",
+      "Rest-of-season check: Ratcliffe 6.5 a game \u00b7 Clay 6.0 (Weeks 16-17) - check agrees",
+      "Playoff check: Ratcliffe rest of season 6.5 a game \u00b7 Clay Weeks 15-17 6.0 - check agrees",
+      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 6.5 \u00b7 Clay 6.0 \u00b7 Yahoo 6.7 - average 6.4 - they agree",
+      "This week: Ratcliffe 5.9 \u00b7 Clay 6.0 - checks agree"
      ],
      "experts": {
-      "verdict": "0 of 6 sources have him ahead of Jaylen Waddle",
+      "verdict": "0 of 7 sources have him ahead of Jaylen Waddle",
       "agree": 0,
-      "of": 6,
+      "of": 7,
       "lines": [
-       {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
        {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
@@ -4404,164 +4538,29 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "6.4 vs Jaylen Waddle 8.4 (Wks 16-17)",
-        "ok": false
-       },
-       {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "5.8 vs Jaylen Waddle 10.3 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Ratcliffe",
-        "rank": "#1 (6.19 missed a player, Wks 11-14)",
-        "check": true,
-        "role": null,
-        "po": 1,
-        "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "0.2 vs Jaylen Waddle 12.0 (rest of season)",
-        "ok": false
-       },
-       {
-        "ex": "Yahoo",
-        "rank": "#2 (6.26 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 6:11 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
-        "ex": "Gotham",
-        "rank": "#5 (6.32 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
-        "txt": "4.4 vs Jaylen Waddle 10.5 (a game ahead)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "6.0 vs Jaylen Waddle 8.4 (Wks 16-17)",
         "ok": false
        },
        {
         "ex": "RotoBaller",
         "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "4.5 vs Jaylen Waddle 9.4 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Draft Sharks",
-        "rank": "not graded yet",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "",
-        "txt": "no number for him",
-        "ok": null
-       }
-      ]
-     },
-     "replaces": "Jaylen Waddle",
-     "build": null,
-     "po": 3.3,
-     "flags": [],
-     "check_stop": true,
-     "week_stop": false,
-     "teamctx": {
-      "qb": "QB last game Andy Dalton (2 starts)",
-      "role": "WR2 on his team: 19% of the WR targets last 3 games",
-      "offense": "offense 18.5 a game (#30 of 32), last 3 games 13.0 - falling",
-      "week": "Week 16 vs TB (#18 matchup)",
-      "short": "WR2 \u00b7 QB Dalton \u00b7 vs TB"
-     },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
-    },
-    {
-     "tier": "WATCH",
-     "tier_why": "grade 38; not yet an upgrade worth a roster spot",
-     "gain": -82,
-     "key": "tutu atwell",
-     "name": "Tutu Atwell",
-     "team": "LA",
-     "pos": "WR",
-     "pts": 3.6,
-     "grade": 38,
-     "parts": {
-      "value": 1,
-      "fit": 12,
-      "workload": 15,
-      "playoffs": 7,
-      "team": 3,
-      "path": 0
-     },
-     "why": [
-      "4 pts rest of season in DK3 scoring (Ratcliffe + Clay average 1.80 a game x 2 games)",
-      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 1.8 a game",
-      "Team: QB last game Matthew Stafford \u00b7 WR2 on his team: 19% of the WR targets last 3 games \u00b7 offense 22.8 a game (#16 of 32), last 3 games 16.0 - falling \u00b7 Week 16 vs SEA (#31 matchup)",
-      "Fills your missing piece: A second wide receiver (short Weeks 14; he plays all of them)",
-      "vs your weakest WR starter Jaylen Waddle (Ratcliffe + Clay average: 10.2 a game vs 1.8): -82% - under the 10% MUST bar",
-      "Workload last 3 games: touches 2 > 1 > 5, snaps 21% > 9% > 56%",
-      "Playoffs: W15 DAL (#3), W16 SEA (#31), W17 TB (#18)",
-      "LA 7-6",
-      "Playoff offense (Sharp betting totals, Weeks 15-17): LA 70.5 points, #12 of 32",
-      "Rest-of-season check: Ratcliffe 1.0 a game \u00b7 Clay 2.6 (Weeks 16-17) - check agrees",
-      "Playoff check: Ratcliffe rest of season 1.0 a game \u00b7 Clay Weeks 15-17 2.6 - check agrees",
-      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 1.0 \u00b7 Clay 2.6 - only 2 of 3 have him - average 1.8 - they agree",
-      "This week: Ratcliffe 5.5 \u00b7 Clay 2.6 - Clay lower by 2.9"
-     ],
-     "experts": {
-      "verdict": "0 of 5 sources have him ahead of Jaylen Waddle",
-      "agree": 0,
-      "of": 5,
-      "lines": [
-       {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
         "role": 2,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
-        "ex": "Koerner",
-        "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 1,
-        "po": null,
-        "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "5.2 vs Jaylen Waddle 11.0 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "5.0 vs Jaylen Waddle 9.4 (this week)",
         "ok": false
        },
        {
-        "ex": "Clay",
-        "rank": "#3 (6.31 missed a player, Wks 11-14)",
-        "check": true,
-        "role": null,
-        "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "2.6 vs Jaylen Waddle 8.4 (Wks 16-17)",
-        "ok": false
-       },
-       {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "6.9 vs Jaylen Waddle 10.3 (this week)",
-        "ok": false
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "no number for him",
+        "ok": null
        },
        {
         "ex": "Ratcliffe",
@@ -4570,7 +4569,7 @@
         "role": null,
         "po": 1,
         "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "1.0 vs Jaylen Waddle 12.0 (rest of season)",
+        "txt": "6.5 vs Jaylen Waddle 12.0 (rest of season)",
         "ok": false
        },
        {
@@ -4580,8 +4579,8 @@
         "role": null,
         "po": null,
         "read": "Thu Dec 17 2026 6:11 PM PT",
-        "txt": "no number for him",
-        "ok": null
+        "txt": "6.6 vs Jaylen Waddle 10.7 (Wks 16-17)",
+        "ok": false
        },
        {
         "ex": "Gotham",
@@ -4589,18 +4588,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
+        "read": "Thu Dec 17 2026 09:34 PM PT",
+        "txt": "5.8 vs Jaylen Waddle 10.5 (a game ahead)",
+        "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "4.4 vs Jaylen Waddle 9.4 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "5.0 vs Jaylen Waddle 10.3 (this week)",
         "ok": false
        },
        {
@@ -4617,25 +4616,25 @@
      },
      "replaces": "Jaylen Waddle",
      "build": null,
-     "po": 1.8,
+     "po": 6.4,
      "flags": [],
      "check_stop": false,
-     "week_stop": true,
+     "week_stop": false,
      "teamctx": {
-      "qb": "QB last game Matthew Stafford",
-      "role": "WR2 on his team: 19% of the WR targets last 3 games",
-      "offense": "offense 22.8 a game (#16 of 32), last 3 games 16.0 - falling",
-      "week": "Week 16 vs SEA (#31 matchup)",
-      "short": "WR2 \u00b7 QB Stafford \u00b7 vs SEA"
+      "qb": "QB last game Sam Darnold",
+      "role": "WR2 on his team: 26% of the WR targets last 3 games",
+      "offense": "offense 24.2 a game (#10 of 32), last 3 games 30.3 - rising",
+      "week": "Week 16 vs LA (#29 matchup)",
+      "short": "WR2 \u00b7 QB Darnold \u00b7 vs LA"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     }
    ],
    "needs": [
     "A second wide receiver (short Weeks 14)",
     "new gap at RB (short Weeks 14, 15, 16, 17)"
    ],
-   "pieces_built": "Thu Dec 17 8:52 PM PT",
+   "pieces_built": "Thu Dec 17 9:35 PM PT",
    "kicker_slot": false,
    "pool": {
     "andrei iosivas": [
@@ -4650,6 +4649,14 @@
      40,
      "Laquon Treadwell"
     ],
+    "kalif raymond": [
+     39,
+     "Kalif Raymond"
+    ],
+    "rashid shaheed": [
+     38,
+     "Rashid Shaheed"
+    ],
     "zachariah branch": [
      38,
      "Zachariah Branch"
@@ -4662,6 +4669,10 @@
      37,
      "Evan Hull"
     ],
+    "cyrus allen": [
+     37,
+     "Cyrus Allen"
+    ],
     "jalen tolbert": [
      37,
      "Jalen Tolbert"
@@ -4669,14 +4680,6 @@
     "chris blair": [
      37,
      "Chris Blair"
-    ],
-    "michael mayer": [
-     37,
-     "Michael Mayer"
-    ],
-    "cyrus allen": [
-     36,
-     "Cyrus Allen"
     ],
     "pat freiermuth": [
      36,
@@ -4689,10 +4692,6 @@
     "ted hurst": [
      35,
      "Ted Hurst III"
-    ],
-    "kalif raymond": [
-     35,
-     "Kalif Raymond"
     ],
     "reggie virgil": [
      35,
@@ -4710,10 +4709,6 @@
      34,
      "Dylan Laube"
     ],
-    "quentin johnston": [
-     34,
-     "Quentin Johnston"
-    ],
     "anthony gould": [
      34,
      "Anthony Gould"
@@ -4725,10 +4720,6 @@
     "brian thomas": [
      34,
      "Brian Thomas Jr."
-    ],
-    "david njoku": [
-     34,
-     "David Njoku"
     ],
     "nyj def": [
      34,
@@ -4754,10 +4745,6 @@
      33,
      "Gunnar Helm"
     ],
-    "eli raridon": [
-     33,
-     "Eli Raridon"
-    ],
     "adam trautman": [
      33,
      "Adam Trautman"
@@ -4774,13 +4761,17 @@
      32,
      "Zavion Thomas"
     ],
+    "van jefferson": [
+     32,
+     "Van Jefferson"
+    ],
     "xavier gipson": [
      32,
      "Xavier Gipson"
     ],
-    "tommy tremble": [
+    "eli raridon": [
      32,
-     "Tommy Tremble"
+     "Eli Raridon"
     ],
     "roschon johnson": [
      32,
@@ -4798,17 +4789,17 @@
      31,
      "Tahj Brooks"
     ],
-    "rashid shaheed": [
+    "jordan james": [
      31,
-     "Rashid Shaheed"
+     "Jordan James"
+    ],
+    "quentin johnston": [
+     31,
+     "Quentin Johnston"
     ],
     "jahan dotson": [
      31,
      "Jahan Dotson"
-    ],
-    "derius davis": [
-     31,
-     "Derius Davis"
     ],
     "dohnte meyers": [
      31,
@@ -4821,6 +4812,22 @@
     "roman wilson": [
      31,
      "Roman Wilson"
+    ],
+    "britain covey": [
+     31,
+     "Britain Covey"
+    ],
+    "andrew armstrong": [
+     31,
+     "Andrew Armstrong"
+    ],
+    "michael mayer": [
+     31,
+     "Michael Mayer"
+    ],
+    "charlie kolar": [
+     31,
+     "Charlie Kolar"
     ],
     "ne def": [
      31,
@@ -4837,14 +4844,6 @@
     "xavier worthy": [
      30,
      "Xavier Worthy"
-    ],
-    "britain covey": [
-     30,
-     "Britain Covey"
-    ],
-    "andrew armstrong": [
-     30,
-     "Andrew Armstrong"
     ],
     "pit def": [
      30,
@@ -4922,6 +4921,10 @@
      28,
      "Darnell Washington"
     ],
+    "zach ertz": [
+     28,
+     "Zach Ertz"
+    ],
     "ari def": [
      28,
      "Cardinals DEF"
@@ -4934,10 +4937,6 @@
      28,
      "Lil'Jordan Humphrey"
     ],
-    "tank bigsby": [
-     27,
-     "Tank Bigsby"
-    ],
     "dj giddens": [
      27,
      "DJ Giddens"
@@ -4945,6 +4944,10 @@
     "deejay dallas": [
      27,
      "DeeJay Dallas"
+    ],
+    "derius davis": [
+     27,
+     "Derius Davis"
     ],
     "travis hunter": [
      27,
@@ -4958,21 +4961,21 @@
      27,
      "Brycen Tremayne"
     ],
-    "mark andrews": [
+    "dalton schultz": [
      27,
-     "Mark Andrews"
+     "Dalton Schultz"
     ],
-    "jack endries": [
+    "drew sample": [
      27,
-     "Jack Endries"
-    ],
-    "zach ertz": [
-     27,
-     "Zach Ertz"
+     "Drew Sample"
     ],
     "nate adkins": [
      27,
      "Nate Adkins"
+    ],
+    "tank bigsby": [
+     26,
+     "Tank Bigsby"
     ],
     "salvon ahmed": [
      26,
@@ -4985,14 +4988,6 @@
     "adam prentice": [
      26,
      "Adam Prentice"
-    ],
-    "jordan james": [
-     26,
-     "Jordan James"
-    ],
-    "van jefferson": [
-     26,
-     "Van Jefferson"
     ],
     "cj daniels": [
      26,
@@ -5009,10 +5004,6 @@
     "tory horton": [
      26,
      "Tory Horton"
-    ],
-    "jonathan mingo": [
-     26,
-     "Jonathan Mingo"
     ],
     "brevyn spann ford": [
      26,
@@ -5086,17 +5077,21 @@
      25,
      "Tez Johnson"
     ],
+    "jonathan mingo": [
+     25,
+     "Jonathan Mingo"
+    ],
     "malachi corley": [
      25,
      "Malachi Corley"
     ],
-    "mitchell evans": [
-     25,
-     "Mitchell Evans"
-    ],
     "jonnu smith": [
      25,
      "Jonnu Smith"
+    ],
+    "josh cuevas": [
+     25,
+     "Josh Cuevas"
     ],
     "bauer sharp": [
      25,
@@ -5105,6 +5100,10 @@
     "ian thomas": [
      25,
      "Ian Thomas"
+    ],
+    "tanner koziol": [
+     25,
+     "Tanner Koziol"
     ],
     "was def": [
      25,
@@ -5126,10 +5125,6 @@
      25,
      "Brandin Cooks"
     ],
-    "jawhar jordan": [
-     24,
-     "Jawhar Jordan"
-    ],
     "isaac teslaa": [
      24,
      "Isaac TeSlaa"
@@ -5142,25 +5137,17 @@
      24,
      "Mason Taylor"
     ],
-    "kenyon sadiq": [
-     24,
-     "Kenyon Sadiq"
-    ],
     "daniel bellinger": [
      24,
      "Daniel Bellinger"
     ],
-    "drew sample": [
+    "eli stowers": [
      24,
-     "Drew Sample"
+     "Eli Stowers"
     ],
     "austin hooper": [
      24,
      "Austin Hooper"
-    ],
-    "tanner koziol": [
-     24,
-     "Tanner Koziol"
     ],
     "ten def": [
      24,
@@ -5194,6 +5181,10 @@
      24,
      "Connor Heyward"
     ],
+    "velus jones": [
+     24,
+     "Velus Jones Jr."
+    ],
     "dj herman": [
      24,
      "DJ Herman"
@@ -5222,6 +5213,10 @@
      23,
      "Calvin Ridley"
     ],
+    "keandre lambert smith": [
+     23,
+     "KeAndre Lambert-Smith"
+    ],
     "tyrell shavers": [
      23,
      "Tyrell Shavers"
@@ -5234,9 +5229,9 @@
      23,
      "Malik Benson"
     ],
-    "eli stowers": [
+    "oronde gadsden": [
      23,
-     "Eli Stowers"
+     "Oronde Gadsden"
     ],
     "jaydon blue": [
      23,
@@ -5249,10 +5244,6 @@
     "tim patrick": [
      23,
      "Tim Patrick"
-    ],
-    "velus jones": [
-     23,
-     "Velus Jones Jr."
     ],
     "rachaad white": [
      22,
@@ -5322,13 +5313,13 @@
      21,
      "Olamide Zaccheaus"
     ],
+    "david njoku": [
+     21,
+     "David Njoku"
+    ],
     "noah fant": [
      21,
      "Noah Fant"
-    ],
-    "elijah higgins": [
-     21,
-     "Elijah Higgins"
     ],
     "chris manhertz": [
      21,
@@ -5341,6 +5332,10 @@
     "jamaal pritchett": [
      21,
      "Jamaal Pritchett"
+    ],
+    "will shipley": [
+     20,
+     "Will Shipley"
     ],
     "rasheen ali": [
      20,
@@ -5370,29 +5365,13 @@
      20,
      "Evan Engram"
     ],
-    "josh cuevas": [
+    "elijah higgins": [
      20,
-     "Josh Cuevas"
-    ],
-    "charlie kolar": [
-     20,
-     "Charlie Kolar"
-    ],
-    "oronde gadsden": [
-     20,
-     "Oronde Gadsden"
+     "Elijah Higgins"
     ],
     "will kacmarek": [
      20,
      "Will Kacmarek"
-    ],
-    "hunter long": [
-     20,
-     "Hunter Long"
-    ],
-    "oscar delp": [
-     20,
-     "Oscar Delp"
     ],
     "charlie woerner": [
      20,
@@ -5401,10 +5380,6 @@
     "john bates": [
      20,
      "John Bates"
-    ],
-    "jackson hawes": [
-     20,
-     "Jackson Hawes"
     ],
     "adam randall": [
      20,
@@ -5426,21 +5401,29 @@
      19,
      "Trevor Etienne"
     ],
-    "keandre lambert smith": [
-     19,
-     "KeAndre Lambert-Smith"
-    ],
     "marlin klein": [
      19,
      "Marlin Klein"
+    ],
+    "hunter long": [
+     19,
+     "Hunter Long"
     ],
     "luke farrell": [
      19,
      "Luke Farrell"
     ],
+    "oscar delp": [
+     19,
+     "Oscar Delp"
+    ],
     "blake whiteheart": [
      19,
      "Blake Whiteheart"
+    ],
+    "jackson hawes": [
+     19,
+     "Jackson Hawes"
     ],
     "keleki latu": [
      19,
@@ -5449,10 +5432,6 @@
     "robert tonyan": [
      19,
      "Robert Tonyan"
-    ],
-    "alec ingold": [
-     19,
-     "Alec Ingold"
     ],
     "qadir ismail": [
      19,
@@ -5465,6 +5444,14 @@
     "elijah sarratt": [
      18,
      "Elijah Sarratt"
+    ],
+    "mark andrews": [
+     18,
+     "Mark Andrews"
+    ],
+    "jack endries": [
+     18,
+     "Jack Endries"
     ],
     "nate boerkircher": [
      18,
@@ -5481,6 +5468,10 @@
     "jeremy ruckert": [
      18,
      "Jeremy Ruckert"
+    ],
+    "alec ingold": [
+     18,
+     "Alec Ingold"
     ],
     "aj dillon": [
      18,
@@ -5502,6 +5493,18 @@
      17,
      "Quintin Morris"
     ],
+    "kendre miller": [
+     16,
+     "Kendre Miller"
+    ],
+    "mitchell evans": [
+     16,
+     "Mitchell Evans"
+    ],
+    "noah gray": [
+     16,
+     "Noah Gray"
+    ],
     "max klare": [
      16,
      "Max Klare"
@@ -5510,13 +5513,9 @@
      16,
      "Drew Ogletree"
     ],
-    "kendre miller": [
+    "kenyon sadiq": [
      15,
-     "Kendre Miller"
-    ],
-    "noah gray": [
-     15,
-     "Noah Gray"
+     "Kenyon Sadiq"
     ],
     "brock wright": [
      15,
@@ -5586,13 +5585,13 @@
      42,
      "Kaytron Allen"
     ],
+    "jawhar jordan": [
+     24,
+     "Jawhar Jordan"
+    ],
     "kimani vidal": [
      22,
      "Kimani Vidal"
-    ],
-    "will shipley": [
-     20,
-     "Will Shipley"
     ]
    },
    "best": {
@@ -5605,8 +5604,8 @@
      "grade": 44
     },
     "TE": {
-     "name": "Michael Mayer",
-     "grade": 37
+     "name": "Pat Freiermuth",
+     "grade": 36
     },
     "K": null,
     "DEF": {
@@ -5616,8 +5615,152 @@
    }
   },
   "4": {
-   "read": "Thu Dec 17 8:51 PM PT",
+   "read": "Thu Dec 17 9:34 PM PT",
    "top": [
+    {
+     "tier": "HOT",
+     "tier_why": "+336% over Sean Tucker, 3 of 5 sources agree",
+     "gain": 336,
+     "key": "ollie gordon",
+     "name": "Ollie Gordon II",
+     "team": "MIA",
+     "pos": "RB",
+     "pts": 28.2,
+     "grade": 30,
+     "parts": {
+      "value": 8,
+      "fit": 10,
+      "workload": 0,
+      "playoffs": 11,
+      "team": 0,
+      "path": 0
+     },
+     "why": [
+      "28 pts rest of season in DK4 scoring (Ratcliffe + Clay average 14.12 a game x 2 games)",
+      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 12.6 a game - meets the 12+ target",
+      "Team: QB last game Kyle McCord \u00b7 RB3: 18% of the carries last 3 games \u00b7 offense 15.5 a game (#32 of 32), last 3 games 15.0 \u00b7 Week 16 vs LAC (#6 matchup)",
+      "vs your weakest RB starter Sean Tucker (Ratcliffe + Clay average: 3.2 a game vs 14.1): +336% - clears the 10% MUST bar",
+      "Workload last 3 games: touches 14 > 23 > 9, snaps 72% > 84% > 34%",
+      "Playoffs: W15 GB (#5), W16 LAC (#6), W17 BUF (#14)",
+      "MIA 1-12",
+      "Playoff offense (Sharp betting totals, Weeks 15-17): MIA 49.5 points, #31 of 32 - bottom-8 offense, a caution",
+      "Rest-of-season check: Ratcliffe 14.8 a game \u00b7 Clay 13.4 (Weeks 16-17) - check agrees",
+      "Playoff check: Ratcliffe rest of season 14.8 a game \u00b7 Clay Weeks 15-17 13.4 - check agrees",
+      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 14.8 \u00b7 Clay 13.4 \u00b7 Yahoo 9.7 - average 12.6 - STOP AND TALK: 5.1 apart",
+      "This week: Ratcliffe 10.0 \u00b7 Clay 13.4 - Clay higher by 3.4"
+     ],
+     "experts": {
+      "verdict": "3 of 5 sources have him ahead of Sean Tucker",
+      "agree": 3,
+      "of": 5,
+      "lines": [
+       {
+        "ex": "Koerner",
+        "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 7:40 PM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
+        "ex": "Clay",
+        "rank": "#3 (6.31 missed a player, Wks 11-14)",
+        "check": true,
+        "role": 2,
+        "po": 2,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "13.4 vs Sean Tucker 3.0 (Wks 16-17)",
+        "ok": true
+       },
+       {
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "6.7 vs Sean Tucker 15.2 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 1,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "no number for him",
+        "ok": null
+       },
+       {
+        "ex": "Ratcliffe",
+        "rank": "#1 (6.19 missed a player, Wks 11-14)",
+        "check": true,
+        "role": null,
+        "po": 1,
+        "read": "Thu Dec 17 2026 7:40 PM PT",
+        "txt": "14.8 vs Sean Tucker 3.4 (rest of season)",
+        "ok": true
+       },
+       {
+        "ex": "Yahoo",
+        "rank": "#2 (6.26 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 6:11 PM PT",
+        "txt": "11.1 vs Sean Tucker 6.6 (Wks 16-17)",
+        "ok": true
+       },
+       {
+        "ex": "Gotham",
+        "rank": "#5 (6.32 missed a player, Wks 11-14)",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 09:34 PM PT",
+        "txt": "13.6 (a game ahead; no number for Sean Tucker)",
+        "ok": null
+       },
+       {
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "2.3 vs Sean Tucker 8.6 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Draft Sharks",
+        "rank": "not graded yet",
+        "check": false,
+        "role": null,
+        "po": null,
+        "read": "",
+        "txt": "no number for him",
+        "ok": null
+       }
+      ]
+     },
+     "replaces": "Sean Tucker",
+     "build": "BUILD",
+     "po": 12.6,
+     "flags": [],
+     "check_stop": true,
+     "week_stop": true,
+     "teamctx": {
+      "qb": "QB last game Kyle McCord",
+      "role": "RB3: 18% of the carries last 3 games",
+      "offense": "offense 15.5 a game (#32 of 32), last 3 games 15.0",
+      "week": "Week 16 vs LAC (#6 matchup)",
+      "short": "RB3 \u00b7 QB McCord \u00b7 vs LAC"
+     },
+     "status": "Waivers until Dec 19 (per Thu Dec 17 9:34 PM PT read - confirm live)"
+    },
     {
      "tier": "WATCH",
      "tier_why": "grade 28; not yet an upgrade worth a roster spot",
@@ -5639,7 +5782,7 @@
      "why": [
       "20 pts rest of season in DK4 scoring (Ratcliffe + Clay average 10.16 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 9.5 a game - climbing toward it (snaps up 10+ points in 3 games)",
-      "Team: QB last game Baker Mayfield \u00b7 WR2 on his team: 27% of the WR targets last 3 games \u00b7 offense 22.8 a game (#17 of 32), last 3 games 24.3 \u00b7 Week 16 vs ATL (#12 matchup)",
+      "Team: QB last game Baker Mayfield \u00b7 WR2 on his team: 30% of the WR targets last 3 games \u00b7 offense 22.8 a game (#17 of 32), last 3 games 24.3 \u00b7 Week 16 vs ATL (#12 matchup)",
       "Depth: 0 healthy WR on your bench",
       "vs your weakest WR starter DK Metcalf (Ratcliffe + Clay average: 12.6 a game vs 10.2): -19% - under the 10% MUST bar",
       "Workload last 3 games: touches 6 > 3 > 9, snaps 66% > 57% > 92%",
@@ -5657,16 +5800,6 @@
       "of": 8,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "9.3 vs DK Metcalf 10.3 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -5682,18 +5815,28 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "8.5 vs DK Metcalf 12.1 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "9.0 vs DK Metcalf 9.3 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "7.9 vs DK Metcalf 10.3 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "9.3 vs DK Metcalf 10.3 (this week)",
         "ok": false
        },
        {
@@ -5722,18 +5865,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "7.8 vs DK Metcalf 10.8 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "9.0 vs DK Metcalf 9.3 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "7.9 vs DK Metcalf 10.3 (this week)",
         "ok": false
        },
        {
@@ -5756,60 +5899,50 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Baker Mayfield",
-      "role": "WR2 on his team: 27% of the WR targets last 3 games",
+      "role": "WR2 on his team: 30% of the WR targets last 3 games",
       "offense": "offense 22.8 a game (#17 of 32), last 3 games 24.3",
       "week": "Week 16 vs ATL (#12 matchup)",
       "short": "WR2 \u00b7 QB Mayfield \u00b7 vs ATL"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "HOT",
-     "tier_why": "+128% over Sean Tucker, but only 2 of 6 sources agree",
-     "gain": 128,
-     "key": "kaelon black",
-     "name": "Kaelon Black",
-     "team": "SF",
+     "tier_why": "+66% over Sean Tucker, but only 1 of 6 sources agree",
+     "gain": 66,
+     "key": "raheim sanders",
+     "name": "Raheim Sanders",
+     "team": "CLE",
      "pos": "RB",
-     "pts": 14.8,
+     "pts": 10.8,
      "grade": 38,
      "parts": {
-      "value": 4,
+      "value": 3,
       "fit": 10,
-      "workload": 12,
+      "workload": 15,
       "playoffs": 7,
-      "team": 5,
+      "team": 3,
       "path": 0
      },
      "why": [
-      "15 pts rest of season in DK4 scoring (Ratcliffe + Clay average 7.39 a game x 2 games)",
-      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 7.4 a game",
-      "Team: QB last game Brock Purdy \u00b7 RB2: 25% of the carries last 3 games \u00b7 offense 30.5 a game (#1 of 32), last 3 games 30.3 \u00b7 Week 16 vs KC (#26 matchup)",
-      "vs your weakest RB starter Sean Tucker (Ratcliffe + Clay average: 3.2 a game vs 7.4): +128% - clears the 10% MUST bar",
-      "Workload last 3 games: touches 3 > 7 > 7, snaps 16% > 19% > 24%",
-      "Playoffs: W15 LAC (#6), W16 KC (#26), W17 PHI (#19)",
-      "SF 13-1",
-      "Playoff offense (Sharp betting totals, Weeks 15-17): SF 80.8 points, #4 of 32 - top-8 offense",
-      "Rest-of-season check: Ratcliffe 9.1 a game \u00b7 Clay 5.7 (Weeks 16-17) - STOP AND TALK: Clay lower by 3.4",
-      "Playoff check: Ratcliffe rest of season 9.1 a game \u00b7 Clay Weeks 15-17 5.7 - STOP AND TALK: Clay lower by 3.4",
-      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 9.1 \u00b7 Clay 5.7 - only 2 of 3 have him - average 7.4 - STOP AND TALK: 3.4 apart",
-      "This week: Ratcliffe 5.8 \u00b7 Clay 5.7 - checks agree"
+      "11 pts rest of season in DK4 scoring (Ratcliffe + Clay average 5.38 a game x 2 games)",
+      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 5.4 a game",
+      "Team: QB last game Shedeur Sanders (3 starts) \u00b7 RB1: 52% of the carries last 3 games \u00b7 offense 19.6 a game (#26 of 32), last 3 games 22.3 \u00b7 Week 16 vs BAL (#22 matchup)",
+      "vs your weakest RB starter Sean Tucker (Ratcliffe + Clay average: 3.2 a game vs 5.4): +66% - clears the 10% MUST bar",
+      "Workload last 3 games: touches 4 > 4 > 24, snaps 29% > 7% > 51%",
+      "Playoffs: W15 NYG (#21), W16 BAL (#22), W17 IND (#12)",
+      "CLE 8-5",
+      "Playoff offense (Sharp betting totals, Weeks 15-17): CLE 57.5 points, #29 of 32 - bottom-8 offense, a caution",
+      "Rest-of-season check: Ratcliffe 9.6 a game \u00b7 Clay 1.1 (Weeks 16-17) - STOP AND TALK: Clay lower by 8.5",
+      "Playoff check: Ratcliffe rest of season 9.6 a game \u00b7 Clay Weeks 15-17 1.1 - STOP AND TALK: Clay lower by 8.5",
+      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 9.6 \u00b7 Clay 1.1 - only 2 of 3 have him - average 5.4 - STOP AND TALK: 8.5 apart",
+      "This week: Ratcliffe 6.2 \u00b7 Clay 1.1 - Clay lower by 5.1"
      ],
      "experts": {
-      "verdict": "2 of 6 sources have him ahead of Sean Tucker",
-      "agree": 2,
+      "verdict": "1 of 6 sources have him ahead of Sean Tucker",
+      "agree": 1,
       "of": 6,
       "lines": [
-       {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "5.9 vs Sean Tucker 12.7 (this week)",
-        "ok": false
-       },
        {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
@@ -5817,27 +5950,37 @@
         "role": null,
         "po": null,
         "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "5.1 vs Sean Tucker 13.7 (this week)",
+        "txt": "3.7 vs Sean Tucker 13.7 (this week)",
         "ok": false
        },
        {
         "ex": "Clay",
         "rank": "#3 (6.31 missed a player, Wks 11-14)",
         "check": true,
-        "role": 1,
+        "role": 2,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "5.7 vs Sean Tucker 3.0 (Wks 16-17)",
-        "ok": true
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "1.1 vs Sean Tucker 3.0 (Wks 16-17)",
+        "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "5.7 vs Sean Tucker 8.6 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "2.3 vs Sean Tucker 15.2 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 1,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "6.0 vs Sean Tucker 12.7 (this week)",
         "ok": false
        },
        {
@@ -5847,7 +5990,7 @@
         "role": null,
         "po": 1,
         "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "9.1 vs Sean Tucker 3.4 (rest of season)",
+        "txt": "9.6 vs Sean Tucker 3.4 (rest of season)",
         "ok": true
        },
        {
@@ -5866,18 +6009,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
-        "txt": "5.6 (a game ahead; no number for Sean Tucker)",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
+        "txt": "7.5 (a game ahead; no number for Sean Tucker)",
         "ok": null
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "4.3 vs Sean Tucker 15.2 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "3.9 vs Sean Tucker 8.6 (this week)",
         "ok": false
        },
        {
@@ -5894,18 +6037,18 @@
      },
      "replaces": "Sean Tucker",
      "build": null,
-     "po": 7.4,
+     "po": 5.4,
      "flags": [],
      "check_stop": true,
-     "week_stop": false,
+     "week_stop": true,
      "teamctx": {
-      "qb": "QB last game Brock Purdy",
-      "role": "RB2: 25% of the carries last 3 games",
-      "offense": "offense 30.5 a game (#1 of 32), last 3 games 30.3",
-      "week": "Week 16 vs KC (#26 matchup)",
-      "short": "RB2 \u00b7 QB Purdy \u00b7 vs KC"
+      "qb": "QB last game Shedeur Sanders (3 starts)",
+      "role": "RB1: 52% of the carries last 3 games",
+      "offense": "offense 19.6 a game (#26 of 32), last 3 games 22.3",
+      "week": "Week 16 vs BAL (#22 matchup)",
+      "short": "RB1 \u00b7 QB Sanders \u00b7 vs BAL"
      },
-     "status": "Waivers until Dec 23 (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "STASH",
@@ -5928,7 +6071,7 @@
      "why": [
       "16 pts rest of season in DK4 scoring (Ratcliffe + Clay average 8.12 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 7.5 a game",
-      "Team: QB last game Bo Nix \u00b7 WR3 on his team: 23% of the WR targets last 3 games \u00b7 offense 23.5 a game (#14 of 32), last 3 games 23.3 \u00b7 Week 16 vs BUF (#17 matchup)",
+      "Team: QB last game Bo Nix \u00b7 WR3 on his team: 17% of the WR targets last 3 games \u00b7 offense 23.5 a game (#14 of 32), last 3 games 23.3 \u00b7 Week 16 vs BUF (#17 matchup)",
       "Depth: 0 healthy WR on your bench",
       "vs your weakest WR starter DK Metcalf (Ratcliffe + Clay average: 12.6 a game vs 8.1): -36% - under the 10% MUST bar",
       "Workload last 3 games: touches 2 > 8 > 6, snaps 67% > 70% > 73%",
@@ -5947,16 +6090,6 @@
       "of": 7,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -5972,19 +6105,29 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "7.3 vs DK Metcalf 12.1 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "5.3 vs DK Metcalf 9.3 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "8.1 vs DK Metcalf 10.3 (this week)",
-        "ok": false
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "no number for him",
+        "ok": null
        },
        {
         "ex": "Ratcliffe",
@@ -6012,18 +6155,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "8.0 vs DK Metcalf 10.8 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "5.3 vs DK Metcalf 9.3 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "8.1 vs DK Metcalf 10.3 (this week)",
         "ok": false
        },
        {
@@ -6046,12 +6189,12 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game Bo Nix",
-      "role": "WR3 on his team: 23% of the WR targets last 3 games",
+      "role": "WR3 on his team: 17% of the WR targets last 3 games",
       "offense": "offense 23.5 a game (#14 of 32), last 3 games 23.3",
       "week": "Week 16 vs BUF (#17 matchup)",
       "short": "WR3 \u00b7 QB Nix \u00b7 vs BUF"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     },
     {
      "tier": "WATCH",
@@ -6074,7 +6217,7 @@
      "why": [
       "20 pts rest of season in DK4 scoring (Ratcliffe + Clay average 9.94 a game x 2 games)",
       "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 9.0 a game",
-      "Team: QB last game C.J. Stroud \u00b7 WR2 on his team: 26% of the WR targets last 3 games \u00b7 offense 24.2 a game (#11 of 32), last 3 games 18.3 - falling \u00b7 Week 16 vs PHI (#2 matchup)",
+      "Team: QB last game C.J. Stroud \u00b7 WR1 on his team: 30% of the WR targets last 3 games \u00b7 offense 24.2 a game (#11 of 32), last 3 games 18.3 - falling \u00b7 Week 16 vs PHI (#2 matchup)",
       "Depth: 0 healthy WR on your bench",
       "vs your weakest WR starter DK Metcalf (Ratcliffe + Clay average: 12.6 a game vs 9.9): -21% - under the 10% MUST bar",
       "Workload last 3 games: touches 3 > 7 > 10, snaps 79% > 80% > 62%",
@@ -6092,16 +6235,6 @@
       "of": 8,
       "lines": [
        {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "7.4 vs DK Metcalf 10.3 (this week)",
-        "ok": false
-       },
-       {
         "ex": "Koerner",
         "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": true,
@@ -6117,18 +6250,28 @@
         "check": true,
         "role": null,
         "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
         "txt": "8.8 vs DK Metcalf 12.1 (Wks 16-17)",
         "ok": false
        },
        {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
+        "ex": "RotoBaller",
+        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "check": true,
+        "role": 2,
+        "po": null,
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "8.7 vs DK Metcalf 9.3 (this week)",
+        "ok": false
+       },
+       {
+        "ex": "Vegas",
+        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "7.8 vs DK Metcalf 10.3 (this week)",
+        "read": "Thu Dec 17 2026 9:35 PM PT",
+        "txt": "7.4 vs DK Metcalf 10.3 (this week)",
         "ok": false
        },
        {
@@ -6157,18 +6300,18 @@
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
+        "read": "Thu Dec 17 2026 09:34 PM PT",
         "txt": "9.1 vs DK Metcalf 10.8 (a game ahead)",
         "ok": false
        },
        {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
+        "ex": "Dr. Roto",
+        "rank": "not graded yet",
         "check": false,
         "role": null,
         "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "8.7 vs DK Metcalf 9.3 (this week)",
+        "read": "Thu Dec 17 2026 7:19 PM PT",
+        "txt": "7.8 vs DK Metcalf 10.3 (this week)",
         "ok": false
        },
        {
@@ -6191,170 +6334,29 @@
      "week_stop": false,
      "teamctx": {
       "qb": "QB last game C.J. Stroud",
-      "role": "WR2 on his team: 26% of the WR targets last 3 games",
+      "role": "WR1 on his team: 30% of the WR targets last 3 games",
       "offense": "offense 24.2 a game (#11 of 32), last 3 games 18.3 - falling",
       "week": "Week 16 vs PHI (#2 matchup)",
-      "short": "WR2 \u00b7 QB Stroud \u00b7 vs PHI"
+      "short": "WR1 \u00b7 QB Stroud \u00b7 vs PHI"
      },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
-    },
-    {
-     "tier": "WATCH",
-     "tier_why": "grade 37; not yet an upgrade worth a roster spot",
-     "gain": -65,
-     "key": "andrei iosivas",
-     "name": "Andrei Iosivas",
-     "team": "CIN",
-     "pos": "WR",
-     "pts": 8.9,
-     "grade": 37,
-     "parts": {
-      "value": 3,
-      "fit": 5,
-      "workload": 15,
-      "playoffs": 10,
-      "team": 3,
-      "path": 0
-     },
-     "why": [
-      "9 pts rest of season in DK4 scoring (Ratcliffe + Clay average 4.46 a game x 2 games)",
-      "Playoffs (average of Ratcliffe, Clay and Yahoo, Weeks 15-17, this league's scoring): 4.5 a game",
-      "Team: QB last game Joe Burrow \u00b7 WR2 on his team: 15% of the WR targets last 3 games \u00b7 offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling \u00b7 Week 16 vs IND (#20 matchup)",
-      "Depth: 0 healthy WR on your bench",
-      "vs your weakest WR starter DK Metcalf (Ratcliffe + Clay average: 12.6 a game vs 4.5): -65% - under the 10% MUST bar",
-      "Workload last 3 games: touches 1 > 3 > 6, snaps 53% > 61% > 88%",
-      "Playoffs: W15 CAR (#5), W16 IND (#20), W17 BAL (#6)",
-      "CIN 9-4",
-      "Playoff offense (Sharp betting totals, Weeks 15-17): CIN 84.5 points, #1 of 32 - top-8 offense",
-      "Rest-of-season check: Ratcliffe 5.9 a game \u00b7 Clay 3.0 (Weeks 16-17) - check agrees",
-      "Playoff check: Ratcliffe rest of season 5.9 a game \u00b7 Clay Weeks 15-17 3.0 - check agrees",
-      "Playoff weeks, three sources (Ratcliffe rest of season, Clay and Yahoo Weeks 15-17): Ratcliffe 5.9 \u00b7 Clay 3.0 - only 2 of 3 have him - average 4.5 - they agree",
-      "This week: Ratcliffe 2.6 \u00b7 Clay 3.0 - checks agree"
-     ],
-     "experts": {
-      "verdict": "0 of 5 sources have him ahead of DK Metcalf",
-      "agree": 0,
-      "of": 5,
-      "lines": [
-       {
-        "ex": "Vegas",
-        "rank": "#6 (6.37 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 2,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
-        "ex": "Koerner",
-        "rank": "#4 (6.32 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": true,
-        "role": 1,
-        "po": null,
-        "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "2.3 vs DK Metcalf 11.2 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Clay",
-        "rank": "#3 (6.31 missed a player, Wks 11-14)",
-        "check": true,
-        "role": null,
-        "po": 2,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "3.0 vs DK Metcalf 12.1 (Wks 16-17)",
-        "ok": false
-       },
-       {
-        "ex": "Dr. Roto",
-        "rank": "not graded yet",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 7:19 PM PT",
-        "txt": "1.8 vs DK Metcalf 10.3 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Ratcliffe",
-        "rank": "#1 (6.19 missed a player, Wks 11-14)",
-        "check": true,
-        "role": null,
-        "po": 1,
-        "read": "Thu Dec 17 2026 7:40 PM PT",
-        "txt": "5.9 vs DK Metcalf 13.1 (rest of season)",
-        "ok": false
-       },
-       {
-        "ex": "Yahoo",
-        "rank": "#2 (6.26 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 6:11 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
-        "ex": "Gotham",
-        "rank": "#5 (6.32 missed a player, Wks 11-14)",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 08:52 PM PT",
-        "txt": "no number for him",
-        "ok": null
-       },
-       {
-        "ex": "RotoBaller",
-        "rank": "#7 (6.45 missed a player, Wks 11-14), Week 15 numbers only - not counted",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "Thu Dec 17 2026 8:52 PM PT",
-        "txt": "2.6 vs DK Metcalf 9.3 (this week)",
-        "ok": false
-       },
-       {
-        "ex": "Draft Sharks",
-        "rank": "not graded yet",
-        "check": false,
-        "role": null,
-        "po": null,
-        "read": "",
-        "txt": "no number for him",
-        "ok": null
-       }
-      ]
-     },
-     "replaces": "DK Metcalf",
-     "build": null,
-     "po": 4.5,
-     "flags": [],
-     "check_stop": false,
-     "week_stop": false,
-     "teamctx": {
-      "qb": "QB last game Joe Burrow",
-      "role": "WR2 on his team: 15% of the WR targets last 3 games",
-      "offense": "offense 27.5 a game (#8 of 32), last 3 games 19.7 - falling",
-      "week": "Week 16 vs IND (#20 matchup)",
-      "short": "WR2 \u00b7 QB Burrow \u00b7 vs IND"
-     },
-     "status": "Free agent (per Thu Dec 17 8:51 PM PT read - confirm live)"
+     "status": "Free agent (per Thu Dec 17 9:34 PM PT read - confirm live)"
     }
    ],
    "needs": [],
-   "pieces_built": "Thu Dec 17 8:52 PM PT",
+   "pieces_built": "Thu Dec 17 9:35 PM PT",
    "kicker_slot": true,
    "pool": {
+    "ollie gordon": [
+     30,
+     "Ollie Gordon II"
+    ],
     "ted hurst": [
      28,
      "Ted Hurst III"
     ],
-    "kaelon black": [
+    "raheim sanders": [
      38,
-     "Kaelon Black"
+     "Raheim Sanders"
     ],
     "courtland sutton": [
      42,
@@ -6384,6 +6386,10 @@
      36,
      "Pat Freiermuth"
     ],
+    "mike washington": [
+     35,
+     "Mike Washington Jr."
+    ],
     "harrison wallace": [
      34,
      "Harrison Wallace III"
@@ -6392,13 +6398,13 @@
      34,
      "Marvin Harrison Jr."
     ],
-    "david njoku": [
-     34,
-     "David Njoku"
-    ],
     "nyj def": [
      34,
      "Jets DEF"
+    ],
+    "kaelon black": [
+     33,
+     "Kaelon Black"
     ],
     "laquon treadwell": [
      33,
@@ -6412,10 +6418,6 @@
      33,
      "Gunnar Helm"
     ],
-    "eli raridon": [
-     33,
-     "Eli Raridon"
-    ],
     "adam trautman": [
      33,
      "Adam Trautman"
@@ -6424,9 +6426,17 @@
      32,
      "J.K. Dobbins"
     ],
+    "kalif raymond": [
+     32,
+     "Kalif Raymond"
+    ],
     "tommy tremble": [
      32,
      "Tommy Tremble"
+    ],
+    "eli raridon": [
+     32,
+     "Eli Raridon"
     ],
     "no def": [
      32,
@@ -6444,13 +6454,25 @@
      31,
      "Tutu Atwell"
     ],
+    "charlie kolar": [
+     31,
+     "Charlie Kolar"
+    ],
     "reggie virgil": [
      30,
      "Reggie Virgil"
     ],
+    "rashid shaheed": [
+     30,
+     "Rashid Shaheed"
+    ],
     "jalen mcmillan": [
      30,
      "Jalen McMillan"
+    ],
+    "cyrus allen": [
+     30,
+     "Cyrus Allen"
     ],
     "jalen tolbert": [
      30,
@@ -6472,10 +6494,6 @@
      30,
      "Bills DEF"
     ],
-    "emanuel wilson": [
-     29,
-     "Emanuel Wilson"
-    ],
     "jonathon brooks": [
      29,
      "Jonathon Brooks"
@@ -6483,10 +6501,6 @@
     "mack hollins": [
      29,
      "Mack Hollins"
-    ],
-    "cyrus allen": [
-     29,
-     "Cyrus Allen"
     ],
     "colby parkinson": [
      29,
@@ -6499,10 +6513,6 @@
     "ty johnson": [
      28,
      "Ty Johnson"
-    ],
-    "kalif raymond": [
-     28,
-     "Kalif Raymond"
     ],
     "chris bell": [
      28,
@@ -6520,6 +6530,10 @@
      28,
      "Darnell Washington"
     ],
+    "zach ertz": [
+     28,
+     "Zach Ertz"
+    ],
     "lv def": [
      28,
      "Raiders DEF"
@@ -6531,10 +6545,6 @@
     "evan hull": [
      27,
      "Evan Hull"
-    ],
-    "quentin johnston": [
-     27,
-     "Quentin Johnston"
     ],
     "anthony gould": [
      27,
@@ -6548,17 +6558,9 @@
      27,
      "Dalton Schultz"
     ],
-    "mark andrews": [
+    "drew sample": [
      27,
-     "Mark Andrews"
-    ],
-    "jack endries": [
-     27,
-     "Jack Endries"
-    ],
-    "zach ertz": [
-     27,
-     "Zach Ertz"
+     "Drew Sample"
     ],
     "nate adkins": [
      27,
@@ -6600,17 +6602,21 @@
      25,
      "Zavion Thomas"
     ],
+    "van jefferson": [
+     25,
+     "Van Jefferson"
+    ],
     "xavier gipson": [
      25,
      "Xavier Gipson"
     ],
-    "mitchell evans": [
-     25,
-     "Mitchell Evans"
-    ],
     "jonnu smith": [
      25,
      "Jonnu Smith"
+    ],
+    "josh cuevas": [
+     25,
+     "Josh Cuevas"
     ],
     "bauer sharp": [
      25,
@@ -6619,6 +6625,10 @@
     "ian thomas": [
      25,
      "Ian Thomas"
+    ],
+    "tanner koziol": [
+     25,
+     "Tanner Koziol"
     ],
     "was def": [
      25,
@@ -6632,21 +6642,17 @@
      25,
      "Antonio Williams"
     ],
+    "quentin johnston": [
+     24,
+     "Quentin Johnston"
+    ],
     "treylon burks": [
      24,
      "Treylon Burks"
     ],
-    "rashid shaheed": [
-     24,
-     "Rashid Shaheed"
-    ],
     "jahan dotson": [
      24,
      "Jahan Dotson"
-    ],
-    "derius davis": [
-     24,
-     "Derius Davis"
     ],
     "dohnte meyers": [
      24,
@@ -6660,29 +6666,29 @@
      24,
      "Roman Wilson"
     ],
+    "britain covey": [
+     24,
+     "Britain Covey"
+    ],
+    "andrew armstrong": [
+     24,
+     "Andrew Armstrong"
+    ],
     "mason taylor": [
      24,
      "Mason Taylor"
-    ],
-    "kenyon sadiq": [
-     24,
-     "Kenyon Sadiq"
     ],
     "daniel bellinger": [
      24,
      "Daniel Bellinger"
     ],
-    "drew sample": [
+    "eli stowers": [
      24,
-     "Drew Sample"
+     "Eli Stowers"
     ],
     "austin hooper": [
      24,
      "Austin Hooper"
-    ],
-    "tanner koziol": [
-     24,
-     "Tanner Koziol"
     ],
     "kc def": [
      24,
@@ -6712,17 +6718,9 @@
      23,
      "Xavier Worthy"
     ],
-    "britain covey": [
+    "oronde gadsden": [
      23,
-     "Britain Covey"
-    ],
-    "andrew armstrong": [
-     23,
-     "Andrew Armstrong"
-    ],
-    "eli stowers": [
-     23,
-     "Eli Stowers"
+     "Oronde Gadsden"
     ],
     "chris boswell": [
      23,
@@ -6739,10 +6737,6 @@
     "lac def": [
      23,
      "Chargers DEF"
-    ],
-    "isiah pacheco": [
-     22,
-     "Isiah Pacheco"
     ],
     "tank bigsby": [
      22,
@@ -6800,10 +6794,6 @@
      22,
      "Cowboys DEF"
     ],
-    "jawhar jordan": [
-     21,
-     "Jawhar Jordan"
-    ],
     "austin ekeler": [
      21,
      "Austin Ekeler"
@@ -6820,17 +6810,13 @@
      21,
      "Darnell Mooney"
     ],
-    "jonathan mingo": [
+    "david njoku": [
      21,
-     "Jonathan Mingo"
+     "David Njoku"
     ],
     "noah fant": [
      21,
      "Noah Fant"
-    ],
-    "elijah higgins": [
-     21,
-     "Elijah Higgins"
     ],
     "chris manhertz": [
      21,
@@ -6856,6 +6842,10 @@
      21,
      "Darren Waller"
     ],
+    "derius davis": [
+     20,
+     "Derius Davis"
+    ],
     "travis hunter": [
      20,
      "Travis Hunter"
@@ -6868,33 +6858,21 @@
      20,
      "Brycen Tremayne"
     ],
+    "jonathan mingo": [
+     20,
+     "Jonathan Mingo"
+    ],
     "evan engram": [
      20,
      "Evan Engram"
     ],
-    "josh cuevas": [
+    "elijah higgins": [
      20,
-     "Josh Cuevas"
-    ],
-    "charlie kolar": [
-     20,
-     "Charlie Kolar"
-    ],
-    "oronde gadsden": [
-     20,
-     "Oronde Gadsden"
+     "Elijah Higgins"
     ],
     "will kacmarek": [
      20,
      "Will Kacmarek"
-    ],
-    "hunter long": [
-     20,
-     "Hunter Long"
-    ],
-    "oscar delp": [
-     20,
-     "Oscar Delp"
     ],
     "charlie woerner": [
      20,
@@ -6903,10 +6881,6 @@
     "john bates": [
      20,
      "John Bates"
-    ],
-    "jackson hawes": [
-     20,
-     "Jackson Hawes"
     ],
     "wil lutz": [
      20,
@@ -6944,10 +6918,6 @@
      19,
      "Tahj Brooks"
     ],
-    "van jefferson": [
-     19,
-     "Van Jefferson"
-    ],
     "cj daniels": [
      19,
      "CJ Daniels"
@@ -6968,13 +6938,25 @@
      19,
      "Marlin Klein"
     ],
+    "hunter long": [
+     19,
+     "Hunter Long"
+    ],
     "luke farrell": [
      19,
      "Luke Farrell"
     ],
+    "oscar delp": [
+     19,
+     "Oscar Delp"
+    ],
     "blake whiteheart": [
      19,
      "Blake Whiteheart"
+    ],
+    "jackson hawes": [
+     19,
+     "Jackson Hawes"
     ],
     "keleki latu": [
      19,
@@ -7020,6 +7002,10 @@
      19,
      "Qadir Ismail"
     ],
+    "jordan james": [
+     18,
+     "Jordan James"
+    ],
     "brandon aiyuk": [
      18,
      "Brandon Aiyuk"
@@ -7043,6 +7029,14 @@
     "malachi corley": [
      18,
      "Malachi Corley"
+    ],
+    "mark andrews": [
+     18,
+     "Mark Andrews"
+    ],
+    "jack endries": [
+     18,
+     "Jack Endries"
     ],
     "nate boerkircher": [
      18,
@@ -7079,6 +7073,10 @@
     "brandin cooks": [
      18,
      "Brandin Cooks"
+    ],
+    "will shipley": [
+     17,
+     "Will Shipley"
     ],
     "jacob saylors": [
      17,
@@ -7144,6 +7142,10 @@
      16,
      "Chris Brooks"
     ],
+    "khalil herbert": [
+     16,
+     "Khalil Herbert"
+    ],
     "keon coleman": [
      16,
      "Keon Coleman"
@@ -7156,6 +7158,10 @@
      16,
      "Calvin Ridley"
     ],
+    "keandre lambert smith": [
+     16,
+     "KeAndre Lambert-Smith"
+    ],
     "tyrell shavers": [
      16,
      "Tyrell Shavers"
@@ -7167,6 +7173,14 @@
     "malik benson": [
      16,
      "Malik Benson"
+    ],
+    "mitchell evans": [
+     16,
+     "Mitchell Evans"
+    ],
+    "noah gray": [
+     16,
+     "Noah Gray"
     ],
     "max klare": [
      16,
@@ -7187,10 +7201,6 @@
     "tim patrick": [
      16,
      "Tim Patrick"
-    ],
-    "khalil herbert": [
-     15,
-     "Khalil Herbert"
     ],
     "deejay dallas": [
      15,
@@ -7220,9 +7230,9 @@
      15,
      "Greg Dulcich"
     ],
-    "noah gray": [
+    "kenyon sadiq": [
      15,
-     "Noah Gray"
+     "Kenyon Sadiq"
     ],
     "brock wright": [
      15,
@@ -7263,10 +7273,6 @@
     "adam prentice": [
      14,
      "Adam Prentice"
-    ],
-    "jordan james": [
-     14,
-     "Jordan James"
     ],
     "elijah moore": [
      14,
@@ -7372,14 +7378,6 @@
      12,
      "LeQuint Allen Jr."
     ],
-    "ameer abdullah": [
-     12,
-     "Ameer Abdullah"
-    ],
-    "keandre lambert smith": [
-     12,
-     "KeAndre Lambert-Smith"
-    ],
     "jake elliott": [
      12,
      "Jake Elliott"
@@ -7391,6 +7389,10 @@
     "connor heyward": [
      12,
      "Connor Heyward"
+    ],
+    "velus jones": [
+     12,
+     "Velus Jones Jr."
     ],
     "dj herman": [
      12,
@@ -7420,13 +7422,13 @@
      11,
      "Nick Kallerup"
     ],
+    "jaydon blue": [
+     11,
+     "Jaydon Blue"
+    ],
     "brady russell": [
      11,
      "Brady Russell"
-    ],
-    "velus jones": [
-     11,
-     "Velus Jones Jr."
     ],
     "emari demercado": [
      10,
@@ -7448,21 +7450,17 @@
      10,
      "Justin Joly"
     ],
-    "jaydon blue": [
-     10,
-     "Jaydon Blue"
-    ],
     "michael carter": [
      10,
      "Michael Carter"
     ],
-    "keaton mitchell": [
-     9,
-     "Keaton Mitchell"
-    ],
     "ronnie rivers": [
      9,
      "Ronnie Rivers"
+    ],
+    "keaton mitchell": [
+     8,
+     "Keaton Mitchell"
     ],
     "foster moreau": [
      8,
@@ -7520,43 +7518,43 @@
      39,
      "Kaytron Allen"
     ],
-    "raheim sanders": [
-     38,
-     "Raheim Sanders"
-    ],
-    "ollie gordon": [
-     30,
-     "Ollie Gordon II"
-    ],
-    "mike washington": [
-     26,
-     "Mike Washington Jr."
+    "emanuel wilson": [
+     29,
+     "Emanuel Wilson"
     ],
     "sione vaki": [
      26,
      "Sione Vaki"
     ],
+    "audric estime": [
+     25,
+     "Audric Estime"
+    ],
     "devin singletary": [
      25,
      "Devin Singletary"
     ],
-    "audric estime": [
-     24,
-     "Audric Estime"
+    "isiah pacheco": [
+     22,
+     "Isiah Pacheco"
+    ],
+    "jawhar jordan": [
+     21,
+     "Jawhar Jordan"
     ],
     "kimani vidal": [
      20,
      "Kimani Vidal"
     ],
-    "will shipley": [
-     17,
-     "Will Shipley"
+    "ameer abdullah": [
+     12,
+     "Ameer Abdullah"
     ]
    },
    "best": {
     "RB": {
-     "name": "Kaelon Black",
-     "grade": 38
+     "name": "Ollie Gordon II",
+     "grade": 30
     },
     "WR": {
      "name": "Ted Hurst III",
