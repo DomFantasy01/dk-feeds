@@ -1,8 +1,11 @@
 {
- "pulled_utc": "2026-12-19T22:30:36+00:00",
+ "pulled_utc": "2026-12-19T22:47:58+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
  "roth_games": 16,
  "roth_errors": [
+  "nfl/2026-12-24/hou-phi: HTTPError HTTP Error 404: Not Found",
+  "nfl/2026-12-25/lar-sea: HTTPError HTTP Error 404: Not Found",
+  "/nfl/2026-12-25/la-sea: HTTPError HTTP Error 404: Not Found",
   "nfl/2026-12-26/cin-ind: page read but table not found (16379 bytes; precip=False wind=False gusts=False; sample=' ')",
   "/nfl/2026-12-27/tb-atl: page read but table not found (16375 bytes; precip=False wind=False gusts=False; sample=' ')",
   "nfl/2026-12-27/cle-bal: page read but table not found (16114 bytes; precip=False wind=False gusts=False; sample=' ')",
@@ -270,7 +273,8 @@
    "precip_in_total_mm": 6.1,
    "precip_est": true,
    "kickoff_utc": "2026-12-25T01:15+00:00",
-   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   },
   {
    "game_id": "2026_16_GB_CHI",
@@ -324,7 +328,8 @@
    "precip_in_total_mm": 3.8,
    "precip_est": true,
    "kickoff_utc": "2026-12-26T01:15+00:00",
-   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   },
   {
    "game_id": "2026_16_CIN_IND",
@@ -340,7 +345,8 @@
    "rain_chance_max": 1,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-26T21:30+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   },
   {
    "game_id": "2026_16_WAS_MIN",
@@ -364,7 +370,8 @@
    "rain_chance_max": 9,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   },
   {
    "game_id": "2026_16_CLE_BAL",
@@ -380,7 +387,8 @@
    "rain_chance_max": 6,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   },
   {
    "game_id": "2026_16_LAC_MIA",
@@ -396,7 +404,8 @@
    "rain_chance_max": 32,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   },
   {
    "game_id": "2026_16_ARI_NO",
@@ -420,7 +429,8 @@
    "rain_chance_max": 3,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   },
   {
    "game_id": "2026_16_CAR_PIT",
@@ -436,7 +446,8 @@
    "rain_chance_max": 10,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   },
   {
    "game_id": "2026_16_TEN_LV",
@@ -460,7 +471,8 @@
    "rain_chance_max": 0,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T21:25+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   },
   {
    "game_id": "2026_16_JAX_DAL",
@@ -476,7 +488,8 @@
    "rain_chance_max": 0,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-28T01:20+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "this pull timed out - last good forecast kept",
+   "kept_from_utc": "2026-12-19T22:30:36+00:00"
   }
  ]
 }
