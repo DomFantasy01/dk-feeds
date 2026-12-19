@@ -1,27 +1,7 @@
 {
- "pulled_utc": "2026-12-19T04:59:31+00:00",
+ "pulled_utc": "2026-12-19T05:33:30+00:00",
  "rule": "passing hit moved 5+ points since the previous pull",
  "changes": [
-  {
-   "at": "2026-12-17T05:33:30+00:00",
-   "game_id": "2026_16_HOU_PHI",
-   "kickoff_utc": "2026-12-25T01:15+00:00",
-   "pass_before": 0.912,
-   "pass_now": 0.841,
-   "worse": true,
-   "before": {
-    "gust_mph_max": 39.6,
-    "rain_chance_max": 46,
-    "precip_in_total_mm": 1.0,
-    "source": null
-   },
-   "now": {
-    "gust_mph_max": 39.6,
-    "rain_chance_max": 46,
-    "precip_in_total_mm": 8.1,
-    "source": null
-   }
-  },
   {
    "at": "2026-12-17T12:41:56+00:00",
    "game_id": "2026_16_GB_CHI",
@@ -220,6 +200,26 @@
     "rain_chance_max": 57,
     "precip_in_total_mm": 17.8,
     "source": null
+   }
+  },
+  {
+   "at": "2026-12-19T05:33:30+00:00",
+   "game_id": "2026_16_HOU_PHI",
+   "kickoff_utc": "2026-12-25T01:15+00:00",
+   "pass_before": 0.896,
+   "pass_now": 0.948,
+   "worse": false,
+   "before": {
+    "gust_mph_max": 21.0,
+    "rain_chance_max": 64,
+    "precip_in_total_mm": 17.8,
+    "source": null
+   },
+   "now": {
+    "gust_mph_max": 12,
+    "rain_chance_max": 65,
+    "precip_in_total_mm": 5.2,
+    "source": "Kevin Roth (MySportsWeather, NWS)"
    }
   }
  ]
