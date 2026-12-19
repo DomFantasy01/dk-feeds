@@ -1,10 +1,8 @@
 {
- "pulled_utc": "2026-12-19T14:07:05+00:00",
+ "pulled_utc": "2026-12-19T15:06:48+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
- "roth_games": 15,
+ "roth_games": 16,
  "roth_errors": [
-  "nfl/2026-12-25/lar-sea: page read but table not found (16074 bytes; precip=False wind=False gusts=False; sample=' ')",
-  "/nfl/2026-12-25/la-sea: HTTPError HTTP Error 404: Not Found",
   "nfl/2026-12-26/cin-ind: page read but table not found (16379 bytes; precip=False wind=False gusts=False; sample=' ')",
   "/nfl/2026-12-27/tb-atl: HTTPError HTTP Error 404: Not Found",
   "nfl/2026-12-27/cle-bal: HTTPError HTTP Error 404: Not Found",
@@ -317,14 +315,16 @@
    "stadium": "Lumen Field",
    "roof": "outdoors",
    "roof_note": null,
-   "resolved_place": "Seattle, Washington, US",
-   "temp_f_min": 39.5,
-   "wind_mph_max": 4.5,
-   "gust_mph_max": 12.3,
-   "rain_chance_max": 50,
-   "precip_in_total_mm": 0.0,
+   "source": "Kevin Roth (MySportsWeather, NWS)",
+   "roth_url": "https://mysportsweather.com/nfl/2026-12-25/lar-sea",
+   "wind_mph_max": 9,
+   "gust_mph_max": 16,
+   "rain_chance_max": 63,
+   "rain_chance_avg": 63,
+   "precip_in_total_mm": 5.0,
+   "precip_est": true,
    "kickoff_utc": "2026-12-26T01:15+00:00",
-   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
   },
   {
    "game_id": "2026_16_CIN_IND",
@@ -361,7 +361,7 @@
    "temp_f_min": 50.9,
    "wind_mph_max": 13.5,
    "gust_mph_max": 25.1,
-   "rain_chance_max": 2,
+   "rain_chance_max": 5,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -377,7 +377,7 @@
    "temp_f_min": 46.8,
    "wind_mph_max": 13.5,
    "gust_mph_max": 22.6,
-   "rain_chance_max": 3,
+   "rain_chance_max": 5,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -393,7 +393,7 @@
    "temp_f_min": 74.3,
    "wind_mph_max": 13.7,
    "gust_mph_max": 13.2,
-   "rain_chance_max": 24,
+   "rain_chance_max": 29,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -417,7 +417,7 @@
    "temp_f_min": 46.8,
    "wind_mph_max": 12.8,
    "gust_mph_max": 21.5,
-   "rain_chance_max": 2,
+   "rain_chance_max": 3,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -433,7 +433,7 @@
    "temp_f_min": 37.9,
    "wind_mph_max": 12.1,
    "gust_mph_max": 28.9,
-   "rain_chance_max": 3,
+   "rain_chance_max": 6,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
@@ -473,7 +473,7 @@
    "temp_f_min": 49.4,
    "wind_mph_max": 6.1,
    "gust_mph_max": 14.1,
-   "rain_chance_max": 1,
+   "rain_chance_max": 0,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-28T01:20+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
