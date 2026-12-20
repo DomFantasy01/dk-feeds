@@ -266,6 +266,23 @@ def season_full(L, noise, rosters, n=N, seed=7):
     champ = game(17, f1, f2)
     final = (f1 == mi) | (f2 == mi)
     bye = (seeds[0] == mi) | (seeds[1] == mi); ttl = (champ == mi)
+    # Dec 19 (Dom: "add all the contenders ... their title odds, in order"): every team's title and final odds, same draws.
+    title_all = {teams[i]: float((champ == i).mean()) for i in range(len(teams)) if (champ == i).any()}
+    semi_all = {teams[i]: float(((seeds[0] == i) | (seeds[1] == i) | (lo == i) | (hi == i)).mean()) for i in range(len(teams)) if ((seeds[0] == i) | (seeds[1] == i) | (lo == i) | (hi == i)).any()}
+    final_all = {teams[i]: float(((f1 == i) | (f2 == i)).mean()) for i in range(len(teams)) if ((f1 == i) | (f2 == i)).any()}
+    # Dec 19: in a playoff week, "this week" must be the PLAYOFF game on the SAME draws as the title odds - before, it came from a
+    # separate draw of the schedule, so the win/lose split said "lose this week -> still 17.6% title" (impossible).
+    if now in PLAYOFF:
+        pw = {15: [(seeds[2], seeds[5], w36), (seeds[3], seeds[4], w45)], 16: [(seeds[0], lo, f1), (seeds[1], hi, f2)]}
+        for wk_, gl in pw.items():
+            if wk_ < now: continue
+            inn = np.zeros(n, bool); won = np.zeros(n, bool)
+            for a_, b_, w_ in gl:
+                g_ = (a_ == mi) | (b_ == mi); inn |= g_; won |= g_ & (w_ == mi)
+            if wk_ == now and inn.mean() > .99:
+                week_win[wk_] = float(won.mean()); mywin[wk_] = won.astype(float)
+            elif wk_ == now + 1 and now in mywin:
+                mywin[wk_] = won.astype(float)
     # Dec 3 (Dom: "if I continue to win, my chances go up and up"): every odd split by this week's result (and this + next),
     # so "what's this game worth" is a number - playoffs / bye / title if you win vs if you lose.
     cond = {}
@@ -277,7 +294,8 @@ def season_full(L, noise, rosters, n=N, seed=7):
         if now + 1 in mywin:
             w1 = mywin[now + 1]; cond["win_both"] = _c(w0 * w1); cond["win_then_lose"] = _c(w0 * (1 - w1)); cond["lose_both"] = _c((1 - w0) * (1 - w1))
     return dict(playoffs=float(made.mean()), final=float(final.mean()), title=float(ttl.mean()),
-                week_win=week_win, seed_bye=float(bye.mean()), cond=cond)
+                week_win=week_win, seed_bye=float(bye.mean()), cond=cond,
+                title_all=title_all, final_all=final_all, semi_all=semi_all, names=L.get("names", {}))
 
 def run_league(lgk, noise, n=N, scan=True, top=None):
     L = sim.load_league(lgk); L["live"] = L.get("live") or {}

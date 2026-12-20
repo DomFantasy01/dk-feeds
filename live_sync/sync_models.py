@@ -108,6 +108,11 @@ try:
         import urllib.request, time as _tm3
         _BE = json.loads(urllib.request.urlopen(f"https://raw.githubusercontent.com/DomFantasy01/dk-feeds/main/dispatch_out/sim/sim_experts_latest.json?t={int(_tm3.time())}", timeout=30).read())
     _SK3 = {'DK I': 'DKI', 'DK II': 'DKII', 'DK III': 'DKIII', 'DK IV': 'DKIV'}
+    _SEEDS, _ME = {}, {'DKI': 2, 'DKII': 7, 'DKIII': 2, 'DKIV': 6}
+    try:
+        _ps = json.load(open(_os3.path.join(_os3.path.dirname(_os3.path.abspath(__file__)), '..', 'config', 'playoff_seeds.json')))
+        _SEEDS = {k: {str(t): i + 1 for i, t in enumerate(v['seeds'])} for k, v in _ps.items() if isinstance(v, dict) and 'seeds' in v}
+    except Exception as _e4: print('seeds not read:', _e4)
     for lab, k in KEY.items():
         ex = ((_BE.get(_SK3[lab]) or {}).get('experts') or {})
         be, ra = ex.get('Best Experts'), ex.get('Ratcliffe')
@@ -118,7 +123,11 @@ try:
             # the dial's chance to win this week now comes from this same simulator run (injury risk on Q/D tags, rivals filling
             # empty seats from the wire, real points already scored), not the page's own quicker calculation.
             week=(lambda ww: ww[min(ww, key=lambda x: int(x))] if ww else None)(be.get('week_win') or {}),
-            week_ratcliffe=(lambda ww: ww[min(ww, key=lambda x: int(x))] if ww else None)((ra or {}).get('week_win') or {}))
+            week_ratcliffe=(lambda ww: ww[min(ww, key=lambda x: int(x))] if ww else None)((ra or {}).get('week_win') or {}),
+            # Dec 19 (Dom): every contender's title odds, best first, for the Title Chance race on Live
+            field=sorted([dict(id=t, name=(be.get('names') or {}).get(t, t), title=v, final=(be.get('final_all') or {}).get(t), semi=(be.get('semi_all') or {}).get(t),
+                               seed=_SEEDS.get(_SK3[lab], {}).get(t), me=(t == str(_ME.get(_SK3[lab], ''))))
+                          for t, v in (be.get('title_all') or {}).items()], key=lambda r: -r['title']) or None)
     print('best experts sim on Live:', {k: round(((cur['leagues'][k].get('best_sim') or {}).get('playoff') or 0), 3) for k in KEY.values()})
 except Exception as _e: print('best experts sim skipped:', _e)
 # Oct 13 5 PM (Dom): BEST LINEUP, BOTH SIDES - the meter now sets each team's best legal lineup from its whole roster.
