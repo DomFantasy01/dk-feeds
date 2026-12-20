@@ -1,9 +1,9 @@
 {
  "what": "Dark Knight state file - read this before answering anything about Dom's four teams",
- "built_utc": "2026-12-20T19:02:05+00:00",
- "built_pt": "Sun Dec 20, 11:02 AM PT",
+ "built_utc": "2026-12-20T19:04:05+00:00",
+ "built_pt": "Sun Dec 20, 11:04 AM PT",
  "week": 15,
- "dispatch_built_pt": "Sun Dec 20 2026 10:51 AM PT",
+ "dispatch_built_pt": "Sun Dec 20 2026 11:00 AM PT",
  "leagues": [
   {
    "dk": "DK I",
@@ -22,28 +22,28 @@
    "game_state": "LIVE",
    "state_note": "11 of 20 starters done, 8 games kicked off",
    "score": {
-    "me": 31.95,
+    "me": 68.59,
     "opp": 0
    },
    "totals_projected": {
     "gotham": [
-     147.79,
+     154.99,
      0
     ],
     "sleeper": [
-     154.96,
+     159.54,
      0
     ],
     "yahoo": [
-     160.0,
+     163.02,
      0
     ],
     "ratcliffe": [
-     151.69,
+     157.53,
      0
     ],
     "koerner": [
-     151.85,
+     157.16,
      0
     ]
    },
@@ -52,30 +52,75 @@
     "sleeper": 100,
     "ratcliffe": 100,
     "koerner": 100,
-    "yahoo": 99,
+    "yahoo": null,
     "yahoo_best": false,
-    "yahoo_posted": 99,
+    "yahoo_posted": null,
     "yahoo_from_spread": 100
    },
-   "points_needed_to_pass_yahoo": -31.9,
+   "points_needed_to_pass_yahoo": -68.6,
    "remaining": {
     "yahoo": {
      "my_remaining": 19.9,
      "their_remaining": 0,
-     "projected_margin": 51.8
+     "projected_margin": 88.5
     },
     "gotham": {
      "my_remaining": 21.2,
      "their_remaining": 0,
-     "projected_margin": 53.1
+     "projected_margin": 89.8
     },
     "sleeper": {
      "my_remaining": 20.0,
      "their_remaining": 0,
-     "projected_margin": 52.0
+     "projected_margin": 88.6
     }
    },
-   "late_swap_risks": [],
+   "late_swap_risks": [
+    {
+     "starter": "Drake London",
+     "slot": "WR",
+     "why": "questionable",
+     "kickoff": "Sun Dec 20, 10:00 AM PT",
+     "inactives_list_at": "Sun Dec 20, 8:30 AM PT",
+     "proj": {
+      "yahoo": 17.1,
+      "gotham": 12.8,
+      "sleeper": 18.0
+     },
+     "bench_options": [
+      {
+       "name": "George Pickens",
+       "pos": "WR",
+       "nfl": "DAL",
+       "kickoff": "Sun Dec 20, 1:25 PM PT",
+       "status": "healthy",
+       "proj": {
+        "yahoo": 14.7,
+        "gotham": 16.2,
+        "sleeper": 13.8,
+        "yahoo_from": "Yahoo projections read Mon Dec 14, 1:12 PM PT"
+       },
+       "decide_by": "Sun Dec 20, 1:25 PM PT"
+      },
+      {
+       "name": "Jordan Addison",
+       "pos": "WR",
+       "nfl": "MIN",
+       "kickoff": "Sun Dec 20, 5:20 PM PT",
+       "status": "healthy",
+       "proj": {
+        "yahoo": 9.3,
+        "gotham": 8.8,
+        "sleeper": 9.8,
+        "yahoo_from": "Yahoo projections read Mon Dec 14, 1:12 PM PT"
+       },
+       "decide_by": "Sun Dec 20, 5:20 PM PT"
+      }
+     ],
+     "free_agent_options": "not in this file - the roster read does not list free agents playing later in the week; ask Claude to read the wire",
+     "plan": "If Drake London is ruled out, start George Pickens (WR, DAL) - no drop needed. Yahoo gap if he sits: about 2.4 pts. Decision due when the inactives post, about 8:30 AM PT."
+    }
+   ],
    "still_to_play": {
     "me": [
      {
@@ -104,13 +149,13 @@
        {
         "src": "RotoBaller",
         "at": "Sat Dec 19, 12:11 PM PT",
-        "age": "22.8 hr ago",
+        "age": "22.9 hr ago",
         "line": "Travis Kelce With A Tough Matchup To Start Fantasy Playoffs"
        },
        {
         "src": "RotoBaller",
         "at": "Sat Dec 19, 10:24 AM PT",
-        "age": "24.6 hr ago",
+        "age": "24.7 hr ago",
         "line": "Who Should I Start for Week 15? Sam LaPorta, Travis Kelce, Juwan Johnson, Brock Bowers, Michael Mayer, Mike Gesicki, Mason Taylor, Gunnar Helm, Cade Otton, Trey McBride"
        }
       ]
@@ -159,7 +204,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 5.8,
      "proj": {
       "yahoo": 24.2,
       "gotham": 21.9,
@@ -227,7 +272,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 1.4,
      "proj": {
       "yahoo": 18.9,
       "gotham": 16.0,
@@ -241,7 +286,7 @@
       {
        "src": "RotoBaller",
        "at": "Fri Dec 18, 11:17 PM PT",
-       "age": "35.7 hr ago",
+       "age": "35.8 hr ago",
        "line": "Jaylen Warren Fading Amid Rough Stretch"
       },
       {
@@ -260,8 +305,8 @@
      "kickoff": "Sun Dec 20, 10:00 AM PT",
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
-     "status": "",
-     "actual": null,
+     "status": "questionable",
+     "actual": 0.0,
      "proj": {
       "yahoo": 17.1,
       "gotham": 12.8,
@@ -273,15 +318,15 @@
      },
      "news": [
       {
-       "src": "ProFootballTalk",
-       "at": "Sun Dec 20, 10:56 AM PT",
-       "age": "5 min ago",
-       "line": "Commanders lead Falcons 7-0, Drake London to locker room for concussion evaluation"
+       "src": "RotoWire",
+       "at": "Sun Dec 20, 10:58 AM PT",
+       "age": "6 min ago",
+       "line": "Drake London: Questionable to return to Sunday's contest"
       },
       {
        "src": "rotoworld",
        "at": "Sun Dec 20, 10:51 AM PT",
-       "age": "11 min ago",
+       "age": "13 min ago",
        "line": "Drake London was sent to the blue medical tent for evaluation in the second quarter of Week 15’s game against the Commanders."
       }
      ]
@@ -295,7 +340,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 5.2,
      "proj": {
       "yahoo": 13.3,
       "gotham": 12.6,
@@ -343,13 +388,13 @@
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 12:11 PM PT",
-       "age": "22.8 hr ago",
+       "age": "22.9 hr ago",
        "line": "Travis Kelce With A Tough Matchup To Start Fantasy Playoffs"
       },
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 10:24 AM PT",
-       "age": "24.6 hr ago",
+       "age": "24.7 hr ago",
        "line": "Who Should I Start for Week 15? Sam LaPorta, Travis Kelce, Juwan Johnson, Brock Bowers, Michael Mayer, Mike Gesicki, Mason Taylor, Gunnar Helm, Cade Otton, Trey McBride"
       }
      ]
@@ -363,7 +408,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 4.5,
      "proj": {
       "yahoo": 16.0,
       "gotham": 13.8,
@@ -400,7 +445,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 3.7,
      "proj": {
       "yahoo": 8.3,
       "gotham": 5.5,
@@ -423,7 +468,7 @@
       {
        "src": "RotoWire",
        "at": "Sun Dec 20, 8:48 AM PT",
-       "age": "2.2 hr ago",
+       "age": "2.3 hr ago",
        "line": "Kaytron Allen: Elevated role for second consecutive week"
       }
      ]
@@ -468,7 +513,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 16.0,
      "proj": {
       "yahoo": 10.2,
       "gotham": 12.0,
@@ -624,19 +669,19 @@
       "wk17": 10.4
      },
      "injury_feeds": {
-      "ESPN": "Active, posted 3.4 hr ago"
+      "ESPN": "Active, posted 3.5 hr ago"
      },
      "news": [
       {
        "src": "RotoWire",
        "at": "Sun Dec 20, 7:36 AM PT",
-       "age": "3.4 hr ago",
+       "age": "3.5 hr ago",
        "line": "Dalton Kincaid: Quiet in Saturday's win"
       },
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 10:23 AM PT",
-       "age": "24.6 hr ago",
+       "age": "24.7 hr ago",
        "line": "Who Should I Start for Week 15? Sam Roush, Dalton Kincaid, AJ Barner, Zach Ertz, Dawson Knox, Eli Stowers, Qadir Ismail, Grant Calcaterra, Tyler Warren, T.J. Hockenson"
       }
      ]
@@ -716,7 +761,7 @@
    "opp_starters": [
     {
      "slot": "QB",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "QB",
      "nfl": "",
      "kickoff": "no game this week",
@@ -732,7 +777,7 @@
     },
     {
      "slot": "RB",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "RB",
      "nfl": "",
      "kickoff": "no game this week",
@@ -748,7 +793,7 @@
     },
     {
      "slot": "RB",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "RB",
      "nfl": "",
      "kickoff": "no game this week",
@@ -764,7 +809,7 @@
     },
     {
      "slot": "WR",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "WR",
      "nfl": "",
      "kickoff": "no game this week",
@@ -780,7 +825,7 @@
     },
     {
      "slot": "WR",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "WR",
      "nfl": "",
      "kickoff": "no game this week",
@@ -796,7 +841,7 @@
     },
     {
      "slot": "TE",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "TE",
      "nfl": "",
      "kickoff": "no game this week",
@@ -812,7 +857,7 @@
     },
     {
      "slot": "W/R/T",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "WR",
      "nfl": "",
      "kickoff": "no game this week",
@@ -828,7 +873,7 @@
     },
     {
      "slot": "W/R/T",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "WR",
      "nfl": "",
      "kickoff": "no game this week",
@@ -844,7 +889,7 @@
     },
     {
      "slot": "K",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "K",
      "nfl": "",
      "kickoff": "no game this week",
@@ -860,7 +905,7 @@
     },
     {
      "slot": "DEF",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "DEF",
      "nfl": "",
      "kickoff": "no game this week",
@@ -877,7 +922,7 @@
    ],
    "actions": [],
    "alerts": [],
-   "roster_read_pt": "Sun Dec 20, 10:54 AM PT"
+   "roster_read_pt": "Sun Dec 20, 11:00 AM PT"
   },
   {
    "dk": "DK II",
@@ -896,57 +941,57 @@
    "game_state": "LIVE",
    "state_note": "13 of 22 starters done, 9 games kicked off",
    "score": {
-    "me": 4.3,
+    "me": 40.4,
     "opp": 0
    },
    "totals_projected": {
     "gotham": [
-     136.41,
+     137.57,
      0
     ],
     "sleeper": [
-     140.83,
+     140.59,
      0
     ],
     "yahoo": [
-     139.46,
+     137.32,
      0
     ],
     "ratcliffe": [
-     140.63,
+     140.04,
      0
     ],
     "koerner": [
-     140.33,
+     139.51,
      0
     ]
    },
    "win_pct": {
-    "gotham": 99,
+    "gotham": 100,
     "sleeper": 100,
     "ratcliffe": 100,
     "koerner": 100,
-    "yahoo": 99,
+    "yahoo": null,
     "yahoo_best": false,
-    "yahoo_posted": 99,
+    "yahoo_posted": null,
     "yahoo_from_spread": 100
    },
-   "points_needed_to_pass_yahoo": -4.3,
+   "points_needed_to_pass_yahoo": -40.4,
    "remaining": {
     "yahoo": {
      "my_remaining": 12.1,
      "their_remaining": 0,
-     "projected_margin": 16.4
+     "projected_margin": 52.5
     },
     "gotham": {
      "my_remaining": 11.9,
      "their_remaining": 0,
-     "projected_margin": 16.2
+     "projected_margin": 52.3
     },
     "sleeper": {
      "my_remaining": 11.7,
      "their_remaining": 0,
-     "projected_margin": 16.0
+     "projected_margin": 52.1
     }
    },
    "late_swap_risks": [
@@ -979,6 +1024,51 @@
      ],
      "free_agent_options": "not in this file - the roster read does not list free agents playing later in the week; ask Claude to read the wire",
      "plan": "If Sione Vaki is ruled out, start Emmett Johnson (RB, KC) - no drop needed. Yahoo gap if he sits: about -7.7 pts. Decision due when the inactives post, about 3:50 PM PT."
+    },
+    {
+     "starter": "Drake London",
+     "slot": "WR",
+     "why": "questionable",
+     "kickoff": "Sun Dec 20, 10:00 AM PT",
+     "inactives_list_at": "Sun Dec 20, 8:30 AM PT",
+     "proj": {
+      "yahoo": 17.2,
+      "gotham": 12.8,
+      "sleeper": 18.0
+     },
+     "bench_options": [
+      {
+       "name": "Konata Mumpfield",
+       "pos": "WR",
+       "nfl": "LAR",
+       "kickoff": "Sun Dec 20, 1:05 PM PT",
+       "status": "healthy",
+       "proj": {
+        "yahoo": 11.2,
+        "gotham": null,
+        "sleeper": 9.5,
+        "yahoo_from": "Yahoo projections read Mon Dec 14, 1:12 PM PT"
+       },
+       "decide_by": "Sun Dec 20, 1:05 PM PT"
+      }
+     ],
+     "free_agent_options": "not in this file - the roster read does not list free agents playing later in the week; ask Claude to read the wire",
+     "plan": "If Drake London is ruled out, start Konata Mumpfield (WR, LAR) - no drop needed. Yahoo gap if he sits: about 6.0 pts. Decision due when the inactives post, about 8:30 AM PT."
+    },
+    {
+     "starter": "Dominic Zvada",
+     "slot": "K",
+     "why": "not active",
+     "kickoff": "Sun Dec 20, 10:00 AM PT",
+     "inactives_list_at": "Sun Dec 20, 8:30 AM PT",
+     "proj": {
+      "yahoo": 0.0,
+      "gotham": 0.0,
+      "sleeper": 0.0
+     },
+     "bench_options": [],
+     "free_agent_options": "not in this file - the roster read does not list free agents playing later in the week; ask Claude to read the wire",
+     "warning": "NO legal bench swap left - only a free-agent add (needs a drop) can cover a zero"
     }
    ],
    "still_to_play": {
@@ -1009,13 +1099,13 @@
        {
         "src": "RotoBaller",
         "at": "Sat Dec 19, 12:11 PM PT",
-        "age": "22.8 hr ago",
+        "age": "22.9 hr ago",
         "line": "Travis Kelce With A Tough Matchup To Start Fantasy Playoffs"
        },
        {
         "src": "RotoBaller",
         "at": "Sat Dec 19, 10:24 AM PT",
-        "age": "24.6 hr ago",
+        "age": "24.7 hr ago",
         "line": "Who Should I Start for Week 15? Sam LaPorta, Travis Kelce, Juwan Johnson, Brock Bowers, Michael Mayer, Mike Gesicki, Mason Taylor, Gunnar Helm, Cade Otton, Trey McBride"
        }
       ]
@@ -1033,7 +1123,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 5.9,
      "proj": {
       "yahoo": 24.2,
       "gotham": 21.9,
@@ -1064,7 +1154,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 4.5,
      "proj": {
       "yahoo": 16.1,
       "gotham": 13.8,
@@ -1112,20 +1202,20 @@
       "wk17": 4.5
      },
      "injury_feeds": {
-      "ESPN": "Out (Concussion), posted 46.1 hr ago",
+      "ESPN": "Out (Concussion), posted 46.2 hr ago",
       "Sleeper": "Out (Concussion)"
      },
      "news": [
       {
        "src": "RotoBaller",
        "at": "Fri Dec 18, 1:48 PM PT",
-       "age": "45.2 hr ago",
+       "age": "45.3 hr ago",
        "line": "Sione Vaki Ruled Out for Week 15"
       },
       {
        "src": "RotoWire",
        "at": "Fri Dec 18, 12:54 PM PT",
-       "age": "46.1 hr ago",
+       "age": "46.2 hr ago",
        "line": "Sione Vaki: Won't play this week"
       }
      ]
@@ -1139,7 +1229,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 11.4,
      "proj": {
       "yahoo": 21.1,
       "gotham": 20.6,
@@ -1169,8 +1259,8 @@
      "kickoff": "Sun Dec 20, 10:00 AM PT",
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
-     "status": "",
-     "actual": null,
+     "status": "questionable",
+     "actual": 0.0,
      "proj": {
       "yahoo": 17.2,
       "gotham": 12.8,
@@ -1182,15 +1272,15 @@
      },
      "news": [
       {
-       "src": "ProFootballTalk",
-       "at": "Sun Dec 20, 10:56 AM PT",
-       "age": "5 min ago",
-       "line": "Commanders lead Falcons 7-0, Drake London to locker room for concussion evaluation"
+       "src": "RotoWire",
+       "at": "Sun Dec 20, 10:58 AM PT",
+       "age": "6 min ago",
+       "line": "Drake London: Questionable to return to Sunday's contest"
       },
       {
        "src": "rotoworld",
        "at": "Sun Dec 20, 10:51 AM PT",
-       "age": "11 min ago",
+       "age": "13 min ago",
        "line": "Drake London was sent to the blue medical tent for evaluation in the second quarter of Week 15’s game against the Commanders."
       }
      ]
@@ -1252,13 +1342,13 @@
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 12:11 PM PT",
-       "age": "22.8 hr ago",
+       "age": "22.9 hr ago",
        "line": "Travis Kelce With A Tough Matchup To Start Fantasy Playoffs"
       },
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 10:24 AM PT",
-       "age": "24.6 hr ago",
+       "age": "24.7 hr ago",
        "line": "Who Should I Start for Week 15? Sam LaPorta, Travis Kelce, Juwan Johnson, Brock Bowers, Michael Mayer, Mike Gesicki, Mason Taylor, Gunnar Helm, Cade Otton, Trey McBride"
       }
      ]
@@ -1272,7 +1362,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 3.2,
      "proj": {
       "yahoo": 16.6,
       "gotham": 14.5,
@@ -1306,7 +1396,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 1.0,
      "proj": {
       "yahoo": 22.7,
       "gotham": 21.2,
@@ -1320,13 +1410,13 @@
       {
        "src": "RotoBaller",
        "at": "Sun Dec 20, 9:11 AM PT",
-       "age": "1.8 hr ago",
+       "age": "1.9 hr ago",
        "line": "Anthony Richardson Sr. Could be Colts' Starting QB Next Year"
       },
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 8:42 AM PT",
-       "age": "26.3 hr ago",
+       "age": "26.4 hr ago",
        "line": "Anthony Richardson Sr. In Prime Spot For Another Big Fantasy Day"
       }
      ]
@@ -1339,7 +1429,7 @@
      "kickoff": "Sun Dec 20, 10:00 AM PT",
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
-     "status": "",
+     "status": "not active",
      "actual": null,
      "proj": {
       "yahoo": 0.0,
@@ -1351,14 +1441,14 @@
       "wk17": 8.2
      },
      "injury_feeds": {
-      "ESPN": "Out (Coach's Decision), posted 2.2 hr ago",
+      "ESPN": "Out (Coach's Decision), posted 2.3 hr ago",
       "Sleeper": "Out"
      },
      "news": [
       {
        "src": "RotoWire",
        "at": "Sun Dec 20, 8:48 AM PT",
-       "age": "2.2 hr ago",
+       "age": "2.3 hr ago",
        "line": "Dominic Zvada: Not available for Week 15"
       }
      ]
@@ -1372,7 +1462,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 10.0,
      "proj": {
       "yahoo": 5.1,
       "gotham": 7.5,
@@ -1386,13 +1476,13 @@
       {
        "src": "RotoWire",
        "at": "Sun Dec 20, 10:44 AM PT",
-       "age": "18 min ago",
+       "age": "20 min ago",
        "line": "Dominique Robinson: Sustains leg injury"
       },
       {
        "src": "RotoWire",
        "at": "Sun Dec 20, 9:44 AM PT",
-       "age": "78 min ago",
+       "age": "80 min ago",
        "line": "Logan Hall: Inactive versus Jaguars"
       }
      ]
@@ -1458,7 +1548,7 @@
       "wk17": 18.0
      },
      "injury_feeds": {
-      "ESPN": "Active, posted 16.5 hr ago"
+      "ESPN": "Active, posted 16.6 hr ago"
      },
      "news": [
       {
@@ -1584,7 +1674,7 @@
    "opp_starters": [
     {
      "slot": "QB",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "QB",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1600,7 +1690,7 @@
     },
     {
      "slot": "RB",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "RB",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1616,7 +1706,7 @@
     },
     {
      "slot": "RB",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "RB",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1632,7 +1722,7 @@
     },
     {
      "slot": "WR",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "WR",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1648,7 +1738,7 @@
     },
     {
      "slot": "WR",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "WR",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1664,7 +1754,7 @@
     },
     {
      "slot": "WR",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "WR",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1680,7 +1770,7 @@
     },
     {
      "slot": "TE",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "TE",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1696,7 +1786,7 @@
     },
     {
      "slot": "W/R/T",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "WR",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1712,7 +1802,7 @@
     },
     {
      "slot": "Q/W/R/T",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "WR",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1728,7 +1818,7 @@
     },
     {
      "slot": "K",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "K",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1744,7 +1834,7 @@
     },
     {
      "slot": "DEF",
-     "name": "(Empty)",
+     "name": "Empty",
      "pos": "DEF",
      "nfl": "",
      "kickoff": "no game this week",
@@ -1767,7 +1857,7 @@
     }
    ],
    "alerts": [],
-   "roster_read_pt": "Sun Dec 20, 10:54 AM PT"
+   "roster_read_pt": "Sun Dec 20, 11:00 AM PT"
   },
   {
    "dk": "DK III",
@@ -1786,77 +1876,77 @@
    "game_state": "LIVE",
    "state_note": "4 of 18 starters done, 11 games kicked off",
    "score": {
-    "me": 29.05,
-    "opp": 34.79
+    "me": 58.82,
+    "opp": 51.74
    },
    "totals_projected": {
     "gotham": [
-     129.33,
-     119.2
+     145.42,
+     121.22
     ],
     "sleeper": [
-     128.85,
-     123.24
+     145.07,
+     124.44
     ],
     "yahoo": [
-     132.29,
-     126.15
+     147.87,
+     127.0
     ],
     "ratcliffe": [
-     129.45,
-     117.13
+     145.1,
+     119.25
     ],
     "koerner": [
-     130.1,
-     118.03
+     145.99,
+     119.49
     ],
     "clay": [
-     133.55,
-     121.72
+     147.74,
+     123.88
     ],
     "vegas": [
-     129.2,
-     119.82
+     143.92,
+     118.14
     ],
     "rotoballer": [
-     125.4,
-     111.97
+     146.36,
+     116.67
     ],
     "drroto": [
-     121.34,
-     116.64
+     143.21,
+     118.37
     ]
    },
    "win_pct": {
-    "gotham": 60,
-    "sleeper": 56,
-    "ratcliffe": 62,
-    "koerner": 62,
-    "yahoo": 55,
+    "gotham": 75,
+    "sleeper": 72,
+    "ratcliffe": 76,
+    "koerner": 77,
+    "yahoo": 66,
     "yahoo_best": false,
-    "yahoo_posted": 55,
-    "yahoo_from_spread": 56,
-    "clay": 62,
-    "vegas": 59,
-    "rotoballer": 63,
-    "drroto": 55
+    "yahoo_posted": 66,
+    "yahoo_from_spread": 72,
+    "clay": 75,
+    "vegas": 76,
+    "rotoballer": 80,
+    "drroto": 76
    },
-   "points_needed_to_pass_yahoo": 44.9,
+   "points_needed_to_pass_yahoo": 32.2,
    "remaining": {
     "yahoo": {
      "my_remaining": 57.6,
-     "their_remaining": 39.2,
-     "projected_margin": 12.7
+     "their_remaining": 39.3,
+     "projected_margin": 25.4
     },
     "gotham": {
      "my_remaining": 56.3,
      "their_remaining": 36.4,
-     "projected_margin": 14.2
+     "projected_margin": 27.0
     },
     "sleeper": {
      "my_remaining": 56.3,
      "their_remaining": 37.8,
-     "projected_margin": 12.8
+     "projected_margin": 25.6
     }
    },
    "late_swap_risks": [
@@ -1996,7 +2086,7 @@
        {
         "src": "ProFootballTalk",
         "at": "Sun Dec 20, 7:05 AM PT",
-        "age": "3.9 hr ago",
+        "age": "4.0 hr ago",
         "line": "T.J. Hockenson is expected to play on Sunday night"
        },
        {
@@ -2031,7 +2121,7 @@
        {
         "src": "RotoBaller",
         "at": "Fri Dec 18, 12:48 PM PT",
-        "age": "46.2 hr ago",
+        "age": "46.3 hr ago",
         "line": "Kyren Williams Back on the Fantasy Radar with Great Matchup"
        },
        {
@@ -2053,7 +2143,7 @@
       "status": "",
       "actual": null,
       "proj": {
-       "yahoo": 10.6,
+       "yahoo": 10.7,
        "gotham": 10.5,
        "sleeper": 10.4
       },
@@ -2100,7 +2190,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 5.9,
      "proj": {
       "yahoo": 24.2,
       "gotham": 21.9,
@@ -2277,7 +2367,7 @@
       {
        "src": "ProFootballTalk",
        "at": "Sun Dec 20, 7:05 AM PT",
-       "age": "3.9 hr ago",
+       "age": "4.0 hr ago",
        "line": "T.J. Hockenson is expected to play on Sunday night"
       },
       {
@@ -2320,7 +2410,7 @@
       {
        "src": "ESPN",
        "at": "Sat Dec 19, 3:00 AM PT",
-       "age": "32.0 hr ago",
+       "age": "32.1 hr ago",
        "line": "The Bears' WR room post-D.J. Moore is deep and thriving"
       }
      ]
@@ -2334,7 +2424,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 7.9,
      "proj": {
       "yahoo": 11.2,
       "gotham": 10.1,
@@ -2345,7 +2435,7 @@
       "wk17": 11.1
      },
      "injury_feeds": {
-      "ESPN": "Active, posted 45.4 hr ago"
+      "ESPN": "Active, posted 45.5 hr ago"
      },
      "news": [
       {
@@ -2357,7 +2447,7 @@
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 8:29 AM PT",
-       "age": "26.5 hr ago",
+       "age": "26.6 hr ago",
        "line": "Harold Fannin Jr. Looks Locked In For Big Role In Week 15"
       }
      ]
@@ -2371,7 +2461,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 16.0,
      "proj": {
       "yahoo": 10.2,
       "gotham": 12.0,
@@ -2457,20 +2547,20 @@
       "wk17": 4.5
      },
      "injury_feeds": {
-      "ESPN": "Out (Concussion), posted 46.1 hr ago",
+      "ESPN": "Out (Concussion), posted 46.2 hr ago",
       "Sleeper": "Out (Concussion)"
      },
      "news": [
       {
        "src": "RotoBaller",
        "at": "Fri Dec 18, 1:48 PM PT",
-       "age": "45.2 hr ago",
+       "age": "45.3 hr ago",
        "line": "Sione Vaki Ruled Out for Week 15"
       },
       {
        "src": "RotoWire",
        "at": "Fri Dec 18, 12:54 PM PT",
-       "age": "46.1 hr ago",
+       "age": "46.2 hr ago",
        "line": "Sione Vaki: Won't play this week"
       }
      ]
@@ -2508,7 +2598,7 @@
       {
        "src": "RotoWire",
        "at": "Sun Dec 20, 8:48 AM PT",
-       "age": "2.2 hr ago",
+       "age": "2.3 hr ago",
        "line": "Kaytron Allen: Elevated role for second consecutive week"
       }
      ]
@@ -2546,7 +2636,7 @@
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 9:00 AM PT",
-       "age": "26.0 hr ago",
+       "age": "26.1 hr ago",
        "line": "Fernando Mendoza Worth Stashing Ahead of Enticing Stretch"
       }
      ]
@@ -2667,7 +2757,7 @@
       {
        "src": "RotoBaller",
        "at": "Fri Dec 18, 12:48 PM PT",
-       "age": "46.2 hr ago",
+       "age": "46.3 hr ago",
        "line": "Kyren Williams Back on the Fantasy Radar with Great Matchup"
       },
       {
@@ -2687,7 +2777,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 7.7,
      "proj": {
       "yahoo": 19.9,
       "gotham": 18.6,
@@ -2705,7 +2795,7 @@
      "status": "",
      "actual": null,
      "proj": {
-      "yahoo": 10.6,
+      "yahoo": 10.7,
       "gotham": 10.5,
       "sleeper": 10.4
      },
@@ -2730,7 +2820,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 2.8,
      "proj": {
       "yahoo": 11.4,
       "gotham": 9.6,
@@ -2781,7 +2871,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 2.5,
      "proj": {
       "yahoo": 13.6,
       "gotham": 13.1,
@@ -2797,7 +2887,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 4.0,
      "proj": {
       "yahoo": 7.1,
       "gotham": 6.6,
@@ -2813,7 +2903,7 @@
     }
    ],
    "alerts": [],
-   "roster_read_pt": "Sun Dec 20, 10:54 AM PT"
+   "roster_read_pt": "Sun Dec 20, 11:00 AM PT"
   },
   {
    "dk": "DK IV",
@@ -2832,77 +2922,77 @@
    "game_state": "LIVE",
    "state_note": "7 of 22 starters done, 15 games kicked off",
    "score": {
-    "me": 16.5,
-    "opp": 96.74
+    "me": 39.3,
+    "opp": 117.62
    },
    "totals_projected": {
     "gotham": [
-     161.2,
-     168.54
+     161.13,
+     174.52
     ],
     "sleeper": [
-     165.96,
-     167.59
+     164.3,
+     173.08
     ],
     "yahoo": [
-     169.18,
-     169.94
+     166.34,
+     175.16
     ],
     "ratcliffe": [
-     170.21,
-     170.04
+     168.76,
+     175.71
     ],
     "koerner": [
-     167.59,
-     167.35
+     166.43,
+     173.28
     ],
     "clay": [
-     170.08,
-     168.34
+     168.64,
+     173.31
     ],
     "vegas": [
-     169.56,
-     168.82
+     167.13,
+     174.84
     ],
     "rotoballer": [
-     178.08,
-     172.33
+     170.65,
+     174.21
     ],
     "drroto": [
-     153.3,
-     161.77
+     159.68,
+     173.04
     ]
    },
    "win_pct": {
-    "gotham": 43,
-    "sleeper": 48,
-    "ratcliffe": 50,
-    "koerner": 50,
-    "yahoo": 49,
+    "gotham": 36,
+    "sleeper": 41,
+    "ratcliffe": 43,
+    "koerner": 43,
+    "yahoo": 41,
     "yahoo_best": true,
-    "yahoo_posted": 49,
-    "yahoo_from_spread": 49,
-    "clay": 52,
-    "vegas": 51,
-    "rotoballer": 56,
-    "drroto": 41
+    "yahoo_posted": 41,
+    "yahoo_from_spread": 41,
+    "clay": 45,
+    "vegas": 42,
+    "rotoballer": 46,
+    "drroto": 36
    },
-   "points_needed_to_pass_yahoo": 103.1,
+   "points_needed_to_pass_yahoo": 101.2,
    "remaining": {
     "yahoo": {
      "my_remaining": 70.3,
      "their_remaining": 22.9,
-     "projected_margin": -32.8
+     "projected_margin": -30.9
     },
     "gotham": {
      "my_remaining": 71.3,
      "their_remaining": 23.9,
-     "projected_margin": -32.8
+     "projected_margin": -30.9
     },
     "sleeper": {
      "my_remaining": 70.8,
      "their_remaining": 21.4,
-     "projected_margin": -30.8
+     "projected_margin": -28.9
     }
    },
    "late_swap_risks": [],
@@ -2940,7 +3030,7 @@
        {
         "src": "RotoBaller",
         "at": "Sat Dec 19, 5:30 AM PT",
-        "age": "29.5 hr ago",
+        "age": "29.6 hr ago",
         "line": "Fantasy Football Landmines to Avoid for Week 15 - Matthew Stafford, Dak Prescott, Brock Bowers, more"
        }
       ]
@@ -3008,13 +3098,13 @@
        {
         "src": "RotoBaller",
         "at": "Sat Dec 19, 12:11 PM PT",
-        "age": "22.8 hr ago",
+        "age": "22.9 hr ago",
         "line": "Travis Kelce With A Tough Matchup To Start Fantasy Playoffs"
        },
        {
         "src": "RotoBaller",
         "at": "Sat Dec 19, 10:24 AM PT",
-        "age": "24.6 hr ago",
+        "age": "24.7 hr ago",
         "line": "Who Should I Start for Week 15? Sam LaPorta, Travis Kelce, Juwan Johnson, Brock Bowers, Michael Mayer, Mike Gesicki, Mason Taylor, Gunnar Helm, Cade Otton, Trey McBride"
        }
       ]
@@ -3045,7 +3135,7 @@
        {
         "src": "RotoBaller",
         "at": "Sat Dec 19, 7:29 AM PT",
-        "age": "27.5 hr ago",
+        "age": "27.6 hr ago",
         "line": "Jason Sanders Leads RotoBaller's Week 15 Kicker Rankings"
        }
       ]
@@ -3073,7 +3163,7 @@
        {
         "src": "rotoworld",
         "at": "Sun Dec 20, 10:47 AM PT",
-        "age": "15 min ago",
+        "age": "17 min ago",
         "line": "TreVeyon Henderson (illness) will not play in Week 15 against the Chiefs."
        },
        {
@@ -3138,7 +3228,7 @@
        {
         "src": "ProFootballTalk",
         "at": "Sun Dec 20, 8:31 AM PT",
-        "age": "2.5 hr ago",
+        "age": "2.6 hr ago",
         "line": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15"
        },
        {
@@ -3184,7 +3274,7 @@
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 5:30 AM PT",
-       "age": "29.5 hr ago",
+       "age": "29.6 hr ago",
        "line": "Fantasy Football Landmines to Avoid for Week 15 - Matthew Stafford, Dak Prescott, Brock Bowers, more"
       }
      ]
@@ -3198,7 +3288,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 10.0,
      "proj": {
       "yahoo": 15.2,
       "gotham": 14.4,
@@ -3213,16 +3303,16 @@
      },
      "news": [
       {
-       "src": "ProFootballTalk",
-       "at": "Sun Dec 20, 10:57 AM PT",
-       "age": "4 min ago",
-       "line": "Sean Tucker scores Bucs TD, Kellen Moore sets NFL record by trailing in his first 31 games"
-      },
-      {
        "src": "RotoBaller",
        "at": "Sun Dec 20, 6:27 AM PT",
        "age": "4.6 hr ago",
        "line": "Sean Tucker Slated to Lead the Backfield in Week 15"
+      },
+      {
+       "src": "RotoBaller",
+       "at": "Sun Dec 20, 4:10 AM PT",
+       "age": "6.9 hr ago",
+       "line": "Key Starters and Tough Calls - Lineup Spotlights for Fantasy Football Week 15 Include Sean Tucker, Raheim Sanders, Pat Bryant, Tyler Higbee"
       }
      ]
     },
@@ -3235,7 +3325,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 7.3,
      "proj": {
       "yahoo": 17.8,
       "gotham": 16.5,
@@ -3300,7 +3390,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 1.3,
      "proj": {
       "yahoo": 16.4,
       "gotham": 12.2,
@@ -3311,13 +3401,13 @@
       "wk17": 16.9
      },
      "injury_feeds": {
-      "ESPN": "Active, posted 46.5 hr ago"
+      "ESPN": "Active, posted 46.6 hr ago"
      },
      "news": [
       {
        "src": "RotoBaller",
        "at": "Fri Dec 18, 8:17 PM PT",
-       "age": "38.7 hr ago",
+       "age": "38.8 hr ago",
        "line": "Zay Flowers Remains Reliable WR1 Option For Week 15"
       },
       {
@@ -3337,7 +3427,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 2.8,
      "proj": {
       "yahoo": 11.4,
       "gotham": 9.6,
@@ -3354,13 +3444,13 @@
       {
        "src": "ProFootballTalk",
        "at": "Sat Dec 19, 5:54 PM PT",
-       "age": "17.1 hr ago",
+       "age": "17.2 hr ago",
        "line": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation"
       },
       {
        "src": "RotoBaller",
        "at": "Fri Dec 18, 9:01 PM PT",
-       "age": "38.0 hr ago",
+       "age": "38.1 hr ago",
        "line": "DK Metcalf Offers Upside as Flex Option Against Ravens"
       }
      ]
@@ -3391,13 +3481,13 @@
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 12:11 PM PT",
-       "age": "22.8 hr ago",
+       "age": "22.9 hr ago",
        "line": "Travis Kelce With A Tough Matchup To Start Fantasy Playoffs"
       },
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 10:24 AM PT",
-       "age": "24.6 hr ago",
+       "age": "24.7 hr ago",
        "line": "Who Should I Start for Week 15? Sam LaPorta, Travis Kelce, Juwan Johnson, Brock Bowers, Michael Mayer, Mike Gesicki, Mason Taylor, Gunnar Helm, Cade Otton, Trey McBride"
       }
      ]
@@ -3422,7 +3512,7 @@
       "wk17": 12.8
      },
      "injury_feeds": {
-      "ESPN": "Active, posted 13.5 hr ago"
+      "ESPN": "Active, posted 13.6 hr ago"
      },
      "news": [
       {
@@ -3434,7 +3524,7 @@
       {
        "src": "ProFootballTalk",
        "at": "Sat Dec 19, 8:07 PM PT",
-       "age": "14.9 hr ago",
+       "age": "15.0 hr ago",
        "line": "D'Andre Swift's TD run has Bears back to within 24-21"
       }
      ]
@@ -3448,9 +3538,9 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 1.4,
      "proj": {
-      "yahoo": 21.6,
+      "yahoo": 21.5,
       "gotham": 20.8,
       "sleeper": 20.1
      },
@@ -3465,7 +3555,7 @@
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 6:17 AM PT",
-       "age": "28.7 hr ago",
+       "age": "28.8 hr ago",
        "line": "C.J. Stroud Remains a Top-10 Option in Week 15"
       },
       {
@@ -3502,7 +3592,7 @@
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 7:29 AM PT",
-       "age": "27.5 hr ago",
+       "age": "27.6 hr ago",
        "line": "Jason Sanders Leads RotoBaller's Week 15 Kicker Rankings"
       }
      ]
@@ -3530,7 +3620,7 @@
       {
        "src": "rotoworld",
        "at": "Sun Dec 20, 10:47 AM PT",
-       "age": "15 min ago",
+       "age": "17 min ago",
        "line": "TreVeyon Henderson (illness) will not play in Week 15 against the Chiefs."
       },
       {
@@ -3626,13 +3716,13 @@
       "wk17": 15.2
      },
      "injury_feeds": {
-      "ESPN": "Active, posted 22.9 hr ago"
+      "ESPN": "Active, posted 23.0 hr ago"
      },
      "news": [
       {
        "src": "rotoworld",
        "at": "Sun Dec 20, 10:47 AM PT",
-       "age": "15 min ago",
+       "age": "17 min ago",
        "line": "TreVeyon Henderson (illness) will not play in Week 15 against the Chiefs."
       },
       {
@@ -3670,7 +3760,7 @@
       {
        "src": "RotoBaller",
        "at": "Sat Dec 19, 7:53 AM PT",
-       "age": "27.1 hr ago",
+       "age": "27.2 hr ago",
        "line": "Jared Goff a Player to Avoid in Tough Week 15 Matchup"
       }
      ]
@@ -3721,7 +3811,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 18.8,
      "proj": {
       "yahoo": 23.0,
       "gotham": 19.4,
@@ -3785,7 +3875,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 2.1,
      "proj": {
       "yahoo": 18.5,
       "gotham": 18.2,
@@ -3882,7 +3972,7 @@
      "ko_utc": "2026-12-20T18:00:00+00:00",
      "game": "playing",
      "status": "",
-     "actual": null,
+     "actual": 0.0,
      "proj": {
       "yahoo": 8.9,
       "gotham": 10.3,
@@ -3908,7 +3998,7 @@
       {
        "src": "ProFootballTalk",
        "at": "Sun Dec 20, 8:31 AM PT",
-       "age": "2.5 hr ago",
+       "age": "2.6 hr ago",
        "line": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15"
       },
       {
@@ -3934,27 +4024,42 @@
      "title": "Role growing: Eli Stowers (TE, PHI) - injury opening: 82% of snaps last game (W15) while Dallas Goedert fell to 0% from his usual 62%, taking work from Dallas Goedert",
      "who": "Eli Stowers",
      "kind": "snaps",
-     "src": "the snap watch (nflverse snap counts + target share through Week 15, built Sun Dec 20 2026 10:34 AM PT)"
+     "src": "the snap watch (nflverse snap counts + target share through Week 15, built Sun Dec 20 2026 10:54 AM PT)"
     },
     {
      "color": "grey",
      "title": "Role growing: Keon Coleman (WR, BUF) - snap share up 58 points (W12 49% · W13 0% · W14 78% · W15 87%), taking work from Tyrell Shavers",
      "who": "Keon Coleman",
      "kind": "snaps",
-     "src": "the snap watch (nflverse snap counts + target share through Week 15, built Sun Dec 20 2026 10:34 AM PT)"
+     "src": "the snap watch (nflverse snap counts + target share through Week 15, built Sun Dec 20 2026 10:54 AM PT)"
     },
     {
      "color": "grey",
      "title": "Vegas: your Travis Kelce - KC's implied points down 2.5 (26.0 -> 23.5, vs NE)",
      "who": "Travis Kelce",
      "kind": "lines",
-     "src": "line moves (built Sun Dec 20 2026 10:34 AM PT)"
+     "src": "line moves (built Sun Dec 20 2026 10:54 AM PT)"
     }
    ],
-   "roster_read_pt": "Sun Dec 20, 10:54 AM PT"
+   "roster_read_pt": "Sun Dec 20, 11:00 AM PT"
   }
  ],
  "health": [
+  {
+   "level": "red",
+   "piece": "yahoo_all_teams",
+   "what": "build marked it SHORT: every team in all four leagues: Yahoo win %, record"
+  },
+  {
+   "level": "red",
+   "piece": "Meter alarm",
+   "what": "yahoo_all_teams: SHORT - 46 of 48"
+  },
+  {
+   "level": "red",
+   "piece": "DK II",
+   "what": "Dominic Zvada (K) not active, kickoff Sun Dec 20, 10:00 AM PT - NO legal bench swap left - only a free-agent add (needs a drop) can cover a zero"
+  },
   {
    "level": "red",
    "piece": "DK III",
@@ -3967,8 +4072,18 @@
   },
   {
    "level": "gold",
+   "piece": "DK I",
+   "what": "Drake London (WR) questionable, kickoff Sun Dec 20, 10:00 AM PT - If Drake London is ruled out, start George Pickens (WR, DAL) - no drop needed. Yahoo gap if he sits: about 2.4 pts. Decision due when the inactives post, about 8:30 AM PT."
+  },
+  {
+   "level": "gold",
    "piece": "DK II",
    "what": "Sione Vaki (RB) out, kickoff Sun Dec 20, 5:20 PM PT - If Sione Vaki is ruled out, start Emmett Johnson (RB, KC) - no drop needed. Yahoo gap if he sits: about -7.7 pts. Decision due when the inactives post, about 3:50 PM PT."
+  },
+  {
+   "level": "gold",
+   "piece": "DK II",
+   "what": "Drake London (WR) questionable, kickoff Sun Dec 20, 10:00 AM PT - If Drake London is ruled out, start Konata Mumpfield (WR, LAR) - no drop needed. Yahoo gap if he sits: about 6.0 pts. Decision due when the inactives post, about 8:30 AM PT."
   },
   {
    "level": "grey",
@@ -4099,38 +4214,38 @@
  "sources": [
   {
    "source": "NFL schedule",
-   "as_of": "Sun Dec 20, 10:50 AM PT",
-   "age": "12 min ago",
+   "as_of": "Sun Dec 20, 11:00 AM PT",
+   "age": "4 min ago",
    "level": "green",
    "note": "week 15: 16 games"
   },
   {
    "source": "Yahoo matchups (scores, starters)",
-   "as_of": "Sun Dec 20, 9:51 AM PT",
-   "age": "71 min ago",
+   "as_of": "Sun Dec 20, 10:52 AM PT",
+   "age": "12 min ago",
    "level": "green",
    "note": "Dom's four matchup pages, both sides, Yahoo proj + points"
   },
   {
    "source": "Yahoo win % (all teams)",
-   "as_of": "Sun Dec 20, 9:51 AM PT",
-   "age": "71 min ago",
+   "as_of": "Sun Dec 20, 10:52 AM PT",
+   "age": "12 min ago",
    "level": "green",
-   "note": "every team in all four leagues: Yahoo win %, record"
+   "note": "every team in all four leagues: Yahoo win %, record; build says SHORT"
   },
   {
    "source": "Yahoo standings",
-   "as_of": "Sun Dec 20, 9:51 AM PT",
-   "age": "71 min ago",
+   "as_of": "Sun Dec 20, 10:52 AM PT",
+   "age": "12 min ago",
    "level": "green",
    "note": "rank, division rank, points for"
   },
   {
    "source": "Gotham projections",
-   "as_of": "Sun Dec 20, 10:51 AM PT",
-   "age": "11 min ago",
+   "as_of": "Sun Dec 20, 11:00 AM PT",
+   "age": "4 min ago",
    "level": "green",
-   "note": "Gotham run Sun Dec 20 2026 10:51 AM PT for week 15"
+   "note": "Gotham run Sun Dec 20 2026 11:00 AM PT for week 15"
   },
   {
    "source": "ratcliffe",
@@ -4156,112 +4271,112 @@
   {
    "source": "Sleeper projections",
    "as_of": "Sun Dec 20, 10:35 AM PT",
-   "age": "27 min ago",
+   "age": "29 min ago",
    "level": "green",
-   "note": "GitHub job checked 0.3 h ago (saved 3117 rows)"
+   "note": "GitHub job checked 0.4 h ago (saved 3117 rows)"
   },
   {
    "source": "Sleeper K/DEF projections",
    "as_of": "Sun Dec 20, 10:35 AM PT",
-   "age": "27 min ago",
+   "age": "29 min ago",
    "level": "green",
-   "note": "GitHub job checked 0.3 h ago (saved 189 rows)"
+   "note": "GitHub job checked 0.4 h ago (saved 189 rows)"
   },
   {
    "source": "Yahoo rosters (all teams)",
-   "as_of": "Sun Dec 20, 10:50 AM PT",
-   "age": "12 min ago",
+   "as_of": "Sun Dec 20, 11:00 AM PT",
+   "age": "4 min ago",
    "level": "green",
    "note": "Dom's four rosters"
   },
   {
    "source": "clay",
-   "as_of": "Sun Dec 20, 10:51 AM PT",
-   "age": "11 min ago",
+   "as_of": "Sun Dec 20, 11:00 AM PT",
+   "age": "4 min ago",
    "level": "green",
    "note": "Mike Clay (ESPN) projections, full stat lines scored in each league's own rules; weeks ahead through Week 17"
   },
   {
    "source": "vegas",
-   "as_of": "Sun Dec 20, 10:51 AM PT",
-   "age": "11 min ago",
+   "as_of": "Sun Dec 20, 11:00 AM PT",
+   "age": "4 min ago",
    "level": "green",
    "note": "Vegas player props (First Down Studio), stat lines scored in each league's own rules; a check beside the experts - Ratcliffe leads"
   },
   {
    "source": "rotoballer",
-   "as_of": "Sun Dec 20, 10:51 AM PT",
-   "age": "11 min ago",
+   "as_of": "Sun Dec 20, 11:00 AM PT",
+   "age": "4 min ago",
    "level": "green",
    "note": "RotoBaller Staff projections (free), stat lines scored in each league's own rules; on trial since Nov 8 - Ratcliffe leads"
   },
   {
    "source": "drroto",
    "as_of": "Sun Dec 20, 8:19 AM PT",
-   "age": "2.7 hr ago",
+   "age": "2.8 hr ago",
    "level": "green",
    "note": "Dr. Roto (NFL Dashboard, DraftKings scoring) converted to each league's scoring with Clay's volume - approximate; pillar 2 beside Ratcliffe since Nov 24"
   },
   {
    "source": "RotoWire news",
-   "as_of": "Sun Dec 20, 11:01 AM PT",
-   "age": "1 min ago",
+   "as_of": "Sun Dec 20, 10:58 AM PT",
+   "age": "6 min ago",
    "level": "green",
    "note": ""
   },
   {
    "source": "Sleeper injuries/trending",
-   "as_of": "Sun Dec 20, 10:48 AM PT",
-   "age": "14 min ago",
+   "as_of": "Sun Dec 20, 10:58 AM PT",
+   "age": "6 min ago",
    "level": "green",
    "note": ""
   },
   {
    "source": "rotowire_pages",
-   "as_of": "Sun Dec 20, 11:01 AM PT",
-   "age": "1 min ago",
+   "as_of": "Sun Dec 20, 10:58 AM PT",
+   "age": "6 min ago",
    "level": "green",
    "note": ""
   },
   {
    "source": "rotoworld",
-   "as_of": "Sun Dec 20, 11:01 AM PT",
-   "age": "1 min ago",
+   "as_of": "Sun Dec 20, 10:58 AM PT",
+   "age": "6 min ago",
    "level": "green",
    "note": ""
   },
   {
    "source": "Game weather",
-   "as_of": "Sun Dec 20, 10:48 AM PT",
-   "age": "14 min ago",
+   "as_of": "Sun Dec 20, 10:58 AM PT",
+   "age": "6 min ago",
    "level": "green",
    "note": ""
   },
   {
    "source": "ESPN news",
-   "as_of": "Sun Dec 20, 11:01 AM PT",
-   "age": "1 min ago",
+   "as_of": "Sun Dec 20, 10:58 AM PT",
+   "age": "6 min ago",
    "level": "green",
    "note": ""
   },
   {
    "source": "PFT + RotoBaller news",
-   "as_of": "Sun Dec 20, 11:01 AM PT",
-   "age": "1 min ago",
+   "as_of": "Sun Dec 20, 10:58 AM PT",
+   "age": "6 min ago",
    "level": "green",
    "note": ""
   },
   {
    "source": "ESPN injury report",
-   "as_of": "Sun Dec 20, 11:01 AM PT",
-   "age": "1 min ago",
+   "as_of": "Sun Dec 20, 10:58 AM PT",
+   "age": "6 min ago",
    "level": "green",
    "note": ""
   },
   {
    "source": "injury_overlay",
-   "as_of": "Sun Dec 20, 10:48 AM PT",
-   "age": "14 min ago",
+   "as_of": "Sun Dec 20, 10:58 AM PT",
+   "age": "6 min ago",
    "level": "green",
    "note": ""
   }
@@ -4348,6 +4463,9 @@
    ]
   }
  ],
- "verdict": "GO",
- "verdict_why": []
+ "verdict": "NO-GO",
+ "verdict_why": [
+  "yahoo_all_teams: build marked it SHORT: every team in all four leagues: Yahoo win %, record",
+  "Meter alarm: yahoo_all_teams: SHORT - 46 of 48"
+ ]
 }
