@@ -1,47 +1,47 @@
 {
  "week": 15,
- "built": "Sat Dec 19 9:06 PM PT",
- "built_utc": "2026-12-20T05:06:45.072204+00:00",
+ "built": "Sat Dec 19 9:39 PM PT",
+ "built_utc": "2026-12-20T05:39:54.750297+00:00",
  "sources": {
   "rotowire": {
    "label": "RotoWire news",
-   "pulled": "Sat Dec 19 9:00 PM PT",
+   "pulled": "Sat Dec 19 9:33 PM PT",
    "pulled_ago": "7 min ago",
-   "items": 6444,
-   "newest": "52 min ago",
+   "items": 6446,
+   "newest": "7 min ago",
    "warn": null,
    "failed": null
   },
   "news_extra": {
    "label": "PFT + RotoBaller news",
-   "pulled": "Sat Dec 19 9:00 PM PT",
+   "pulled": "Sat Dec 19 9:33 PM PT",
    "pulled_ago": "7 min ago",
-   "items": 14430,
-   "newest": "22 min ago",
+   "items": 14433,
+   "newest": "16 min ago",
    "warn": null,
    "failed": null
   },
   "espn_news": {
    "label": "ESPN news",
-   "pulled": "Sat Dec 19 9:00 PM PT",
+   "pulled": "Sat Dec 19 9:33 PM PT",
    "pulled_ago": "7 min ago",
    "items": 3499,
-   "newest": "18 min ago",
+   "newest": "51 min ago",
    "warn": null,
    "failed": null
   },
   "espn_inj": {
    "label": "ESPN injury report",
-   "pulled": "Sat Dec 19 9:00 PM PT",
+   "pulled": "Sat Dec 19 9:33 PM PT",
    "pulled_ago": "7 min ago",
-   "items": 421,
-   "newest": "2.0 h ago",
+   "items": 422,
+   "newest": "14 min ago",
    "warn": null,
    "failed": null
   },
   "sleeper_trend": {
    "label": "Sleeper trending adds",
-   "pulled": "Sat Dec 19 9:00 PM PT",
+   "pulled": "Sat Dec 19 9:33 PM PT",
    "pulled_ago": "7 min ago",
    "items": 50,
    "newest": null,
@@ -50,8 +50,8 @@
   },
   "yahoo_rosters": {
    "label": "Yahoo rosters, all 48 teams",
-   "pulled": "Sat Dec 19 9:03 PM PT",
-   "pulled_ago": "4 min ago",
+   "pulled": "Sat Dec 19 9:35 PM PT",
+   "pulled_ago": "5 min ago",
    "items": 755,
    "newest": null,
    "warn": null,
@@ -59,7 +59,7 @@
   },
   "gotham": {
    "label": "Gotham engine",
-   "pulled": "Sat Dec 19 2026 09:03 PM PT",
+   "pulled": "Sat Dec 19 2026 09:35 PM PT",
    "pulled_ago": null,
    "items": 294,
    "newest": null,
@@ -69,7 +69,7 @@
   "sleeper_proj": {
    "label": "Sleeper projections",
    "pulled": "Sat Dec 19 8:43 PM PT",
-   "pulled_ago": "24 min ago",
+   "pulled_ago": "57 min ago",
    "items": 421,
    "newest": null,
    "warn": null,
@@ -421,7 +421,7 @@
        "grade": "note"
       }
      ],
-     "gotham": 12.4,
+     "gotham": 12.5,
      "gotham_ros": 12.2,
      "sleeper": 11.7,
      "workload": "10/8/7/9/8/7/5/11/7/8/5/5",
@@ -464,11 +464,11 @@
        "grade": "note"
       }
      ],
-     "gotham": 10.3,
-     "gotham_ros": 9.4,
+     "gotham": 1.6,
+     "gotham_ros": 8.8,
      "sleeper": 9.5,
-     "workload": "6/9/3/2/2/11/7/3/4/2/8/6",
-     "trend": 0.28,
+     "workload": "6/9/3/2/2/11/7/3/4/2/8/6/5",
+     "trend": -0.01,
      "snaps": "W11 0% \u00b7 W12 38% \u00b7 W13 61% \u00b7 W14 62%"
     },
     {
@@ -690,7 +690,7 @@
      "team": "IND",
      "why": [
       "good news",
-      "Sleeper adds #12 (33,960 in 24 h)"
+      "Sleeper adds #12 (34,488 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -735,7 +735,7 @@
      "pos": "QB",
      "team": "CLE",
      "why": [
-      "Sleeper adds #9 (49,096 in 24 h)"
+      "Sleeper adds #9 (49,760 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -759,11 +759,49 @@
       "gotham": 21.5
      },
      "beats_floor": false,
-     "gotham": 11.6,
+     "gotham": 11.7,
      "gotham_ros": 12.3,
      "sleeper": 18.2,
      "workload": "1/2/49/1/41/40",
      "trend": 1.16,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
+    },
+    {
+     "name": "Daniel Jones",
+     "pos": "QB",
+     "team": "IND",
+     "why": [
+      "good news"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "green",
+      "grades": [
+       "good"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sat Dec 19 2:12 PM PT",
+       "src": "RotoWire news",
+       "title": "Daniel Jones: Elevated again ahead of Week 15 matchup",
+       "text": "Jones was elevated from the Falcons' practice squad to their active roster Saturday.",
+       "grade": "good"
+      }
+     ],
+     "floor": {
+      "name": "Jayden Daniels",
+      "gotham": 21.5
+     },
+     "beats_floor": false,
+     "gotham": 15.4,
+     "gotham_ros": 14.9,
+     "sleeper": null,
+     "workload": "33/36/41/41/49/47/29/35/39/31/29",
+     "trend": -0.23,
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
@@ -814,44 +852,6 @@
      "snaps": null
     },
     {
-     "name": "Daniel Jones",
-     "pos": "QB",
-     "team": "IND",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 0,
-      "color": "green",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sat Dec 19 2:12 PM PT",
-       "src": "RotoWire news",
-       "title": "Daniel Jones: Elevated again ahead of Week 15 matchup",
-       "text": "Jones was elevated from the Falcons' practice squad to their active roster Saturday.",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Jayden Daniels",
-      "gotham": 21.5
-     },
-     "beats_floor": false,
-     "gotham": 15.0,
-     "gotham_ros": 14.9,
-     "sleeper": null,
-     "workload": "33/36/41/41/49/47/29/35/39/31/29",
-     "trend": -0.23,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": null
-    },
-    {
      "name": "Adonai Mitchell",
      "pos": "WR",
      "team": "NYJ",
@@ -881,7 +881,7 @@
      },
      "beats_floor": false,
      "gotham": 9.4,
-     "gotham_ros": 9.1,
+     "gotham_ros": 9.2,
      "sleeper": 8.8,
      "workload": "3/13/4/10/8/8/3/4/7",
      "trend": -0.14,
@@ -894,7 +894,7 @@
      "pos": "TE",
      "team": "LA",
      "why": [
-      "Sleeper adds #17 (24,849 in 24 h)"
+      "Sleeper adds #17 (25,299 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -956,7 +956,7 @@
       "gotham": 12.0
      },
      "beats_floor": false,
-     "gotham": 8.5,
+     "gotham": 8.6,
      "gotham_ros": 9.4,
      "sleeper": 6.4,
      "workload": "3/4/5/11/4/7",
@@ -1087,39 +1087,39 @@
      "snaps": null
     },
     {
-     "name": "Zach Ertz",
-     "pos": "TE",
-     "team": "PHI",
+     "name": "KaVontae Turpin",
+     "pos": "WR",
+     "team": "DAL",
      "why": [
-      "good news"
+      "opening: Ryan Flournoy \u2014 bad news (rotoballer)"
      ],
      "marker": {
       "count": 1,
-      "recency": 1,
-      "color": "green",
+      "recency": 0,
+      "color": "gold",
       "grades": [
-       "good"
+       "opening"
       ]
      },
      "news": [
       {
-       "t": "Fri Dec 18 3:43 PM PT",
+       "t": "Fri Dec 18 5:30 PM PT",
        "src": "RotoWire news",
-       "title": "Zach Ertz: Continuing in expanded role sans Goedert",
-       "text": "Ertz should continue to see more involvement in the Eagles' offense Sunday against the Seahawks due to the absence of Dallas Goedert (shoulder), Christiaan Defranco of The Morning Call reports.",
-       "grade": "good"
+       "title": "KaVontae Turpin: Questionable to play against Rams",
+       "text": "Turpin (toe) is officially listed as questionable for Sunday's game against the Rams, Todd Archer of ESPN.com reports.",
+       "grade": "caution"
       }
      ],
      "floor": {
-      "name": "Travis Kelce",
-      "gotham": 13.2
+      "name": "Drake London",
+      "gotham": 12.0
      },
      "beats_floor": false,
-     "gotham": 6.2,
-     "gotham_ros": 6.7,
-     "sleeper": 2.8,
-     "workload": "3/4/2/0/7",
-     "trend": 0.84,
+     "gotham": 5.1,
+     "gotham_ros": 4.9,
+     "sleeper": 2.3,
+     "workload": "1/0/3/0/4/0/3/1/3",
+     "trend": 0.51,
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
@@ -1297,11 +1297,11 @@
        "grade": "note"
       }
      ],
-     "gotham": 19.5,
-     "gotham_ros": 18.4,
+     "gotham": 21.0,
+     "gotham_ros": 18.7,
      "sleeper": 19.8,
-     "workload": "47/27/31/55/32/38/31/16/18",
-     "trend": -0.5,
+     "workload": "47/27/31/55/32/38/31/16/18/30",
+     "trend": -0.23,
      "snaps": null
     },
     {
@@ -1613,7 +1613,7 @@
      "team": "CLE",
      "why": [
       "good news",
-      "Sleeper adds #1 (344,856 in 24 h)"
+      "Sleeper adds #1 (349,424 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1713,7 +1713,7 @@
       "gotham": 4.3
      },
      "beats_floor": true,
-     "gotham": 8.5,
+     "gotham": 8.6,
      "gotham_ros": 9.4,
      "sleeper": 6.4,
      "workload": "3/4/5/11/4/7",
@@ -1789,7 +1789,7 @@
       "gotham": 4.3
      },
      "beats_floor": true,
-     "gotham": 7.4,
+     "gotham": 7.5,
      "gotham_ros": 7.9,
      "sleeper": 7.1,
      "workload": "3/1/5/5/3/4/7/9",
@@ -1872,7 +1872,7 @@
       "gotham": 4.3
      },
      "beats_floor": true,
-     "gotham": 5.0,
+     "gotham": 5.1,
      "gotham_ros": 4.9,
      "sleeper": 2.3,
      "workload": "1/0/3/0/4/0/3/1/3",
@@ -1907,6 +1907,44 @@
      "sleeper": null,
      "workload": "6/10/12/8/4",
      "trend": -0.39,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
+    },
+    {
+     "name": "Daniel Jones",
+     "pos": "QB",
+     "team": "IND",
+     "why": [
+      "good news"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "green",
+      "grades": [
+       "good"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sat Dec 19 2:12 PM PT",
+       "src": "RotoWire news",
+       "title": "Daniel Jones: Elevated again ahead of Week 15 matchup",
+       "text": "Jones was elevated from the Falcons' practice squad to their active roster Saturday.",
+       "grade": "good"
+      }
+     ],
+     "floor": {
+      "name": "Jayden Daniels",
+      "gotham": 21.5
+     },
+     "beats_floor": false,
+     "gotham": 15.4,
+     "gotham_ros": 14.9,
+     "sleeper": null,
+     "workload": "33/36/41/41/49/47/29/35/39/31/29",
+     "trend": -0.23,
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
@@ -1957,49 +1995,11 @@
      "snaps": null
     },
     {
-     "name": "Daniel Jones",
-     "pos": "QB",
-     "team": "IND",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 0,
-      "color": "green",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sat Dec 19 2:12 PM PT",
-       "src": "RotoWire news",
-       "title": "Daniel Jones: Elevated again ahead of Week 15 matchup",
-       "text": "Jones was elevated from the Falcons' practice squad to their active roster Saturday.",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Jayden Daniels",
-      "gotham": 21.5
-     },
-     "beats_floor": false,
-     "gotham": 15.0,
-     "gotham_ros": 14.9,
-     "sleeper": null,
-     "workload": "33/36/41/41/49/47/29/35/39/31/29",
-     "trend": -0.23,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": null
-    },
-    {
      "name": "Cade Otton",
      "pos": "TE",
      "team": "TB",
      "why": [
-      "Sleeper adds #11 (47,652 in 24 h)"
+      "Sleeper adds #11 (48,444 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -2246,11 +2246,11 @@
        "grade": "note"
       }
      ],
-     "gotham": 15.2,
-     "gotham_ros": 14.2,
+     "gotham": 13.8,
+     "gotham_ros": 14.1,
      "sleeper": 7.8,
-     "workload": "2/32/11/32/27/16/28/18/12",
-     "trend": -0.31,
+     "workload": "2/32/11/32/27/16/28/18/12/20",
+     "trend": -0.16,
      "snaps": "W10 0% \u00b7 W12 0% \u00b7 W13 32% \u00b7 W14 27%"
     },
     {
@@ -2332,8 +2332,8 @@
        "grade": "note"
       }
      ],
-     "gotham": 17.5,
-     "gotham_ros": 18.9,
+     "gotham": 17.6,
+     "gotham_ros": 19.0,
      "sleeper": 19.2,
      "workload": "40/44/29/37",
      "trend": -0.11,
@@ -2418,11 +2418,11 @@
        "grade": "note"
       }
      ],
-     "gotham": 12.9,
-     "gotham_ros": 12.0,
+     "gotham": 15.2,
+     "gotham_ros": 12.1,
      "sleeper": 13.6,
-     "workload": "3/4/7/7/10/4/6/6/8/5/10/7/6",
-     "trend": -0.01,
+     "workload": "3/4/7/7/10/4/6/6/8/5/10/7/6/6",
+     "trend": -0.07,
      "snaps": "W11 92% \u00b7 W12 99% \u00b7 W13 72% \u00b7 W14 88%"
     },
     {
@@ -2728,7 +2728,7 @@
      "pos": "QB",
      "team": "CLE",
      "why": [
-      "Sleeper adds #9 (49,096 in 24 h)"
+      "Sleeper adds #9 (49,760 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -2752,7 +2752,7 @@
       "gotham": 21.5
      },
      "beats_floor": false,
-     "gotham": 11.6,
+     "gotham": 11.7,
      "gotham_ros": 12.3,
      "sleeper": 18.2,
      "workload": "1/2/49/1/41/40",
@@ -2790,7 +2790,7 @@
       "gotham": 21.5
      },
      "beats_floor": false,
-     "gotham": 15.0,
+     "gotham": 15.4,
      "gotham_ros": 14.9,
      "sleeper": null,
      "workload": "33/36/41/41/49/47/29/35/39/31/29",
@@ -2825,7 +2825,7 @@
      ],
      "floor": {
       "name": "Emanuel Wilson",
-      "gotham": 15.2
+      "gotham": 13.8
      },
      "beats_floor": false,
      "gotham": 6.8,
@@ -2842,7 +2842,7 @@
      "pos": "WR",
      "team": "TB",
      "why": [
-      "Sleeper adds #10 (48,582 in 24 h)"
+      "Sleeper adds #10 (49,446 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -2881,7 +2881,7 @@
      "team": "IND",
      "why": [
       "good news",
-      "Sleeper adds #12 (33,960 in 24 h)"
+      "Sleeper adds #12 (34,488 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -2909,10 +2909,10 @@
      ],
      "floor": {
       "name": "Emanuel Wilson",
-      "gotham": 15.2
+      "gotham": 13.8
      },
      "beats_floor": false,
-     "gotham": 5.6,
+     "gotham": 5.8,
      "gotham_ros": 5.6,
      "sleeper": 7.1,
      "workload": "2/2/5/12/7/4/14/6/9/14/6",
@@ -3005,44 +3005,6 @@
      "snaps": null
     },
     {
-     "name": "Zach Ertz",
-     "pos": "TE",
-     "team": "PHI",
-     "why": [
-      "good news"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 1,
-      "color": "green",
-      "grades": [
-       "good"
-      ]
-     },
-     "news": [
-      {
-       "t": "Fri Dec 18 3:43 PM PT",
-       "src": "RotoWire news",
-       "title": "Zach Ertz: Continuing in expanded role sans Goedert",
-       "text": "Ertz should continue to see more involvement in the Eagles' offense Sunday against the Seahawks due to the absence of Dallas Goedert (shoulder), Christiaan Defranco of The Morning Call reports.",
-       "grade": "good"
-      }
-     ],
-     "floor": {
-      "name": "Harold Fannin Jr.",
-      "gotham": 10.6
-     },
-     "beats_floor": false,
-     "gotham": 6.2,
-     "gotham_ros": 6.7,
-     "sleeper": 2.8,
-     "workload": "3/4/2/0/7",
-     "trend": 0.84,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": null
-    },
-    {
      "name": "KaVontae Turpin",
      "pos": "WR",
      "team": "DAL",
@@ -3071,7 +3033,7 @@
       "gotham": 11.2
      },
      "beats_floor": false,
-     "gotham": 5.0,
+     "gotham": 5.1,
      "gotham_ros": 4.9,
      "sleeper": 2.3,
      "workload": "1/0/3/0/4/0/3/1/3",
@@ -3098,7 +3060,7 @@
      "news": [],
      "floor": {
       "name": "Emanuel Wilson",
-      "gotham": 15.2
+      "gotham": 13.8
      },
      "beats_floor": false,
      "gotham": 4.9,
@@ -3147,6 +3109,44 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W10 0% \u00b7 W12 0% \u00b7 W13 55% \u00b7 W14 59%"
+    },
+    {
+     "name": "Zach Ertz",
+     "pos": "TE",
+     "team": "PHI",
+     "why": [
+      "good news"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 1,
+      "color": "green",
+      "grades": [
+       "good"
+      ]
+     },
+     "news": [
+      {
+       "t": "Fri Dec 18 3:43 PM PT",
+       "src": "RotoWire news",
+       "title": "Zach Ertz: Continuing in expanded role sans Goedert",
+       "text": "Ertz should continue to see more involvement in the Eagles' offense Sunday against the Seahawks due to the absence of Dallas Goedert (shoulder), Christiaan Defranco of The Morning Call reports.",
+       "grade": "good"
+      }
+     ],
+     "floor": {
+      "name": "Harold Fannin Jr.",
+      "gotham": 10.6
+     },
+     "beats_floor": false,
+     "gotham": 3.2,
+     "gotham_ros": 5.0,
+     "sleeper": 2.8,
+     "workload": "3/4/2/0/7/3",
+     "trend": 0.39,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
     }
    ],
    "opp": []
@@ -3278,18 +3278,61 @@
        "grade": "note"
       }
      ],
-     "gotham": 19.5,
-     "gotham_ros": 21.9,
+     "gotham": 19.6,
+     "gotham_ros": 22.0,
      "sleeper": 16.8,
      "workload": "42/42/37/52/31/35/29/30/32/34/40/37/41",
      "trend": 0.07,
      "snaps": null
     },
     {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "team": "CHI",
+     "slot": "W/R/T",
+     "marker": {
+      "count": 1,
+      "recency": 0,
+      "color": "grey",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sat Dec 19 9:33 PM PT",
+       "src": "RotoWire news",
+       "title": "D'Andre Swift: Collects 65 total yards, TD in loss",
+       "text": "Swift rushed nine times for 25 yards and a touchdown and brought in all four targets for 40 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+       "grade": "note"
+      },
+      {
+       "t": "Fri Dec 18 7:16 AM PT",
+       "src": "rotoballer",
+       "title": "D'Andre Swift an RB2 Play in Return to Lineup",
+       "text": "Chicago Bears running back D'Andre Swift (knee) is officially without designation ahead of the team's Week 15 tilt with the [&#8230;]",
+       "grade": "note"
+      },
+      {
+       "t": "Thu Dec 17 12:29 PM PT",
+       "src": "RotoWire news",
+       "title": "Kyle Monangai: Set to move into secondary role in Week 15",
+       "text": "Monangai is expected to move back into the No. 2 role out of the Bears backfield during Saturday's game in Buffalo with D'Andre Swift (knee) having been cleared to play in Week 15, Patrick Finley of the Chicago Sun-Times reports.",
+       "grade": "good"
+      }
+     ],
+     "gotham": 16.5,
+     "gotham_ros": 16.4,
+     "sleeper": 13.6,
+     "workload": "30/34/38/28/26/39/36/48/20/22/34/16/21",
+     "trend": -0.37,
+     "snaps": "W11 46% \u00b7 W12 49% \u00b7 W13 47% \u00b7 W14 0%"
+    },
+    {
      "name": "Bijan Robinson",
      "pos": "RB",
      "team": "ATL",
-     "slot": "BN",
+     "slot": "RB",
      "marker": {
       "count": 1,
       "recency": 0,
@@ -3544,49 +3587,6 @@
      "snaps": "W11 81% \u00b7 W12 89% \u00b7 W13 91% \u00b7 W14 90%"
     },
     {
-     "name": "D'Andre Swift",
-     "pos": "RB",
-     "team": "CHI",
-     "slot": "W/R/T",
-     "marker": {
-      "count": 1,
-      "recency": 1,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Fri Dec 18 7:16 AM PT",
-       "src": "rotoballer",
-       "title": "D'Andre Swift an RB2 Play in Return to Lineup",
-       "text": "Chicago Bears running back D'Andre Swift (knee) is officially without designation ahead of the team's Week 15 tilt with the [&#8230;]",
-       "grade": "note"
-      },
-      {
-       "t": "Thu Dec 17 12:29 PM PT",
-       "src": "RotoWire news",
-       "title": "Kyle Monangai: Set to move into secondary role in Week 15",
-       "text": "Monangai is expected to move back into the No. 2 role out of the Bears backfield during Saturday's game in Buffalo with D'Andre Swift (knee) having been cleared to play in Week 15, Patrick Finley of the Chicago Sun-Times reports.",
-       "grade": "good"
-      },
-      {
-       "t": "Thu Dec 17 12:06 PM PT",
-       "src": "rotoballer",
-       "title": "D'Andre Swift Set to Return Saturday Night",
-       "text": "Chicago Bears running back D'Andre Swift (knee) has no injury designation for Saturday night's Week 15 game against the Buffalo [&#8230;]",
-       "grade": "good"
-      }
-     ],
-     "gotham": 17.3,
-     "gotham_ros": 16.1,
-     "sleeper": 13.6,
-     "workload": "30/34/38/28/26/39/36/48/20/22/34/16",
-     "trend": -0.28,
-     "snaps": "W11 46% \u00b7 W12 49% \u00b7 W13 47% \u00b7 W14 0%"
-    },
-    {
      "name": "Zay Flowers",
      "pos": "WR",
      "team": "BAL",
@@ -3680,7 +3680,7 @@
      "team": "CLE",
      "why": [
       "good news",
-      "Sleeper adds #1 (344,856 in 24 h)"
+      "Sleeper adds #1 (349,424 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3700,8 +3700,8 @@
       }
      ],
      "floor": {
-      "name": "RJ Harvey",
-      "gotham": 12.6
+      "name": "Bijan Robinson",
+      "gotham": 15.6
      },
      "beats_floor": true,
      "gotham": 16.2,
@@ -3743,7 +3743,7 @@
      },
      "beats_floor": true,
      "gotham": 12.2,
-     "gotham_ros": 8.4,
+     "gotham_ros": 8.5,
      "sleeper": 8.9,
      "workload": "6/5/6/2/3/4/4/1/3/3/4/8/10",
      "trend": 1.22,
@@ -3780,7 +3780,7 @@
       "gotham": 22.6
      },
      "beats_floor": false,
-     "gotham": 15.2,
+     "gotham": 15.7,
      "gotham_ros": 15.2,
      "sleeper": null,
      "workload": "32/35/40/39/48/46/27/33/38/28/28",
@@ -3826,7 +3826,7 @@
      },
      "beats_floor": false,
      "gotham": 0.0,
-     "gotham_ros": 15.9,
+     "gotham_ros": 16.0,
      "sleeper": 14.7,
      "workload": "35/26/48/20/37/31/33/28",
      "trend": -0.09,
@@ -3840,7 +3840,7 @@
      "team": "SEA",
      "why": [
       "good news",
-      "Sleeper adds #3 (134,541 in 24 h)"
+      "Sleeper adds #3 (136,944 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3860,15 +3860,15 @@
       }
      ],
      "floor": {
-      "name": "RJ Harvey",
-      "gotham": 12.6
+      "name": "Bijan Robinson",
+      "gotham": 15.6
      },
      "beats_floor": false,
-     "gotham": 11.2,
-     "gotham_ros": 10.4,
+     "gotham": 11.6,
+     "gotham_ros": 10.6,
      "sleeper": 5.9,
-     "workload": "2/37/12/37/30/17/30/20/13",
-     "trend": -0.32,
+     "workload": "2/37/12/37/30/17/30/20/13/25",
+     "trend": -0.09,
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W10 0% \u00b7 W12 0% \u00b7 W13 32% \u00b7 W14 27%"
@@ -3898,8 +3898,8 @@
       }
      ],
      "floor": {
-      "name": "RJ Harvey",
-      "gotham": 12.6
+      "name": "Bijan Robinson",
+      "gotham": 15.6
      },
      "beats_floor": false,
      "gotham": null,
@@ -3936,14 +3936,14 @@
       }
      ],
      "floor": {
-      "name": "RJ Harvey",
-      "gotham": 12.6
+      "name": "Bijan Robinson",
+      "gotham": 15.6
      },
      "beats_floor": false,
      "gotham": 8.2,
      "gotham_ros": 13.6,
      "sleeper": 10.2,
-     "workload": "30/18/33/41/27/25/35/19/37",
+     "workload": "30/18/32/41/27/25/35/19/37",
      "trend": 0.04,
      "yahoo": null,
      "acq": "unverified",
@@ -3954,7 +3954,7 @@
      "pos": "WR",
      "team": "TB",
      "why": [
-      "Sleeper adds #10 (48,582 in 24 h)"
+      "Sleeper adds #10 (49,446 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3978,7 +3978,7 @@
       "gotham": 10.0
      },
      "beats_floor": false,
-     "gotham": 8.1,
+     "gotham": 8.2,
      "gotham_ros": 7.8,
      "sleeper": 9.0,
      "workload": "3/8/3/3/7/2/1/1/8/6/3/11",
@@ -4012,8 +4012,8 @@
       }
      ],
      "floor": {
-      "name": "RJ Harvey",
-      "gotham": 12.6
+      "name": "Bijan Robinson",
+      "gotham": 15.6
      },
      "beats_floor": false,
      "gotham": null,
@@ -4092,7 +4092,7 @@
       "gotham": 13.1
      },
      "beats_floor": false,
-     "gotham": 5.7,
+     "gotham": 5.6,
      "gotham_ros": 8.9,
      "sleeper": 7.0,
      "workload": "9/5/9/9/5/2/4/3/3/1/8",
