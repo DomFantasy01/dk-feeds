@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-21T00:58:12+00:00",
+ "pulled_utc": "2026-12-21T01:19:14+00:00",
  "probes": {
   "espn_injuries_team1": {
    "answered": true,
@@ -30,8 +30,8 @@
    "answered": true,
    "kind": "rss",
    "items": 50,
-   "newest_utc": "2026-12-21T00:53+00:00",
-   "bytes": 358110
+   "newest_utc": "2026-12-21T01:15+00:00",
+   "bytes": 346472
   },
   "pft_rss_old": {
    "answered": true,
@@ -45,11 +45,8 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "google_news_nfl_injury": {
-   "answered": true,
-   "kind": "rss",
-   "items": 63,
-   "newest_utc": "2026-12-21T00:35+00:00",
-   "bytes": 77470
+   "answered": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "rotowire_mirror": {
    "answered": false,
