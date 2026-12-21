@@ -1,51 +1,52 @@
 {
- "built": "Sun Dec 20 2026 3:11 PM PT",
+ "built": "Sun Dec 20 2026 9:27 PM PT",
  "weeks": [
   9,
   10,
   11,
   12,
   13,
-  14
+  14,
+  15
  ],
  "method": "Each source's numbers as saved at least 8 days before each graded week's Sunday, vs what the player scored (leagues' scoring); Naive = the player's own last-4-game average at that time. Lower miss is better.",
  "all_three": {
   "Ratcliffe": {
-   "miss": 5.2,
-   "bias": -0.35,
-   "n": 319
+   "miss": 5.39,
+   "bias": -0.42,
+   "n": 371
   },
   "Clay": {
-   "miss": 4.99,
-   "bias": -0.09,
-   "n": 319
+   "miss": 5.1,
+   "bias": -0.24,
+   "n": 371
   },
   "Yahoo": {
-   "miss": 5.0,
-   "bias": 0.05,
-   "n": 319
+   "miss": 5.1,
+   "bias": -0.09,
+   "n": 371
   },
   "Naive": {
-   "miss": 5.63,
-   "bias": -0.55,
-   "n": 319
+   "miss": 5.73,
+   "bias": -0.69,
+   "n": 371
   }
  },
  "ratcliffe_vs_clay": {
   "Ratcliffe": {
-   "miss": 5.86,
-   "bias": 0.13,
-   "n": 1200
+   "miss": 5.91,
+   "bias": 0.23,
+   "n": 1400
   },
   "Clay": {
-   "miss": 5.56,
-   "bias": -0.21,
-   "n": 1200
+   "miss": 5.55,
+   "bias": -0.3,
+   "n": 1400
   },
   "Naive": {
-   "miss": 6.21,
-   "bias": 0.05,
-   "n": 1200
+   "miss": 6.19,
+   "bias": -0.03,
+   "n": 1400
   }
  },
  "by_week": {
@@ -180,14 +181,36 @@
     "bias": -3.04,
     "n": 55
    }
+  },
+  "15": {
+   "Ratcliffe": {
+    "miss": 6.54,
+    "bias": -0.87,
+    "n": 51
+   },
+   "Clay": {
+    "miss": 5.77,
+    "bias": -1.17,
+    "n": 51
+   },
+   "Yahoo": {
+    "miss": 5.77,
+    "bias": -0.95,
+    "n": 51
+   },
+   "Naive": {
+    "miss": 6.36,
+    "bias": -1.54,
+    "n": 51
+   }
   }
  },
  "splits": {
-  "share": 0.5,
+  "share": 0.51,
   "closest": {
-   "Ratcliffe": 58,
-   "Clay": 59,
-   "Yahoo": 43
+   "Ratcliffe": 66,
+   "Clay": 71,
+   "Yahoo": 50
   }
  }
 }
