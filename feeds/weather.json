@@ -1,18 +1,15 @@
 {
- "pulled_utc": "2026-12-20T23:37:44+00:00",
+ "pulled_utc": "2026-12-20T23:59:16+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
- "roth_games": 5,
+ "roth_games": 7,
  "roth_errors": [
-  "nfl/2026-12-25/lar-sea: HTTPError HTTP Error 404: Not Found",
-  "/nfl/2026-12-25/la-sea: HTTPError HTTP Error 404: Not Found",
-  "nfl/2026-12-26/cin-ind: HTTPError HTTP Error 404: Not Found",
   "/nfl/2026-12-27/tb-atl: page read but table not found (16257 bytes; precip=False wind=False gusts=False; sample=' ')",
   "nfl/2026-12-27/cle-bal: page read but table not found (15996 bytes; precip=False wind=False gusts=False; sample=' ')",
-  "nfl/2026-12-27/lac-mia: HTTPError HTTP Error 404: Not Found",
-  "/nfl/2026-12-27/ne-nyj: HTTPError HTTP Error 404: Not Found",
+  "nfl/2026-12-27/lac-mia: page read but table not found (16020 bytes; precip=False wind=False gusts=False; sample=' ')",
+  "/nfl/2026-12-27/ne-nyj: page read but table not found (15997 bytes; precip=False wind=False gusts=False; sample=' ')",
   "nfl/2026-12-27/car-pit: page read but table not found (16020 bytes; precip=False wind=False gusts=False; sample=' ')",
   "m/nfl/2026-12-27/sf-kc: page read but table not found (16066 bytes; precip=False wind=False gusts=False; sample=' ')",
-  "nfl/2026-12-27/jax-dal: HTTPError HTTP Error 404: Not Found",
+  "nfl/2026-12-27/jax-dal: page read but table not found (16232 bytes; precip=False wind=False gusts=False; sample=' ')",
   "nfl/2026-12-27/jac-dal: HTTPError HTTP Error 404: Not Found"
  ],
  "games": [
@@ -137,15 +134,16 @@
    "stadium": "Lumen Field",
    "roof": "outdoors",
    "roof_note": null,
-   "resolved_place": "Seattle, Washington, US",
-   "temp_f_min": 38.0,
-   "wind_mph_max": 3.5,
-   "gust_mph_max": 6.3,
-   "rain_chance_max": 13,
-   "precip_in_total_mm": 0.0,
+   "source": "Kevin Roth (MySportsWeather, NWS)",
+   "roth_url": "https://mysportsweather.com/nfl/2026-12-25/lar-sea",
+   "wind_mph_max": 6,
+   "gust_mph_max": 8,
+   "rain_chance_max": 14,
+   "rain_chance_avg": 14,
+   "precip_in_total_mm": 1.1,
+   "precip_est": true,
    "kickoff_utc": "2026-12-26T01:15+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-20T23:20:45+00:00"
+   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
   },
   {
    "game_id": "2026_16_CIN_IND",
@@ -154,15 +152,16 @@
    "stadium": "Lucas Oil Stadium",
    "roof": "retractable/unknown",
    "roof_note": "retractable \u2014 roof may be closed",
-   "resolved_place": "Indianapolis, Indiana, US",
-   "temp_f_min": 42.3,
-   "wind_mph_max": 10.4,
-   "gust_mph_max": 20.1,
-   "rain_chance_max": 11,
-   "precip_in_total_mm": 0.3,
+   "source": "Kevin Roth (MySportsWeather, NWS)",
+   "roth_url": "https://mysportsweather.com/nfl/2026-12-26/cin-ind",
+   "wind_mph_max": 9,
+   "gust_mph_max": 17,
+   "rain_chance_max": 6,
+   "rain_chance_avg": 6,
+   "precip_in_total_mm": 0.5,
+   "precip_est": true,
    "kickoff_utc": "2026-12-26T21:30+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-20T23:20:45+00:00"
+   "note": "Kevin Roth hourly NWS forecast, kickoff to +3h"
   },
   {
    "game_id": "2026_16_WAS_MIN",
@@ -180,14 +179,13 @@
    "roof": "retractable/unknown",
    "roof_note": "retractable \u2014 roof may be closed",
    "resolved_place": "Atlanta, Georgia, US",
-   "temp_f_min": 47.3,
-   "wind_mph_max": 13.7,
-   "gust_mph_max": 32.7,
+   "temp_f_min": 45.7,
+   "wind_mph_max": 15.7,
+   "gust_mph_max": 34.7,
    "rain_chance_max": 12,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-20T23:20:45+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_CLE_BAL",
@@ -197,14 +195,13 @@
    "roof": "outdoors",
    "roof_note": null,
    "resolved_place": "Baltimore, Maryland, US",
-   "temp_f_min": 40.7,
-   "wind_mph_max": 13.2,
-   "gust_mph_max": 28.0,
+   "temp_f_min": 41.7,
+   "wind_mph_max": 12.5,
+   "gust_mph_max": 26.6,
    "rain_chance_max": 9,
-   "precip_in_total_mm": 0.9,
+   "precip_in_total_mm": 0.3,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-20T23:20:45+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_LAC_MIA",
@@ -214,14 +211,13 @@
    "roof": "outdoors",
    "roof_note": null,
    "resolved_place": "Miami Gardens, Florida, US",
-   "temp_f_min": 77.2,
-   "wind_mph_max": 12.5,
-   "gust_mph_max": 14.5,
+   "temp_f_min": 72.7,
+   "wind_mph_max": 17.9,
+   "gust_mph_max": 19.7,
    "rain_chance_max": 23,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-20T23:20:45+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_ARI_NO",
@@ -239,14 +235,13 @@
    "roof": "outdoors",
    "roof_note": null,
    "resolved_place": "East Rutherford, New Jersey, US",
-   "temp_f_min": 51.7,
-   "wind_mph_max": 15.2,
-   "gust_mph_max": 35.8,
+   "temp_f_min": 44.6,
+   "wind_mph_max": 4.7,
+   "gust_mph_max": 6.7,
    "rain_chance_max": 12,
-   "precip_in_total_mm": 4.7,
+   "precip_in_total_mm": 0.3,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-20T23:20:45+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_CAR_PIT",
@@ -257,13 +252,12 @@
    "roof_note": null,
    "resolved_place": "Pittsburgh, Pennsylvania, US",
    "temp_f_min": 34.6,
-   "wind_mph_max": 12.6,
-   "gust_mph_max": 23.7,
+   "wind_mph_max": 10.5,
+   "gust_mph_max": 18.3,
    "rain_chance_max": 17,
-   "precip_in_total_mm": 0.6,
+   "precip_in_total_mm": 0.4,
    "kickoff_utc": "2026-12-27T18:00+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-20T23:20:45+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_TEN_LV",
@@ -281,14 +275,13 @@
    "roof": "outdoors",
    "roof_note": null,
    "resolved_place": "Kansas City, Missouri, US",
-   "temp_f_min": 39.2,
-   "wind_mph_max": 8.6,
-   "gust_mph_max": 15.4,
+   "temp_f_min": 43.0,
+   "wind_mph_max": 7.6,
+   "gust_mph_max": 20.4,
    "rain_chance_max": 0,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-27T21:25+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-20T23:20:45+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_JAX_DAL",
@@ -298,14 +291,13 @@
    "roof": "retractable/unknown",
    "roof_note": "retractable \u2014 roof may be closed",
    "resolved_place": "Arlington, Texas, US",
-   "temp_f_min": 50.9,
-   "wind_mph_max": 5.6,
-   "gust_mph_max": 12.3,
+   "temp_f_min": 50.3,
+   "wind_mph_max": 7.8,
+   "gust_mph_max": 19.5,
    "rain_chance_max": 1,
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2026-12-28T01:20+00:00",
-   "note": "this pull timed out - last good forecast kept",
-   "kept_from_utc": "2026-12-20T23:20:45+00:00"
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   },
   {
    "game_id": "2026_16_NYG_DET",
