@@ -1,9 +1,11 @@
 {
  "week": 15,
- "built_pt": "Mon Dec 21 2026 11:31 PM PT",
+ "built_pt": "Tue Dec 22 2026 02:52 AM PT",
  "alarms": [
-  "yahoo_all_teams: STALE - 26.7 h old (limit 26 h)",
-  "koerner: STALE - FantasyLabs read unknown (None h old, limit 36 h)"
+  "yahoo_all_teams: STALE - 30.0 h old (limit 26 h)",
+  "yahoo_standings: STALE - 30.0 h old (limit 30 h)",
+  "koerner: STALE - FantasyLabs read unknown (None h old, limit 36 h)",
+  "yahoo_rosters: STALE - 30.0 h old (limit 30 h)"
  ],
  "lineup": [],
  "notes": [
@@ -40,7 +42,7 @@
   "nfl_schedule": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/games.csv",
-   "pulled_pt": "Mon Dec 21 11:31 PM PT",
+   "pulled_pt": "Tue Dec 22 02:52 AM PT",
    "age_h": 0.0,
    "rows": 16,
    "need": 16,
@@ -50,7 +52,7 @@
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/yahoo/wk15/dom_matchups_mon2126.txt",
    "pulled_pt": "Mon Dec 21 09:26 PM PT",
-   "age_h": 2.1,
+   "age_h": 5.4,
    "rows": 41,
    "need": 41,
    "note": "Dom's four matchup pages, both sides, Yahoo proj + points"
@@ -59,16 +61,16 @@
    "status": "STALE",
    "path": "/home/claude/dksys/data/latest/yahoo/wk15/league_windows_sun2051.txt",
    "pulled_pt": "Sun Dec 20 08:51 PM PT",
-   "age_h": 26.7,
+   "age_h": 30.0,
    "rows": 48,
    "need": 48,
    "note": "every team in all four leagues: Yahoo win %, record"
   },
   "yahoo_standings": {
-   "status": "OK",
+   "status": "STALE",
    "path": "/home/claude/dksys/data/latest/yahoo/wk15/standings_sun2051.txt",
    "pulled_pt": "Sun Dec 20 08:51 PM PT",
-   "age_h": 26.7,
+   "age_h": 30.0,
    "rows": 48,
    "need": 48,
    "note": "rank, division rank, points for"
@@ -76,17 +78,17 @@
   "gotham": {
    "status": "OK",
    "path": "/home/claude/dksys/engine/gotham_status.json",
-   "pulled_pt": "Mon Dec 21 11:31 PM PT",
+   "pulled_pt": "Tue Dec 22 02:52 AM PT",
    "age_h": 0.0,
    "rows": 15,
    "need": 15,
-   "note": "Gotham run Mon Dec 21 2026 11:31 PM PT for week 15"
+   "note": "Gotham run Tue Dec 22 2026 02:52 AM PT for week 15"
   },
   "ratcliffe": {
    "status": "OK",
    "path": "/home/claude/dksys/data/latest/ftn_scored.csv",
    "pulled_pt": "Mon Dec 21 2026 7:26 PM PT",
-   "age_h": 4.1,
+   "age_h": 7.4,
    "rows": 2316,
    "note": "Jeff Ratcliffe (FTN), scored in each league's rules"
   },
@@ -110,25 +112,25 @@
    "status": "OK",
    "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper/wk15_2026-12-22T0244Z.csv",
    "pulled_pt": "Mon Dec 21 06:44 PM PT",
-   "age_h": 4.8,
+   "age_h": 8.1,
    "rows": 3117,
    "need": 400,
-   "note": "GitHub job checked 0.8 h ago ()"
+   "note": "GitHub job checked 0.1 h ago ()"
   },
   "sleeper_kdef": {
    "status": "OK",
    "path": "/home/claude/domfantasy01/dk-feeds/feeds/proj/sleeper_kdef/wk15_2026-12-22T0244Z.csv",
    "pulled_pt": "Mon Dec 21 06:44 PM PT",
-   "age_h": 4.8,
+   "age_h": 8.1,
    "rows": 189,
    "need": 60,
-   "note": "GitHub job checked 0.8 h ago ()"
+   "note": "GitHub job checked 0.1 h ago ()"
   },
   "yahoo_rosters": {
-   "status": "OK",
+   "status": "STALE",
    "path": "/home/claude/dksys/data/latest/yahoo/wk15/dom_rosters.json",
-   "pulled_pt": "Mon Dec 21 11:31 PM PT",
-   "age_h": 0.0,
+   "pulled_pt": "Sun Dec 20 08:51 PM PT",
+   "age_h": 30.0,
    "rows": 63,
    "need": null,
    "note": "Dom's four rosters"
