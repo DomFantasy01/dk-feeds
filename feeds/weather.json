@@ -1,8 +1,10 @@
 {
- "pulled_utc": "2026-12-22T23:58:17+00:00",
+ "pulled_utc": "2026-12-23T00:21:35+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
  "roth_games": 12,
- "roth_errors": [],
+ "roth_errors": [
+  "nfl/2026-12-31/bal-cin: HTTPError HTTP Error 404: Not Found"
+ ],
  "games": [
   {
    "game_id": "2026_16_HOU_PHI",
@@ -251,6 +253,22 @@
    "stadium": "Ford Field",
    "roof": "dome",
    "weather": "indoors \u2014 not pulled"
+  },
+  {
+   "game_id": "2026_17_BAL_CIN",
+   "gameday": "2026-12-31",
+   "kick_et": "20:15",
+   "stadium": "Paycor Stadium",
+   "roof": "outdoors",
+   "roof_note": null,
+   "resolved_place": "Cincinnati, Ohio, US",
+   "temp_f_min": 26.4,
+   "wind_mph_max": 4.7,
+   "gust_mph_max": 15.4,
+   "rain_chance_max": 6,
+   "precip_in_total_mm": 0.0,
+   "kickoff_utc": "2027-01-01T01:15+00:00",
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
   }
  ]
 }

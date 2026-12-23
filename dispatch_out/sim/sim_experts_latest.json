@@ -2,12 +2,12 @@
  "DKIV": {
   "league": "DK IV",
   "read": {
-   "Clay": "Tue Dec 22 2026 4:00 PM PT",
+   "Clay": "Tue Dec 22 2026 4:24 PM PT",
    "Ratcliffe": "Tue Dec 22 2026 1:38 PM PT",
    "Koerner": "Tue Dec 22 2026 1:40 PM PT",
-   "Vegas": "Tue Dec 22 2026 4:00 PM PT",
-   "RotoBaller": "Tue Dec 22 2026 4:00 PM PT",
-   "DrRoto": "Tue Dec 22 2026 1:19 PM PT",
+   "Vegas": "Tue Dec 22 2026 4:24 PM PT",
+   "RotoBaller": "Tue Dec 22 2026 4:24 PM PT",
+   "DrRoto": "Tue Dec 22 2026 4:19 PM PT",
    "Best Experts": "top two graded experts by position, averaged"
   },
   "experts": {
@@ -35,15 +35,15 @@
     },
     "title_all": {
      "1": 0.2783333333333333,
-     "2": 0.30866666666666664,
+     "2": 0.30833333333333335,
      "6": 0.267,
-     "8": 0.146
+     "8": 0.14633333333333334
     },
     "final_all": {
      "1": 0.539,
-     "2": 0.6273333333333333,
+     "2": 0.627,
      "6": 0.461,
-     "8": 0.37266666666666665
+     "8": 0.373
     },
     "semi_all": {
      "1": 1.0,
@@ -380,7 +380,7 @@
    "DrRoto": {
     "playoffs": 1.0,
     "final": 0.5886666666666667,
-    "title": 0.3473333333333333,
+    "title": 0.348,
     "week_win": {
      "16": 0.5886666666666667
     },
@@ -390,7 +390,7 @@
       "share": 0.589,
       "playoffs": 1.0,
       "bye": 0.0,
-      "title": 0.5900339750849377
+      "title": 0.5911664779161948
      },
      "lose": {
       "share": 0.411,
@@ -401,15 +401,15 @@
     },
     "title_all": {
      "1": 0.24266666666666667,
-     "2": 0.289,
-     "6": 0.3473333333333333,
-     "8": 0.121
+     "2": 0.2876666666666667,
+     "6": 0.348,
+     "8": 0.12166666666666667
     },
     "final_all": {
      "1": 0.41133333333333333,
-     "2": 0.6836666666666666,
+     "2": 0.6816666666666666,
      "6": 0.5886666666666667,
-     "8": 0.31633333333333336
+     "8": 0.31833333333333336
     },
     "semi_all": {
      "1": 1.0,
@@ -4852,7 +4852,7 @@
      "Best Experts": {
       "playoffs": 0.0,
       "title": -0.021666666666666695,
-      "week": -0.017666666666666664,
+      "week": -0.018000000000000016,
       "vals": {
        "12": 0,
        "13": 0,
@@ -5324,8 +5324,8 @@
     "by": {
      "Best Experts": {
       "playoffs": 0.0,
-      "title": -0.02833333333333335,
-      "week": -0.024333333333333373,
+      "title": -0.028666666666666674,
+      "week": -0.02466666666666667,
       "vals": {
        "12": 0,
        "13": 0,
@@ -6243,8 +6243,8 @@
     "by": {
      "Best Experts": {
       "playoffs": 0.0,
-      "title": -0.03200000000000003,
-      "week": -0.030000000000000027,
+      "title": -0.03233333333333335,
+      "week": -0.03033333333333338,
       "vals": {
        "12": 0,
        "13": 0,
@@ -13092,16 +13092,29 @@
     ]
    },
    {
-    "key": "jjmccarthy",
-    "pos": "QB",
+    "key": "darrenwaller",
+    "pos": "TE",
+    "week": "16",
+    "a": [
+     "Clay",
+     6.07
+    ],
+    "b": [
+     "DrRoto",
+     2.58
+    ]
+   },
+   {
+    "key": "emanuelwilson",
+    "pos": "RB",
     "week": "16",
     "a": [
      "Vegas",
-     18.77
+     9.76
     ],
     "b": [
-     "RotoBaller",
-     14.0
+     "Clay",
+     7.24
     ]
    },
    {
@@ -13118,133 +13131,94 @@
     ]
    },
    {
-    "key": "samlaporta",
+    "key": "colstonloveland",
     "pos": "TE",
     "week": "16",
     "a": [
-     "DrRoto",
-     11.84
+     "Koerner",
+     8.72
     ],
     "b": [
      "Clay",
-     9.82
-    ]
-   },
-   {
-    "key": "willhoward",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     15.65
-    ],
-    "b": [
-     "RotoBaller",
      0.0
     ]
    },
    {
-    "key": "charliesmyth",
+    "key": "joeburrow",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     30.83
+    ],
+    "b": [
+     "RotoBaller",
+     25.26
+    ]
+   },
+   {
+    "key": "masontaylor",
+    "pos": "TE",
+    "week": "16",
+    "a": [
+     "Clay",
+     7.15
+    ],
+    "b": [
+     "DrRoto",
+     5.08
+    ]
+   },
+   {
+    "key": "eliraridon",
+    "pos": "TE",
+    "week": "16",
+    "a": [
+     "Clay",
+     7.3
+    ],
+    "b": [
+     "Koerner",
+     5.14
+    ]
+   },
+   {
+    "key": "andyborregales",
     "pos": "K",
     "week": "16",
     "a": [
      "Koerner",
-     9.14
+     7.64
     ],
     "b": [
      "RotoBaller",
-     6.3
+     5.3
     ]
    },
    {
-    "key": "tylerwarren",
-    "pos": "TE",
+    "key": "chadryland",
+    "pos": "K",
     "week": "16",
     "a": [
-     "DrRoto",
-     13.06
-    ],
-    "b": [
-     "Clay",
-     10.17
-    ]
-   },
-   {
-    "key": "jacobybrissett",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     17.84
-    ],
-    "b": [
-     "RotoBaller",
-     15.56
-    ]
-   },
-   {
-    "key": "malikwillis",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     18.35
-    ],
-    "b": [
-     "RotoBaller",
-     15.58
-    ]
-   },
-   {
-    "key": "dallasgoedert",
-    "pos": "TE",
-    "week": "16",
-    "a": [
-     "Clay",
-     7.53
-    ],
-    "b": [
      "Koerner",
-     0.0
-    ]
-   },
-   {
-    "key": "anthonyrichardson",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     21.55
+     8.69
     ],
     "b": [
      "RotoBaller",
-     18.06
+     6.6
     ]
    },
    {
-    "key": "spencerrattler",
-    "pos": "QB",
+    "key": "jaylenwaddle",
+    "pos": "WR",
     "week": "16",
     "a": [
+     "Koerner",
+     12.1
+    ],
+    "b": [
      "Vegas",
-     23.22
-    ],
-    "b": [
-     "RotoBaller",
-     15.4
-    ]
-   },
-   {
-    "key": "darrenwaller",
-    "pos": "TE",
-    "week": "16",
-    "a": [
-     "Clay",
-     6.07
-    ],
-    "b": [
-     "DrRoto",
-     2.58
+     9.6
     ]
    },
    {
@@ -13261,29 +13235,211 @@
     ]
    },
    {
-    "key": "elistowers",
+    "key": "samdarnold",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "RotoBaller",
+     21.16
+    ],
+    "b": [
+     "Vegas",
+     17.58
+    ]
+   },
+   {
+    "key": "samajeperine",
+    "pos": "RB",
+    "week": "16",
+    "a": [
+     "Clay",
+     15.11
+    ],
+    "b": [
+     "Vegas",
+     12.36
+    ]
+   },
+   {
+    "key": "justinherbert",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     22.4
+    ],
+    "b": [
+     "RotoBaller",
+     17.04
+    ]
+   },
+   {
+    "key": "brockbowers",
     "pos": "TE",
     "week": "16",
     "a": [
      "Koerner",
-     5.44
+     17.48
     ],
     "b": [
-     "Clay",
-     1.35
+     "DrRoto",
+     14.58
     ]
    },
    {
-    "key": "andyborregales",
+    "key": "jacobybrissett",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     17.84
+    ],
+    "b": [
+     "RotoBaller",
+     15.56
+    ]
+   },
+   {
+    "key": "dandreswift",
+    "pos": "RB",
+    "week": "16",
+    "a": [
+     "Clay",
+     15.92
+    ],
+    "b": [
+     "Vegas",
+     12.21
+    ]
+   },
+   {
+    "key": "dallasgoedert",
+    "pos": "TE",
+    "week": "16",
+    "a": [
+     "Clay",
+     7.53
+    ],
+    "b": [
+     "Koerner",
+     0.0
+    ]
+   },
+   {
+    "key": "bhayshultuten",
+    "pos": "RB",
+    "week": "16",
+    "a": [
+     "Clay",
+     18.19
+    ],
+    "b": [
+     "Vegas",
+     15.3
+    ]
+   },
+   {
+    "key": "laddmcconkey",
+    "pos": "WR",
+    "week": "16",
+    "a": [
+     "Vegas",
+     13.65
+    ],
+    "b": [
+     "Koerner",
+     11.46
+    ]
+   },
+   {
+    "key": "NE",
+    "pos": "DEF",
+    "week": "16",
+    "a": [
+     "Koerner",
+     7.15
+    ],
+    "b": [
+     "Clay",
+     4.92
+    ]
+   },
+   {
+    "key": "jalenmcmillan",
+    "pos": "WR",
+    "week": "16",
+    "a": [
+     "Koerner",
+     9.66
+    ],
+    "b": [
+     "Vegas",
+     6.31
+    ]
+   },
+   {
+    "key": "willhoward",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     15.65
+    ],
+    "b": [
+     "RotoBaller",
+     0.0
+    ]
+   },
+   {
+    "key": "jakemoody",
     "pos": "K",
     "week": "16",
     "a": [
      "Koerner",
-     7.64
+     8.71
     ],
     "b": [
      "RotoBaller",
-     5.3
+     5.8
+    ]
+   },
+   {
+    "key": "tylerwarren",
+    "pos": "TE",
+    "week": "16",
+    "a": [
+     "DrRoto",
+     13.06
+    ],
+    "b": [
+     "Clay",
+     10.17
+    ]
+   },
+   {
+    "key": "tankbigsby",
+    "pos": "RB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     6.71
+    ],
+    "b": [
+     "Clay",
+     2.03
+    ]
+   },
+   {
+    "key": "samlaporta",
+    "pos": "TE",
+    "week": "16",
+    "a": [
+     "DrRoto",
+     11.98
+    ],
+    "b": [
+     "Clay",
+     9.82
     ]
    },
    {
@@ -13313,159 +13469,16 @@
     ]
    },
    {
-    "key": "cjstroud",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "RotoBaller",
-     23.32
-    ],
-    "b": [
-     "Vegas",
-     19.15
-    ]
-   },
-   {
-    "key": "masontaylor",
-    "pos": "TE",
-    "week": "16",
-    "a": [
-     "Clay",
-     7.15
-    ],
-    "b": [
-     "DrRoto",
-     5.08
-    ]
-   },
-   {
-    "key": "jamesonwilliams",
-    "pos": "WR",
-    "week": "16",
-    "a": [
-     "Vegas",
-     14.61
-    ],
-    "b": [
-     "Koerner",
-     10.93
-    ]
-   },
-   {
-    "key": "samdarnold",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "RotoBaller",
-     21.16
-    ],
-    "b": [
-     "Vegas",
-     17.58
-    ]
-   },
-   {
-    "key": "jakemoody",
-    "pos": "K",
-    "week": "16",
-    "a": [
-     "Koerner",
-     8.71
-    ],
-    "b": [
-     "RotoBaller",
-     5.8
-    ]
-   },
-   {
-    "key": "breecehall",
-    "pos": "RB",
-    "week": "16",
-    "a": [
-     "Clay",
-     12.99
-    ],
-    "b": [
-     "Vegas",
-     10.87
-    ]
-   },
-   {
-    "key": "bensauls",
-    "pos": "K",
-    "week": "16",
-    "a": [
-     "Koerner",
-     8.61
-    ],
-    "b": [
-     "RotoBaller",
-     6.6
-    ]
-   },
-   {
-    "key": "samajeperine",
-    "pos": "RB",
-    "week": "16",
-    "a": [
-     "Clay",
-     15.11
-    ],
-    "b": [
-     "Vegas",
-     12.36
-    ]
-   },
-   {
-    "key": "jalenmcmillan",
-    "pos": "WR",
-    "week": "16",
-    "a": [
-     "Koerner",
-     9.66
-    ],
-    "b": [
-     "Vegas",
-     6.31
-    ]
-   },
-   {
-    "key": "colstonloveland",
+    "key": "elistowers",
     "pos": "TE",
     "week": "16",
     "a": [
      "Koerner",
-     8.72
+     5.44
     ],
     "b": [
      "Clay",
-     0.0
-    ]
-   },
-   {
-    "key": "trevorlawrence",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     24.47
-    ],
-    "b": [
-     "RotoBaller",
-     0.0
-    ]
-   },
-   {
-    "key": "tommytremble",
-    "pos": "TE",
-    "week": "16",
-    "a": [
-     "Koerner",
-     9.76
-    ],
-    "b": [
-     "Clay",
-     6.71
+     1.35
     ]
    },
    {
@@ -13482,29 +13495,29 @@
     ]
    },
    {
-    "key": "raheimsanders",
-    "pos": "RB",
+    "key": "jamesonwilliams",
+    "pos": "WR",
     "week": "16",
     "a": [
      "Vegas",
-     7.56
+     14.61
     ],
     "b": [
-     "Clay",
-     0.45
+     "Koerner",
+     10.93
     ]
    },
    {
-    "key": "joshallen",
-    "pos": "QB",
+    "key": "tommytremble",
+    "pos": "TE",
     "week": "16",
     "a": [
-     "RotoBaller",
-     31.24
+     "Koerner",
+     9.76
     ],
     "b": [
-     "Vegas",
-     27.88
+     "Clay",
+     6.71
     ]
    },
    {
@@ -13521,68 +13534,29 @@
     ]
    },
    {
-    "key": "NE",
-    "pos": "DEF",
+    "key": "cjstroud",
+    "pos": "QB",
     "week": "16",
     "a": [
-     "Koerner",
-     7.15
+     "RotoBaller",
+     23.32
     ],
     "b": [
-     "Clay",
-     4.92
-    ]
-   },
-   {
-    "key": "brockbowers",
-    "pos": "TE",
-    "week": "16",
-    "a": [
-     "Koerner",
-     17.48
-    ],
-    "b": [
-     "DrRoto",
-     14.58
-    ]
-   },
-   {
-    "key": "tankbigsby",
-    "pos": "RB",
-    "week": "16",
-    "a": [
      "Vegas",
-     6.71
-    ],
-    "b": [
-     "Clay",
-     2.03
+     19.15
     ]
    },
    {
-    "key": "jonahcoleman",
+    "key": "breecehall",
     "pos": "RB",
     "week": "16",
     "a": [
      "Clay",
-     14.67
+     12.99
     ],
     "b": [
      "Vegas",
-     12.48
-    ]
-   },
-   {
-    "key": "dandreswift",
-    "pos": "RB",
-    "week": "16",
-    "a": [
-     "Clay",
-     15.92
-    ],
-    "b": [
-     "Vegas",
-     12.21
+     10.87
     ]
    },
    {
@@ -13599,45 +13573,6 @@
     ]
    },
    {
-    "key": "patrickmahomes",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "RotoBaller",
-     22.8
-    ],
-    "b": [
-     "Vegas",
-     19.84
-    ]
-   },
-   {
-    "key": "matthibner",
-    "pos": "TE",
-    "week": "16",
-    "a": [
-     "Clay",
-     4.3
-    ],
-    "b": [
-     "DrRoto",
-     1.83
-    ]
-   },
-   {
-    "key": "seantucker",
-    "pos": "RB",
-    "week": "16",
-    "a": [
-     "Clay",
-     17.86
-    ],
-    "b": [
-     "Vegas",
-     9.79
-    ]
-   },
-   {
     "key": "tylerallgeier",
     "pos": "RB",
     "week": "16",
@@ -13651,133 +13586,29 @@
     ]
    },
    {
-    "key": "joeburrow",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     30.83
-    ],
-    "b": [
-     "RotoBaller",
-     25.26
-    ]
-   },
-   {
-    "key": "jaylenwaddle",
-    "pos": "WR",
-    "week": "16",
-    "a": [
-     "Koerner",
-     12.1
-    ],
-    "b": [
-     "Vegas",
-     9.6
-    ]
-   },
-   {
-    "key": "tonypollard",
+    "key": "jonahcoleman",
     "pos": "RB",
     "week": "16",
     "a": [
      "Clay",
-     21.99
+     14.67
     ],
     "b": [
      "Vegas",
-     18.93
+     12.48
     ]
    },
    {
-    "key": "chadryland",
-    "pos": "K",
-    "week": "16",
-    "a": [
-     "Koerner",
-     8.69
-    ],
-    "b": [
-     "RotoBaller",
-     6.6
-    ]
-   },
-   {
-    "key": "eliraridon",
-    "pos": "TE",
-    "week": "16",
-    "a": [
-     "Clay",
-     7.3
-    ],
-    "b": [
-     "Koerner",
-     5.14
-    ]
-   },
-   {
-    "key": "matthewstafford",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "RotoBaller",
-     22.02
-    ],
-    "b": [
-     "Vegas",
-     14.92
-    ]
-   },
-   {
-    "key": "bakermayfield",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     19.45
-    ],
-    "b": [
-     "RotoBaller",
-     16.34
-    ]
-   },
-   {
-    "key": "laddmcconkey",
-    "pos": "WR",
-    "week": "16",
-    "a": [
-     "Vegas",
-     13.65
-    ],
-    "b": [
-     "Koerner",
-     11.46
-    ]
-   },
-   {
-    "key": "bhayshultuten",
+    "key": "ashtonjeanty",
     "pos": "RB",
     "week": "16",
     "a": [
      "Clay",
-     18.19
+     18.83
     ],
     "b": [
      "Vegas",
-     15.3
-    ]
-   },
-   {
-    "key": "kylepitts",
-    "pos": "TE",
-    "week": "16",
-    "a": [
-     "Koerner",
-     9.02
-    ],
-    "b": [
-     "DrRoto",
-     4.62
+     16.45
     ]
    },
    {
@@ -13791,58 +13622,6 @@
     "b": [
      "RotoBaller",
      6.4
-    ]
-   },
-   {
-    "key": "justinherbert",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     22.4
-    ],
-    "b": [
-     "RotoBaller",
-     17.04
-    ]
-   },
-   {
-    "key": "audricestime",
-    "pos": "RB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     7.77
-    ],
-    "b": [
-     "Clay",
-     5.75
-    ]
-   },
-   {
-    "key": "danieljones",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     17.64
-    ],
-    "b": [
-     "RotoBaller",
-     14.9
-    ]
-   },
-   {
-    "key": "fernandomendoza",
-    "pos": "QB",
-    "week": "16",
-    "a": [
-     "Vegas",
-     22.46
-    ],
-    "b": [
-     "RotoBaller",
-     16.28
     ]
    },
    {
@@ -13872,29 +13651,250 @@
     ]
    },
    {
-    "key": "emanuelwilson",
-    "pos": "RB",
+    "key": "trevorlawrence",
+    "pos": "QB",
     "week": "16",
     "a": [
      "Vegas",
-     9.76
+     24.47
     ],
     "b": [
-     "Clay",
-     7.24
+     "RotoBaller",
+     0.0
     ]
    },
    {
-    "key": "ashtonjeanty",
+    "key": "patrickmahomes",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "RotoBaller",
+     22.8
+    ],
+    "b": [
+     "Vegas",
+     19.84
+    ]
+   },
+   {
+    "key": "malikwillis",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     18.35
+    ],
+    "b": [
+     "RotoBaller",
+     15.58
+    ]
+   },
+   {
+    "key": "matthewstafford",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "RotoBaller",
+     22.02
+    ],
+    "b": [
+     "Vegas",
+     14.92
+    ]
+   },
+   {
+    "key": "audricestime",
+    "pos": "RB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     7.77
+    ],
+    "b": [
+     "Clay",
+     5.75
+    ]
+   },
+   {
+    "key": "anthonyrichardson",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     21.55
+    ],
+    "b": [
+     "RotoBaller",
+     18.06
+    ]
+   },
+   {
+    "key": "charliesmyth",
+    "pos": "K",
+    "week": "16",
+    "a": [
+     "Koerner",
+     9.14
+    ],
+    "b": [
+     "RotoBaller",
+     6.3
+    ]
+   },
+   {
+    "key": "joshallen",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "RotoBaller",
+     31.24
+    ],
+    "b": [
+     "Vegas",
+     27.88
+    ]
+   },
+   {
+    "key": "seantucker",
     "pos": "RB",
     "week": "16",
     "a": [
      "Clay",
-     18.83
+     17.86
     ],
     "b": [
      "Vegas",
-     16.45
+     9.79
+    ]
+   },
+   {
+    "key": "spencerrattler",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     23.22
+    ],
+    "b": [
+     "RotoBaller",
+     15.4
+    ]
+   },
+   {
+    "key": "tonypollard",
+    "pos": "RB",
+    "week": "16",
+    "a": [
+     "Clay",
+     21.99
+    ],
+    "b": [
+     "Vegas",
+     18.93
+    ]
+   },
+   {
+    "key": "jjmccarthy",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     18.77
+    ],
+    "b": [
+     "RotoBaller",
+     14.0
+    ]
+   },
+   {
+    "key": "raheimsanders",
+    "pos": "RB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     7.56
+    ],
+    "b": [
+     "Clay",
+     0.45
+    ]
+   },
+   {
+    "key": "bensauls",
+    "pos": "K",
+    "week": "16",
+    "a": [
+     "Koerner",
+     8.61
+    ],
+    "b": [
+     "RotoBaller",
+     6.6
+    ]
+   },
+   {
+    "key": "matthibner",
+    "pos": "TE",
+    "week": "16",
+    "a": [
+     "Clay",
+     4.3
+    ],
+    "b": [
+     "DrRoto",
+     1.82
+    ]
+   },
+   {
+    "key": "fernandomendoza",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     22.46
+    ],
+    "b": [
+     "RotoBaller",
+     16.28
+    ]
+   },
+   {
+    "key": "danieljones",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     17.64
+    ],
+    "b": [
+     "RotoBaller",
+     14.9
+    ]
+   },
+   {
+    "key": "bakermayfield",
+    "pos": "QB",
+    "week": "16",
+    "a": [
+     "Vegas",
+     19.45
+    ],
+    "b": [
+     "RotoBaller",
+     16.34
+    ]
+   },
+   {
+    "key": "kylepitts",
+    "pos": "TE",
+    "week": "16",
+    "a": [
+     "Koerner",
+     9.02
+    ],
+    "b": [
+     "DrRoto",
+     4.62
     ]
    }
   ],
