@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-24T11:44:48+00:00",
+ "pulled_utc": "2026-12-24T12:00:02+00:00",
  "probes": {
   "espn_injuries_team1": {
    "answered": true,
@@ -45,11 +45,8 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "google_news_nfl_injury": {
-   "answered": true,
-   "kind": "rss",
-   "items": 74,
-   "newest_utc": "2026-12-24T11:13+00:00",
-   "bytes": 96697
+   "answered": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "rotowire_mirror": {
    "answered": false,
