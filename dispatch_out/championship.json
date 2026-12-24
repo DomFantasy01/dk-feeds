@@ -1,10 +1,10 @@
 {
- "built": "Wed Dec 23 2026 02:00 PM PT",
+ "built": "Wed Dec 23 2026 03:54 PM PT",
  "sims": 6000,
  "leagues": {
   "DK I": {
    "week": 15,
-   "built": "Wed Dec 23 2026 02:00 PM PT",
+   "built": "Wed Dec 23 2026 03:54 PM PT",
    "standings": "Wed Dec 23 1:26 PM PT",
    "base": {
     "wins": 0.0,
@@ -231,6 +231,11 @@
      "me": false
     },
     {
+     "pts": 122.9,
+     "team": "RoadDogg",
+     "me": false
+    },
+    {
      "pts": 121.0,
      "team": "Dark Knight I",
      "me": true
@@ -248,11 +253,6 @@
     {
      "pts": 115.5,
      "team": "Coin Toss Mike",
-     "me": false
-    },
-    {
-     "pts": 114.3,
-     "team": "RoadDogg",
      "me": false
     },
     {
@@ -992,85 +992,11 @@
      "week_now": 0,
      "options": [
       {
-       "add": "Tank Bigsby",
-       "drop": "Jordan Addison",
-       "drop_pos": "WR",
-       "drop_role": "starts for you in Week 16",
-       "drop_helps": [],
-       "after": {
-        "wins": 0.0,
-        "playoff": 1.0,
-        "title": 0.6523,
-        "final": 1.0,
-        "semis": 1.0,
-        "seed": 2,
-        "seeds": [
-         0.0,
-         1.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0
-        ],
-        "first": 0.0
-       },
-       "week": 0,
-       "d_week": 0,
-       "d_playoff": 0.0,
-       "d_title": 0.0,
-       "d_wins": 0.0
-      },
-      {
        "add": "Antonio Williams",
        "drop": "Jordan Addison",
        "drop_pos": "WR",
        "drop_role": "starts for you in Week 16",
        "drop_helps": [],
-       "after": {
-        "wins": 0.0,
-        "playoff": 1.0,
-        "title": 0.6523,
-        "final": 1.0,
-        "semis": 1.0,
-        "seed": 2,
-        "seeds": [
-         0.0,
-         1.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0
-        ],
-        "first": 0.0
-       },
-       "week": 0,
-       "d_week": 0,
-       "d_playoff": 0.0,
-       "d_title": 0.0,
-       "d_wins": 0.0
-      },
-      {
-       "add": "Tank Bigsby",
-       "drop": "Dalton Kincaid",
-       "drop_pos": "TE",
-       "drop_role": "starts for you in Week 16; would start for 3 rivals (DIKFORE, Kraft Beer & TDs, Remember the Tutens)",
-       "drop_helps": [
-        "DIKFORE",
-        "Kraft Beer & TDs",
-        "Remember the Tutens"
-       ],
        "after": {
         "wins": 0.0,
         "playoff": 1.0,
@@ -1140,7 +1066,7 @@
        "d_wins": 0.0
       },
       {
-       "add": "Tank Bigsby",
+       "add": "Antonio Williams",
        "drop": "Kaelon Black",
        "drop_pos": "RB",
        "drop_role": "handcuff to Christian McCaffrey; starts for you in Week 16; would start for 4 rivals (DIKFORE, World Of Pain, Raider nation)",
@@ -1181,13 +1107,14 @@
       },
       {
        "add": "Antonio Williams",
-       "drop": "Kaelon Black",
+       "drop": "Audric Estime",
        "drop_pos": "RB",
-       "drop_role": "handcuff to Christian McCaffrey; starts for you in Week 16; would start for 4 rivals (DIKFORE, World Of Pain, Raider nation)",
+       "drop_role": "handcuff to Travis Etienne Jr.; starts for you in Week 16; would start for 5 rivals (DIKFORE, World Of Pain, Raider nation)",
        "drop_helps": [
         "DIKFORE",
         "World Of Pain",
         "Raider nation",
+        "Coin Toss Mike",
         "Mr. Rodgers\u2019 Neighborhood"
        ],
        "after": {
@@ -1217,16 +1144,61 @@
        "d_week": 0,
        "d_playoff": 0.0,
        "d_title": 0.0,
+       "d_wins": 0.0
+      },
+      {
+       "add": "Antonio Williams",
+       "drop": "George Pickens",
+       "drop_pos": "WR",
+       "drop_role": "starts for you in Weeks 16, 17; would start for 9 rivals (JD, DIKFORE, Rolling With Romo)",
+       "drop_helps": [
+        "JD",
+        "DIKFORE",
+        "Rolling With Romo",
+        "World Of Pain",
+        "Punching Bag",
+        "Raider nation",
+        "RoadDogg",
+        "Kraft Beer & TDs",
+        "Remember the Tutens"
+       ],
+       "after": {
+        "wins": 0.0,
+        "playoff": 1.0,
+        "title": 0.5815,
+        "final": 1.0,
+        "semis": 1.0,
+        "seed": 2,
+        "seeds": [
+         0.0,
+         1.0,
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "first": 0.0
+       },
+       "week": 0,
+       "d_week": 0,
+       "d_playoff": 0.0,
+       "d_title": -0.0708,
        "d_wins": 0.0
       }
      ],
-     "tested": 10
+     "tested": 5
     }
    ],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 396 players",
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 395 players",
    "plan": {
     "week": 15,
-    "built": "Wed Dec 23 2026 02:00 PM PT",
+    "built": "Wed Dec 23 2026 03:54 PM PT",
     "standings": "Wed Dec 23 1:26 PM PT",
     "playoff": 1.0,
     "wins": 0.0,
@@ -1360,6 +1332,11 @@
       "me": false
      },
      {
+      "pts": 122.9,
+      "team": "RoadDogg",
+      "me": false
+     },
+     {
       "pts": 121.0,
       "team": "Dark Knight I",
       "me": true
@@ -1377,11 +1354,6 @@
      {
       "pts": 115.5,
       "team": "Coin Toss Mike",
-      "me": false
-     },
-     {
-      "pts": 114.3,
-      "team": "RoadDogg",
       "me": false
      },
      {
@@ -1530,12 +1502,12 @@
       "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 396 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 395 players"
    }
   },
   "DK II": {
    "week": 15,
-   "built": "Wed Dec 23 2026 02:00 PM PT",
+   "built": "Wed Dec 23 2026 03:54 PM PT",
    "standings": "Wed Dec 23 1:26 PM PT",
    "base": {
     "wins": 0.0,
@@ -1729,13 +1701,13 @@
      "me": false
     },
     {
-     "pts": 143.5,
-     "team": "Daejon Love",
+     "pts": 148.2,
+     "team": "Rams house",
      "me": false
     },
     {
-     "pts": 139.5,
-     "team": "Rams house",
+     "pts": 143.5,
+     "team": "Daejon Love",
      "me": false
     },
     {
@@ -2165,10 +2137,10 @@
      "tested": 10
     }
    ],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 390 players",
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 389 players",
    "plan": {
     "week": 15,
-    "built": "Wed Dec 23 2026 02:00 PM PT",
+    "built": "Wed Dec 23 2026 03:54 PM PT",
     "standings": "Wed Dec 23 1:26 PM PT",
     "playoff": 0.0,
     "wins": 0.0,
@@ -2287,13 +2259,13 @@
       "me": false
      },
      {
-      "pts": 143.5,
-      "team": "Daejon Love",
+      "pts": 148.2,
+      "team": "Rams house",
       "me": false
      },
      {
-      "pts": 139.5,
-      "team": "Rams house",
+      "pts": 143.5,
+      "team": "Daejon Love",
       "me": false
      },
      {
@@ -2460,12 +2432,12 @@
       "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 390 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 389 players"
    }
   },
   "DK III": {
    "week": 15,
-   "built": "Wed Dec 23 2026 02:00 PM PT",
+   "built": "Wed Dec 23 2026 03:54 PM PT",
    "standings": "Wed Dec 23 1:26 PM PT",
    "base": {
     "wins": 0.0,
@@ -2692,6 +2664,11 @@
      "me": false
     },
     {
+     "pts": 117.6,
+     "team": "Mrs. Bobo",
+     "me": false
+    },
+    {
      "pts": 115.3,
      "team": "The Deer Hunter Part Deux",
      "me": false
@@ -2719,11 +2696,6 @@
     {
      "pts": 111.4,
      "team": "Dominique by 6",
-     "me": false
-    },
-    {
-     "pts": 108.9,
-     "team": "Mrs. Bobo",
      "me": false
     },
     {
@@ -3092,259 +3064,11 @@
    ],
    "trades": [],
    "trades_screened": 85,
-   "calls": [
-    {
-     "starter": "T.J. Hockenson",
-     "status": "Q",
-     "locks": "Sat 5:00 PM",
-     "if_out": {
-      "wins": 0.0,
-      "playoff": 1.0,
-      "title": 0.2488,
-      "final": 0.807,
-      "semis": 1.0,
-      "seed": 2,
-      "seeds": [
-       0.0,
-       1.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "week_if_out": 0,
-     "week_now": 0,
-     "options": [
-      {
-       "add": "Gunnar Helm",
-       "drop": "Jordan Addison",
-       "drop_pos": "WR",
-       "drop_role": "starts for you in Week 16; would start for 1 rival (Derek\u2019s Better Half)",
-       "drop_helps": [
-        "Derek\u2019s Better Half"
-       ],
-       "after": {
-        "wins": 0.0,
-        "playoff": 1.0,
-        "title": 0.2488,
-        "final": 0.807,
-        "semis": 1.0,
-        "seed": 2,
-        "seeds": [
-         0.0,
-         1.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0
-        ],
-        "first": 0.0
-       },
-       "week": 0,
-       "d_week": 0,
-       "d_playoff": 0.0,
-       "d_title": 0.0,
-       "d_wins": 0.0
-      },
-      {
-       "add": "Gunnar Helm",
-       "drop": "Fernando Mendoza",
-       "drop_pos": "QB",
-       "drop_role": "backup QB behind Jayden Daniels; starts for you in Week 16; would start for 3 rivals (Dawg Pound Eric, Beachmom's Bench, Mrs. Bobo)",
-       "drop_helps": [
-        "Dawg Pound Eric",
-        "Beachmom's Bench",
-        "Mrs. Bobo"
-       ],
-       "after": {
-        "wins": 0.0,
-        "playoff": 1.0,
-        "title": 0.2488,
-        "final": 0.807,
-        "semis": 1.0,
-        "seed": 2,
-        "seeds": [
-         0.0,
-         1.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0
-        ],
-        "first": 0.0
-       },
-       "week": 0,
-       "d_week": 0,
-       "d_playoff": 0.0,
-       "d_title": 0.0,
-       "d_wins": 0.0
-      },
-      {
-       "add": "Gunnar Helm",
-       "drop": "Harold Fannin Jr.",
-       "drop_pos": "TE",
-       "drop_role": "starts for you in Weeks 15, 16, 17; would start for 8 rivals (Benchdad's Beach, Maly\u2019s Better Half, Bad and Bougie 2.0)",
-       "drop_helps": [
-        "Benchdad's Beach",
-        "Maly\u2019s Better Half",
-        "Bad and Bougie 2.0",
-        "Dawg Pound Eric",
-        "Press Coverage steph",
-        "Rushin Roulette \ud83c\udfc8",
-        "Dominique by 6",
-        "Derek\u2019s Better Half"
-       ],
-       "after": {
-        "wins": 0.0,
-        "playoff": 1.0,
-        "title": 0.2362,
-        "final": 0.807,
-        "semis": 1.0,
-        "seed": 2,
-        "seeds": [
-         0.0,
-         1.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0
-        ],
-        "first": 0.0
-       },
-       "week": 0,
-       "d_week": 0,
-       "d_playoff": 0.0,
-       "d_title": -0.0127,
-       "d_wins": 0.0
-      },
-      {
-       "add": "Gunnar Helm",
-       "drop": "Emanuel Wilson",
-       "drop_pos": "RB",
-       "drop_role": "starts for you in Weeks 16, 17; would start for 9 rivals (Bad and Bougie 2.0, Dawg Pound Eric, The Deer Hunter Part Deux)",
-       "drop_helps": [
-        "Bad and Bougie 2.0",
-        "Dawg Pound Eric",
-        "The Deer Hunter Part Deux",
-        "Press Coverage steph",
-        "Rushin Roulette \ud83c\udfc8",
-        "Dominique by 6",
-        "Derek\u2019s Better Half",
-        "And A Goedert To You Sir",
-        "Mrs. Bobo"
-       ],
-       "after": {
-        "wins": 0.0,
-        "playoff": 1.0,
-        "title": 0.2298,
-        "final": 0.807,
-        "semis": 1.0,
-        "seed": 2,
-        "seeds": [
-         0.0,
-         1.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0
-        ],
-        "first": 0.0
-       },
-       "week": 0,
-       "d_week": 0,
-       "d_playoff": 0.0,
-       "d_title": -0.019,
-       "d_wins": 0.0
-      },
-      {
-       "add": "Gunnar Helm",
-       "drop": "George Pickens",
-       "drop_pos": "WR",
-       "drop_role": "starts for you in Weeks 16, 17; would start for 13 rivals (Benchdad's Beach, Maly\u2019s Better Half, Bad and Bougie 2.0)",
-       "drop_helps": [
-        "Benchdad's Beach",
-        "Maly\u2019s Better Half",
-        "Bad and Bougie 2.0",
-        "Dawg Pound Eric",
-        "The Deer Hunter Part Deux",
-        "Press Coverage steph",
-        "Rushin Roulette \ud83c\udfc8",
-        "Dominique by 6",
-        "Derek\u2019s Better Half",
-        "Beachmom's Bench",
-        "And A Goedert To You Sir",
-        "Mr. Bobo",
-        "Mrs. Bobo"
-       ],
-       "after": {
-        "wins": 0.0,
-        "playoff": 1.0,
-        "title": 0.1942,
-        "final": 0.807,
-        "semis": 1.0,
-        "seed": 2,
-        "seeds": [
-         0.0,
-         1.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0,
-         0.0
-        ],
-        "first": 0.0
-       },
-       "week": 0,
-       "d_week": 0,
-       "d_playoff": 0.0,
-       "d_title": -0.0547,
-       "d_wins": 0.0
-      }
-     ],
-     "tested": 5
-    }
-   ],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 360 players",
+   "calls": [],
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 359 players",
    "plan": {
     "week": 15,
-    "built": "Wed Dec 23 2026 02:00 PM PT",
+    "built": "Wed Dec 23 2026 03:54 PM PT",
     "standings": "Wed Dec 23 1:26 PM PT",
     "playoff": 1.0,
     "wins": 0.0,
@@ -3474,6 +3198,11 @@
       "me": false
      },
      {
+      "pts": 117.6,
+      "team": "Mrs. Bobo",
+      "me": false
+     },
+     {
       "pts": 115.3,
       "team": "The Deer Hunter Part Deux",
       "me": false
@@ -3501,11 +3230,6 @@
      {
       "pts": 111.4,
       "team": "Dominique by 6",
-      "me": false
-     },
-     {
-      "pts": 108.9,
-      "team": "Mrs. Bobo",
       "me": false
      },
      {
@@ -3691,12 +3415,12 @@
       "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 360 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 359 players"
    }
   },
   "DK IV": {
    "week": 16,
-   "built": "Wed Dec 23 2026 02:00 PM PT",
+   "built": "Wed Dec 23 2026 03:54 PM PT",
    "standings": "Wed Dec 23 1:26 PM PT",
    "base": {
     "wins": 0.0,
@@ -3889,7 +3613,7 @@
      "me": false
     },
     {
-     "pts": 128.9,
+     "pts": 129.0,
      "team": "Killer Ko-Gees",
      "me": false
     },
@@ -4565,10 +4289,10 @@
      "tested": 10
     }
    ],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 389 players",
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 390 players",
    "plan": {
     "week": 16,
-    "built": "Wed Dec 23 2026 02:00 PM PT",
+    "built": "Wed Dec 23 2026 03:54 PM PT",
     "standings": "Wed Dec 23 1:26 PM PT",
     "playoff": 1.0,
     "wins": 0.0,
@@ -4681,7 +4405,7 @@
       "me": false
      },
      {
-      "pts": 128.9,
+      "pts": 129.0,
       "team": "Killer Ko-Gees",
       "me": false
      },
@@ -4835,7 +4559,7 @@
       "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 389 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 390 players"
    }
   }
  }

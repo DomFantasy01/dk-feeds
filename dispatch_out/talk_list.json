@@ -1,6 +1,6 @@
 {
  "week": 16,
- "built": "Wed Dec 23 2026 02:00 PM PT",
+ "built": "Wed Dec 23 2026 03:54 PM PT",
  "ratcliffe_read": "Wed Dec 23 2026 3:36 AM PT",
  "koerner_read": "",
  "leagues": {
@@ -274,39 +274,6 @@
      "scout": true,
      "id": "watch:kcdef",
      "first_seen": "Mon Dec 14 2026 08:17 PM PT"
-    },
-    {
-     "name": "Tank Bigsby",
-     "pos": "RB",
-     "team": "PHI",
-     "acq": "free agent",
-     "over": "Jaylen Wright",
-     "rat_ros": 9.2,
-     "over_ros": 7.6,
-     "pct": 21,
-     "gain": 1.6,
-     "rat_wk": 12.9,
-     "koe_wk": 4.83,
-     "clay_ros": 2.23,
-     "vegas_wk": 9.03,
-     "flagged_by": [],
-     "flags": [
-      {
-       "src": "Ratcliffe",
-       "span": "rest of season",
-       "his": 9.2,
-       "over": "Jaylen Wright",
-       "over_v": 7.6,
-       "pct": 21,
-       "gain": 1.6
-      }
-     ],
-     "sharp_po": 46.5,
-     "sharp_rank": 32,
-     "rising": null,
-     "scout": false,
-     "id": "watch:tankbigsby",
-     "first_seen": "Tue Dec 22 2026 09:35 PM PT"
     },
     {
      "name": "Denzel Boston",
@@ -589,15 +556,6 @@
      ],
      "fa": [
       {
-       "name": "Tank Bigsby",
-       "pos": "RB",
-       "team": "PHI",
-       "wk": 12.9,
-       "koe": 4.83,
-       "locks": "Thu 5:15 PM",
-       "lock_utc": "2026-12-25T01:15:00+00:00"
-      },
-      {
        "name": "Antonio Williams",
        "pos": "WR",
        "team": "WAS",
@@ -614,6 +572,15 @@
        "koe": 9.08,
        "locks": "Sun 10:00 AM",
        "lock_utc": "2026-12-27T18:00:00+00:00"
+      },
+      {
+       "name": "Xavier Hutchinson",
+       "pos": "WR",
+       "team": "HOU",
+       "wk": 9.5,
+       "koe": 8.66,
+       "locks": "Thu 5:15 PM",
+       "lock_utc": "2026-12-25T01:15:00+00:00"
       }
      ],
      "id": "backup:jaylenwright",
@@ -838,6 +805,61 @@
   "DK II": {
    "talk": [
     {
+     "name": "Tank Bigsby",
+     "pos": "RB",
+     "team": "PHI",
+     "acq": "free agent",
+     "over": "Sione Vaki",
+     "rat_ros": 13.3,
+     "over_ros": 4.8,
+     "pct": 179,
+     "gain": 8.6,
+     "rat_wk": 12.9,
+     "koe_wk": 4.83,
+     "clay_ros": 10.43,
+     "vegas_wk": 9.03,
+     "flagged_by": [
+      "Ratcliffe",
+      "Clay"
+     ],
+     "flags": [
+      {
+       "src": "Ratcliffe",
+       "span": "rest of season",
+       "his": 13.3,
+       "over": "Sione Vaki",
+       "over_v": 4.8,
+       "pct": 179,
+       "gain": 8.6
+      },
+      {
+       "src": "Clay",
+       "span": "rest of season, Weeks 17-17",
+       "his": 10.4,
+       "over": "Sione Vaki",
+       "over_v": 3.0,
+       "pct": 251,
+       "gain": 7.5
+      },
+      {
+       "src": "Koerner",
+       "span": "this week",
+       "his": 4.8,
+       "over": "Sione Vaki",
+       "over_v": 3.3,
+       "pct": 48,
+       "gain": 1.6
+      }
+     ],
+     "sharp_po": 46.5,
+     "sharp_rank": 32,
+     "rising": null,
+     "scout": false,
+     "note": "Flagged by Ratcliffe (rest of season: 13.3 vs your Sione Vaki 4.8, +179%); Clay (rest of season, Weeks 17-17: 10.4 vs your Sione Vaki 3.0, +251%); playoff offense #32 of 32 (Sharp betting totals, Weeks 15-17)",
+     "id": "talk:tankbigsby",
+     "first_seen": "Mon Dec 21 2026 01:43 PM PT"
+    },
+    {
      "name": "Audric Estime",
      "pos": "RB",
      "team": "NO",
@@ -1006,51 +1028,6 @@
      "first_seen": "Mon Dec 14 2026 08:37 AM PT"
     },
     {
-     "name": "Tank Bigsby",
-     "pos": "RB",
-     "team": "PHI",
-     "acq": "free agent",
-     "over": "Sione Vaki",
-     "rat_ros": 9.2,
-     "over_ros": 4.8,
-     "pct": 94,
-     "gain": 4.5,
-     "rat_wk": 12.9,
-     "koe_wk": 4.83,
-     "clay_ros": 2.23,
-     "vegas_wk": 9.03,
-     "flagged_by": [
-      "Ratcliffe"
-     ],
-     "flags": [
-      {
-       "src": "Ratcliffe",
-       "span": "rest of season",
-       "his": 9.2,
-       "over": "Sione Vaki",
-       "over_v": 4.8,
-       "pct": 94,
-       "gain": 4.5
-      },
-      {
-       "src": "Koerner",
-       "span": "this week",
-       "his": 4.8,
-       "over": "Sione Vaki",
-       "over_v": 3.3,
-       "pct": 48,
-       "gain": 1.6
-      }
-     ],
-     "sharp_po": 46.5,
-     "sharp_rank": 32,
-     "rising": null,
-     "scout": false,
-     "note": "Flagged by Ratcliffe (rest of season: 9.2 vs your Sione Vaki 4.8, +94%); playoff offense #32 of 32 (Sharp betting totals, Weeks 15-17)",
-     "id": "talk:tankbigsby",
-     "first_seen": "Mon Dec 21 2026 01:43 PM PT"
-    },
-    {
      "name": "Mike Washington Jr.",
      "pos": "RB",
      "team": "LV",
@@ -1107,56 +1084,67 @@
      "first_seen": "Sat Dec 12 2026 08:39 AM PT"
     },
     {
-     "name": "Jaylen Wright",
+     "name": "Will Shipley",
      "pos": "RB",
-     "team": "MIA",
+     "team": "PHI",
      "acq": "free agent",
      "over": "Sione Vaki",
-     "rat_ros": 7.6,
+     "rat_ros": 7.7,
      "over_ros": 4.8,
-     "pct": 59,
-     "gain": 2.8,
-     "rat_wk": 3.2,
-     "koe_wk": 4.14,
-     "clay_ros": 4.38,
+     "pct": 62,
+     "gain": 2.9,
+     "rat_wk": 5.4,
+     "koe_wk": 5.41,
+     "clay_ros": 8.17,
      "vegas_wk": null,
      "flagged_by": [
-      "Ratcliffe"
+      "Ratcliffe",
+      "Clay",
+      "Koerner"
      ],
      "flags": [
       {
        "src": "Ratcliffe",
        "span": "rest of season",
-       "his": 7.6,
+       "his": 7.7,
        "over": "Sione Vaki",
        "over_v": 4.8,
-       "pct": 59,
-       "gain": 2.8
+       "pct": 62,
+       "gain": 2.9
       },
       {
        "src": "Clay",
        "span": "rest of season, Weeks 17-17",
-       "his": 4.4,
+       "his": 8.2,
        "over": "Sione Vaki",
        "over_v": 3.0,
-       "pct": 47,
-       "gain": 1.4
+       "pct": 175,
+       "gain": 5.2
+      },
+      {
+       "src": "Koerner",
+       "span": "this week",
+       "his": 5.4,
+       "over": "Sione Vaki",
+       "over_v": 3.3,
+       "pct": 66,
+       "gain": 2.2
       }
      ],
-     "sharp_po": 51.0,
-     "sharp_rank": 31,
+     "sharp_po": 46.5,
+     "sharp_rank": 32,
      "rising": null,
      "scout": false,
-     "note": "Flagged by Ratcliffe (rest of season: 7.6 vs your Sione Vaki 4.8, +59%); playoff offense #31 of 32 (Sharp betting totals, Weeks 15-17)",
-     "id": "talk:jaylenwright",
-     "first_seen": "Mon Dec 21 2026 01:43 PM PT"
+     "note": "Flagged by Ratcliffe (rest of season: 7.7 vs your Sione Vaki 4.8, +62%); Clay (rest of season, Weeks 17-17: 8.2 vs your Sione Vaki 3.0, +175%); Koerner (this week: 5.4 vs your Sione Vaki 3.3, +66%); playoff offense #32 of 32 (Sharp betting totals, Weeks 15-17)",
+     "id": "talk:willshipley",
+     "first_seen": "Wed Dec 23 2026 03:54 PM PT"
     }
    ],
    "watch": [
     {
      "name": "Joe Mixon",
      "pos": "RB",
-     "team": "SEA",
+     "team": "",
      "acq": "free agent",
      "over": "Sione Vaki",
      "rat_ros": null,
@@ -1179,8 +1167,8 @@
        "gain": 1.2
       }
      ],
-     "sharp_po": 71.0,
-     "sharp_rank": 12,
+     "sharp_po": null,
+     "sharp_rank": null,
      "rising": null,
      "scout": false,
      "id": "watch:joemixon",
@@ -1626,6 +1614,44 @@
      "ros_rank_at": "12/01"
     },
     {
+     "name": "Tank Bigsby",
+     "pos": "RB",
+     "team": "PHI",
+     "slot": "free agent",
+     "splits": [
+      {
+       "span": "this week",
+       "expert": "Koerner",
+       "his": 4.8,
+       "others": 12.6,
+       "note": "Koerner 4.8 vs the others' middle 12.6 this week"
+      },
+      {
+       "span": "this week",
+       "expert": "Clay",
+       "his": 15.1,
+       "others": 10.7,
+       "note": "Clay 15.1 vs the others' middle 10.7 this week"
+      },
+      {
+       "span": "this week",
+       "expert": "Vegas",
+       "his": 9.0,
+       "others": 12.6,
+       "note": "Vegas 9.0 vs the others' middle 12.6 this week"
+      },
+      {
+       "span": "rest of season",
+       "expert": "Ratcliffe",
+       "his": 16.3,
+       "others": 10.4,
+       "note": "Ratcliffe 16.3 a game vs Clay 10.4 for the rest of the season"
+      }
+     ],
+     "ros_rank": null,
+     "ros_rank_at": "12/01"
+    },
+    {
      "name": "Audric Estime",
      "pos": "RB",
      "team": "NO",
@@ -1640,44 +1666,6 @@
       }
      ],
      "ros_rank": 66,
-     "ros_rank_at": "12/01"
-    },
-    {
-     "name": "Jawhar Jordan",
-     "pos": "RB",
-     "team": "HOU",
-     "slot": "free agent",
-     "splits": [
-      {
-       "span": "this week",
-       "expert": "Ratcliffe",
-       "his": 6.8,
-       "others": 10.6,
-       "note": "Ratcliffe 6.8 vs the others' middle 10.6 this week"
-      },
-      {
-       "span": "this week",
-       "expert": "Koerner",
-       "his": 10.6,
-       "others": 7.5,
-       "note": "Koerner 10.6 vs the others' middle 7.5 this week"
-      },
-      {
-       "span": "this week",
-       "expert": "Clay",
-       "his": 10.9,
-       "others": 7.5,
-       "note": "Clay 10.9 vs the others' middle 7.5 this week"
-      },
-      {
-       "span": "this week",
-       "expert": "RotoBaller",
-       "his": 7.5,
-       "others": 10.6,
-       "note": "RotoBaller 7.5 vs the others' middle 10.6 this week"
-      }
-     ],
-     "ros_rank": null,
      "ros_rank_at": "12/01"
     }
    ]
@@ -1909,50 +1897,7 @@
     }
    ],
    "block": [],
-   "backup": [
-    {
-     "starter": "T.J. Hockenson",
-     "slot": "TE",
-     "pos": "TE",
-     "team": "MIN",
-     "status": "Q",
-     "wk": 10.56,
-     "locks": "Sat 5:00 PM",
-     "lock_utc": "2026-12-27T01:00:00+00:00",
-     "bench": [],
-     "fa": [
-      {
-       "name": "Gunnar Helm",
-       "pos": "TE",
-       "team": "TEN",
-       "wk": 9.4,
-       "koe": 9.26,
-       "locks": "Sun 1:05 PM",
-       "lock_utc": "2026-12-27T21:05:00+00:00"
-      },
-      {
-       "name": "Michael Mayer",
-       "pos": "TE",
-       "team": "LV",
-       "wk": 7.6,
-       "koe": 7.54,
-       "locks": "Sun 1:05 PM",
-       "lock_utc": "2026-12-27T21:05:00+00:00"
-      },
-      {
-       "name": "Colby Parkinson",
-       "pos": "TE",
-       "team": "LAR",
-       "wk": 7.2,
-       "koe": 7.38,
-       "locks": "Fri 5:15 PM",
-       "lock_utc": "2026-12-26T01:15:00+00:00"
-      }
-     ],
-     "id": "backup:tjhockenson",
-     "first_seen": "Tue Dec 22 2026 02:00 PM PT"
-    }
-   ],
+   "backup": [],
    "fa_tags": {
     "Brandon McManus": {
      "tag": "No action needed",
@@ -2010,10 +1955,10 @@
      "splits": [
       {
        "span": "this week",
-       "expert": "Clay",
-       "his": 9.3,
-       "others": 15.5,
-       "note": "Clay 9.3 vs the others' middle 15.5 this week"
+       "expert": "Vegas",
+       "his": 12.4,
+       "others": 16.6,
+       "note": "Vegas 12.4 vs the others' middle 16.6 this week"
       },
       {
        "span": "rest of season",
