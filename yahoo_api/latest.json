@@ -1,6 +1,6 @@
 {
- "read_pt": "Thu Dec 24 9:37 AM PT",
- "read_utc": "2026-12-24T17:38:01+00:00",
+ "read_pt": "Thu Dec 24 9:58 AM PT",
+ "read_utc": "2026-12-24T17:58:09+00:00",
  "game_key": "470",
  "leagues_read": [
   "DKI",
@@ -11,8 +11,8 @@
  "calls": 30,
  "log": [
   "DKI TheMostImportantThingInLife: week 16, 12 teams, 185 rostered, 6 matchups, 8 on waivers",
-  "DKII Winners and Sinners: week 16, 12 teams, 197 rostered, 6 matchups, 4 on waivers",
-  "DKIII Hers and His Version 2.0: week 16, 14 teams, 201 rostered, 6 matchups, 4 on waivers",
+  "DKII Winners and Sinners: week 16, 12 teams, 197 rostered, 6 matchups, 5 on waivers",
+  "DKIII Hers and His Version 2.0: week 16, 14 teams, 201 rostered, 6 matchups, 6 on waivers",
   "DKIV Murrieta NextDoor: week 16, 10 teams, 168 rostered, 5 matchups, 11 on waivers"
  ],
  "stat_names": {
@@ -2352,19 +2352,19 @@
       },
       {
        "slot": "WR",
-       "name": "Caleb Douglas",
-       "team": "Mia",
-       "pos": "WR",
-       "status": "",
-       "key": "470.p.42697"
-      },
-      {
-       "slot": "WR",
        "name": "DeVonta Smith",
        "team": "Phi",
        "pos": "WR",
        "status": "",
        "key": "470.p.33398"
+      },
+      {
+       "slot": "WR",
+       "name": "Elic Ayomanor",
+       "team": "Ten",
+       "pos": "WR",
+       "status": "",
+       "key": "470.p.41904"
       },
       {
        "slot": "TE",
@@ -2389,6 +2389,14 @@
        "pos": "QB",
        "status": "",
        "key": "470.p.40900"
+      },
+      {
+       "slot": "BN",
+       "name": "Caleb Douglas",
+       "team": "Mia",
+       "pos": "WR",
+       "status": "",
+       "key": "470.p.42697"
       },
       {
        "slot": "BN",
@@ -2421,14 +2429,6 @@
        "pos": "WR",
        "status": "",
        "key": "470.p.42706"
-      },
-      {
-       "slot": "BN",
-       "name": "Elic Ayomanor",
-       "team": "Ten",
-       "pos": "WR",
-       "status": "",
-       "key": "470.p.41904"
       },
       {
        "slot": "K",
@@ -3558,11 +3558,11 @@
      "players": [
       {
        "slot": "QB",
-       "name": "Joe Milton",
-       "team": "Phi",
+       "name": "Malik Willis",
+       "team": "Mia",
        "pos": "QB",
-       "status": "IR",
-       "key": "470.p.41060"
+       "status": "",
+       "key": "470.p.34042"
       },
       {
        "slot": "RB",
@@ -3582,14 +3582,6 @@
       },
       {
        "slot": "WR",
-       "name": "Carnell Tate",
-       "team": "Ten",
-       "pos": "WR",
-       "status": "Q",
-       "key": "470.p.42626"
-      },
-      {
-       "slot": "WR",
        "name": "Jakobi Meyers",
        "team": "Jax",
        "pos": "WR",
@@ -3605,12 +3597,20 @@
        "key": "470.p.40915"
       },
       {
+       "slot": "WR",
+       "name": "George Pickens",
+       "team": "Dal",
+       "pos": "WR",
+       "status": "",
+       "key": "470.p.34007"
+      },
+      {
        "slot": "TE",
-       "name": "Dalton Schultz",
-       "team": "Hou",
+       "name": "Colston Loveland",
+       "team": "Chi",
        "pos": "TE",
        "status": "",
-       "key": "470.p.31107"
+       "key": "470.p.41795"
       },
       {
        "slot": "W/R/T",
@@ -3630,27 +3630,27 @@
       },
       {
        "slot": "BN",
-       "name": "Mason Rudolph",
-       "team": "Pit",
-       "pos": "QB",
-       "status": "O",
-       "key": "470.p.31046"
-      },
-      {
-       "slot": "BN",
-       "name": "George Pickens",
-       "team": "Dal",
-       "pos": "WR",
-       "status": "",
-       "key": "470.p.34007"
-      },
-      {
-       "slot": "BN",
-       "name": "Colston Loveland",
-       "team": "Chi",
+       "name": "Dalton Schultz",
+       "team": "Hou",
        "pos": "TE",
        "status": "",
-       "key": "470.p.41795"
+       "key": "470.p.31107"
+      },
+      {
+       "slot": "BN",
+       "name": "Carnell Tate",
+       "team": "Ten",
+       "pos": "WR",
+       "status": "Q",
+       "key": "470.p.42626"
+      },
+      {
+       "slot": "BN",
+       "name": "Joe Milton",
+       "team": "Phi",
+       "pos": "QB",
+       "status": "IR",
+       "key": "470.p.41060"
       },
       {
        "slot": "BN",
@@ -3972,7 +3972,7 @@
        "id": 1,
        "name": "Daejon Love",
        "points": "0.00",
-       "proj": "169.55",
+       "proj": "169.48",
        "win_probability": "0.55"
       },
       {
@@ -4072,15 +4072,15 @@
        "id": 10,
        "name": "Rated PG-18",
        "points": "0.00",
-       "proj": "136.72",
-       "win_probability": "0.59"
+       "proj": "167.37",
+       "win_probability": "0.77"
       },
       {
        "id": 11,
        "name": "Hector Football",
        "points": "0.00",
        "proj": "123.73",
-       "win_probability": "0.41"
+       "win_probability": "0.23"
       }
      ]
     }
@@ -4558,6 +4558,11 @@
      "name": "Jacoby Brissett",
      "pos": "QB",
      "clears": "2026-12-26"
+    },
+    {
+     "name": "Mason Rudolph",
+     "pos": "QB",
+     "clears": "2026-12-27"
     },
     {
      "name": "Drew Stevens",
@@ -5132,22 +5137,6 @@
       },
       {
        "slot": "BN",
-       "name": "Treylon Burks",
-       "team": "Was",
-       "pos": "WR",
-       "status": "D",
-       "key": "470.p.33973"
-      },
-      {
-       "slot": "BN",
-       "name": "Austin Ekeler",
-       "team": "Was",
-       "pos": "RB",
-       "status": "",
-       "key": "470.p.30423"
-      },
-      {
-       "slot": "BN",
        "name": "Colston Loveland",
        "team": "Chi",
        "pos": "TE",
@@ -5169,6 +5158,22 @@
        "pos": "TE",
        "status": "",
        "key": "470.p.40078"
+      },
+      {
+       "slot": "BN",
+       "name": "Tank Bigsby",
+       "team": "Phi",
+       "pos": "RB",
+       "status": "",
+       "key": "470.p.40095"
+      },
+      {
+       "slot": "BN",
+       "name": "Harrison Wallace III",
+       "team": "Ari",
+       "pos": "WR",
+       "status": "",
+       "key": "470.p.42979"
       },
       {
        "slot": "IR",
@@ -6864,6 +6869,11 @@
      "clears": "2026-12-26"
     },
     {
+     "name": "Austin Ekeler",
+     "pos": "RB",
+     "clears": "2026-12-27"
+    },
+    {
      "name": "Courtland Sutton",
      "pos": "WR",
      "clears": "2026-12-26"
@@ -6872,6 +6882,11 @@
      "name": "Pat Freiermuth",
      "pos": "TE",
      "clears": "2026-12-25"
+    },
+    {
+     "name": "Treylon Burks",
+     "pos": "WR",
+     "clears": "2026-12-27"
     },
     {
      "name": "Chiefs",
