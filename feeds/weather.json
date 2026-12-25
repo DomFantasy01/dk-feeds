@@ -1,9 +1,13 @@
 {
- "pulled_utc": "2026-12-25T01:50:38+00:00",
+ "pulled_utc": "2026-12-25T02:15:34+00:00",
  "source_first": "Kevin Roth (MySportsWeather)",
  "roth_games": 11,
  "roth_errors": [
-  "nfl/2026-12-31/bal-cin: HTTPError HTTP Error 404: Not Found"
+  "nfl/2026-12-31/bal-cin: HTTPError HTTP Error 404: Not Found",
+  "nfl/2027-01-02/was-jax: HTTPError HTTP Error 404: Not Found",
+  "nfl/2027-01-02/was-jac: HTTPError HTTP Error 404: Not Found",
+  "nfl/2027-01-02/wsh-jax: HTTPError HTTP Error 404: Not Found",
+  "nfl/2027-01-02/wsh-jac: HTTPError HTTP Error 404: Not Found"
  ],
  "games": [
   {
@@ -251,6 +255,30 @@
    "precip_in_total_mm": 0.0,
    "kickoff_utc": "2027-01-01T01:15+00:00",
    "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+  },
+  {
+   "game_id": "2026_17_WAS_JAX",
+   "gameday": "2027-01-02",
+   "kick_et": "16:30",
+   "stadium": "EverBank Stadium",
+   "roof": "outdoors",
+   "roof_note": null,
+   "resolved_place": "Jacksonville, Florida, US",
+   "temp_f_min": 48.4,
+   "wind_mph_max": 10.0,
+   "gust_mph_max": 18.1,
+   "rain_chance_max": 2,
+   "precip_in_total_mm": 0.0,
+   "kickoff_utc": "2027-01-02T21:30+00:00",
+   "note": "nflverse kick time is US Eastern; converted to UTC; window = kickoff to +3h"
+  },
+  {
+   "game_id": "2026_17_KC_LAC",
+   "gameday": "2027-01-02",
+   "kick_et": "20:00",
+   "stadium": "SoFi Stadium",
+   "roof": "dome",
+   "weather": "indoors \u2014 not pulled"
   }
  ]
 }
