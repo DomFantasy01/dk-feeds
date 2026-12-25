@@ -1,9 +1,9 @@
 {
- "built": "Fri Dec 25 2026 1:38 PM PT",
+ "built": "Fri Dec 25 2026 1:55 PM PT",
  "test": true,
  "note": "TEST ONLY - runs beside the system; never used for pickups, drops, claims or MUST/HOT tags",
- "pickups_built": "Fri Dec 25 2026 1:38 PM PT",
- "champ_built": "Fri Dec 25 2026 01:35 PM PT",
+ "pickups_built": "Fri Dec 25 2026 1:55 PM PT",
+ "champ_built": "Fri Dec 25 2026 01:51 PM PT",
  "leagues": {
   "1": {
    "base": 1.0,
@@ -15,7 +15,7 @@
      "pos": "WR",
      "team": "CLE",
      "tier": "WATCH",
-     "grade": 37,
+     "grade": 49,
      "spokes": {
       "team": 10.4,
       "consensus": 9.2,
@@ -41,7 +41,7 @@
      "pos": "WR",
      "team": "NE",
      "tier": "WATCH",
-     "grade": 27,
+     "grade": 39,
      "spokes": {
       "team": 11.4,
       "consensus": 2.2,
@@ -67,7 +67,7 @@
      "pos": "WR",
      "team": "BAL",
      "tier": "WATCH",
-     "grade": 24,
+     "grade": 36,
      "spokes": {
       "team": 9.2,
       "consensus": 1.8,
@@ -95,62 +95,69 @@
      }
     },
     {
-     "name": "Bills DEF",
-     "replaces": "Buccaneers DEF",
-     "pos": "DEF",
-     "team": "BUF",
-     "tier": "HOT",
-     "grade": 39,
+     "name": "Xavier Hutchinson",
+     "replaces": "Jordan Addison",
+     "pos": "WR",
+     "team": "HOU",
+     "tier": "WATCH",
+     "grade": 49,
      "spokes": {
-      "team": 12.4,
-      "consensus": 13.3,
-      "upside": 5.3,
-      "drop": 10,
-      "stakes": 10
-     },
-     "total": 51,
-     "verdict": "PASS",
-     "vwhy": "51/100",
-     "why": {
-      "team": "BUF defense allows 22.1 a game (#13 of 32); team 86% wins; workload 8/15",
-      "consensus": "+57% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
-      "upside": "12 pts rest of season; Weeks 15-17 W15 CHI (#27), W16 DEN (#21), W17 MIA (#1)",
-      "drop": "not in the simulator's pool - scored even",
-      "stakes": "not in the simulator's pool - scored even"
-     },
-     "move": null
-    },
-    {
-     "name": "Chiefs DEF",
-     "replaces": "Buccaneers DEF",
-     "pos": "DEF",
-     "team": "KC",
-     "tier": "HOT",
-     "grade": 39,
-     "spokes": {
-      "team": 15.3,
-      "consensus": 15.0,
-      "upside": 5.9,
+      "team": 10.1,
+      "consensus": 4.8,
+      "upside": 7.2,
       "drop": 14.0,
-      "stakes": 10.0
+      "stakes": 8.0
      },
-     "total": 60,
-     "verdict": "LEAN",
-     "vwhy": "60/100",
+     "total": 44,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Experts",
      "why": {
-      "team": "KC defense allows 17.1 a game (#4 of 32); team 64% wins; workload 8/15",
-      "consensus": "+75% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
-      "upside": "13 pts rest of season; Weeks 15-17 W15 NE (#15), W16 SF (#32), W17 LAC (#2)",
+      "team": "HOU offense 22.7 a game (#15), last 3 games 15.3 (#29) - trending down; team 40% wins; workload 15/15",
+      "consensus": "-9% vs Jordan Addison (top-3 average); 1 of 8 sources have him ahead",
+      "upside": "11 pts rest of season; Weeks 15-17 W15 JAX (#7), W16 PHI (#2), W17 GB (#13)",
       "drop": "drop Audric Estime: his loss alone +0.0 playoff odds; a rival would start him (DIKFORE, World Of Pain)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 6 rivals would start him"
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
      },
      "move": {
       "drop": "Audric Estime",
       "d_week": 0,
       "d_playoff": 0.0,
-      "d_title": 0.0195,
-      "ppg": 2.5,
-      "games": 1
+      "d_title": 0.0,
+      "ppg": 0.0,
+      "games": 0
+     }
+    },
+    {
+     "name": "Kalif Raymond",
+     "replaces": "Jordan Addison",
+     "pos": "WR",
+     "team": "CHI",
+     "tier": "WATCH",
+     "grade": 49,
+     "spokes": {
+      "team": 16.9,
+      "consensus": 0.0,
+      "upside": 5.9,
+      "drop": 14.0,
+      "stakes": 8.0
+     },
+     "total": 45,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Experts",
+     "why": {
+      "team": "CHI offense 27.1 a game (#6), last 3 games 26.0 (#9); team 80% wins; workload 15/15",
+      "consensus": "-33% vs Jordan Addison (top-3 average); 0 of 7 sources have him ahead",
+      "upside": "8 pts rest of season; Weeks 15-17 W15 BUF (#14), W16 GB (#13), W17 DET (#6)",
+      "drop": "drop Audric Estime: his loss alone +0.0 playoff odds; a rival would start him (DIKFORE, World Of Pain)",
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
+     },
+     "move": {
+      "drop": "Audric Estime",
+      "d_week": 0,
+      "d_playoff": 0.0,
+      "d_title": 0.0,
+      "ppg": 0.0,
+      "games": 0
      }
     }
    ]
@@ -165,7 +172,7 @@
      "pos": "WR",
      "team": "ARI",
      "tier": "HOT",
-     "grade": 35,
+     "grade": 45,
      "spokes": {
       "team": 9.5,
       "consensus": 10.3,
@@ -180,6 +187,65 @@
       "team": "ARI offense 18.6 a game (#29), last 3 games 23.3 (#16) - trending up; team 29% wins; workload 15/15",
       "consensus": "+12% vs Konata Mumpfield (top-3 average); 2 of 6 sources have him ahead",
       "upside": "11 pts rest of season; Weeks 15-17 W15 NYJ (#26), W16 NO (#24), W17 LV (#5)",
+      "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
+     },
+     "move": {
+      "drop": "Justice Hill",
+      "d_week": 0,
+      "d_playoff": 0.0,
+      "d_title": 0.0,
+      "ppg": 0.0,
+      "games": 0
+     }
+    },
+    {
+     "name": "Mack Hollins",
+     "replaces": "Konata Mumpfield",
+     "pos": "WR",
+     "team": "NE",
+     "tier": "WATCH",
+     "grade": 40,
+     "spokes": {
+      "team": 11.4,
+      "consensus": 9.0,
+      "upside": 1.3,
+      "drop": 10,
+      "stakes": 10
+     },
+     "total": 42,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Upside",
+     "why": {
+      "team": "NE offense 22.4 a game (#17), last 3 games 19.3 (#23) - trending down; team 57% wins; workload 15/15",
+      "consensus": "+4% vs Konata Mumpfield (top-3 average); 2 of 6 sources have him ahead",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 KC (#32), W16 NYJ (#26), W17 DEN (#30)",
+      "drop": "not in the simulator's pool - scored even",
+      "stakes": "not in the simulator's pool - scored even"
+     },
+     "move": null
+    },
+    {
+     "name": "Ja'Kobi Lane",
+     "replaces": "Konata Mumpfield",
+     "pos": "WR",
+     "team": "BAL",
+     "tier": "WATCH",
+     "grade": 36,
+     "spokes": {
+      "team": 9.2,
+      "consensus": 10.2,
+      "upside": 3.5,
+      "drop": 16.0,
+      "stakes": 8.0
+     },
+     "total": 47,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Upside",
+     "why": {
+      "team": "BAL offense 22.1 a game (#20), last 3 games 22.7 (#17); team 32% wins; workload 9/15",
+      "consensus": "+1% vs Konata Mumpfield (top-3 average); 3 of 6 sources have him ahead",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 PIT (#23), W16 CLE (#25), W17 CIN (#17)",
       "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
      },
@@ -226,71 +292,12 @@
      }
     },
     {
-     "name": "Mack Hollins",
-     "replaces": "Konata Mumpfield",
-     "pos": "WR",
-     "team": "NE",
-     "tier": "WATCH",
-     "grade": 28,
-     "spokes": {
-      "team": 11.4,
-      "consensus": 9.0,
-      "upside": 1.3,
-      "drop": 10,
-      "stakes": 10
-     },
-     "total": 42,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Upside",
-     "why": {
-      "team": "NE offense 22.4 a game (#17), last 3 games 19.3 (#23) - trending down; team 57% wins; workload 15/15",
-      "consensus": "+4% vs Konata Mumpfield (top-3 average); 2 of 6 sources have him ahead",
-      "upside": "10 pts rest of season; Weeks 15-17 W15 KC (#32), W16 NYJ (#26), W17 DEN (#30)",
-      "drop": "not in the simulator's pool - scored even",
-      "stakes": "not in the simulator's pool - scored even"
-     },
-     "move": null
-    },
-    {
-     "name": "Ja'Kobi Lane",
-     "replaces": "Konata Mumpfield",
-     "pos": "WR",
-     "team": "BAL",
-     "tier": "WATCH",
-     "grade": 24,
-     "spokes": {
-      "team": 9.2,
-      "consensus": 10.2,
-      "upside": 3.5,
-      "drop": 16.0,
-      "stakes": 8.0
-     },
-     "total": 47,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Upside",
-     "why": {
-      "team": "BAL offense 22.1 a game (#20), last 3 games 22.7 (#17); team 32% wins; workload 9/15",
-      "consensus": "+1% vs Konata Mumpfield (top-3 average); 3 of 6 sources have him ahead",
-      "upside": "10 pts rest of season; Weeks 15-17 W15 PIT (#23), W16 CLE (#25), W17 CIN (#17)",
-      "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
-     },
-     "move": {
-      "drop": "Justice Hill",
-      "d_week": 0,
-      "d_playoff": 0.0,
-      "d_title": 0.0,
-      "ppg": 0.0,
-      "games": 0
-     }
-    },
-    {
      "name": "Germie Bernard",
      "replaces": "Konata Mumpfield",
      "pos": "WR",
      "team": "PIT",
      "tier": "WATCH",
-     "grade": 39,
+     "grade": 51,
      "spokes": {
       "team": 8.2,
       "consensus": 9.1,
@@ -657,14 +664,14 @@
  },
  "record": {
   "wheel": [
-   194,
-   292
+   195,
+   293
   ],
   "diamonds": [
-   186,
-   276
+   187,
+   277
   ],
-  "logged": 394,
+  "logged": 395,
   "weeks": [
    10,
    11,
@@ -695,14 +702,14 @@
     "lg": "1",
     "name": "Xavier Hutchinson",
     "pos": "WR",
-    "replaces": "Stefon Diggs",
+    "replaces": "Jordan Addison",
     "wheel": "NO MOVE",
     "tier": "WATCH",
-    "total": 43,
-    "at": "Sun Dec 20 2026 2:04 PM PT",
+    "total": 44,
+    "at": "Fri Dec 25 2026 1:55 PM PT",
     "actual": [
      6.4,
-     12.4
+     23.6
     ],
     "wheel_right": true,
     "tier_right": true
