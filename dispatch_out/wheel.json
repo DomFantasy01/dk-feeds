@@ -1,9 +1,9 @@
 {
- "built": "Thu Dec 24 2026 4:48 PM PT",
+ "built": "Thu Dec 24 2026 5:21 PM PT",
  "test": true,
  "note": "TEST ONLY - runs beside the system; never used for pickups, drops, claims or MUST/HOT tags",
- "pickups_built": "Thu Dec 24 2026 4:47 PM PT",
- "champ_built": "Thu Dec 24 2026 04:43 PM PT",
+ "pickups_built": "Thu Dec 24 2026 5:21 PM PT",
+ "champ_built": "Thu Dec 24 2026 05:18 PM PT",
  "leagues": {
   "1": {
    "base": 1.0,
@@ -15,21 +15,21 @@
      "pos": "WR",
      "team": "CLE",
      "tier": "WATCH",
-     "grade": 36,
+     "grade": 32,
      "spokes": {
       "team": 10.4,
       "consensus": 6.6,
-      "upside": 6.4,
+      "upside": 5.3,
       "drop": 10,
       "stakes": 10
      },
-     "total": 43,
+     "total": 42,
      "verdict": "PASS",
-     "vwhy": "43/100",
+     "vwhy": "42/100",
      "why": {
       "team": "CLE offense 19.1 a game (#27), last 3 games 22.3 (#18) - trending up; team 57% wins; workload 15/15",
       "consensus": "+1% vs Stefon Diggs (top-3 average); 1 of 7 sources have him ahead",
-      "upside": "26 pts rest of season; Weeks 15-17 W15 NYG (#20), W16 BAL (#10), W17 IND (#18)",
+      "upside": "13 pts rest of season; Weeks 15-17 W15 NYG (#20), W16 BAL (#10), W17 IND (#18)",
       "drop": "not in the simulator's pool - scored even",
       "stakes": "not in the simulator's pool - scored even"
      },
@@ -41,21 +41,21 @@
      "pos": "WR",
      "team": "NE",
      "tier": "WATCH",
-     "grade": 28,
+     "grade": 25,
      "spokes": {
       "team": 11.4,
       "consensus": 1.2,
-      "upside": 2.1,
+      "upside": 1.3,
       "drop": 10,
       "stakes": 10
      },
-     "total": 35,
+     "total": 34,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Experts, Upside",
      "why": {
       "team": "NE offense 22.4 a game (#17), last 3 games 19.3 (#23) - trending down; team 57% wins; workload 15/15",
       "consensus": "-23% vs Stefon Diggs (top-3 average); 0 of 7 sources have him ahead",
-      "upside": "20 pts rest of season; Weeks 15-17 W15 KC (#32), W16 NYJ (#27), W17 DEN (#30)",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 KC (#32), W16 NYJ (#27), W17 DEN (#30)",
       "drop": "not in the simulator's pool - scored even",
       "stakes": "not in the simulator's pool - scored even"
      },
@@ -67,11 +67,11 @@
      "pos": "WR",
      "team": "BAL",
      "tier": "WATCH",
-     "grade": 24,
+     "grade": 21,
      "spokes": {
       "team": 9.2,
       "consensus": 0.8,
-      "upside": 4.3,
+      "upside": 3.5,
       "drop": 14.0,
       "stakes": 8.0
      },
@@ -81,7 +81,7 @@
      "why": {
       "team": "BAL offense 22.1 a game (#20), last 3 games 22.7 (#17); team 32% wins; workload 9/15",
       "consensus": "-25% vs Stefon Diggs (top-3 average); 0 of 7 sources have him ahead",
-      "upside": "20 pts rest of season; Weeks 15-17 W15 PIT (#24), W16 CLE (#26), W17 CIN (#17)",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 PIT (#24), W16 CLE (#26), W17 CIN (#17)",
       "drop": "drop Audric Estime: his loss alone +0.0 playoff odds; a rival would start him (DIKFORE, World Of Pain)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
      },
@@ -95,26 +95,52 @@
      }
     },
     {
+     "name": "Bills DEF",
+     "replaces": "Buccaneers DEF",
+     "pos": "DEF",
+     "team": "BUF",
+     "tier": "HOT",
+     "grade": 39,
+     "spokes": {
+      "team": 12.4,
+      "consensus": 13.3,
+      "upside": 5.3,
+      "drop": 10,
+      "stakes": 10
+     },
+     "total": 51,
+     "verdict": "PASS",
+     "vwhy": "51/100",
+     "why": {
+      "team": "BUF defense allows 22.1 a game (#13 of 32); team 86% wins; workload 8/15",
+      "consensus": "+57% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
+      "upside": "12 pts rest of season; Weeks 15-17 W15 CHI (#27), W16 DEN (#21), W17 MIA (#1)",
+      "drop": "not in the simulator's pool - scored even",
+      "stakes": "not in the simulator's pool - scored even"
+     },
+     "move": null
+    },
+    {
      "name": "Chiefs DEF",
      "replaces": "Buccaneers DEF",
      "pos": "DEF",
      "team": "KC",
      "tier": "HOT",
-     "grade": 45,
+     "grade": 39,
      "spokes": {
       "team": 15.3,
       "consensus": 15.0,
-      "upside": 7.2,
+      "upside": 5.9,
       "drop": 14.0,
       "stakes": 10.0
      },
-     "total": 62,
+     "total": 60,
      "verdict": "LEAN",
-     "vwhy": "62/100",
+     "vwhy": "60/100",
      "why": {
       "team": "KC defense allows 17.1 a game (#4 of 32); team 64% wins; workload 8/15",
       "consensus": "+75% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
-      "upside": "26 pts rest of season; Weeks 15-17 W15 NE (#15), W16 SF (#32), W17 LAC (#2)",
+      "upside": "13 pts rest of season; Weeks 15-17 W15 NE (#15), W16 SF (#32), W17 LAC (#2)",
       "drop": "drop Audric Estime: his loss alone +0.0 playoff odds; a rival would start him (DIKFORE, World Of Pain)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 6 rivals would start him"
      },
@@ -126,32 +152,6 @@
       "ppg": 2.5,
       "games": 1
      }
-    },
-    {
-     "name": "Jaguars DEF",
-     "replaces": "Buccaneers DEF",
-     "pos": "DEF",
-     "team": "JAX",
-     "tier": "HOT",
-     "grade": 43,
-     "spokes": {
-      "team": 15.9,
-      "consensus": 13.3,
-      "upside": 6.4,
-      "drop": 10,
-      "stakes": 10
-     },
-     "total": 56,
-     "verdict": "LEAN",
-     "vwhy": "56/100",
-     "why": {
-      "team": "JAX defense allows 16.6 a game (#3 of 32); team 71% wins; workload 8/15",
-      "consensus": "+77% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
-      "upside": "27 pts rest of season; Weeks 15-17 W15 HOU (#18), W16 DAL (#30), W17 WAS (#12)",
-      "drop": "not in the simulator's pool - scored even",
-      "stakes": "not in the simulator's pool - scored even"
-     },
-     "move": null
     }
    ]
   },
@@ -165,21 +165,21 @@
      "pos": "RB",
      "team": "PHI",
      "tier": "HOT",
-     "grade": 18,
+     "grade": 14,
      "spokes": {
       "team": 2.6,
       "consensus": 12.1,
-      "upside": 3.7,
+      "upside": 2.7,
       "drop": 16.0,
       "stakes": 8.0
      },
-     "total": 42,
+     "total": 41,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Team, Upside",
      "why": {
       "team": "PHI offense 18.6 a game (#30), last 3 games 18.3 (#25); team 29% wins; workload 0/15",
       "consensus": "+17% vs Justice Hill (top-3 average); 3 of 7 sources have him ahead",
-      "upside": "27 pts rest of season; Weeks 15-17 W15 SEA (#31), W16 HOU (#20), W17 SF (#29)",
+      "upside": "13 pts rest of season; Weeks 15-17 W15 SEA (#31), W16 HOU (#20), W17 SF (#29)",
       "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
      },
@@ -198,21 +198,21 @@
      "pos": "TE",
      "team": "NO",
      "tier": "WATCH",
-     "grade": 39,
+     "grade": 36,
      "spokes": {
       "team": 13.2,
       "consensus": 0.8,
-      "upside": 7.7,
+      "upside": 6.7,
       "drop": 16.0,
       "stakes": 8.0
      },
-     "total": 46,
+     "total": 45,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Experts",
      "why": {
       "team": "NO offense 22.2 a game (#19), last 3 games 29.0 (#7) - trending up; team 29% wins; workload 15/15",
       "consensus": "-25% vs Travis Kelce (top-3 average); 0 of 8 sources have him ahead",
-      "upside": "23 pts rest of season; Weeks 15-17 W15 TB (#7), W16 ARI (#3), W17 ATL (#19)",
+      "upside": "12 pts rest of season; Weeks 15-17 W15 TB (#7), W16 ARI (#3), W17 ATL (#19)",
       "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
      },
@@ -231,21 +231,21 @@
      "pos": "WR",
      "team": "ARI",
      "tier": "WATCH",
-     "grade": 32,
+     "grade": 28,
      "spokes": {
       "team": 9.5,
       "consensus": 1.0,
-      "upside": 5.1,
+      "upside": 4.0,
       "drop": 16.0,
       "stakes": 8.0
      },
-     "total": 40,
+     "total": 38,
      "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Experts",
+     "vwhy": "red flag (under 5): Experts, Upside",
      "why": {
       "team": "ARI offense 18.6 a game (#29), last 3 games 23.3 (#16) - trending up; team 29% wins; workload 15/15",
       "consensus": "-24% vs Ladd McConkey (top-3 average); 0 of 6 sources have him ahead",
-      "upside": "22 pts rest of season; Weeks 15-17 W15 NYJ (#27), W16 NO (#25), W17 LV (#5)",
+      "upside": "11 pts rest of season; Weeks 15-17 W15 NYJ (#27), W16 NO (#25), W17 LV (#5)",
       "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
      },
@@ -264,21 +264,21 @@
      "pos": "WR",
      "team": "NE",
      "tier": "WATCH",
-     "grade": 28,
+     "grade": 25,
      "spokes": {
       "team": 11.4,
       "consensus": 0.0,
-      "upside": 2.1,
+      "upside": 1.3,
       "drop": 10,
       "stakes": 10
      },
-     "total": 34,
+     "total": 33,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Experts, Upside",
      "why": {
       "team": "NE offense 22.4 a game (#17), last 3 games 19.3 (#23) - trending down; team 57% wins; workload 15/15",
       "consensus": "-30% vs Ladd McConkey (top-3 average); 0 of 7 sources have him ahead",
-      "upside": "20 pts rest of season; Weeks 15-17 W15 KC (#32), W16 NYJ (#27), W17 DEN (#30)",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 KC (#32), W16 NYJ (#27), W17 DEN (#30)",
       "drop": "not in the simulator's pool - scored even",
       "stakes": "not in the simulator's pool - scored even"
      },
@@ -290,21 +290,21 @@
      "pos": "WR",
      "team": "BAL",
      "tier": "WATCH",
-     "grade": 24,
+     "grade": 21,
      "spokes": {
       "team": 9.2,
       "consensus": 0.0,
-      "upside": 4.3,
+      "upside": 3.5,
       "drop": 16.0,
       "stakes": 8.0
      },
-     "total": 38,
+     "total": 37,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Experts, Upside",
      "why": {
       "team": "BAL offense 22.1 a game (#20), last 3 games 22.7 (#17); team 32% wins; workload 9/15",
       "consensus": "-32% vs Ladd McConkey (top-3 average); 0 of 7 sources have him ahead",
-      "upside": "20 pts rest of season; Weeks 15-17 W15 PIT (#24), W16 CLE (#26), W17 CIN (#17)",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 PIT (#24), W16 CLE (#26), W17 CIN (#17)",
       "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
      },
@@ -329,21 +329,21 @@
      "pos": "WR",
      "team": "ARI",
      "tier": "WATCH",
-     "grade": 39,
+     "grade": 36,
      "spokes": {
       "team": 9.5,
       "consensus": 7.2,
-      "upside": 5.1,
+      "upside": 4.0,
       "drop": 14.0,
       "stakes": 8.0
      },
-     "total": 44,
-     "verdict": "PASS",
-     "vwhy": "44/100",
+     "total": 43,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Upside",
      "why": {
       "team": "ARI offense 18.6 a game (#29), last 3 games 23.3 (#16) - trending up; team 29% wins; workload 15/15",
       "consensus": "-7% vs Caleb Douglas (top-3 average); 2 of 6 sources have him ahead",
-      "upside": "22 pts rest of season; Weeks 15-17 W15 NYJ (#27), W16 NO (#25), W17 LV (#5)",
+      "upside": "11 pts rest of season; Weeks 15-17 W15 NYJ (#27), W16 NO (#25), W17 LV (#5)",
       "drop": "drop Caleb Douglas: his loss alone +0.0 playoff odds; a rival would start him (Maly\u2019s Better Half, Derek\u2019s Better Half)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 1 rivals would start him"
      },
@@ -357,42 +357,16 @@
      }
     },
     {
-     "name": "Chiefs DEF",
-     "replaces": "Buccaneers DEF",
-     "pos": "DEF",
-     "team": "KC",
-     "tier": "HOT",
-     "grade": 45,
-     "spokes": {
-      "team": 15.3,
-      "consensus": 13.3,
-      "upside": 7.2,
-      "drop": 10,
-      "stakes": 10
-     },
-     "total": 56,
-     "verdict": "LEAN",
-     "vwhy": "56/100",
-     "why": {
-      "team": "KC defense allows 17.1 a game (#4 of 32); team 64% wins; workload 8/15",
-      "consensus": "+75% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
-      "upside": "26 pts rest of season; Weeks 15-17 W15 NE (#15), W16 SF (#32), W17 LAC (#2)",
-      "drop": "not in the simulator's pool - scored even",
-      "stakes": "not in the simulator's pool - scored even"
-     },
-     "move": null
-    },
-    {
      "name": "Cooper Kupp",
      "replaces": "Caleb Douglas",
      "pos": "WR",
      "team": "SEA",
      "tier": "WATCH",
-     "grade": 46,
+     "grade": 43,
      "spokes": {
       "team": 17.2,
       "consensus": 0.3,
-      "upside": 6.7,
+      "upside": 6.1,
       "drop": 14.0,
       "stakes": 8.0
      },
@@ -402,7 +376,40 @@
      "why": {
       "team": "SEA offense 24.2 a game (#9), last 3 games 33.0 (#2) - trending up; team 64% wins; workload 15/15",
       "consensus": "-28% vs Caleb Douglas (top-3 average); 0 of 7 sources have him ahead",
-      "upside": "17 pts rest of season; Weeks 15-17 W15 PHI (#2), W16 LA (#28), W17 CAR (#3)",
+      "upside": "9 pts rest of season; Weeks 15-17 W15 PHI (#2), W16 LA (#28), W17 CAR (#3)",
+      "drop": "drop Caleb Douglas: his loss alone +0.0 playoff odds; a rival would start him (Maly\u2019s Better Half, Derek\u2019s Better Half)",
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
+     },
+     "move": {
+      "drop": "Caleb Douglas",
+      "d_week": 0,
+      "d_playoff": 0.0,
+      "d_title": 0.0002,
+      "ppg": -0.2,
+      "games": 1
+     }
+    },
+    {
+     "name": "Anthony Gould",
+     "replaces": "Caleb Douglas",
+     "pos": "WR",
+     "team": "IND",
+     "tier": "WATCH",
+     "grade": 39,
+     "spokes": {
+      "team": 10.7,
+      "consensus": 0.5,
+      "upside": 5.1,
+      "drop": 14.0,
+      "stakes": 8.0
+     },
+     "total": 38,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Experts",
+     "why": {
+      "team": "IND offense 20.1 a game (#24), last 3 games 23.7 (#13) - trending up; team 29% wins; workload 14/15",
+      "consensus": "-27% vs Caleb Douglas (top-3 average); 0 of 6 sources have him ahead",
+      "upside": "9 pts rest of season; Weeks 15-17 W15 TEN (#1), W16 CIN (#17), W17 CLE (#26)",
       "drop": "drop Caleb Douglas: his loss alone +0.0 playoff odds; a rival would start him (Maly\u2019s Better Half, Derek\u2019s Better Half)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
      },
@@ -421,21 +428,21 @@
      "pos": "WR",
      "team": "IND",
      "tier": "WATCH",
-     "grade": 42,
+     "grade": 39,
      "spokes": {
       "team": 11.1,
       "consensus": 1.4,
-      "upside": 5.6,
+      "upside": 4.8,
       "drop": 14.0,
       "stakes": 8.0
      },
-     "total": 40,
+     "total": 39,
      "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Experts",
+     "vwhy": "red flag (under 5): Experts, Upside",
      "why": {
       "team": "IND offense 20.1 a game (#24), last 3 games 23.7 (#13) - trending up; team 29% wins; workload 15/15",
       "consensus": "-31% vs Caleb Douglas (top-3 average); 1 of 7 sources have him ahead",
-      "upside": "16 pts rest of season; Weeks 15-17 W15 TEN (#1), W16 CIN (#17), W17 CLE (#26)",
+      "upside": "8 pts rest of season; Weeks 15-17 W15 TEN (#1), W16 CIN (#17), W17 CLE (#26)",
       "drop": "drop Caleb Douglas: his loss alone +0.0 playoff odds; a rival would start him (Maly\u2019s Better Half, Derek\u2019s Better Half)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
      },
@@ -449,28 +456,28 @@
      }
     },
     {
-     "name": "Ted Hurst III",
+     "name": "Roman Wilson",
      "replaces": "Caleb Douglas",
      "pos": "WR",
-     "team": "TB",
+     "team": "PIT",
      "tier": "WATCH",
-     "grade": 41,
+     "grade": 39,
      "spokes": {
-      "team": 13.0,
-      "consensus": 7.6,
-      "upside": 4.5,
+      "team": 6.0,
+      "consensus": 0.0,
+      "upside": 7.2,
       "drop": 14.0,
       "stakes": 8.0
      },
-     "total": 47,
+     "total": 35,
      "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Upside",
+     "vwhy": "red flag (under 5): Experts",
      "why": {
-      "team": "TB offense 22.6 a game (#16), last 3 games 24.3 (#12); team 36% wins; workload 15/15",
-      "consensus": "-7% vs Caleb Douglas (top-3 average); 3 of 8 sources have him ahead",
-      "upside": "22 pts rest of season; Weeks 15-17 W15 NO (#25), W16 ATL (#11), W17 LA (#28)",
+      "team": "PIT offense 19.7 a game (#26), last 3 games 11.7 (#32) - trending down; team 61% wins; workload 9/15",
+      "consensus": "-62% vs Caleb Douglas (top-3 average); 0 of 6 sources have him ahead",
+      "upside": "4 pts rest of season; Weeks 15-17 W15 BAL (#10), W16 CAR (#3), W17 TEN (#1)",
       "drop": "drop Caleb Douglas: his loss alone +0.0 playoff odds; a rival would start him (Maly\u2019s Better Half, Derek\u2019s Better Half)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
      },
      "move": {
       "drop": "Caleb Douglas",
@@ -493,21 +500,21 @@
      "pos": "RB",
      "team": "CLE",
      "tier": "HOT",
-     "grade": 29,
+     "grade": 25,
      "spokes": {
       "team": 7.7,
       "consensus": 9.2,
-      "upside": 5.1,
+      "upside": 3.7,
       "drop": 14.0,
       "stakes": 8.0
      },
-     "total": 44,
-     "verdict": "PASS",
-     "vwhy": "44/100",
+     "total": 43,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Upside",
      "why": {
       "team": "CLE offense 19.1 a game (#27), last 3 games 22.3 (#18) - trending up; team 57% wins; workload 7/15",
       "consensus": "+15% vs Sean Tucker (top-3 average); 1 of 6 sources have him ahead",
-      "upside": "29 pts rest of season; Weeks 15-17 W15 NYG (#21), W16 BAL (#26), W17 IND (#16)",
+      "upside": "15 pts rest of season; Weeks 15-17 W15 NYG (#21), W16 BAL (#26), W17 IND (#16)",
       "drop": "drop D'Andre Swift: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Fly Eagles Fly)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
      },
@@ -526,21 +533,21 @@
      "pos": "RB",
      "team": "MIA",
      "tier": "HOT",
-     "grade": 26,
+     "grade": 22,
      "spokes": {
       "team": 0.6,
       "consensus": 10.4,
-      "upside": 8.8,
+      "upside": 7.5,
       "drop": 14.0,
       "stakes": 8.0
      },
-     "total": 42,
+     "total": 40,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Team",
      "why": {
       "team": "MIA offense 14.9 a game (#32), last 3 games 13.3 (#30); team 7% wins; workload 0/15",
       "consensus": "+15% vs Sean Tucker (top-3 average); 2 of 7 sources have him ahead",
-      "upside": "29 pts rest of season; Weeks 15-17 W15 GB (#6), W16 LAC (#5), W17 BUF (#11)",
+      "upside": "15 pts rest of season; Weeks 15-17 W15 GB (#6), W16 LAC (#5), W17 BUF (#11)",
       "drop": "drop D'Andre Swift: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Fly Eagles Fly)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
      },
@@ -559,21 +566,21 @@
      "pos": "TE",
      "team": "DET",
      "tier": "WATCH",
-     "grade": 36,
+     "grade": 32,
      "spokes": {
       "team": 16.8,
       "consensus": 2.0,
-      "upside": 4.8,
+      "upside": 3.7,
       "drop": 14.0,
       "stakes": 12.0
      },
-     "total": 50,
+     "total": 48,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Experts, Upside",
      "why": {
       "team": "DET offense 28.6 a game (#5), last 3 games 26.0 (#10); team 79% wins; workload 15/15",
       "consensus": "-18% vs Travis Kelce (top-3 average); 0 of 7 sources have him ahead",
-      "upside": "25 pts rest of season; Weeks 15-17 W15 MIN (#25), W16 NYG (#14), W17 CHI (#28)",
+      "upside": "13 pts rest of season; Weeks 15-17 W15 MIN (#25), W16 NYG (#14), W17 CHI (#28)",
       "drop": "drop D'Andre Swift: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Fly Eagles Fly)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; keeps him from this week's opponent Dream Killers; 3 rivals would start him"
      },
@@ -592,21 +599,21 @@
      "pos": "TE",
      "team": "NO",
      "tier": "WATCH",
-     "grade": 39,
+     "grade": 36,
      "spokes": {
       "team": 13.2,
       "consensus": 0.8,
-      "upside": 7.7,
+      "upside": 6.7,
       "drop": 14.0,
       "stakes": 12.0
      },
-     "total": 48,
+     "total": 47,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Experts",
      "why": {
       "team": "NO offense 22.2 a game (#19), last 3 games 29.0 (#7) - trending up; team 29% wins; workload 15/15",
       "consensus": "-25% vs Travis Kelce (top-3 average); 0 of 8 sources have him ahead",
-      "upside": "23 pts rest of season; Weeks 15-17 W15 TB (#7), W16 ARI (#3), W17 ATL (#19)",
+      "upside": "12 pts rest of season; Weeks 15-17 W15 TB (#7), W16 ARI (#3), W17 ATL (#19)",
       "drop": "drop D'Andre Swift: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Fly Eagles Fly)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; keeps him from this week's opponent Dream Killers; 3 rivals would start him"
      },
@@ -625,21 +632,21 @@
      "pos": "WR",
      "team": "ARI",
      "tier": "WATCH",
-     "grade": 32,
+     "grade": 28,
      "spokes": {
       "team": 9.5,
       "consensus": 4.3,
-      "upside": 5.1,
+      "upside": 4.0,
       "drop": 14.0,
       "stakes": 8.0
      },
-     "total": 41,
+     "total": 40,
      "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Experts",
+     "vwhy": "red flag (under 5): Experts, Upside",
      "why": {
       "team": "ARI offense 18.6 a game (#29), last 3 games 23.3 (#16) - trending up; team 29% wins; workload 15/15",
       "consensus": "-13% vs Jakobi Meyers (top-3 average); 1 of 7 sources have him ahead",
-      "upside": "22 pts rest of season; Weeks 15-17 W15 NYJ (#27), W16 NO (#25), W17 LV (#5)",
+      "upside": "11 pts rest of season; Weeks 15-17 W15 NYJ (#27), W16 NO (#25), W17 LV (#5)",
       "drop": "drop D'Andre Swift: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Fly Eagles Fly)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 1 rivals would start him"
      },
@@ -657,14 +664,14 @@
  },
  "record": {
   "wheel": [
-   191,
-   290
+   192,
+   292
   ],
   "diamonds": [
-   182,
-   274
+   183,
+   276
   ],
-  "logged": 391,
+  "logged": 394,
   "weeks": [
    10,
    11,
