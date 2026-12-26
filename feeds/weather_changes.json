@@ -1,5 +1,46 @@
 {
- "pulled_utc": "2026-12-26T04:48:45+00:00",
+ "pulled_utc": "2026-12-26T05:05:28+00:00",
  "rule": "passing hit moved 5+ points since the previous pull",
- "changes": []
+ "changes": [
+  {
+   "at": "2026-12-26T05:05:28+00:00",
+   "game_id": "2026_17_DET_CHI",
+   "kickoff_utc": "2027-01-03T21:25+00:00",
+   "pass_before": 0.924,
+   "pass_now": 0.985,
+   "worse": false,
+   "before": {
+    "gust_mph_max": 36.0,
+    "rain_chance_max": 19,
+    "precip_in_total_mm": 1.2,
+    "source": null
+   },
+   "now": {
+    "gust_mph_max": 20,
+    "rain_chance_max": 19,
+    "precip_in_total_mm": 1.5,
+    "source": "Kevin Roth (MySportsWeather, NWS)"
+   }
+  },
+  {
+   "at": "2026-12-26T05:05:28+00:00",
+   "game_id": "2026_17_PHI_SF",
+   "kickoff_utc": "2027-01-03T21:25+00:00",
+   "pass_before": 1.0,
+   "pass_now": 0.936,
+   "worse": true,
+   "before": {
+    "gust_mph_max": 3.8,
+    "rain_chance_max": 47,
+    "precip_in_total_mm": 0.0,
+    "source": null
+   },
+   "now": {
+    "gust_mph_max": 27,
+    "rain_chance_max": 45,
+    "precip_in_total_mm": 3.6,
+    "source": "Kevin Roth (MySportsWeather, NWS)"
+   }
+  }
+ ]
 }
