@@ -1,9 +1,9 @@
 {
- "built": "Sat Dec 26 2026 10:44 PM PT",
+ "built": "Sun Dec 27 2026 3:19 AM PT",
  "test": true,
  "note": "TEST ONLY - runs beside the system; never used for pickups, drops, claims or MUST/HOT tags",
- "pickups_built": "Sat Dec 26 2026 10:43 PM PT",
- "champ_built": "Sat Dec 26 2026 10:39 PM PT",
+ "pickups_built": "Sun Dec 27 2026 3:19 AM PT",
+ "champ_built": "Sun Dec 27 2026 03:10 AM PT",
  "leagues": {
   "1": {
    "base": 1.0,
@@ -15,7 +15,7 @@
      "pos": "WR",
      "team": "CLE",
      "tier": "WATCH",
-     "grade": 49,
+     "grade": 37,
      "spokes": {
       "team": 10.4,
       "consensus": 9.2,
@@ -41,7 +41,7 @@
      "pos": "WR",
      "team": "NE",
      "tier": "WATCH",
-     "grade": 39,
+     "grade": 27,
      "spokes": {
       "team": 11.6,
       "consensus": 2.2,
@@ -60,39 +60,6 @@
       "stakes": "not in the simulator's pool - scored even"
      },
      "move": null
-    },
-    {
-     "name": "Ja'Kobi Lane",
-     "replaces": "Jordan Addison",
-     "pos": "WR",
-     "team": "BAL",
-     "tier": "WATCH",
-     "grade": 35,
-     "spokes": {
-      "team": 9.2,
-      "consensus": 1.8,
-      "upside": 3.5,
-      "drop": 14.0,
-      "stakes": 8.0
-     },
-     "total": 36,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Experts, Upside",
-     "why": {
-      "team": "BAL offense 22.1 a game (#20), last 3 games 22.7 (#17); team 32% wins; workload 9/15",
-      "consensus": "-19% vs Jordan Addison (top-3 average); 0 of 7 sources have him ahead",
-      "upside": "10 pts rest of season; Weeks 15-17 W15 PIT (#23), W16 CLE (#25), W17 CIN (#18)",
-      "drop": "drop Audric Estime: his loss alone +0.0 playoff odds; a rival would start him (DIKFORE, World Of Pain)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
-     },
-     "move": {
-      "drop": "Audric Estime",
-      "d_week": 0,
-      "d_playoff": 0.0,
-      "d_title": 0.0,
-      "ppg": 0.0,
-      "games": 0
-     }
     },
     {
      "name": "AJ Barner",
@@ -121,26 +88,26 @@
      "move": null
     },
     {
-     "name": "Xavier Hutchinson",
+     "name": "Ja'Kobi Lane",
      "replaces": "Jordan Addison",
      "pos": "WR",
-     "team": "HOU",
+     "team": "BAL",
      "tier": "WATCH",
-     "grade": 49,
+     "grade": 23,
      "spokes": {
-      "team": 10.5,
-      "consensus": 4.8,
-      "upside": 6.7,
+      "team": 9.2,
+      "consensus": 1.8,
+      "upside": 3.5,
       "drop": 14.0,
       "stakes": 8.0
      },
-     "total": 44,
+     "total": 36,
      "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Experts",
+     "vwhy": "red flag (under 5): Experts, Upside",
      "why": {
-      "team": "HOU offense 22.7 a game (#14), last 3 games 15.3 (#28) - trending down; team 40% wins; workload 15/15",
-      "consensus": "-9% vs Jordan Addison (top-3 average); 1 of 8 sources have him ahead",
-      "upside": "11 pts rest of season; Weeks 15-17 W15 JAX (#8), W16 PHI (#2), W17 GB (#15)",
+      "team": "BAL offense 22.1 a game (#20), last 3 games 22.7 (#17); team 32% wins; workload 9/15",
+      "consensus": "-19% vs Jordan Addison (top-3 average); 0 of 7 sources have him ahead",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 PIT (#23), W16 CLE (#25), W17 CIN (#18)",
       "drop": "drop Audric Estime: his loss alone +0.0 playoff odds; a rival would start him (DIKFORE, World Of Pain)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
      },
@@ -152,6 +119,32 @@
       "ppg": 0.0,
       "games": 0
      }
+    },
+    {
+     "name": "Bills DEF",
+     "replaces": "Buccaneers DEF",
+     "pos": "DEF",
+     "team": "BUF",
+     "tier": "HOT",
+     "grade": 39,
+     "spokes": {
+      "team": 12.5,
+      "consensus": 13.3,
+      "upside": 5.3,
+      "drop": 10,
+      "stakes": 10
+     },
+     "total": 51,
+     "verdict": "PASS",
+     "vwhy": "51/100",
+     "why": {
+      "team": "BUF defense allows 21.9 a game (#13 of 32); team 87% wins; workload 8/15",
+      "consensus": "+58% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
+      "upside": "12 pts rest of season; Weeks 15-17 W15 CHI (#26), W16 DEN (#21), W17 MIA (#1)",
+      "drop": "not in the simulator's pool - scored even",
+      "stakes": "not in the simulator's pool - scored even"
+     },
+     "move": null
     }
    ]
   },
@@ -165,7 +158,7 @@
      "pos": "WR",
      "team": "ARI",
      "tier": "HOT",
-     "grade": 45,
+     "grade": 35,
      "spokes": {
       "team": 9.5,
       "consensus": 10.3,
@@ -180,65 +173,6 @@
       "team": "ARI offense 18.6 a game (#29), last 3 games 23.3 (#16) - trending up; team 29% wins; workload 15/15",
       "consensus": "+12% vs Konata Mumpfield (top-3 average); 2 of 6 sources have him ahead",
       "upside": "11 pts rest of season; Weeks 15-17 W15 NYJ (#26), W16 NO (#24), W17 LV (#5)",
-      "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
-     },
-     "move": {
-      "drop": "Justice Hill",
-      "d_week": 0,
-      "d_playoff": 0.0,
-      "d_title": 0.0,
-      "ppg": 0.0,
-      "games": 0
-     }
-    },
-    {
-     "name": "Mack Hollins",
-     "replaces": "Konata Mumpfield",
-     "pos": "WR",
-     "team": "NE",
-     "tier": "WATCH",
-     "grade": 41,
-     "spokes": {
-      "team": 11.6,
-      "consensus": 9.0,
-      "upside": 1.3,
-      "drop": 10,
-      "stakes": 10
-     },
-     "total": 42,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Upside",
-     "why": {
-      "team": "NE offense 22.4 a game (#17), last 3 games 19.3 (#22) - trending down; team 57% wins; workload 15/15",
-      "consensus": "+4% vs Konata Mumpfield (top-3 average); 2 of 6 sources have him ahead",
-      "upside": "10 pts rest of season; Weeks 15-17 W15 KC (#32), W16 NYJ (#26), W17 DEN (#29)",
-      "drop": "not in the simulator's pool - scored even",
-      "stakes": "not in the simulator's pool - scored even"
-     },
-     "move": null
-    },
-    {
-     "name": "Ja'Kobi Lane",
-     "replaces": "Konata Mumpfield",
-     "pos": "WR",
-     "team": "BAL",
-     "tier": "WATCH",
-     "grade": 36,
-     "spokes": {
-      "team": 9.2,
-      "consensus": 10.2,
-      "upside": 3.5,
-      "drop": 16.0,
-      "stakes": 8.0
-     },
-     "total": 47,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Upside",
-     "why": {
-      "team": "BAL offense 22.1 a game (#20), last 3 games 22.7 (#17); team 32% wins; workload 9/15",
-      "consensus": "+1% vs Konata Mumpfield (top-3 average); 3 of 6 sources have him ahead",
-      "upside": "10 pts rest of season; Weeks 15-17 W15 PIT (#23), W16 CLE (#25), W17 CIN (#18)",
       "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
      },
@@ -285,28 +219,54 @@
      }
     },
     {
-     "name": "Malachi Fields",
+     "name": "Mack Hollins",
      "replaces": "Konata Mumpfield",
      "pos": "WR",
-     "team": "NYG",
+     "team": "NE",
      "tier": "WATCH",
-     "grade": 44,
+     "grade": 29,
      "spokes": {
-      "team": 8.9,
-      "consensus": 11.9,
-      "upside": 6.1,
-      "drop": 16.0,
-      "stakes": 10.0
+      "team": 11.6,
+      "consensus": 9.0,
+      "upside": 1.3,
+      "drop": 10,
+      "stakes": 10
      },
-     "total": 53,
-     "verdict": "PASS",
-     "vwhy": "53/100",
+     "total": 42,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Upside",
      "why": {
-      "team": "NYG offense 22.4 a game (#18), last 3 games 18.0 (#25) - trending down; team 61% wins; workload 9/15",
-      "consensus": "+7% vs Konata Mumpfield (top-3 average); 4 of 7 sources have him ahead",
-      "upside": "10 pts rest of season; Weeks 15-17 W15 CLE (#25), W16 DET (#6), W17 DAL (#4)",
+      "team": "NE offense 22.4 a game (#17), last 3 games 19.3 (#22) - trending down; team 57% wins; workload 15/15",
+      "consensus": "+4% vs Konata Mumpfield (top-3 average); 2 of 6 sources have him ahead",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 KC (#32), W16 NYJ (#26), W17 DEN (#29)",
+      "drop": "not in the simulator's pool - scored even",
+      "stakes": "not in the simulator's pool - scored even"
+     },
+     "move": null
+    },
+    {
+     "name": "Ja'Kobi Lane",
+     "replaces": "Konata Mumpfield",
+     "pos": "WR",
+     "team": "BAL",
+     "tier": "WATCH",
+     "grade": 24,
+     "spokes": {
+      "team": 9.2,
+      "consensus": 10.2,
+      "upside": 3.5,
+      "drop": 16.0,
+      "stakes": 8.0
+     },
+     "total": 47,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Upside",
+     "why": {
+      "team": "BAL offense 22.1 a game (#20), last 3 games 22.7 (#17); team 32% wins; workload 9/15",
+      "consensus": "+1% vs Konata Mumpfield (top-3 average); 3 of 6 sources have him ahead",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 PIT (#23), W16 CLE (#25), W17 CIN (#18)",
       "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 3 rivals would start him"
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
      },
      "move": {
       "drop": "Justice Hill",
@@ -315,6 +275,39 @@
       "d_title": 0.0,
       "ppg": 0.0,
       "games": 0
+     }
+    },
+    {
+     "name": "Bills DEF",
+     "replaces": "Buccaneers DEF",
+     "pos": "DEF",
+     "team": "BUF",
+     "tier": "HOT",
+     "grade": 37,
+     "spokes": {
+      "team": 12.5,
+      "consensus": 15.0,
+      "upside": 5.1,
+      "drop": 16.0,
+      "stakes": 10.0
+     },
+     "total": 59,
+     "verdict": "LEAN",
+     "vwhy": "59/100",
+     "why": {
+      "team": "BUF defense allows 21.9 a game (#13 of 32); team 87% wins; workload 8/15",
+      "consensus": "+45% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
+      "upside": "9 pts rest of season; Weeks 15-17 W15 CHI (#26), W16 DEN (#21), W17 MIA (#1)",
+      "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 6 rivals would start him"
+     },
+     "move": {
+      "drop": "Justice Hill",
+      "d_week": 0,
+      "d_playoff": 0.0,
+      "d_title": 0.0,
+      "ppg": 0.6,
+      "games": 1
      }
     }
    ]
@@ -329,7 +322,7 @@
      "pos": "WR",
      "team": "ARI",
      "tier": "WATCH",
-     "grade": 36,
+     "grade": 26,
      "spokes": {
       "team": 9.5,
       "consensus": 7.2,
@@ -383,26 +376,52 @@
      "move": null
     },
     {
-     "name": "Chris Bell",
-     "replaces": "Caleb Douglas",
-     "pos": "WR",
-     "team": "MIA",
+     "name": "Colby Parkinson",
+     "replaces": "T.J. Hockenson",
+     "pos": "TE",
+     "team": "LA",
      "tier": "WATCH",
-     "grade": 39,
+     "grade": 33,
      "spokes": {
-      "team": 5.6,
-      "consensus": 1.6,
-      "upside": 5.6,
-      "drop": 14.0,
-      "stakes": 8.0
+      "team": 11.4,
+      "consensus": 0.0,
+      "upside": 5.1,
+      "drop": 10,
+      "stakes": 10
      },
-     "total": 35,
+     "total": 36,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Experts",
      "why": {
-      "team": "MIA offense 14.9 a game (#32), last 3 games 13.3 (#30); team 7% wins; workload 15/15",
-      "consensus": "-28% vs Caleb Douglas (top-3 average); 1 of 8 sources have him ahead",
-      "upside": "9 pts rest of season; Weeks 15-17 W15 GB (#15), W16 LAC (#16), W17 BUF (#9)",
+      "team": "LA offense 22.6 a game (#15), last 3 games 18.3 (#24) - trending down; team 53% wins; workload 15/15",
+      "consensus": "-40% vs T.J. Hockenson (top-3 average); 0 of 8 sources have him ahead",
+      "upside": "9 pts rest of season; Weeks 15-17 W15 DAL (#17), W16 SEA (#23), W17 TB (#8)",
+      "drop": "not in the simulator's pool - scored even",
+      "stakes": "not in the simulator's pool - scored even"
+     },
+     "move": null
+    },
+    {
+     "name": "David Njoku",
+     "replaces": "T.J. Hockenson",
+     "pos": "TE",
+     "team": "LAC",
+     "tier": "WATCH",
+     "grade": 33,
+     "spokes": {
+      "team": 9.5,
+      "consensus": 0.0,
+      "upside": 5.9,
+      "drop": 14.0,
+      "stakes": 8.0
+     },
+     "total": 37,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Experts",
+     "why": {
+      "team": "LAC offense 18.0 a game (#31), last 3 games 24.7 (#12) - trending up; team 14% wins; workload 15/15",
+      "consensus": "-57% vs T.J. Hockenson (top-3 average); 0 of 8 sources have him ahead",
+      "upside": "6 pts rest of season; Weeks 15-17 W15 SF (#11), W16 MIA (#16), W17 KC (#5)",
       "drop": "drop Fernando Mendoza: his loss alone +0.0 playoff odds; a rival would start him (Dawg Pound Eric, Beachmom's Bench)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 1 rivals would start him"
      },
@@ -416,61 +435,28 @@
      }
     },
     {
-     "name": "Kalif Raymond",
-     "replaces": "Caleb Douglas",
-     "pos": "WR",
-     "team": "CHI",
+     "name": "Eli Raridon",
+     "replaces": "T.J. Hockenson",
+     "pos": "TE",
+     "team": "NE",
      "tier": "WATCH",
-     "grade": 38,
+     "grade": 32,
      "spokes": {
-      "team": 14.7,
-      "consensus": 2.9,
-      "upside": 6.4,
-      "drop": 14.0,
-      "stakes": 8.0
-     },
-     "total": 46,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Experts",
-     "why": {
-      "team": "CHI offense 27.1 a game (#7), last 3 games 26.0 (#9); team 80% wins; workload 9/15",
-      "consensus": "-31% vs Caleb Douglas (top-3 average); 2 of 7 sources have him ahead",
-      "upside": "8 pts rest of season; Weeks 15-17 W15 BUF (#9), W16 GB (#15), W17 DET (#6)",
-      "drop": "drop Fernando Mendoza: his loss alone +0.0 playoff odds; a rival would start him (Dawg Pound Eric, Beachmom's Bench)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
-     },
-     "move": {
-      "drop": "Fernando Mendoza",
-      "d_week": 0,
-      "d_playoff": 0.0,
-      "d_title": 0.0,
-      "ppg": 0.0,
-      "games": 0
-     }
-    },
-    {
-     "name": "Troy Franklin",
-     "replaces": "Caleb Douglas",
-     "pos": "WR",
-     "team": "DEN",
-     "tier": "WATCH",
-     "grade": 38,
-     "spokes": {
-      "team": 13.5,
+      "team": 9.9,
       "consensus": 0.0,
-      "upside": 6.7,
+      "upside": 6.9,
       "drop": 14.0,
       "stakes": 8.0
      },
-     "total": 42,
+     "total": 39,
      "verdict": "NO MOVE",
      "vwhy": "red flag (under 5): Experts",
      "why": {
-      "team": "DEN offense 23.8 a game (#12), last 3 games 25.0 (#11); team 73% wins; workload 10/15",
-      "consensus": "-71% vs Caleb Douglas (top-3 average); 0 of 5 sources have him ahead",
-      "upside": "3 pts rest of season; Weeks 15-17 W15 LV (#5), W16 BUF (#9), W17 NE (#10)",
+      "team": "NE offense 22.4 a game (#17), last 3 games 19.3 (#22) - trending down; team 57% wins; workload 10/15",
+      "consensus": "-44% vs T.J. Hockenson (top-3 average); 0 of 8 sources have him ahead",
+      "upside": "8 pts rest of season; Weeks 15-17 W15 KC (#5), W16 NYJ (#12), W17 DEN (#4)",
       "drop": "drop Fernando Mendoza: his loss alone +0.0 playoff odds; a rival would start him (Dawg Pound Eric, Beachmom's Bench)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0"
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 1 rivals would start him"
      },
      "move": {
       "drop": "Fernando Mendoza",
@@ -510,39 +496,6 @@
       "upside": "15 pts rest of season; Weeks 15-17 W15 NYG (#20), W16 BAL (#26), W17 IND (#11)",
       "drop": "drop Bijan Robinson: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Alan's Team)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 1 rivals would start him"
-     },
-     "move": {
-      "drop": "Bijan Robinson",
-      "d_week": 0,
-      "d_playoff": 0.0,
-      "d_title": 0.0,
-      "ppg": -8.7,
-      "games": 1
-     }
-    },
-    {
-     "name": "Sam LaPorta",
-     "replaces": "Travis Kelce",
-     "pos": "TE",
-     "team": "DET",
-     "tier": "WATCH",
-     "grade": 32,
-     "spokes": {
-      "team": 16.8,
-      "consensus": 2.0,
-      "upside": 3.7,
-      "drop": 14.0,
-      "stakes": 12.0
-     },
-     "total": 48,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Experts, Upside",
-     "why": {
-      "team": "DET offense 28.6 a game (#5), last 3 games 26.0 (#10); team 79% wins; workload 15/15",
-      "consensus": "-18% vs Travis Kelce (top-3 average); 0 of 7 sources have him ahead",
-      "upside": "13 pts rest of season; Weeks 15-17 W15 MIN (#26), W16 NYG (#14), W17 CHI (#28)",
-      "drop": "drop Bijan Robinson: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Alan's Team)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; keeps him from this week's opponent Dream Killers; 4 rivals would start him"
      },
      "move": {
       "drop": "Bijan Robinson",
@@ -651,6 +604,39 @@
       "ppg": -8.7,
       "games": 1
      }
+    },
+    {
+     "name": "Jordyn Tyson",
+     "replaces": "Jakobi Meyers",
+     "pos": "WR",
+     "team": "NO",
+     "tier": "WATCH",
+     "grade": 24,
+     "spokes": {
+      "team": 11.9,
+      "consensus": 2.2,
+      "upside": 4.5,
+      "drop": 14.0,
+      "stakes": 8.0
+     },
+     "total": 41,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Experts, Upside",
+     "why": {
+      "team": "NO offense 22.2 a game (#19), last 3 games 29.0 (#5) - trending up; team 29% wins; workload 10/15",
+      "consensus": "-17% vs Jakobi Meyers (top-3 average); 0 of 7 sources have him ahead",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 TB (#21), W16 ARI (#17), W17 ATL (#13)",
+      "drop": "drop Bijan Robinson: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Alan's Team)",
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 1 rivals would start him"
+     },
+     "move": {
+      "drop": "Bijan Robinson",
+      "d_week": 0,
+      "d_playoff": 0.0,
+      "d_title": 0.0,
+      "ppg": -8.7,
+      "games": 1
+     }
     }
    ]
   }
@@ -658,13 +644,13 @@
  "record": {
   "wheel": [
    198,
-   299
+   301
   ],
   "diamonds": [
    190,
-   283
+   285
   ],
-  "logged": 401,
+  "logged": 404,
   "weeks": [
    10,
    11,
