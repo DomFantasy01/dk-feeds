@@ -1,9 +1,9 @@
 {
- "built": "Sun Dec 27 2026 7:01 PM PT",
+ "built": "Sun Dec 27 2026 7:45 PM PT",
  "test": true,
  "note": "TEST ONLY - runs beside the system; never used for pickups, drops, claims or MUST/HOT tags",
- "pickups_built": "Sun Dec 27 2026 7:01 PM PT",
- "champ_built": "Sun Dec 27 2026 06:59 PM PT",
+ "pickups_built": "Sun Dec 27 2026 7:44 PM PT",
+ "champ_built": "Sun Dec 27 2026 07:42 PM PT",
  "leagues": {
   "1": {
    "base": 1.0,
@@ -88,25 +88,51 @@
      "move": null
     },
     {
+     "name": "Bills DEF",
+     "replaces": "Buccaneers DEF",
+     "pos": "DEF",
+     "team": "BUF",
+     "tier": "HOT",
+     "grade": 38,
+     "spokes": {
+      "team": 12.5,
+      "consensus": 13.3,
+      "upside": 5.1,
+      "drop": 10,
+      "stakes": 10
+     },
+     "total": 51,
+     "verdict": "PASS",
+     "vwhy": "51/100",
+     "why": {
+      "team": "BUF defense allows 21.9 a game (#13 of 32); team 87% wins; workload 8/15",
+      "consensus": "+35% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
+      "upside": "12 pts rest of season; Weeks 15-17 W15 CHI (#26), W16 DEN (#22), W17 MIA (#1)",
+      "drop": "not in the simulator's pool - scored even",
+      "stakes": "not in the simulator's pool - scored even"
+     },
+     "move": null
+    },
+    {
      "name": "Chiefs DEF",
      "replaces": "Buccaneers DEF",
      "pos": "DEF",
      "team": "KC",
      "tier": "HOT",
-     "grade": 40,
+     "grade": 38,
      "spokes": {
       "team": 15.7,
       "consensus": 15.0,
-      "upside": 5.9,
+      "upside": 5.3,
       "drop": 14.0,
       "stakes": 10.0
      },
-     "total": 61,
+     "total": 60,
      "verdict": "LEAN",
-     "vwhy": "61/100",
+     "vwhy": "60/100",
      "why": {
       "team": "KC defense allows 16.5 a game (#3 of 32); team 67% wins; workload 8/15",
-      "consensus": "+75% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
+      "consensus": "+46% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
       "upside": "13 pts rest of season; Weeks 15-17 W15 NE (#11), W16 SF (#30), W17 LAC (#3)",
       "drop": "drop Audric Estime: his loss alone +0.0 playoff odds; a rival would start him (DIKFORE, World Of Pain)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 6 rivals would start him"
@@ -119,32 +145,6 @@
       "ppg": 2.5,
       "games": 1
      }
-    },
-    {
-     "name": "Bills DEF",
-     "replaces": "Buccaneers DEF",
-     "pos": "DEF",
-     "team": "BUF",
-     "tier": "HOT",
-     "grade": 39,
-     "spokes": {
-      "team": 12.5,
-      "consensus": 13.3,
-      "upside": 5.3,
-      "drop": 10,
-      "stakes": 10
-     },
-     "total": 51,
-     "verdict": "PASS",
-     "vwhy": "51/100",
-     "why": {
-      "team": "BUF defense allows 21.9 a game (#13 of 32); team 87% wins; workload 8/15",
-      "consensus": "+58% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
-      "upside": "12 pts rest of season; Weeks 15-17 W15 CHI (#26), W16 DEN (#22), W17 MIA (#1)",
-      "drop": "not in the simulator's pool - scored even",
-      "stakes": "not in the simulator's pool - scored even"
-     },
-     "move": null
     }
    ]
   },
@@ -179,39 +179,6 @@
      "move": null
     },
     {
-     "name": "Chiefs DEF",
-     "replaces": "Buccaneers DEF",
-     "pos": "DEF",
-     "team": "KC",
-     "tier": "HOT",
-     "grade": 38,
-     "spokes": {
-      "team": 15.7,
-      "consensus": 15.0,
-      "upside": 5.3,
-      "drop": 16.0,
-      "stakes": 10.0
-     },
-     "total": 62,
-     "verdict": "LEAN",
-     "vwhy": "62/100",
-     "why": {
-      "team": "KC defense allows 16.5 a game (#3 of 32); team 67% wins; workload 8/15",
-      "consensus": "+63% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
-      "upside": "10 pts rest of season; Weeks 15-17 W15 NE (#11), W16 SF (#30), W17 LAC (#3)",
-      "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 6 rivals would start him"
-     },
-     "move": {
-      "drop": "Justice Hill",
-      "d_week": 0,
-      "d_playoff": 0.0,
-      "d_title": 0.0,
-      "ppg": 1.8,
-      "games": 1
-     }
-    },
-    {
      "name": "Bills DEF",
      "replaces": "Buccaneers DEF",
      "pos": "DEF",
@@ -221,16 +188,16 @@
      "spokes": {
       "team": 12.5,
       "consensus": 15.0,
-      "upside": 5.1,
+      "upside": 4.8,
       "drop": 16.0,
       "stakes": 10.0
      },
-     "total": 59,
-     "verdict": "LEAN",
-     "vwhy": "59/100",
+     "total": 58,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Upside",
      "why": {
       "team": "BUF defense allows 21.9 a game (#13 of 32); team 87% wins; workload 8/15",
-      "consensus": "+45% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
+      "consensus": "+32% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
       "upside": "9 pts rest of season; Weeks 15-17 W15 CHI (#26), W16 DEN (#22), W17 MIA (#1)",
       "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 6 rivals would start him"
@@ -245,26 +212,26 @@
      }
     },
     {
-     "name": "Browns DEF",
+     "name": "Chiefs DEF",
      "replaces": "Buccaneers DEF",
      "pos": "DEF",
-     "team": "CLE",
+     "team": "KC",
      "tier": "HOT",
-     "grade": 36,
+     "grade": 37,
      "spokes": {
-      "team": 13.4,
+      "team": 15.7,
       "consensus": 15.0,
-      "upside": 5.3,
+      "upside": 5.1,
       "drop": 16.0,
       "stakes": 10.0
      },
-     "total": 60,
+     "total": 62,
      "verdict": "LEAN",
-     "vwhy": "60/100",
+     "vwhy": "62/100",
      "why": {
-      "team": "CLE defense allows 20.2 a game (#8 of 32); team 53% wins; workload 8/15",
-      "consensus": "+30% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
-      "upside": "8 pts rest of season; Weeks 15-17 W15 NYG (#15), W16 BAL (#13), W17 IND (#10)",
+      "team": "KC defense allows 16.5 a game (#3 of 32); team 67% wins; workload 8/15",
+      "consensus": "+41% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 NE (#11), W16 SF (#30), W17 LAC (#3)",
       "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
       "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 6 rivals would start him"
      },
@@ -273,8 +240,8 @@
       "d_week": 0,
       "d_playoff": 0.0,
       "d_title": 0.0,
-      "ppg": 0.2,
-      "games": 2
+      "ppg": 1.8,
+      "games": 1
      }
     },
     {
@@ -309,6 +276,39 @@
       "ppg": 0.0,
       "games": 0
      }
+    },
+    {
+     "name": "Malachi Fields",
+     "replaces": "Konata Mumpfield",
+     "pos": "WR",
+     "team": "NYG",
+     "tier": "WATCH",
+     "grade": 33,
+     "spokes": {
+      "team": 9.1,
+      "consensus": 11.9,
+      "upside": 6.1,
+      "drop": 16.0,
+      "stakes": 10.0
+     },
+     "total": 53,
+     "verdict": "PASS",
+     "vwhy": "53/100",
+     "why": {
+      "team": "NYG offense 22.4 a game (#18), last 3 games 18.0 (#24) - trending down; team 61% wins; workload 9/15",
+      "consensus": "+7% vs Konata Mumpfield (top-3 average); 4 of 7 sources have him ahead",
+      "upside": "10 pts rest of season; Weeks 15-17 W15 CLE (#24), W16 DET (#6), W17 DAL (#3)",
+      "drop": "drop Justice Hill: his loss alone +0.0 playoff odds; a rival would start him (RFFR, Hector Football)",
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 3 rivals would start him"
+     },
+     "move": {
+      "drop": "Justice Hill",
+      "d_week": 0,
+      "d_playoff": 0.0,
+      "d_title": 0.0,
+      "ppg": 0.0,
+      "games": 0
+     }
     }
    ]
   },
@@ -322,20 +322,20 @@
      "pos": "DEF",
      "team": "KC",
      "tier": "HOT",
-     "grade": 40,
+     "grade": 38,
      "spokes": {
       "team": 15.7,
       "consensus": 13.3,
-      "upside": 5.9,
+      "upside": 5.3,
       "drop": 10,
       "stakes": 10
      },
-     "total": 55,
-     "verdict": "LEAN",
-     "vwhy": "55/100",
+     "total": 54,
+     "verdict": "PASS",
+     "vwhy": "54/100",
      "why": {
       "team": "KC defense allows 16.5 a game (#3 of 32); team 67% wins; workload 8/15",
-      "consensus": "+75% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
+      "consensus": "+46% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
       "upside": "13 pts rest of season; Weeks 15-17 W15 NE (#11), W16 SF (#30), W17 LAC (#3)",
       "drop": "not in the simulator's pool - scored even",
       "stakes": "not in the simulator's pool - scored even"
@@ -343,30 +343,37 @@
      "move": null
     },
     {
-     "name": "Steelers DEF",
+     "name": "Saints DEF",
      "replaces": "Buccaneers DEF",
      "pos": "DEF",
-     "team": "PIT",
+     "team": "NO",
      "tier": "HOT",
-     "grade": 35,
+     "grade": 33,
      "spokes": {
-      "team": 14.7,
-      "consensus": 15.0,
-      "upside": 4.5,
-      "drop": 10,
-      "stakes": 10
+      "team": 5.0,
+      "consensus": 17.8,
+      "upside": 6.4,
+      "drop": 14.0,
+      "stakes": 8.0
      },
-     "total": 54,
-     "verdict": "NO MOVE",
-     "vwhy": "red flag (under 5): Upside",
+     "total": 51,
+     "verdict": "PASS",
+     "vwhy": "51/100",
      "why": {
-      "team": "PIT defense allows 18.1 a game (#5 of 32); team 57% wins; workload 8/15",
-      "consensus": "+33% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
-      "upside": "10 pts rest of season; Weeks 15-17 W15 BAL (#13), W16 CAR (#28), W17 TEN (#9)",
-      "drop": "not in the simulator's pool - scored even",
-      "stakes": "not in the simulator's pool - scored even"
+      "team": "NO defense allows 26.5 a game (#28 of 32); team 33% wins; workload 8/15",
+      "consensus": "+17% vs Buccaneers DEF (top-3 average); 4 of 4 sources have him ahead",
+      "upside": "11 pts rest of season; Weeks 15-17 W15 TB (#18), W16 ARI (#5), W17 ATL (#2)",
+      "drop": "drop Fernando Mendoza: his loss alone +0.0 playoff odds; a rival would start him (Dawg Pound Eric, Beachmom's Bench)",
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 2 rivals would start him"
      },
-     "move": null
+     "move": {
+      "drop": "Fernando Mendoza",
+      "d_week": 0,
+      "d_playoff": 0.0,
+      "d_title": 0.0,
+      "ppg": 0.0,
+      "games": 0
+     }
     },
     {
      "name": "Ian Thomas",
@@ -542,52 +549,19 @@
      "spokes": {
       "team": 12.5,
       "consensus": 15.0,
-      "upside": 5.1,
-      "drop": 14.0,
-      "stakes": 10.0
-     },
-     "total": 57,
-     "verdict": "LEAN",
-     "vwhy": "57/100",
-     "why": {
-      "team": "BUF defense allows 21.9 a game (#13 of 32); team 87% wins; workload 8/15",
-      "consensus": "+45% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
-      "upside": "9 pts rest of season; Weeks 15-17 W15 CHI (#26), W16 DEN (#22), W17 MIA (#1)",
-      "drop": "drop Bijan Robinson: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Alan's Team)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 5 rivals would start him"
-     },
-     "move": {
-      "drop": "Bijan Robinson",
-      "d_week": 0,
-      "d_playoff": 0.0,
-      "d_title": 0.0,
-      "ppg": -8.8,
-      "games": 1
-     }
-    },
-    {
-     "name": "Browns DEF",
-     "replaces": "Buccaneers DEF",
-     "pos": "DEF",
-     "team": "CLE",
-     "tier": "HOT",
-     "grade": 36,
-     "spokes": {
-      "team": 13.4,
-      "consensus": 13.3,
-      "upside": 5.3,
+      "upside": 4.8,
       "drop": 14.0,
       "stakes": 10.0
      },
      "total": 56,
-     "verdict": "LEAN",
-     "vwhy": "56/100",
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Upside",
      "why": {
-      "team": "CLE defense allows 20.2 a game (#8 of 32); team 53% wins; workload 8/15",
-      "consensus": "+30% vs Buccaneers DEF (top-3 average); 1 of 3 sources have him ahead",
-      "upside": "8 pts rest of season; Weeks 15-17 W15 NYG (#15), W16 BAL (#13), W17 IND (#10)",
+      "team": "BUF defense allows 21.9 a game (#13 of 32); team 87% wins; workload 8/15",
+      "consensus": "+32% vs Buccaneers DEF (top-3 average); 2 of 4 sources have him ahead",
+      "upside": "9 pts rest of season; Weeks 15-17 W15 CHI (#26), W16 DEN (#22), W17 MIA (#1)",
       "drop": "drop Bijan Robinson: his loss alone +0.0 playoff odds; a rival would start him (Brad's Ballers, Alan's Team)",
-      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 6 rivals would start him"
+      "stakes": "chance to win this week +0.0; playoff odds for the season +0.0; 5 rivals would start him"
      },
      "move": {
       "drop": "Bijan Robinson",
@@ -630,6 +604,32 @@
       "ppg": -8.8,
       "games": 1
      }
+    },
+    {
+     "name": "Ian Thomas",
+     "replaces": "Travis Kelce",
+     "pos": "TE",
+     "team": "LV",
+     "tier": "WATCH",
+     "grade": 35,
+     "spokes": {
+      "team": 12.6,
+      "consensus": 0.0,
+      "upside": 6.4,
+      "drop": 10,
+      "stakes": 10
+     },
+     "total": 39,
+     "verdict": "NO MOVE",
+     "vwhy": "red flag (under 5): Experts",
+     "why": {
+      "team": "LV offense 23.7 a game (#13), last 3 games 21.3 (#18); team 40% wins; workload 15/15",
+      "consensus": "-91% vs Travis Kelce (top-3 average); 0 of 4 sources have him ahead",
+      "upside": "1 pts rest of season; Weeks 15-17 W15 DEN (#4), W16 TEN (#12), W17 ARI (#3)",
+      "drop": "not in the simulator's pool - scored even",
+      "stakes": "not in the simulator's pool - scored even"
+     },
+     "move": null
     }
    ]
   }
@@ -643,7 +643,7 @@
    192,
    287
   ],
-  "logged": 413,
+  "logged": 415,
   "weeks": [
    10,
    11,
