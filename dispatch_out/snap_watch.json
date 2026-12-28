@@ -1,10 +1,54 @@
 {
- "built": "Mon Dec 28 2026 4:03 AM PT",
+ "built": "Mon Dec 28 2026 9:05 AM PT",
  "through_week": 16,
  "source": "nflverse snap counts + weekly target share (free); route share is not in a free feed - target share stands in",
  "rule": "riser: free/waiver man, snaps +15 pts (last 2 games vs 2 before, 50%+ and 20+ snaps last game) or target share +7 pts (15%+, 4+ targets); faller: your man, snaps -15 pts and under 65%",
  "flags": {
   "DK I": [
+   {
+    "kind": "riser",
+    "opening": "Carnell Tate",
+    "name": "Calvin Ridley",
+    "pos": "WR",
+    "tm": "TEN",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 87% of snaps last game (W16) while Carnell Tate fell to 0% from his usual 71%",
+     "snap share up 50 points (W13 34% \u00b7 W14 21% \u00b7 W15 69% \u00b7 W16 87%)",
+     "target share up 15 points (W13 0% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 26%)"
+    ],
+    "took": "Carnell Tate (0% of snaps last game, usually 71%)",
+    "snaps": "W13 34% \u00b7 W14 21% \u00b7 W15 69% \u00b7 W16 87%",
+    "tshare": "W13 0% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 26%",
+    "last": 87,
+    "d_s": 50,
+    "d_t": 15,
+    "ratcliffe_wk": 4.7,
+    "ratcliffe_ros": 4.1,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
+    "opening": "Mike Evans",
+    "name": "Demarcus Robinson",
+    "pos": "WR",
+    "tm": "SF",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 73% of snaps last game (W16) while Mike Evans fell to 0% from his usual 61%",
+     "snap share up 28 points (W13 28% \u00b7 W14 29% \u00b7 W15 39% \u00b7 W16 73%)",
+     "target share up 14 points (W13 0% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 29%)"
+    ],
+    "took": "Mike Evans (0% of snaps last game, usually 61%)",
+    "snaps": "W13 28% \u00b7 W14 29% \u00b7 W15 39% \u00b7 W16 73%",
+    "tshare": "W13 0% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 29%",
+    "last": 73,
+    "d_s": 28,
+    "d_t": 14,
+    "ratcliffe_wk": 4.0,
+    "ratcliffe_ros": 3.9,
+    "clay_po": null
+   },
    {
     "kind": "riser",
     "opening": "Tucker Kraft",
@@ -25,28 +69,6 @@
     "d_t": 10,
     "ratcliffe_wk": 5.0,
     "ratcliffe_ros": 0.4,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": "Tylan Wallace",
-    "name": "Denzel Boston",
-    "pos": "WR",
-    "tm": "CLE",
-    "avail": "free agent",
-    "why": [
-     "injury opening: 85% of snaps last game (W15) while Tylan Wallace fell to 7% from his usual 63%",
-     "snap share up 31 points (W12 0% \u00b7 W13 46% \u00b7 W14 23% \u00b7 W15 85%)",
-     "target share up 13 points (W12 0% \u00b7 W13 5% \u00b7 W14 6% \u00b7 W15 24%)"
-    ],
-    "took": "Tylan Wallace (7% of snaps last game, usually 63%)",
-    "snaps": "W12 0% \u00b7 W13 46% \u00b7 W14 23% \u00b7 W15 85%",
-    "tshare": "W12 0% \u00b7 W13 5% \u00b7 W14 6% \u00b7 W15 24%",
-    "last": 85,
-    "d_s": 31,
-    "d_t": 13,
-    "ratcliffe_wk": 10.3,
-    "ratcliffe_ros": 15.0,
     "clay_po": null
    },
    {
@@ -73,93 +95,59 @@
    {
     "kind": "riser",
     "opening": null,
-    "name": "Keon Coleman",
-    "pos": "WR",
-    "tm": "BUF",
-    "avail": "free agent",
-    "why": [
-     "snap share up 39 points (W13 0% \u00b7 W14 78% \u00b7 W15 87% \u00b7 W16 69%)",
-     "target share up 10 points (W13 0% \u00b7 W14 12% \u00b7 W15 22% \u00b7 W16 11%)"
-    ],
-    "took": "Tyrell Shavers (snaps down 18 points, 28% last game)",
-    "snaps": "W13 0% \u00b7 W14 78% \u00b7 W15 87% \u00b7 W16 69%",
-    "tshare": "W13 0% \u00b7 W14 12% \u00b7 W15 22% \u00b7 W16 11%",
-    "last": 69,
-    "d_s": 39,
-    "d_t": 10,
-    "ratcliffe_wk": 6.7,
-    "ratcliffe_ros": 8.2,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "Dallas Goedert",
-    "pos": "TE",
-    "tm": "PHI",
-    "avail": "waivers",
-    "why": [
-     "snap share up 42 points (W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 85%)"
-    ],
-    "took": "Grant Calcaterra (snaps down 24 points, 0% last game)",
-    "snaps": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 85%",
-    "tshare": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 12%",
-    "last": 85,
-    "d_s": 42,
-    "d_t": 6,
-    "ratcliffe_wk": 5.1,
-    "ratcliffe_ros": 6.8,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "AJ Dillon",
-    "pos": "RB",
-    "tm": "PHI",
-    "avail": "waivers",
-    "why": [
-     "snap share up 24 points (W13 15% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 63%)"
-    ],
-    "took": "Saquon Barkley (snaps down 32 points, 0% last game)",
-    "snaps": "W13 15% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 63%",
-    "tshare": "W13 8% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 17%",
-    "last": 63,
-    "d_s": 24,
-    "d_t": 4,
-    "ratcliffe_wk": null,
-    "ratcliffe_ros": 1.0,
-    "clay_po": null
-   },
-   {
-    "kind": "faller",
-    "name": "Jaylen Warren",
-    "pos": "RB",
-    "tm": "PIT",
-    "slot": "RB",
-    "snaps": "W12 67% \u00b7 W13 79% \u00b7 W14 54% \u00b7 W15 57%",
-    "tshare": "W12 15% \u00b7 W13 11% \u00b7 W14 19% \u00b7 W15 5%",
-    "took": "Rico Dowdle (43% of snaps, 12 carries, 4 targets in W15; Warren had 13 carries, 2 targets)",
-    "touches": "W12 20c/2t \u00b7 W13 18c/3t \u00b7 W14 13c/5t \u00b7 W15 13c/2t",
-    "last": 57,
-    "d_s": -18,
-    "d_t": -1,
-    "ratcliffe_ros": 20.8
-   },
-   {
-    "kind": "faller",
-    "name": "Drake London",
+    "name": "Jahan Dotson",
     "pos": "WR",
     "tm": "ATL",
+    "avail": "waivers",
+    "why": [
+     "snap share up 50 points (W13 0% \u00b7 W14 93% \u00b7 W15 94% \u00b7 W16 98%)",
+     "target share up 16 points (W13 0% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 23%)"
+    ],
+    "took": "Drake London (snaps down 78 points, 0% last game)",
+    "snaps": "W13 0% \u00b7 W14 93% \u00b7 W15 94% \u00b7 W16 98%",
+    "tshare": "W13 0% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 23%",
+    "last": 98,
+    "d_s": 50,
+    "d_t": 16,
+    "ratcliffe_wk": 8.2,
+    "ratcliffe_ros": 10.4,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
+    "opening": null,
+    "name": "Denzel Boston",
+    "pos": "WR",
+    "tm": "CLE",
+    "avail": "free agent",
+    "why": [
+     "snap share up 52 points (W13 46% \u00b7 W14 23% \u00b7 W15 85% \u00b7 W16 88%)",
+     "target share up 15 points (W13 5% \u00b7 W14 6% \u00b7 W15 24% \u00b7 W16 17%)"
+    ],
+    "took": "Tylan Wallace (snaps down 40 points, 24% last game)",
+    "snaps": "W13 46% \u00b7 W14 23% \u00b7 W15 85% \u00b7 W16 88%",
+    "tshare": "W13 5% \u00b7 W14 6% \u00b7 W15 24% \u00b7 W16 17%",
+    "last": 88,
+    "d_s": 52,
+    "d_t": 15,
+    "ratcliffe_wk": 10.3,
+    "ratcliffe_ros": 15.0,
+    "clay_po": null
+   },
+   {
+    "kind": "faller",
+    "name": "Jaylen Wright",
+    "pos": "RB",
+    "tm": "MIA",
     "slot": "BN",
-    "snaps": "W12 89% \u00b7 W13 89% \u00b7 W14 94% \u00b7 W15 28%",
-    "tshare": "W12 48% \u00b7 W13 28% \u00b7 W14 31% \u00b7 W15 3%",
-    "took": "Jahan Dotson (back from injury, 94% of snaps, 0 carries, 7 targets in W15; London had 0 carries, 1 targets); Zachariah Branch (58% of snaps, 0 carries, 4 targets in W15; London had 0 carries, 1 targets)",
-    "touches": "W12 0c/10t \u00b7 W13 0c/11t \u00b7 W14 0c/12t \u00b7 W15 0c/1t",
-    "last": 28,
-    "d_s": -28,
-    "d_t": -21,
-    "ratcliffe_ros": 20.4
+    "snaps": "W13 34% \u00b7 W14 45% \u00b7 W15 41% \u00b7 W16 6%",
+    "tshare": "W13 13% \u00b7 W14 8% \u00b7 W15 0% \u00b7 W16 0%",
+    "took": "Ollie Gordon (76% of snaps, 16 carries, 4 targets in W16; Wright had 1 carries, 0 targets); Kaytron Allen (16% of snaps, 7 carries, 0 targets in W16; Wright had 1 carries, 0 targets)",
+    "touches": "W13 4c/3t \u00b7 W14 9c/3t \u00b7 W15 11c/0t \u00b7 W16 1c/0t",
+    "last": 6,
+    "d_s": -16,
+    "d_t": -10,
+    "ratcliffe_ros": 10.8
    },
    {
     "kind": "faller",
@@ -180,6 +168,50 @@
   "DK II": [
    {
     "kind": "riser",
+    "opening": "Carnell Tate",
+    "name": "Calvin Ridley",
+    "pos": "WR",
+    "tm": "TEN",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 87% of snaps last game (W16) while Carnell Tate fell to 0% from his usual 71%",
+     "snap share up 50 points (W13 34% \u00b7 W14 21% \u00b7 W15 69% \u00b7 W16 87%)",
+     "target share up 15 points (W13 0% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 26%)"
+    ],
+    "took": "Carnell Tate (0% of snaps last game, usually 71%)",
+    "snaps": "W13 34% \u00b7 W14 21% \u00b7 W15 69% \u00b7 W16 87%",
+    "tshare": "W13 0% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 26%",
+    "last": 87,
+    "d_s": 50,
+    "d_t": 15,
+    "ratcliffe_wk": 4.7,
+    "ratcliffe_ros": 4.1,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
+    "opening": "Mike Evans",
+    "name": "Demarcus Robinson",
+    "pos": "WR",
+    "tm": "SF",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 73% of snaps last game (W16) while Mike Evans fell to 0% from his usual 61%",
+     "snap share up 28 points (W13 28% \u00b7 W14 29% \u00b7 W15 39% \u00b7 W16 73%)",
+     "target share up 14 points (W13 0% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 29%)"
+    ],
+    "took": "Mike Evans (0% of snaps last game, usually 61%)",
+    "snaps": "W13 28% \u00b7 W14 29% \u00b7 W15 39% \u00b7 W16 73%",
+    "tshare": "W13 0% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 29%",
+    "last": 73,
+    "d_s": 28,
+    "d_t": 14,
+    "ratcliffe_wk": 4.0,
+    "ratcliffe_ros": 3.9,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
     "opening": "Tucker Kraft",
     "name": "Jonnu Smith",
     "pos": "TE",
@@ -202,22 +234,42 @@
    },
    {
     "kind": "riser",
-    "opening": "Michael Wilson",
+    "opening": null,
+    "name": "Jahan Dotson",
+    "pos": "WR",
+    "tm": "ATL",
+    "avail": "waivers",
+    "why": [
+     "snap share up 50 points (W13 0% \u00b7 W14 93% \u00b7 W15 94% \u00b7 W16 98%)",
+     "target share up 16 points (W13 0% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 23%)"
+    ],
+    "took": "Drake London (snaps down 78 points, 0% last game)",
+    "snaps": "W13 0% \u00b7 W14 93% \u00b7 W15 94% \u00b7 W16 98%",
+    "tshare": "W13 0% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 23%",
+    "last": 98,
+    "d_s": 50,
+    "d_t": 16,
+    "ratcliffe_wk": 8.2,
+    "ratcliffe_ros": 10.4,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
+    "opening": null,
     "name": "Reggie Virgil",
     "pos": "WR",
     "tm": "ARI",
     "avail": "free agent",
     "why": [
-     "injury opening: 74% of snaps last game (W15) while Michael Wilson fell to 0% from his usual 83%",
-     "snap share up 67 points (W11 4% \u00b7 W12 2% \u00b7 W13 66% \u00b7 W15 74%)",
-     "target share up 22 points (W11 0% \u00b7 W12 0% \u00b7 W13 21% \u00b7 W15 23%)"
+     "snap share up 48 points (W12 2% \u00b7 W13 66% \u00b7 W15 74% \u00b7 W16 89%)",
+     "target share up 12 points (W12 0% \u00b7 W13 21% \u00b7 W15 23% \u00b7 W16 23%)"
     ],
-    "took": "Michael Wilson (0% of snaps last game, usually 83%)",
-    "snaps": "W11 4% \u00b7 W12 2% \u00b7 W13 66% \u00b7 W15 74%",
-    "tshare": "W11 0% \u00b7 W12 0% \u00b7 W13 21% \u00b7 W15 23%",
-    "last": 74,
-    "d_s": 67,
-    "d_t": 22,
+    "took": "Zay Jones (snaps down 18 points, 0% last game)",
+    "snaps": "W12 2% \u00b7 W13 66% \u00b7 W15 74% \u00b7 W16 89%",
+    "tshare": "W12 0% \u00b7 W13 21% \u00b7 W15 23% \u00b7 W16 23%",
+    "last": 89,
+    "d_s": 48,
+    "d_t": 12,
     "ratcliffe_wk": 9.1,
     "ratcliffe_ros": 11.6,
     "clay_po": null
@@ -225,117 +277,72 @@
    {
     "kind": "riser",
     "opening": null,
-    "name": "AJ Dillon",
-    "pos": "RB",
-    "tm": "PHI",
-    "avail": "waivers",
-    "why": [
-     "snap share up 24 points (W13 15% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 63%)"
-    ],
-    "took": "Saquon Barkley (snaps down 32 points, 0% last game)",
-    "snaps": "W13 15% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 63%",
-    "tshare": "W13 8% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 17%",
-    "last": 63,
-    "d_s": 24,
-    "d_t": 4,
-    "ratcliffe_wk": null,
-    "ratcliffe_ros": 1.0,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "Ashton Dulin",
+    "name": "Ja'Kobi Lane",
     "pos": "WR",
-    "tm": "IND",
-    "avail": "waivers",
-    "why": [
-     "target share up 7 points (W12 4% \u00b7 W14 7% \u00b7 W15 10% \u00b7 W16 16%)"
-    ],
-    "took": null,
-    "snaps": "W12 38% \u00b7 W14 35% \u00b7 W15 49% \u00b7 W16 51%",
-    "tshare": "W12 4% \u00b7 W14 7% \u00b7 W15 10% \u00b7 W16 16%",
-    "last": 51,
-    "d_s": 14,
-    "d_t": 7,
-    "ratcliffe_wk": 5.0,
-    "ratcliffe_ros": 0.4,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "Evan Engram",
-    "pos": "TE",
-    "tm": "DEN",
-    "avail": "waivers",
-    "why": [
-     "snap share up 18 points (W13 40% \u00b7 W14 40% \u00b7 W15 59% \u00b7 W16 58%)"
-    ],
-    "took": null,
-    "snaps": "W13 40% \u00b7 W14 40% \u00b7 W15 59% \u00b7 W16 58%",
-    "tshare": "W13 0% \u00b7 W14 6% \u00b7 W15 8% \u00b7 W16 9%",
-    "last": 58,
-    "d_s": 18,
-    "d_t": 5,
-    "ratcliffe_wk": 5.5,
-    "ratcliffe_ros": 7.2,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "Anthony Gould",
-    "pos": "WR",
-    "tm": "IND",
+    "tm": "BAL",
     "avail": "free agent",
     "why": [
-     "target share up 8 points (W12 8% \u00b7 W14 17% \u00b7 W15 20% \u00b7 W16 22%)"
+     "snap share up 42 points (W12 32% \u00b7 W14 63% \u00b7 W15 88% \u00b7 W16 90%)",
+     "target share up 14 points (W12 0% \u00b7 W14 14% \u00b7 W15 19% \u00b7 W16 23%)"
     ],
-    "took": null,
-    "snaps": "W12 66% \u00b7 W14 56% \u00b7 W15 74% \u00b7 W16 69%",
-    "tshare": "W12 8% \u00b7 W14 17% \u00b7 W15 20% \u00b7 W16 22%",
-    "last": 69,
-    "d_s": 10,
-    "d_t": 8,
-    "ratcliffe_wk": 7.3,
-    "ratcliffe_ros": 10.2,
+    "took": "Devontez Walker (snaps down 46 points, 0% last game)",
+    "snaps": "W12 32% \u00b7 W14 63% \u00b7 W15 88% \u00b7 W16 90%",
+    "tshare": "W12 0% \u00b7 W14 14% \u00b7 W15 19% \u00b7 W16 23%",
+    "last": 90,
+    "d_s": 42,
+    "d_t": 14,
+    "ratcliffe_wk": 6.8,
+    "ratcliffe_ros": 11.0,
     "clay_po": null
-   },
-   {
-    "kind": "faller",
-    "name": "Drake London",
-    "pos": "WR",
-    "tm": "ATL",
-    "slot": "BN",
-    "snaps": "W12 89% \u00b7 W13 89% \u00b7 W14 94% \u00b7 W15 28%",
-    "tshare": "W12 48% \u00b7 W13 28% \u00b7 W14 31% \u00b7 W15 3%",
-    "took": "Jahan Dotson (back from injury, 94% of snaps, 0 carries, 7 targets in W15; London had 0 carries, 1 targets); Zachariah Branch (58% of snaps, 0 carries, 4 targets in W15; London had 0 carries, 1 targets)",
-    "touches": "W12 0c/10t \u00b7 W13 0c/11t \u00b7 W14 0c/12t \u00b7 W15 0c/1t",
-    "last": 28,
-    "d_s": -28,
-    "d_t": -21,
-    "ratcliffe_ros": 20.4
-   },
-   {
-    "kind": "faller",
-    "name": "Emmett Johnson",
-    "pos": "RB",
-    "tm": "KC",
-    "slot": "BN",
-    "snaps": "W12 96% \u00b7 W13 42% \u00b7 W14 19% \u00b7 W15 21%",
-    "tshare": "W12 14% \u00b7 W13 7% \u00b7 W14 0% \u00b7 W15 4%",
-    "took": "Kenneth Walker III (79% of snaps, 25 carries, 3 targets in W15; Johnson had 4 carries, 1 targets)",
-    "touches": "W12 17c/4t \u00b7 W13 1c/3t \u00b7 W14 1c/0t \u00b7 W15 4c/1t",
-    "last": 21,
-    "d_s": -49,
-    "d_t": -9,
-    "ratcliffe_ros": 14.2
    }
   ],
   "DK III": [
    {
     "kind": "riser",
+    "opening": "Carnell Tate",
+    "name": "Calvin Ridley",
+    "pos": "WR",
+    "tm": "TEN",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 87% of snaps last game (W16) while Carnell Tate fell to 0% from his usual 71%",
+     "snap share up 50 points (W13 34% \u00b7 W14 21% \u00b7 W15 69% \u00b7 W16 87%)",
+     "target share up 15 points (W13 0% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 26%)"
+    ],
+    "took": "Carnell Tate (0% of snaps last game, usually 71%)",
+    "snaps": "W13 34% \u00b7 W14 21% \u00b7 W15 69% \u00b7 W16 87%",
+    "tshare": "W13 0% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 26%",
+    "last": 87,
+    "d_s": 50,
+    "d_t": 15,
+    "ratcliffe_wk": 4.7,
+    "ratcliffe_ros": 4.1,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
+    "opening": "Mike Evans",
+    "name": "Demarcus Robinson",
+    "pos": "WR",
+    "tm": "SF",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 73% of snaps last game (W16) while Mike Evans fell to 0% from his usual 61%",
+     "snap share up 28 points (W13 28% \u00b7 W14 29% \u00b7 W15 39% \u00b7 W16 73%)",
+     "target share up 14 points (W13 0% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 29%)"
+    ],
+    "took": "Mike Evans (0% of snaps last game, usually 61%)",
+    "snaps": "W13 28% \u00b7 W14 29% \u00b7 W15 39% \u00b7 W16 73%",
+    "tshare": "W13 0% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 29%",
+    "last": 73,
+    "d_s": 28,
+    "d_t": 14,
+    "ratcliffe_wk": 4.0,
+    "ratcliffe_ros": 3.9,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
     "opening": "Tucker Kraft",
     "name": "Jonnu Smith",
     "pos": "TE",
@@ -358,22 +365,42 @@
    },
    {
     "kind": "riser",
-    "opening": "Michael Wilson",
+    "opening": null,
+    "name": "Jahan Dotson",
+    "pos": "WR",
+    "tm": "ATL",
+    "avail": "waivers",
+    "why": [
+     "snap share up 50 points (W13 0% \u00b7 W14 93% \u00b7 W15 94% \u00b7 W16 98%)",
+     "target share up 16 points (W13 0% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 23%)"
+    ],
+    "took": "Drake London (snaps down 78 points, 0% last game)",
+    "snaps": "W13 0% \u00b7 W14 93% \u00b7 W15 94% \u00b7 W16 98%",
+    "tshare": "W13 0% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 23%",
+    "last": 98,
+    "d_s": 50,
+    "d_t": 16,
+    "ratcliffe_wk": 8.2,
+    "ratcliffe_ros": 10.4,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
+    "opening": null,
     "name": "Reggie Virgil",
     "pos": "WR",
     "tm": "ARI",
     "avail": "free agent",
     "why": [
-     "injury opening: 74% of snaps last game (W15) while Michael Wilson fell to 0% from his usual 83%",
-     "snap share up 67 points (W11 4% \u00b7 W12 2% \u00b7 W13 66% \u00b7 W15 74%)",
-     "target share up 22 points (W11 0% \u00b7 W12 0% \u00b7 W13 21% \u00b7 W15 23%)"
+     "snap share up 48 points (W12 2% \u00b7 W13 66% \u00b7 W15 74% \u00b7 W16 89%)",
+     "target share up 12 points (W12 0% \u00b7 W13 21% \u00b7 W15 23% \u00b7 W16 23%)"
     ],
-    "took": "Michael Wilson (0% of snaps last game, usually 83%)",
-    "snaps": "W11 4% \u00b7 W12 2% \u00b7 W13 66% \u00b7 W15 74%",
-    "tshare": "W11 0% \u00b7 W12 0% \u00b7 W13 21% \u00b7 W15 23%",
-    "last": 74,
-    "d_s": 67,
-    "d_t": 22,
+    "took": "Zay Jones (snaps down 18 points, 0% last game)",
+    "snaps": "W12 2% \u00b7 W13 66% \u00b7 W15 74% \u00b7 W16 89%",
+    "tshare": "W12 0% \u00b7 W13 21% \u00b7 W15 23% \u00b7 W16 23%",
+    "last": 89,
+    "d_s": 48,
+    "d_t": 12,
     "ratcliffe_wk": 9.1,
     "ratcliffe_ros": 11.6,
     "clay_po": null
@@ -399,67 +426,66 @@
     "clay_po": null
    },
    {
-    "kind": "riser",
-    "opening": null,
-    "name": "Ashton Dulin",
-    "pos": "WR",
-    "tm": "IND",
-    "avail": "waivers",
-    "why": [
-     "target share up 7 points (W12 4% \u00b7 W14 7% \u00b7 W15 10% \u00b7 W16 16%)"
-    ],
-    "took": null,
-    "snaps": "W12 38% \u00b7 W14 35% \u00b7 W15 49% \u00b7 W16 51%",
-    "tshare": "W12 4% \u00b7 W14 7% \u00b7 W15 10% \u00b7 W16 16%",
-    "last": 51,
-    "d_s": 14,
-    "d_t": 7,
-    "ratcliffe_wk": 5.0,
-    "ratcliffe_ros": 0.4,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "Evan Engram",
-    "pos": "TE",
-    "tm": "DEN",
-    "avail": "waivers",
-    "why": [
-     "snap share up 18 points (W13 40% \u00b7 W14 40% \u00b7 W15 59% \u00b7 W16 58%)"
-    ],
-    "took": null,
-    "snaps": "W13 40% \u00b7 W14 40% \u00b7 W15 59% \u00b7 W16 58%",
-    "tshare": "W13 0% \u00b7 W14 6% \u00b7 W15 8% \u00b7 W16 9%",
-    "last": 58,
-    "d_s": 18,
-    "d_t": 5,
-    "ratcliffe_wk": 5.5,
-    "ratcliffe_ros": 7.2,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "Anthony Gould",
-    "pos": "WR",
-    "tm": "IND",
-    "avail": "free agent",
-    "why": [
-     "target share up 8 points (W12 8% \u00b7 W14 17% \u00b7 W15 20% \u00b7 W16 22%)"
-    ],
-    "took": null,
-    "snaps": "W12 66% \u00b7 W14 56% \u00b7 W15 74% \u00b7 W16 69%",
-    "tshare": "W12 8% \u00b7 W14 17% \u00b7 W15 20% \u00b7 W16 22%",
-    "last": 69,
-    "d_s": 10,
-    "d_t": 8,
-    "ratcliffe_wk": 7.3,
-    "ratcliffe_ros": 10.2,
-    "clay_po": null
+    "kind": "faller",
+    "name": "Jaylen Wright",
+    "pos": "RB",
+    "tm": "MIA",
+    "slot": "BN",
+    "snaps": "W13 34% \u00b7 W14 45% \u00b7 W15 41% \u00b7 W16 6%",
+    "tshare": "W13 13% \u00b7 W14 8% \u00b7 W15 0% \u00b7 W16 0%",
+    "took": "Ollie Gordon (76% of snaps, 16 carries, 4 targets in W16; Wright had 1 carries, 0 targets); Kaytron Allen (16% of snaps, 7 carries, 0 targets in W16; Wright had 1 carries, 0 targets)",
+    "touches": "W13 4c/3t \u00b7 W14 9c/3t \u00b7 W15 11c/0t \u00b7 W16 1c/0t",
+    "last": 6,
+    "d_s": -16,
+    "d_t": -10,
+    "ratcliffe_ros": 10.8
    }
   ],
   "DK IV": [
+   {
+    "kind": "riser",
+    "opening": "Carnell Tate",
+    "name": "Calvin Ridley",
+    "pos": "WR",
+    "tm": "TEN",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 87% of snaps last game (W16) while Carnell Tate fell to 0% from his usual 71%",
+     "snap share up 50 points (W13 34% \u00b7 W14 21% \u00b7 W15 69% \u00b7 W16 87%)",
+     "target share up 15 points (W13 0% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 26%)"
+    ],
+    "took": "Carnell Tate (0% of snaps last game, usually 71%)",
+    "snaps": "W13 34% \u00b7 W14 21% \u00b7 W15 69% \u00b7 W16 87%",
+    "tshare": "W13 0% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 26%",
+    "last": 87,
+    "d_s": 50,
+    "d_t": 15,
+    "ratcliffe_wk": 4.7,
+    "ratcliffe_ros": 4.1,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
+    "opening": "Mike Evans",
+    "name": "Demarcus Robinson",
+    "pos": "WR",
+    "tm": "SF",
+    "avail": "waivers",
+    "why": [
+     "injury opening: 73% of snaps last game (W16) while Mike Evans fell to 0% from his usual 61%",
+     "snap share up 28 points (W13 28% \u00b7 W14 29% \u00b7 W15 39% \u00b7 W16 73%)",
+     "target share up 14 points (W13 0% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 29%)"
+    ],
+    "took": "Mike Evans (0% of snaps last game, usually 61%)",
+    "snaps": "W13 28% \u00b7 W14 29% \u00b7 W15 39% \u00b7 W16 73%",
+    "tshare": "W13 0% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 29%",
+    "last": 73,
+    "d_s": 28,
+    "d_t": 14,
+    "ratcliffe_wk": 4.0,
+    "ratcliffe_ros": 3.9,
+    "clay_po": null
+   },
    {
     "kind": "riser",
     "opening": "Tucker Kraft",
@@ -480,28 +506,6 @@
     "d_t": 10,
     "ratcliffe_wk": 5.0,
     "ratcliffe_ros": 0.4,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": "Michael Wilson",
-    "name": "Reggie Virgil",
-    "pos": "WR",
-    "tm": "ARI",
-    "avail": "free agent",
-    "why": [
-     "injury opening: 74% of snaps last game (W15) while Michael Wilson fell to 0% from his usual 83%",
-     "snap share up 67 points (W11 4% \u00b7 W12 2% \u00b7 W13 66% \u00b7 W15 74%)",
-     "target share up 22 points (W11 0% \u00b7 W12 0% \u00b7 W13 21% \u00b7 W15 23%)"
-    ],
-    "took": "Michael Wilson (0% of snaps last game, usually 83%)",
-    "snaps": "W11 4% \u00b7 W12 2% \u00b7 W13 66% \u00b7 W15 74%",
-    "tshare": "W11 0% \u00b7 W12 0% \u00b7 W13 21% \u00b7 W15 23%",
-    "last": 74,
-    "d_s": 67,
-    "d_t": 22,
-    "ratcliffe_wk": 9.1,
-    "ratcliffe_ros": 11.6,
     "clay_po": null
    },
    {
@@ -528,78 +532,44 @@
    {
     "kind": "riser",
     "opening": null,
-    "name": "Keon Coleman",
+    "name": "Jahan Dotson",
     "pos": "WR",
-    "tm": "BUF",
+    "tm": "ATL",
+    "avail": "waivers",
+    "why": [
+     "snap share up 50 points (W13 0% \u00b7 W14 93% \u00b7 W15 94% \u00b7 W16 98%)",
+     "target share up 16 points (W13 0% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 23%)"
+    ],
+    "took": "Drake London (snaps down 78 points, 0% last game)",
+    "snaps": "W13 0% \u00b7 W14 93% \u00b7 W15 94% \u00b7 W16 98%",
+    "tshare": "W13 0% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 23%",
+    "last": 98,
+    "d_s": 50,
+    "d_t": 16,
+    "ratcliffe_wk": 8.2,
+    "ratcliffe_ros": 10.4,
+    "clay_po": null
+   },
+   {
+    "kind": "riser",
+    "opening": null,
+    "name": "Reggie Virgil",
+    "pos": "WR",
+    "tm": "ARI",
     "avail": "free agent",
     "why": [
-     "snap share up 39 points (W13 0% \u00b7 W14 78% \u00b7 W15 87% \u00b7 W16 69%)",
-     "target share up 10 points (W13 0% \u00b7 W14 12% \u00b7 W15 22% \u00b7 W16 11%)"
+     "snap share up 48 points (W12 2% \u00b7 W13 66% \u00b7 W15 74% \u00b7 W16 89%)",
+     "target share up 12 points (W12 0% \u00b7 W13 21% \u00b7 W15 23% \u00b7 W16 23%)"
     ],
-    "took": "Tyrell Shavers (snaps down 18 points, 28% last game)",
-    "snaps": "W13 0% \u00b7 W14 78% \u00b7 W15 87% \u00b7 W16 69%",
-    "tshare": "W13 0% \u00b7 W14 12% \u00b7 W15 22% \u00b7 W16 11%",
-    "last": 69,
-    "d_s": 39,
-    "d_t": 10,
-    "ratcliffe_wk": 6.7,
-    "ratcliffe_ros": 8.2,
+    "took": "Zay Jones (snaps down 18 points, 0% last game)",
+    "snaps": "W12 2% \u00b7 W13 66% \u00b7 W15 74% \u00b7 W16 89%",
+    "tshare": "W12 0% \u00b7 W13 21% \u00b7 W15 23% \u00b7 W16 23%",
+    "last": 89,
+    "d_s": 48,
+    "d_t": 12,
+    "ratcliffe_wk": 9.1,
+    "ratcliffe_ros": 11.6,
     "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "AJ Dillon",
-    "pos": "RB",
-    "tm": "PHI",
-    "avail": "waivers",
-    "why": [
-     "snap share up 24 points (W13 15% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 63%)"
-    ],
-    "took": "Saquon Barkley (snaps down 32 points, 0% last game)",
-    "snaps": "W13 15% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 63%",
-    "tshare": "W13 8% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 17%",
-    "last": 63,
-    "d_s": 24,
-    "d_t": 4,
-    "ratcliffe_wk": null,
-    "ratcliffe_ros": 0.7,
-    "clay_po": null
-   },
-   {
-    "kind": "riser",
-    "opening": null,
-    "name": "Ashton Dulin",
-    "pos": "WR",
-    "tm": "IND",
-    "avail": "waivers",
-    "why": [
-     "target share up 7 points (W12 4% \u00b7 W14 7% \u00b7 W15 10% \u00b7 W16 16%)"
-    ],
-    "took": null,
-    "snaps": "W12 38% \u00b7 W14 35% \u00b7 W15 49% \u00b7 W16 51%",
-    "tshare": "W12 4% \u00b7 W14 7% \u00b7 W15 10% \u00b7 W16 16%",
-    "last": 51,
-    "d_s": 14,
-    "d_t": 7,
-    "ratcliffe_wk": 4.9,
-    "ratcliffe_ros": 0.4,
-    "clay_po": null
-   },
-   {
-    "kind": "faller",
-    "name": "Bijan Robinson",
-    "pos": "RB",
-    "tm": "ATL",
-    "slot": "BN",
-    "snaps": "W12 82% \u00b7 W13 86% \u00b7 W14 72% \u00b7 W15 55%",
-    "tshare": "W12 10% \u00b7 W13 28% \u00b7 W14 10% \u00b7 W15 8%",
-    "took": "Brian Robinson Jr. (27% of snaps, 11 carries, 3 targets in W15; Robinson had 23 carries, 3 targets); Khalil Herbert (18% of snaps, 0 carries, 2 targets in W15; Robinson had 23 carries, 3 targets)",
-    "touches": "W12 27c/2t \u00b7 W13 15c/11t \u00b7 W14 8c/4t \u00b7 W15 23c/3t",
-    "last": 55,
-    "d_s": -20,
-    "d_t": -9,
-    "ratcliffe_ros": 25.4
    }
   ]
  },
@@ -611,10 +581,10 @@
    "dt": 5
   },
   "ashton jeanty": {
-   "s": "W11 84% \u00b7 W12 64% \u00b7 W14 61% \u00b7 W15 73%",
-   "t": "W11 22% \u00b7 W12 21% \u00b7 W14 21% \u00b7 W15 23%",
-   "d": -7,
-   "dt": 0
+   "s": "W12 64% \u00b7 W14 61% \u00b7 W15 73% \u00b7 W16 76%",
+   "t": "W12 21% \u00b7 W14 21% \u00b7 W15 23% \u00b7 W16 22%",
+   "d": 12,
+   "dt": 1
   },
   "jameson williams": {
    "s": "W12 93% \u00b7 W13 72% \u00b7 W14 89% \u00b7 W15 79%",
@@ -623,16 +593,16 @@
    "dt": 14
   },
   "elic ayomanor": {
-   "s": "W12 44% \u00b7 W13 62% \u00b7 W14 79% \u00b7 W15 99%",
-   "t": "W12 11% \u00b7 W13 8% \u00b7 W14 10% \u00b7 W15 18%",
-   "d": 36,
-   "dt": 4
+   "s": "W13 62% \u00b7 W14 79% \u00b7 W15 99% \u00b7 W16 98%",
+   "t": "W13 8% \u00b7 W14 10% \u00b7 W15 18% \u00b7 W16 18%",
+   "d": 28,
+   "dt": 9
   },
   "harold fannin": {
-   "s": "W12 85% \u00b7 W13 82% \u00b7 W14 84% \u00b7 W15 83%",
-   "t": "W12 19% \u00b7 W13 45% \u00b7 W14 22% \u00b7 W15 33%",
-   "d": 0,
-   "dt": -4
+   "s": "W13 82% \u00b7 W14 84% \u00b7 W15 83% \u00b7 W16 85%",
+   "t": "W13 45% \u00b7 W14 22% \u00b7 W15 33% \u00b7 W16 23%",
+   "d": 1,
+   "dt": -5
   },
   "tj hockenson": {
    "s": "W13 72% \u00b7 W14 81% \u00b7 W15 80% \u00b7 W16 71%",
@@ -641,28 +611,28 @@
    "dt": 6
   },
   "tre tucker": {
-   "s": "W11 80% \u00b7 W12 67% \u00b7 W14 72% \u00b7 W15 57%",
-   "t": "W11 27% \u00b7 W12 14% \u00b7 W14 16% \u00b7 W15 9%",
-   "d": -9,
+   "s": "W12 67% \u00b7 W14 72% \u00b7 W15 57% \u00b7 W16 59%",
+   "t": "W12 14% \u00b7 W14 16% \u00b7 W15 9% \u00b7 W16 6%",
+   "d": -12,
    "dt": -8
   },
   "ted hurst": {
-   "s": "W12 66% \u00b7 W13 57% \u00b7 W14 92% \u00b7 W15 65%",
-   "t": "W12 13% \u00b7 W13 12% \u00b7 W14 21% \u00b7 W15 20%",
-   "d": 17,
-   "dt": 8
+   "s": "W13 57% \u00b7 W14 92% \u00b7 W15 65% \u00b7 W16 65%",
+   "t": "W13 12% \u00b7 W14 21% \u00b7 W15 20% \u00b7 W16 27%",
+   "d": -10,
+   "dt": 7
   },
   "jalen coker": {
-   "s": "W12 74% \u00b7 W13 95% \u00b7 W14 78% \u00b7 W15 86%",
-   "t": "W12 25% \u00b7 W13 14% \u00b7 W14 31% \u00b7 W15 13%",
-   "d": -2,
-   "dt": 3
+   "s": "W13 95% \u00b7 W14 78% \u00b7 W15 86% \u00b7 W16 86%",
+   "t": "W13 14% \u00b7 W14 31% \u00b7 W15 13% \u00b7 W16 26%",
+   "d": 0,
+   "dt": -3
   },
   "dylan sampson": {
-   "s": "W12 58% \u00b7 W13 32% \u00b7 W14 49% \u00b7 W15 55%",
-   "t": "W12 14% \u00b7 W13 10% \u00b7 W14 19% \u00b7 W15 14%",
-   "d": 7,
-   "dt": 5
+   "s": "W13 32% \u00b7 W14 49% \u00b7 W15 55% \u00b7 W16 69%",
+   "t": "W13 10% \u00b7 W14 19% \u00b7 W15 14% \u00b7 W16 14%",
+   "d": 22,
+   "dt": 0
   },
   "konata mumpfield": {
    "s": "W13 92% \u00b7 W14 97% \u00b7 W15 85% \u00b7 W16 87%",
@@ -677,16 +647,16 @@
    "dt": 0
   },
   "christian mccaffrey": {
-   "s": "W12 84% \u00b7 W13 81% \u00b7 W14 74% \u00b7 W15 65%",
-   "t": "W12 17% \u00b7 W13 24% \u00b7 W14 15% \u00b7 W15 21%",
-   "d": -13,
-   "dt": -3
+   "s": "W13 81% \u00b7 W14 74% \u00b7 W15 65% \u00b7 W16 88%",
+   "t": "W13 24% \u00b7 W14 15% \u00b7 W15 21% \u00b7 W16 23%",
+   "d": -1,
+   "dt": 2
   },
   "jaylen warren": {
-   "s": "W12 67% \u00b7 W13 79% \u00b7 W14 54% \u00b7 W15 57%",
-   "t": "W12 15% \u00b7 W13 11% \u00b7 W14 19% \u00b7 W15 5%",
-   "d": -18,
-   "dt": -1
+   "s": "W13 79% \u00b7 W14 54% \u00b7 W15 57% \u00b7 W16 50%",
+   "t": "W13 11% \u00b7 W14 19% \u00b7 W15 5% \u00b7 W16 3%",
+   "d": -13,
+   "dt": -11
   },
   "stefon diggs": {
    "s": "W13 74% \u00b7 W14 72% \u00b7 W15 52% \u00b7 W16 60%",
@@ -701,46 +671,46 @@
    "dt": 7
   },
   "travis kelce": {
-   "s": "W12 79% \u00b7 W13 91% \u00b7 W14 87% \u00b7 W15 82%",
-   "t": "W12 25% \u00b7 W13 17% \u00b7 W14 32% \u00b7 W15 32%",
-   "d": 0,
-   "dt": 11
+   "s": "W13 91% \u00b7 W14 87% \u00b7 W15 82% \u00b7 W16 82%",
+   "t": "W13 17% \u00b7 W14 32% \u00b7 W15 32% \u00b7 W16 30%",
+   "d": -7,
+   "dt": 6
   },
   "travis etienne": {
-   "s": "W12 39% \u00b7 W13 40% \u00b7 W14 59% \u00b7 W15 43%",
-   "t": "W12 13% \u00b7 W13 5% \u00b7 W14 9% \u00b7 W15 12%",
-   "d": 12,
-   "dt": 2
+   "s": "W13 40% \u00b7 W14 59% \u00b7 W15 43% \u00b7 W16 48%",
+   "t": "W13 5% \u00b7 W14 9% \u00b7 W15 12% \u00b7 W16 4%",
+   "d": -4,
+   "dt": 1
   },
   "george pickens": {
-   "s": "W11 75% \u00b7 W12 77% \u00b7 W13 73% \u00b7 W15 74%",
-   "t": "W11 30% \u00b7 W12 32% \u00b7 W13 19% \u00b7 W15 44%",
-   "d": -2,
-   "dt": 0
+   "s": "W12 77% \u00b7 W13 73% \u00b7 W15 74% \u00b7 W16 87%",
+   "t": "W12 32% \u00b7 W13 19% \u00b7 W15 44% \u00b7 W16 38%",
+   "d": 6,
+   "dt": 15
   },
   "drake london": {
-   "s": "W12 89% \u00b7 W13 89% \u00b7 W14 94% \u00b7 W15 28%",
-   "t": "W12 48% \u00b7 W13 28% \u00b7 W14 31% \u00b7 W15 3%",
-   "d": -28,
-   "dt": -21
+   "s": "W13 89% \u00b7 W14 94% \u00b7 W15 28% \u00b7 W16 0%",
+   "t": "W13 28% \u00b7 W14 31% \u00b7 W15 3% \u00b7 W16 0%",
+   "d": -78,
+   "dt": -28
   },
   "jaylen wright": {
-   "s": "W12 7% \u00b7 W13 34% \u00b7 W14 45% \u00b7 W15 41%",
-   "t": "W12 2% \u00b7 W13 13% \u00b7 W14 8% \u00b7 W15 0%",
-   "d": 22,
-   "dt": -4
+   "s": "W13 34% \u00b7 W14 45% \u00b7 W15 41% \u00b7 W16 6%",
+   "t": "W13 13% \u00b7 W14 8% \u00b7 W15 0% \u00b7 W16 0%",
+   "d": -16,
+   "dt": -10
   },
   "audric estime": {
-   "s": "W12 41% \u00b7 W13 49% \u00b7 W14 38% \u00b7 W15 35%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 6%",
-   "d": -8,
-   "dt": 3
+   "s": "W13 49% \u00b7 W14 38% \u00b7 W15 35% \u00b7 W16 45%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 6% \u00b7 W16 12%",
+   "d": -4,
+   "dt": 9
   },
   "kaelon black": {
-   "s": "W12 16% \u00b7 W13 19% \u00b7 W14 24% \u00b7 W15 25%",
-   "t": "W12 0% \u00b7 W13 3% \u00b7 W14 4% \u00b7 W15 3%",
-   "d": 7,
-   "dt": 2
+   "s": "W13 19% \u00b7 W14 24% \u00b7 W15 25% \u00b7 W16 14%",
+   "t": "W13 3% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 0%",
+   "d": -2,
+   "dt": -2
   },
   "dalton kincaid": {
    "s": "W13 61% \u00b7 W14 62% \u00b7 W15 57% \u00b7 W16 60%",
@@ -755,10 +725,10 @@
    "dt": 0
   },
   "braelon allen": {
-   "s": "W11 37% \u00b7 W12 61% \u00b7 W14 55% \u00b7 W15 61%",
-   "t": "W11 5% \u00b7 W12 10% \u00b7 W14 8% \u00b7 W15 12%",
-   "d": 9,
-   "dt": 2
+   "s": "W12 61% \u00b7 W14 55% \u00b7 W15 61% \u00b7 W16 39%",
+   "t": "W12 10% \u00b7 W14 8% \u00b7 W15 12% \u00b7 W16 4%",
+   "d": -8,
+   "dt": -1
   },
   "jamarr chase": {
    "s": "W13 88% \u00b7 W14 89% \u00b7 W15 89% \u00b7 W16 82%",
@@ -767,58 +737,58 @@
    "dt": -8
   },
   "parker washington": {
-   "s": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 64%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 35%",
-   "d": 32,
-   "dt": 17
+   "s": "W13 0% \u00b7 W14 0% \u00b7 W15 64% \u00b7 W16 73%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 35% \u00b7 W16 29%",
+   "d": 68,
+   "dt": 32
   },
   "kyle pitts": {
-   "s": "W12 84% \u00b7 W13 74% \u00b7 W14 78% \u00b7 W15 60%",
-   "t": "W12 24% \u00b7 W13 15% \u00b7 W14 18% \u00b7 W15 22%",
-   "d": -10,
-   "dt": 1
+   "s": "W13 74% \u00b7 W14 78% \u00b7 W15 60% \u00b7 W16 86%",
+   "t": "W13 15% \u00b7 W14 18% \u00b7 W15 22% \u00b7 W16 20%",
+   "d": -3,
+   "dt": 5
   },
   "harrison wallace": {
-   "s": "W11 64% \u00b7 W12 33% \u00b7 W13 73% \u00b7 W15 80%",
-   "t": "W11 23% \u00b7 W12 19% \u00b7 W13 42% \u00b7 W15 26%",
-   "d": 28,
-   "dt": 13
+   "s": "W12 33% \u00b7 W13 73% \u00b7 W15 80% \u00b7 W16 92%",
+   "t": "W12 19% \u00b7 W13 42% \u00b7 W15 26% \u00b7 W16 23%",
+   "d": 33,
+   "dt": -6
   },
   "tyler allgeier": {
-   "s": "W11 54% \u00b7 W12 76% \u00b7 W13 79% \u00b7 W15 64%",
-   "t": "W11 0% \u00b7 W12 4% \u00b7 W13 8% \u00b7 W15 3%",
-   "d": 6,
-   "dt": 4
-  },
-  "breece hall": {
-   "s": "W11 63% \u00b7 W12 35% \u00b7 W14 45% \u00b7 W15 39%",
-   "t": "W11 15% \u00b7 W12 10% \u00b7 W14 18% \u00b7 W15 8%",
-   "d": -7,
-   "dt": 1
-  },
-  "brenton strange": {
-   "s": "W12 58% \u00b7 W13 0% \u00b7 W14 67% \u00b7 W15 78%",
-   "t": "W12 17% \u00b7 W13 0% \u00b7 W14 4% \u00b7 W15 9%",
-   "d": 44,
+   "s": "W12 76% \u00b7 W13 79% \u00b7 W15 64% \u00b7 W16 52%",
+   "t": "W12 4% \u00b7 W13 8% \u00b7 W15 3% \u00b7 W16 6%",
+   "d": -20,
    "dt": -2
   },
+  "breece hall": {
+   "s": "W12 35% \u00b7 W14 45% \u00b7 W15 39% \u00b7 W16 60%",
+   "t": "W12 10% \u00b7 W14 18% \u00b7 W15 8% \u00b7 W16 12%",
+   "d": 10,
+   "dt": -4
+  },
+  "brenton strange": {
+   "s": "W13 0% \u00b7 W14 67% \u00b7 W15 78% \u00b7 W16 68%",
+   "t": "W13 0% \u00b7 W14 4% \u00b7 W15 9% \u00b7 W16 21%",
+   "d": 40,
+   "dt": 13
+  },
   "carnell tate": {
-   "s": "W12 60% \u00b7 W13 90% \u00b7 W14 99% \u00b7 W15 24%",
-   "t": "W12 26% \u00b7 W13 36% \u00b7 W14 28% \u00b7 W15 9%",
-   "d": -14,
-   "dt": -12
+   "s": "W13 90% \u00b7 W14 99% \u00b7 W15 24% \u00b7 W16 0%",
+   "t": "W13 36% \u00b7 W14 28% \u00b7 W15 9% \u00b7 W16 0%",
+   "d": -82,
+   "dt": -28
   },
   "jeremiyah love": {
-   "s": "W11 0% \u00b7 W12 0% \u00b7 W13 0% \u00b7 W15 0%",
-   "t": "W11 0% \u00b7 W12 0% \u00b7 W13 0% \u00b7 W15 0%",
-   "d": 0,
-   "dt": 0
+   "s": "W12 0% \u00b7 W13 0% \u00b7 W15 0% \u00b7 W16 48%",
+   "t": "W12 0% \u00b7 W13 0% \u00b7 W15 0% \u00b7 W16 10%",
+   "d": 24,
+   "dt": 5
   },
   "bucky irving": {
-   "s": "W12 72% \u00b7 W13 80% \u00b7 W14 74% \u00b7 W15 0%",
-   "t": "W12 4% \u00b7 W13 12% \u00b7 W14 9% \u00b7 W15 0%",
-   "d": -39,
-   "dt": -4
+   "s": "W13 80% \u00b7 W14 74% \u00b7 W15 0% \u00b7 W16 0%",
+   "t": "W13 12% \u00b7 W14 9% \u00b7 W15 0% \u00b7 W16 0%",
+   "d": -77,
+   "dt": -11
   },
   "james cook": {
    "s": "W13 66% \u00b7 W14 60% \u00b7 W15 64% \u00b7 W16 54%",
@@ -827,10 +797,10 @@
    "dt": -2
   },
   "omarion hampton": {
-   "s": "W12 68% \u00b7 W13 54% \u00b7 W14 74% \u00b7 W15 80%",
-   "t": "W12 7% \u00b7 W13 0% \u00b7 W14 4% \u00b7 W15 12%",
-   "d": 16,
-   "dt": 5
+   "s": "W13 54% \u00b7 W14 74% \u00b7 W15 80% \u00b7 W16 68%",
+   "t": "W13 0% \u00b7 W14 4% \u00b7 W15 12% \u00b7 W16 7%",
+   "d": 10,
+   "dt": 7
   },
   "luther burden": {
    "s": "W13 52% \u00b7 W14 77% \u00b7 W15 63% \u00b7 W16 50%",
@@ -839,10 +809,10 @@
    "dt": 0
   },
   "emeka egbuka": {
-   "s": "W12 93% \u00b7 W13 67% \u00b7 W14 97% \u00b7 W15 84%",
-   "t": "W12 20% \u00b7 W13 28% \u00b7 W14 14% \u00b7 W15 10%",
-   "d": 10,
-   "dt": -12
+   "s": "W13 67% \u00b7 W14 97% \u00b7 W15 84% \u00b7 W16 78%",
+   "t": "W13 28% \u00b7 W14 14% \u00b7 W15 10% \u00b7 W16 30%",
+   "d": -1,
+   "dt": -1
   },
   "isaiah likely": {
    "s": "W12 79% \u00b7 W13 79% \u00b7 W14 82% \u00b7 W15 85%",
@@ -851,10 +821,10 @@
    "dt": 13
   },
   "rico dowdle": {
-   "s": "W12 38% \u00b7 W13 11% \u00b7 W14 46% \u00b7 W15 43%",
-   "t": "W12 8% \u00b7 W13 4% \u00b7 W14 12% \u00b7 W15 11%",
-   "d": 20,
-   "dt": 6
+   "s": "W13 11% \u00b7 W14 46% \u00b7 W15 43% \u00b7 W16 50%",
+   "t": "W13 4% \u00b7 W14 12% \u00b7 W15 11% \u00b7 W16 12%",
+   "d": 18,
+   "dt": 4
   },
   "cam skattebo": {
    "s": "W12 54% \u00b7 W13 0% \u00b7 W14 48% \u00b7 W15 59%",
@@ -863,28 +833,28 @@
    "dt": 2
   },
   "dk metcalf": {
-   "s": "W12 79% \u00b7 W13 92% \u00b7 W14 95% \u00b7 W15 90%",
-   "t": "W12 31% \u00b7 W13 25% \u00b7 W14 23% \u00b7 W15 19%",
-   "d": 7,
-   "dt": -7
+   "s": "W13 92% \u00b7 W14 95% \u00b7 W15 90% \u00b7 W16 93%",
+   "t": "W13 25% \u00b7 W14 23% \u00b7 W15 19% \u00b7 W16 33%",
+   "d": -2,
+   "dt": 2
   },
   "deebo samuel": {
-   "s": "W12 66% \u00b7 W13 0% \u00b7 W14 45% \u00b7 W15 43%",
-   "t": "W12 23% \u00b7 W13 0% \u00b7 W14 30% \u00b7 W15 15%",
-   "d": 11,
-   "dt": 11
+   "s": "W13 0% \u00b7 W14 45% \u00b7 W15 43% \u00b7 W16 0%",
+   "t": "W13 0% \u00b7 W14 30% \u00b7 W15 15% \u00b7 W16 0%",
+   "d": -1,
+   "dt": -7
   },
   "ryan flournoy": {
-   "s": "W11 54% \u00b7 W12 71% \u00b7 W13 79% \u00b7 W15 74%",
-   "t": "W11 3% \u00b7 W12 0% \u00b7 W13 19% \u00b7 W15 24%",
-   "d": 14,
-   "dt": 20
+   "s": "W12 71% \u00b7 W13 79% \u00b7 W15 74% \u00b7 W16 68%",
+   "t": "W12 0% \u00b7 W13 19% \u00b7 W15 24% \u00b7 W16 5%",
+   "d": -4,
+   "dt": 5
   },
   "tony pollard": {
-   "s": "W12 96% \u00b7 W13 92% \u00b7 W14 91% \u00b7 W15 93%",
-   "t": "W12 14% \u00b7 W13 8% \u00b7 W14 13% \u00b7 W15 12%",
-   "d": -2,
-   "dt": 1
+   "s": "W13 92% \u00b7 W14 91% \u00b7 W15 93% \u00b7 W16 90%",
+   "t": "W13 8% \u00b7 W14 13% \u00b7 W15 12% \u00b7 W16 15%",
+   "d": 0,
+   "dt": 3
   },
   "isiah pacheco": {
    "s": "W12 0% \u00b7 W13 0% \u00b7 W14 42% \u00b7 W15 0%",
@@ -905,16 +875,16 @@
    "dt": 5
   },
   "hunter henry": {
-   "s": "W12 63% \u00b7 W13 66% \u00b7 W14 76% \u00b7 W15 68%",
-   "t": "W12 25% \u00b7 W13 8% \u00b7 W14 19% \u00b7 W15 17%",
-   "d": 8,
-   "dt": 1
+   "s": "W13 66% \u00b7 W14 76% \u00b7 W15 68% \u00b7 W16 62%",
+   "t": "W13 8% \u00b7 W14 19% \u00b7 W15 17% \u00b7 W16 23%",
+   "d": -6,
+   "dt": 7
   },
   "keenan allen": {
-   "s": "W12 53% \u00b7 W13 63% \u00b7 W14 50% \u00b7 W15 60%",
-   "t": "W12 9% \u00b7 W13 21% \u00b7 W14 11% \u00b7 W15 9%",
-   "d": -3,
-   "dt": -5
+   "s": "W13 63% \u00b7 W14 50% \u00b7 W15 60% \u00b7 W16 71%",
+   "t": "W13 21% \u00b7 W14 11% \u00b7 W15 9% \u00b7 W16 26%",
+   "d": 9,
+   "dt": 1
   },
   "marvin harrison": {
    "s": "W13 52% \u00b7 W14 77% \u00b7 W15 52% \u00b7 W16 72%",
@@ -935,16 +905,16 @@
    "dt": 9
   },
   "demario douglas": {
-   "s": "W12 56% \u00b7 W13 56% \u00b7 W14 42% \u00b7 W15 50%",
-   "t": "W12 15% \u00b7 W13 28% \u00b7 W14 12% \u00b7 W15 6%",
-   "d": -10,
-   "dt": -12
+   "s": "W13 56% \u00b7 W14 42% \u00b7 W15 50% \u00b7 W16 50%",
+   "t": "W13 28% \u00b7 W14 12% \u00b7 W15 6% \u00b7 W16 23%",
+   "d": 1,
+   "dt": -6
   },
   "omar cooper": {
-   "s": "W11 0% \u00b7 W12 0% \u00b7 W14 77% \u00b7 W15 52%",
-   "t": "W11 0% \u00b7 W12 0% \u00b7 W14 13% \u00b7 W15 4%",
-   "d": 64,
-   "dt": 9
+   "s": "W12 0% \u00b7 W14 77% \u00b7 W15 52% \u00b7 W16 48%",
+   "t": "W12 0% \u00b7 W14 13% \u00b7 W15 4% \u00b7 W16 16%",
+   "d": 12,
+   "dt": 3
   },
   "colston loveland": {
    "s": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 63%",
@@ -959,10 +929,10 @@
    "dt": -2
   },
   "derrick henry": {
-   "s": "W11 49% \u00b7 W12 56% \u00b7 W14 58% \u00b7 W15 52%",
-   "t": "W11 14% \u00b7 W12 14% \u00b7 W14 3% \u00b7 W15 11%",
-   "d": 2,
-   "dt": -7
+   "s": "W12 56% \u00b7 W14 58% \u00b7 W15 52% \u00b7 W16 46%",
+   "t": "W12 14% \u00b7 W14 3% \u00b7 W15 11% \u00b7 W16 0%",
+   "d": -8,
+   "dt": -3
   },
   "christian watson": {
    "s": "W13 78% \u00b7 W14 87% \u00b7 W15 81% \u00b7 W16 92%",
@@ -977,10 +947,10 @@
    "dt": -11
   },
   "trey mcbride": {
-   "s": "W11 80% \u00b7 W12 94% \u00b7 W13 87% \u00b7 W15 93%",
-   "t": "W11 45% \u00b7 W12 33% \u00b7 W13 17% \u00b7 W15 28%",
-   "d": 3,
-   "dt": -17
+   "s": "W12 94% \u00b7 W13 87% \u00b7 W15 93% \u00b7 W16 81%",
+   "t": "W12 33% \u00b7 W13 17% \u00b7 W15 28% \u00b7 W16 29%",
+   "d": -4,
+   "dt": 4
   },
   "amon ra st brown": {
    "s": "W12 86% \u00b7 W13 86% \u00b7 W14 86% \u00b7 W15 42%",
@@ -989,10 +959,10 @@
    "dt": -5
   },
   "sean tucker": {
-   "s": "W12 11% \u00b7 W13 0% \u00b7 W14 9% \u00b7 W15 59%",
-   "t": "W12 2% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 7%",
-   "d": 28,
-   "dt": 2
+   "s": "W13 0% \u00b7 W14 9% \u00b7 W15 59% \u00b7 W16 71%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 7% \u00b7 W16 13%",
+   "d": 60,
+   "dt": 10
   },
   "jacory croskey merritt": {
    "s": "W13 57% \u00b7 W14 53% \u00b7 W15 42% \u00b7 W16 60%",
@@ -1001,10 +971,10 @@
    "dt": -2
   },
   "kc concepcion": {
-   "s": "W12 84% \u00b7 W13 88% \u00b7 W14 67% \u00b7 W15 75%",
-   "t": "W12 22% \u00b7 W13 15% \u00b7 W14 31% \u00b7 W15 14%",
-   "d": -15,
-   "dt": 4
+   "s": "W13 88% \u00b7 W14 67% \u00b7 W15 75% \u00b7 W16 81%",
+   "t": "W13 15% \u00b7 W14 31% \u00b7 W15 14% \u00b7 W16 20%",
+   "d": 0,
+   "dt": -6
   },
   "jordan mason": {
    "s": "W13 46% \u00b7 W14 38% \u00b7 W15 25% \u00b7 W16 32%",
@@ -1013,16 +983,16 @@
    "dt": 0
   },
   "josh downs": {
-   "s": "W12 30% \u00b7 W13 43% \u00b7 W14 60% \u00b7 W15 38%",
-   "t": "W12 14% \u00b7 W13 24% \u00b7 W14 16% \u00b7 W15 8%",
-   "d": 12,
-   "dt": -7
+   "s": "W13 43% \u00b7 W14 60% \u00b7 W15 38% \u00b7 W16 34%",
+   "t": "W13 24% \u00b7 W14 16% \u00b7 W15 8% \u00b7 W16 9%",
+   "d": -16,
+   "dt": -12
   },
   "mike washington": {
-   "s": "W11 21% \u00b7 W12 33% \u00b7 W14 21% \u00b7 W15 32%",
-   "t": "W11 0% \u00b7 W12 7% \u00b7 W14 0% \u00b7 W15 0%",
-   "d": 0,
-   "dt": -4
+   "s": "W12 33% \u00b7 W14 21% \u00b7 W15 32% \u00b7 W16 25%",
+   "t": "W12 7% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 3%",
+   "d": 2,
+   "dt": -2
   },
   "khalil shakir": {
    "s": "W13 70% \u00b7 W14 80% \u00b7 W15 57% \u00b7 W16 66%",
@@ -1031,52 +1001,52 @@
    "dt": -2
   },
   "jakobi meyers": {
-   "s": "W12 88% \u00b7 W13 92% \u00b7 W14 78% \u00b7 W15 84%",
-   "t": "W12 27% \u00b7 W13 41% \u00b7 W14 46% \u00b7 W15 22%",
+   "s": "W13 92% \u00b7 W14 78% \u00b7 W15 84% \u00b7 W16 68%",
+   "t": "W13 41% \u00b7 W14 46% \u00b7 W15 22% \u00b7 W16 17%",
    "d": -9,
-   "dt": 0
+   "dt": -24
   },
   "george kittle": {
-   "s": "W12 92% \u00b7 W13 88% \u00b7 W14 87% \u00b7 W15 83%",
-   "t": "W12 23% \u00b7 W13 15% \u00b7 W14 15% \u00b7 W15 18%",
-   "d": -5,
-   "dt": -3
+   "s": "W13 88% \u00b7 W14 87% \u00b7 W15 83% \u00b7 W16 93%",
+   "t": "W13 15% \u00b7 W14 15% \u00b7 W15 18% \u00b7 W16 13%",
+   "d": 0,
+   "dt": 1
   },
   "brock bowers": {
-   "s": "W11 0% \u00b7 W12 0% \u00b7 W14 52% \u00b7 W15 83%",
-   "t": "W11 0% \u00b7 W12 0% \u00b7 W14 16% \u00b7 W15 45%",
-   "d": 68,
-   "dt": 31
+   "s": "W12 0% \u00b7 W14 52% \u00b7 W15 83% \u00b7 W16 87%",
+   "t": "W12 0% \u00b7 W14 16% \u00b7 W15 45% \u00b7 W16 28%",
+   "d": 59,
+   "dt": 29
   },
   "zay flowers": {
-   "s": "W11 88% \u00b7 W12 84% \u00b7 W14 77% \u00b7 W15 89%",
-   "t": "W11 31% \u00b7 W12 33% \u00b7 W14 31% \u00b7 W15 28%",
-   "d": -3,
-   "dt": -3
-  },
-  "alvin kamara": {
-   "s": "W12 20% \u00b7 W13 8% \u00b7 W14 5% \u00b7 W15 22%",
-   "t": "W12 5% \u00b7 W13 5% \u00b7 W14 3% \u00b7 W15 6%",
-   "d": 0,
-   "dt": 0
-  },
-  "germie bernard": {
-   "s": "W12 77% \u00b7 W13 72% \u00b7 W14 89% \u00b7 W15 84%",
-   "t": "W12 15% \u00b7 W13 7% \u00b7 W14 15% \u00b7 W15 24%",
-   "d": 12,
-   "dt": 9
-  },
-  "mark andrews": {
-   "s": "W11 62% \u00b7 W12 52% \u00b7 W14 58% \u00b7 W15 66%",
-   "t": "W11 8% \u00b7 W12 14% \u00b7 W14 7% \u00b7 W15 11%",
-   "d": 5,
+   "s": "W12 84% \u00b7 W14 77% \u00b7 W15 89% \u00b7 W16 80%",
+   "t": "W12 33% \u00b7 W14 31% \u00b7 W15 28% \u00b7 W16 32%",
+   "d": 4,
    "dt": -2
   },
+  "alvin kamara": {
+   "s": "W13 8% \u00b7 W14 5% \u00b7 W15 22% \u00b7 W16 6%",
+   "t": "W13 5% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 4%",
+   "d": 8,
+   "dt": 1
+  },
+  "germie bernard": {
+   "s": "W13 72% \u00b7 W14 89% \u00b7 W15 84% \u00b7 W16 90%",
+   "t": "W13 7% \u00b7 W14 15% \u00b7 W15 24% \u00b7 W16 18%",
+   "d": 6,
+   "dt": 10
+  },
+  "mark andrews": {
+   "s": "W12 52% \u00b7 W14 58% \u00b7 W15 66% \u00b7 W16 65%",
+   "t": "W12 14% \u00b7 W14 7% \u00b7 W15 11% \u00b7 W16 19%",
+   "d": 10,
+   "dt": 5
+  },
   "tommy tremble": {
-   "s": "W12 80% \u00b7 W13 78% \u00b7 W14 91% \u00b7 W15 75%",
-   "t": "W12 7% \u00b7 W13 14% \u00b7 W14 24% \u00b7 W15 23%",
-   "d": 4,
-   "dt": 13
+   "s": "W13 78% \u00b7 W14 91% \u00b7 W15 75% \u00b7 W16 85%",
+   "t": "W13 14% \u00b7 W14 24% \u00b7 W15 23% \u00b7 W16 9%",
+   "d": -4,
+   "dt": -3
   },
   "kyren williams": {
    "s": "W13 57% \u00b7 W14 71% \u00b7 W15 42% \u00b7 W16 69%",
@@ -1085,16 +1055,16 @@
    "dt": 14
   },
   "brian robinson": {
-   "s": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 27%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 8%",
-   "d": 14,
-   "dt": 4
+   "s": "W13 0% \u00b7 W14 0% \u00b7 W15 27% \u00b7 W16 45%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 8% \u00b7 W16 7%",
+   "d": 36,
+   "dt": 8
   },
   "tetairoa mcmillan": {
-   "s": "W12 87% \u00b7 W13 88% \u00b7 W14 76% \u00b7 W15 85%",
-   "t": "W12 21% \u00b7 W13 28% \u00b7 W14 21% \u00b7 W15 20%",
-   "d": -7,
-   "dt": -4
+   "s": "W13 88% \u00b7 W14 76% \u00b7 W15 85% \u00b7 W16 87%",
+   "t": "W13 28% \u00b7 W14 21% \u00b7 W15 20% \u00b7 W16 44%",
+   "d": 4,
+   "dt": 8
   },
   "tee higgins": {
    "s": "W13 0% \u00b7 W14 71% \u00b7 W15 79% \u00b7 W16 77%",
@@ -1103,27 +1073,27 @@
    "dt": 3
   },
   "gunnar helm": {
-   "s": "W12 86% \u00b7 W13 94% \u00b7 W14 84% \u00b7 W15 76%",
-   "t": "W12 11% \u00b7 W13 4% \u00b7 W14 26% \u00b7 W15 21%",
-   "d": -10,
-   "dt": 15
+   "s": "W13 94% \u00b7 W14 84% \u00b7 W15 76% \u00b7 W16 79%",
+   "t": "W13 4% \u00b7 W14 26% \u00b7 W15 21% \u00b7 W16 12%",
+   "d": -12,
+   "dt": 1
   },
   "quentin johnston": {
-   "s": "W12 70% \u00b7 W13 78% \u00b7 W14 69% \u00b7 W15 76%",
-   "t": "W12 10% \u00b7 W13 15% \u00b7 W14 32% \u00b7 W15 21%",
-   "d": -2,
-   "dt": 14
+   "s": "W13 78% \u00b7 W14 69% \u00b7 W15 76% \u00b7 W16 75%",
+   "t": "W13 15% \u00b7 W14 32% \u00b7 W15 21% \u00b7 W16 23%",
+   "d": 2,
+   "dt": -1
   },
   "reggie virgil": {
-   "s": "W11 4% \u00b7 W12 2% \u00b7 W13 66% \u00b7 W15 74%",
-   "t": "W11 0% \u00b7 W12 0% \u00b7 W13 21% \u00b7 W15 23%",
-   "d": 67,
-   "dt": 22
+   "s": "W12 2% \u00b7 W13 66% \u00b7 W15 74% \u00b7 W16 89%",
+   "t": "W12 0% \u00b7 W13 21% \u00b7 W15 23% \u00b7 W16 23%",
+   "d": 48,
+   "dt": 12
   },
   "justice hill": {
-   "s": "W11 55% \u00b7 W12 44% \u00b7 W14 40% \u00b7 W15 47%",
-   "t": "W11 14% \u00b7 W12 14% \u00b7 W14 10% \u00b7 W15 19%",
-   "d": -6,
+   "s": "W12 44% \u00b7 W14 40% \u00b7 W15 47% \u00b7 W16 54%",
+   "t": "W12 14% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 6%",
+   "d": 8,
    "dt": 1
   },
   "nico collins": {
@@ -1133,28 +1103,28 @@
    "dt": 0
   },
   "bijan robinson": {
-   "s": "W12 82% \u00b7 W13 86% \u00b7 W14 72% \u00b7 W15 55%",
-   "t": "W12 10% \u00b7 W13 28% \u00b7 W14 10% \u00b7 W15 8%",
-   "d": -20,
-   "dt": -9
+   "s": "W13 86% \u00b7 W14 72% \u00b7 W15 55% \u00b7 W16 0%",
+   "t": "W13 28% \u00b7 W14 10% \u00b7 W15 8% \u00b7 W16 0%",
+   "d": -52,
+   "dt": -15
   },
   "cade otton": {
-   "s": "W12 83% \u00b7 W13 91% \u00b7 W14 90% \u00b7 W15 97%",
-   "t": "W12 18% \u00b7 W13 16% \u00b7 W14 21% \u00b7 W15 7%",
+   "s": "W13 91% \u00b7 W14 90% \u00b7 W15 97% \u00b7 W16 97%",
+   "t": "W13 16% \u00b7 W14 21% \u00b7 W15 7% \u00b7 W16 7%",
    "d": 6,
-   "dt": -3
+   "dt": -12
   },
   "emmett johnson": {
-   "s": "W12 96% \u00b7 W13 42% \u00b7 W14 19% \u00b7 W15 21%",
-   "t": "W12 14% \u00b7 W13 7% \u00b7 W14 0% \u00b7 W15 4%",
-   "d": -49,
-   "dt": -9
+   "s": "W13 42% \u00b7 W14 19% \u00b7 W15 21% \u00b7 W16 34%",
+   "t": "W13 7% \u00b7 W14 0% \u00b7 W15 4% \u00b7 W16 6%",
+   "d": -3,
+   "dt": 1
   },
   "chuba hubbard": {
-   "s": "W12 90% \u00b7 W13 84% \u00b7 W14 76% \u00b7 W15 71%",
-   "t": "W12 18% \u00b7 W13 17% \u00b7 W14 7% \u00b7 W15 17%",
-   "d": -14,
-   "dt": -5
+   "s": "W13 84% \u00b7 W14 76% \u00b7 W15 71% \u00b7 W16 82%",
+   "t": "W13 17% \u00b7 W14 7% \u00b7 W15 17% \u00b7 W16 12%",
+   "d": -4,
+   "dt": 2
   },
   "blake corum": {
    "s": "W13 83% \u00b7 W14 32% \u00b7 W15 81% \u00b7 W16 53%",
@@ -1169,10 +1139,10 @@
    "dt": 0
   },
   "ceedee lamb": {
-   "s": "W11 86% \u00b7 W12 88% \u00b7 W13 77% \u00b7 W15 93%",
-   "t": "W11 36% \u00b7 W12 36% \u00b7 W13 33% \u00b7 W15 16%",
-   "d": -2,
-   "dt": -11
+   "s": "W12 88% \u00b7 W13 77% \u00b7 W15 93% \u00b7 W16 83%",
+   "t": "W12 36% \u00b7 W13 33% \u00b7 W15 16% \u00b7 W16 20%",
+   "d": 6,
+   "dt": -17
   },
   "tyler warren": {
    "s": "W12 86% \u00b7 W14 94% \u00b7 W15 87% \u00b7 W16 90%",
@@ -1193,16 +1163,16 @@
    "dt": 4
   },
   "josh williams": {
-   "s": "W12 0% \u00b7 W13 28% \u00b7 W14 21% \u00b7 W15 38%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 7% \u00b7 W15 17%",
-   "d": 16,
-   "dt": 12
+   "s": "W13 28% \u00b7 W14 21% \u00b7 W15 38% \u00b7 W16 29%",
+   "t": "W13 0% \u00b7 W14 7% \u00b7 W15 17% \u00b7 W16 0%",
+   "d": 9,
+   "dt": 5
   },
   "jordyn tyson": {
-   "s": "W12 82% \u00b7 W13 58% \u00b7 W14 73% \u00b7 W15 69%",
-   "t": "W12 18% \u00b7 W13 9% \u00b7 W14 15% \u00b7 W15 15%",
-   "d": 1,
-   "dt": 1
+   "s": "W13 58% \u00b7 W14 73% \u00b7 W15 69% \u00b7 W16 73%",
+   "t": "W13 9% \u00b7 W14 15% \u00b7 W15 15% \u00b7 W16 40%",
+   "d": 6,
+   "dt": 15
   },
   "saquon barkley": {
    "s": "W13 38% \u00b7 W14 59% \u00b7 W15 32% \u00b7 W16 0%",
@@ -1217,15 +1187,15 @@
    "dt": -5
   },
   "chris olave": {
-   "s": "W12 89% \u00b7 W13 82% \u00b7 W14 86% \u00b7 W15 91%",
-   "t": "W12 29% \u00b7 W13 32% \u00b7 W14 33% \u00b7 W15 18%",
-   "d": 3,
-   "dt": -5
+   "s": "W13 82% \u00b7 W14 86% \u00b7 W15 91% \u00b7 W16 90%",
+   "t": "W13 32% \u00b7 W14 33% \u00b7 W15 18% \u00b7 W16 20%",
+   "d": 6,
+   "dt": -14
   },
   "mike evans": {
-   "s": "W12 67% \u00b7 W13 66% \u00b7 W14 68% \u00b7 W15 50%",
-   "t": "W12 23% \u00b7 W13 18% \u00b7 W14 11% \u00b7 W15 21%",
-   "d": -8,
+   "s": "W13 66% \u00b7 W14 68% \u00b7 W15 50% \u00b7 W16 0%",
+   "t": "W13 18% \u00b7 W14 11% \u00b7 W15 21% \u00b7 W16 0%",
+   "d": -42,
    "dt": -4
   },
   "sam laporta": {
@@ -1241,10 +1211,10 @@
    "dt": -17
   },
   "ladd mcconkey": {
-   "s": "W12 77% \u00b7 W13 78% \u00b7 W14 78% \u00b7 W15 86%",
-   "t": "W12 20% \u00b7 W13 33% \u00b7 W14 28% \u00b7 W15 10%",
+   "s": "W13 78% \u00b7 W14 78% \u00b7 W15 86% \u00b7 W16 79%",
+   "t": "W13 33% \u00b7 W14 28% \u00b7 W15 10% \u00b7 W16 20%",
    "d": 4,
-   "dt": -8
+   "dt": -16
   },
   "austin ekeler": {
    "s": "W13 36% \u00b7 W14 26% \u00b7 W15 31% \u00b7 W16 31%",
@@ -1253,10 +1223,10 @@
    "dt": 0
   },
   "xavier worthy": {
-   "s": "W12 79% \u00b7 W13 63% \u00b7 W14 52% \u00b7 W15 52%",
-   "t": "W12 11% \u00b7 W13 10% \u00b7 W14 6% \u00b7 W15 8%",
-   "d": -19,
-   "dt": -3
+   "s": "W13 63% \u00b7 W14 52% \u00b7 W15 52% \u00b7 W16 58%",
+   "t": "W13 10% \u00b7 W14 6% \u00b7 W15 8% \u00b7 W16 6%",
+   "d": -2,
+   "dt": -1
   },
   "jadarian price": {
    "s": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
@@ -1271,10 +1241,10 @@
    "dt": -3
   },
   "javonte williams": {
-   "s": "W11 66% \u00b7 W12 84% \u00b7 W13 61% \u00b7 W15 91%",
-   "t": "W11 9% \u00b7 W12 11% \u00b7 W13 11% \u00b7 W15 8%",
-   "d": 1,
-   "dt": 0
+   "s": "W12 84% \u00b7 W13 61% \u00b7 W15 91% \u00b7 W16 80%",
+   "t": "W12 11% \u00b7 W13 11% \u00b7 W15 8% \u00b7 W16 5%",
+   "d": 13,
+   "dt": -4
   },
   "matthew golden": {
    "s": "W13 73% \u00b7 W14 84% \u00b7 W15 81% \u00b7 W16 90%",
@@ -1283,22 +1253,22 @@
    "dt": -8
   },
   "garrett wilson": {
-   "s": "W11 90% \u00b7 W12 76% \u00b7 W14 93% \u00b7 W15 77%",
-   "t": "W11 25% \u00b7 W12 25% \u00b7 W14 21% \u00b7 W15 32%",
-   "d": 2,
-   "dt": 2
+   "s": "W12 76% \u00b7 W14 93% \u00b7 W15 77% \u00b7 W16 76%",
+   "t": "W12 25% \u00b7 W14 21% \u00b7 W15 32% \u00b7 W16 32%",
+   "d": -8,
+   "dt": 9
   },
   "pat freiermuth": {
-   "s": "W12 75% \u00b7 W13 75% \u00b7 W14 79% \u00b7 W15 69%",
-   "t": "W12 8% \u00b7 W13 21% \u00b7 W14 15% \u00b7 W15 14%",
-   "d": -1,
-   "dt": 0
+   "s": "W13 75% \u00b7 W14 79% \u00b7 W15 69% \u00b7 W16 0%",
+   "t": "W13 21% \u00b7 W14 15% \u00b7 W15 14% \u00b7 W16 0%",
+   "d": -42,
+   "dt": -12
   },
   "rhamondre stevenson": {
-   "s": "W12 74% \u00b7 W13 84% \u00b7 W14 77% \u00b7 W15 89%",
-   "t": "W12 25% \u00b7 W13 20% \u00b7 W14 16% \u00b7 W15 20%",
-   "d": 4,
-   "dt": -5
+   "s": "W13 84% \u00b7 W14 77% \u00b7 W15 89% \u00b7 W16 53%",
+   "t": "W13 20% \u00b7 W14 16% \u00b7 W15 20% \u00b7 W16 31%",
+   "d": -10,
+   "dt": 8
   },
   "pat bryant": {
    "s": "W13 61% \u00b7 W14 78% \u00b7 W15 70% \u00b7 W16 73%",
@@ -1313,10 +1283,10 @@
    "dt": -9
   },
   "quinshon judkins": {
-   "s": "W12 42% \u00b7 W13 63% \u00b7 W14 0% \u00b7 W15 0%",
-   "t": "W12 5% \u00b7 W13 15% \u00b7 W14 0% \u00b7 W15 0%",
-   "d": -52,
-   "dt": -10
+   "s": "W13 63% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 19%",
+   "t": "W13 15% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 3%",
+   "d": -22,
+   "dt": -6
   },
   "malachi fields": {
    "s": "W12 88% \u00b7 W13 83% \u00b7 W14 82% \u00b7 W15 81%",
@@ -1325,16 +1295,16 @@
    "dt": -16
   },
   "caleb douglas": {
-   "s": "W12 86% \u00b7 W13 70% \u00b7 W14 53% \u00b7 W15 78%",
-   "t": "W12 22% \u00b7 W13 26% \u00b7 W14 10% \u00b7 W15 8%",
-   "d": -12,
-   "dt": -15
+   "s": "W13 70% \u00b7 W14 53% \u00b7 W15 78% \u00b7 W16 83%",
+   "t": "W13 26% \u00b7 W14 10% \u00b7 W15 8% \u00b7 W16 43%",
+   "d": 19,
+   "dt": 8
   },
   "kenneth walker": {
-   "s": "W12 0% \u00b7 W13 62% \u00b7 W14 81% \u00b7 W15 79%",
-   "t": "W12 0% \u00b7 W13 7% \u00b7 W14 13% \u00b7 W15 12%",
-   "d": 49,
-   "dt": 9
+   "s": "W13 62% \u00b7 W14 81% \u00b7 W15 79% \u00b7 W16 70%",
+   "t": "W13 7% \u00b7 W14 13% \u00b7 W15 12% \u00b7 W16 12%",
+   "d": 3,
+   "dt": 2
   },
   "tank bigsby": {
    "s": "W13 0% \u00b7 W14 24% \u00b7 W15 24% \u00b7 W16 34%",
@@ -1349,22 +1319,22 @@
    "dt": 3
   },
   "xavier restrepo": {
-   "s": "W12 6% \u00b7 W13 52% \u00b7 W14 66% \u00b7 W15 85%",
-   "t": "W12 6% \u00b7 W13 28% \u00b7 W14 13% \u00b7 W15 29%",
-   "d": 46,
-   "dt": 4
+   "s": "W13 52% \u00b7 W14 66% \u00b7 W15 85% \u00b7 W16 75%",
+   "t": "W13 28% \u00b7 W14 13% \u00b7 W15 29% \u00b7 W16 26%",
+   "d": 21,
+   "dt": 8
   },
   "juwan johnson": {
-   "s": "W12 0% \u00b7 W13 33% \u00b7 W14 62% \u00b7 W15 62%",
-   "t": "W12 0% \u00b7 W13 9% \u00b7 W14 24% \u00b7 W15 29%",
-   "d": 46,
-   "dt": 22
+   "s": "W13 33% \u00b7 W14 62% \u00b7 W15 62% \u00b7 W16 34%",
+   "t": "W13 9% \u00b7 W14 24% \u00b7 W15 29% \u00b7 W16 4%",
+   "d": 0,
+   "dt": 0
   },
   "bhayshul tuten": {
-   "s": "W12 0% \u00b7 W13 0% \u00b7 W14 58% \u00b7 W15 49%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 4% \u00b7 W15 9%",
-   "d": 54,
-   "dt": 6
+   "s": "W13 0% \u00b7 W14 58% \u00b7 W15 49% \u00b7 W16 40%",
+   "t": "W13 0% \u00b7 W14 4% \u00b7 W15 9% \u00b7 W16 0%",
+   "d": 16,
+   "dt": 2
   },
   "emanuel wilson": {
    "s": "W13 32% \u00b7 W14 27% \u00b7 W15 45% \u00b7 W16 69%",
@@ -1373,16 +1343,16 @@
    "dt": 5
   },
   "rashee rice": {
-   "s": "W12 72% \u00b7 W13 74% \u00b7 W14 65% \u00b7 W15 89%",
-   "t": "W12 18% \u00b7 W13 17% \u00b7 W14 13% \u00b7 W15 16%",
-   "d": 4,
-   "dt": -3
+   "s": "W13 74% \u00b7 W14 65% \u00b7 W15 89% \u00b7 W16 75%",
+   "t": "W13 17% \u00b7 W14 13% \u00b7 W15 16% \u00b7 W16 27%",
+   "d": 12,
+   "dt": 7
   },
   "ollie gordon": {
-   "s": "W12 84% \u00b7 W13 34% \u00b7 W14 0% \u00b7 W15 0%",
-   "t": "W12 18% \u00b7 W13 9% \u00b7 W14 0% \u00b7 W15 0%",
-   "d": -59,
-   "dt": -13
+   "s": "W13 34% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 76%",
+   "t": "W13 9% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 13%",
+   "d": 21,
+   "dt": 2
   },
   "woody marks": {
    "s": "W13 53% \u00b7 W14 50% \u00b7 W15 57% \u00b7 W16 51%",
@@ -1397,16 +1367,16 @@
    "dt": 1
   },
   "jk dobbins": {
-   "s": "W12 0% \u00b7 W13 0% \u00b7 W14 20% \u00b7 W15 32%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 4%",
-   "d": 26,
-   "dt": 2
+   "s": "W13 0% \u00b7 W14 20% \u00b7 W15 32% \u00b7 W16 33%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 4% \u00b7 W16 4%",
+   "d": 22,
+   "dt": 4
   },
   "jonathon brooks": {
-   "s": "W12 0% \u00b7 W13 16% \u00b7 W14 26% \u00b7 W15 28%",
-   "t": "W12 0% \u00b7 W13 6% \u00b7 W14 7% \u00b7 W15 0%",
-   "d": 19,
-   "dt": 1
+   "s": "W13 16% \u00b7 W14 26% \u00b7 W15 28% \u00b7 W16 23%",
+   "t": "W13 6% \u00b7 W14 7% \u00b7 W15 0% \u00b7 W16 3%",
+   "d": 4,
+   "dt": -5
   },
   "antonio williams": {
    "s": "W13 0% \u00b7 W14 0% \u00b7 W15 44% \u00b7 W16 79%",
@@ -1415,10 +1385,10 @@
    "dt": 27
   },
   "denzel boston": {
-   "s": "W12 0% \u00b7 W13 46% \u00b7 W14 23% \u00b7 W15 85%",
-   "t": "W12 0% \u00b7 W13 5% \u00b7 W14 6% \u00b7 W15 24%",
-   "d": 31,
-   "dt": 13
+   "s": "W13 46% \u00b7 W14 23% \u00b7 W15 85% \u00b7 W16 88%",
+   "t": "W13 5% \u00b7 W14 6% \u00b7 W15 24% \u00b7 W16 17%",
+   "d": 52,
+   "dt": 15
   },
   "makai lemon": {
    "s": "W13 94% \u00b7 W14 87% \u00b7 W15 89% \u00b7 W16 93%",
@@ -1445,10 +1415,10 @@
    "dt": 6
   },
   "devaughn vele": {
-   "s": "W12 90% \u00b7 W13 93% \u00b7 W14 86% \u00b7 W15 91%",
-   "t": "W12 21% \u00b7 W13 23% \u00b7 W14 12% \u00b7 W15 0%",
-   "d": -3,
-   "dt": -16
+   "s": "W13 93% \u00b7 W14 86% \u00b7 W15 91% \u00b7 W16 81%",
+   "t": "W13 23% \u00b7 W14 12% \u00b7 W15 0% \u00b7 W16 8%",
+   "d": -4,
+   "dt": -13
   },
   "sione vaki": {
    "s": "W12 25% \u00b7 W13 38% \u00b7 W14 42% \u00b7 W15 0%",
@@ -1475,16 +1445,16 @@
    "dt": -19
   },
   "wandale robinson": {
-   "s": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 0%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 0%",
+   "s": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
    "d": 0,
    "dt": 0
   },
   "adonai mitchell": {
-   "s": "W11 62% \u00b7 W12 65% \u00b7 W14 84% \u00b7 W15 54%",
-   "t": "W11 15% \u00b7 W12 20% \u00b7 W14 16% \u00b7 W15 8%",
-   "d": 6,
-   "dt": -6
+   "s": "W12 65% \u00b7 W14 84% \u00b7 W15 54% \u00b7 W16 63%",
+   "t": "W12 20% \u00b7 W14 16% \u00b7 W15 8% \u00b7 W16 0%",
+   "d": -16,
+   "dt": -14
   },
   "dalton schultz": {
    "s": "W13 56% \u00b7 W14 59% \u00b7 W15 67% \u00b7 W16 62%",
@@ -1523,10 +1493,10 @@
    "dt": 13
   },
   "malik washington": {
-   "s": "W12 7% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 0%",
-   "t": "W12 5% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 0%",
-   "d": -4,
-   "dt": -2
+   "s": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
+   "d": 0,
+   "dt": 0
   },
   "laquon treadwell": {
    "s": "W12 77% \u00b7 W14 83% \u00b7 W15 93% \u00b7 W16 91%",
@@ -1535,10 +1505,10 @@
    "dt": -5
   },
   "darren waller": {
-   "s": "W12 51% \u00b7 W13 60% \u00b7 W14 0% \u00b7 W15 0%",
-   "t": "W12 11% \u00b7 W13 8% \u00b7 W14 0% \u00b7 W15 0%",
-   "d": -56,
-   "dt": -10
+   "s": "W13 60% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
+   "t": "W13 8% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
+   "d": -30,
+   "dt": -4
   },
   "kayshon boutte": {
    "s": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 31%",
@@ -1547,10 +1517,10 @@
    "dt": 0
   },
   "michael pittman": {
-   "s": "W12 38% \u00b7 W13 26% \u00b7 W14 51% \u00b7 W15 28%",
-   "t": "W12 15% \u00b7 W13 7% \u00b7 W14 4% \u00b7 W15 8%",
-   "d": 8,
-   "dt": -5
+   "s": "W13 26% \u00b7 W14 51% \u00b7 W15 28% \u00b7 W16 32%",
+   "t": "W13 7% \u00b7 W14 4% \u00b7 W15 8% \u00b7 W16 3%",
+   "d": -8,
+   "dt": 0
   },
   "seth mcgowan": {
    "s": "W12 0% \u00b7 W14 0% \u00b7 W15 16% \u00b7 W16 32%",
@@ -1565,20 +1535,20 @@
    "dt": 0
   },
   "chris rodriguez": {
-   "s": "W12 44% \u00b7 W13 27% \u00b7 W14 0% \u00b7 W15 14%",
-   "t": "W12 3% \u00b7 W13 3% \u00b7 W14 0% \u00b7 W15 0%",
-   "d": -28,
-   "dt": -3
+   "s": "W13 27% \u00b7 W14 0% \u00b7 W15 14% \u00b7 W16 25%",
+   "t": "W13 3% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 4%",
+   "d": 6,
+   "dt": 1
   },
   "josh cameron": {
-   "s": "W12 68% \u00b7 W13 94% \u00b7 W14 92% \u00b7 W15 38%",
-   "t": "W12 20% \u00b7 W13 16% \u00b7 W14 23% \u00b7 W15 9%",
-   "d": -16,
-   "dt": -2
+   "s": "W13 94% \u00b7 W14 92% \u00b7 W15 38% \u00b7 W16 11%",
+   "t": "W13 16% \u00b7 W14 23% \u00b7 W15 9% \u00b7 W16 0%",
+   "d": -68,
+   "dt": -15
   },
   "dezhaun stribling": {
-   "s": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 0%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 0%",
+   "s": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
    "d": 0,
    "dt": 0
   },
@@ -1595,16 +1565,16 @@
    "dt": -1
   },
   "keaton mitchell": {
-   "s": "W12 0% \u00b7 W13 39% \u00b7 W14 5% \u00b7 W15 18%",
-   "t": "W12 0% \u00b7 W13 15% \u00b7 W14 0% \u00b7 W15 5%",
-   "d": -8,
-   "dt": -5
+   "s": "W13 39% \u00b7 W14 5% \u00b7 W15 18% \u00b7 W16 18%",
+   "t": "W13 15% \u00b7 W14 0% \u00b7 W15 5% \u00b7 W16 3%",
+   "d": -4,
+   "dt": -3
   },
   "jalen mcmillan": {
-   "s": "W12 0% \u00b7 W13 32% \u00b7 W14 38% \u00b7 W15 57%",
-   "t": "W12 0% \u00b7 W13 8% \u00b7 W14 9% \u00b7 W15 23%",
-   "d": 32,
-   "dt": 12
+   "s": "W13 32% \u00b7 W14 38% \u00b7 W15 57% \u00b7 W16 12%",
+   "t": "W13 8% \u00b7 W14 9% \u00b7 W15 23% \u00b7 W16 0%",
+   "d": 0,
+   "dt": 3
   },
   "jayden reed": {
    "s": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
@@ -1613,34 +1583,34 @@
    "dt": 0
   },
   "ameer abdullah": {
-   "s": "W12 32% \u00b7 W13 48% \u00b7 W14 2% \u00b7 W15 0%",
-   "t": "W12 7% \u00b7 W13 5% \u00b7 W14 0% \u00b7 W15 0%",
-   "d": -39,
-   "dt": -6
+   "s": "W13 48% \u00b7 W14 2% \u00b7 W15 0% \u00b7 W16 2%",
+   "t": "W13 5% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 4%",
+   "d": -24,
+   "dt": -1
   },
   "chris godwin": {
-   "s": "W12 87% \u00b7 W13 52% \u00b7 W14 0% \u00b7 W15 16%",
-   "t": "W12 18% \u00b7 W13 20% \u00b7 W14 0% \u00b7 W15 3%",
-   "d": -62,
-   "dt": -17
+   "s": "W13 52% \u00b7 W14 0% \u00b7 W15 16% \u00b7 W16 56%",
+   "t": "W13 20% \u00b7 W14 0% \u00b7 W15 3% \u00b7 W16 17%",
+   "d": 10,
+   "dt": 0
   },
   "raheim sanders": {
-   "s": "W12 0% \u00b7 W13 7% \u00b7 W14 51% \u00b7 W15 45%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 10%",
-   "d": 44,
-   "dt": 5
+   "s": "W13 7% \u00b7 W14 51% \u00b7 W15 45% \u00b7 W16 12%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 10% \u00b7 W16 3%",
+   "d": 0,
+   "dt": 6
   },
   "jakobi lane": {
-   "s": "W11 51% \u00b7 W12 32% \u00b7 W14 63% \u00b7 W15 88%",
-   "t": "W11 0% \u00b7 W12 0% \u00b7 W14 14% \u00b7 W15 19%",
-   "d": 34,
-   "dt": 17
+   "s": "W12 32% \u00b7 W14 63% \u00b7 W15 88% \u00b7 W16 90%",
+   "t": "W12 0% \u00b7 W14 14% \u00b7 W15 19% \u00b7 W16 23%",
+   "d": 42,
+   "dt": 14
   },
   "greg dulcich": {
-   "s": "W12 68% \u00b7 W13 62% \u00b7 W14 56% \u00b7 W15 68%",
-   "t": "W12 20% \u00b7 W13 9% \u00b7 W14 13% \u00b7 W15 25%",
-   "d": -3,
-   "dt": 5
+   "s": "W13 62% \u00b7 W14 56% \u00b7 W15 68% \u00b7 W16 67%",
+   "t": "W13 9% \u00b7 W14 13% \u00b7 W15 25% \u00b7 W16 17%",
+   "d": 8,
+   "dt": 10
   },
   "kaleb johnson": {
    "s": "W13 10% \u00b7 W14 3% \u00b7 W15 11% \u00b7 W16 0%",
@@ -1649,16 +1619,16 @@
    "dt": 3
   },
   "romeo doubs": {
-   "s": "W12 0% \u00b7 W13 27% \u00b7 W14 74% \u00b7 W15 61%",
-   "t": "W12 0% \u00b7 W13 8% \u00b7 W14 22% \u00b7 W15 9%",
-   "d": 54,
-   "dt": 11
+   "s": "W13 27% \u00b7 W14 74% \u00b7 W15 61% \u00b7 W16 79%",
+   "t": "W13 8% \u00b7 W14 22% \u00b7 W15 9% \u00b7 W16 15%",
+   "d": 20,
+   "dt": -3
   },
   "mack hollins": {
-   "s": "W12 77% \u00b7 W13 69% \u00b7 W14 90% \u00b7 W15 91%",
-   "t": "W12 15% \u00b7 W13 20% \u00b7 W14 28% \u00b7 W15 20%",
-   "d": 18,
-   "dt": 7
+   "s": "W13 69% \u00b7 W14 90% \u00b7 W15 91% \u00b7 W16 85%",
+   "t": "W13 20% \u00b7 W14 28% \u00b7 W15 20% \u00b7 W16 0%",
+   "d": 8,
+   "dt": -14
   },
   "mike gesicki": {
    "s": "W13 25% \u00b7 W14 32% \u00b7 W15 43% \u00b7 W16 28%",
@@ -1667,22 +1637,34 @@
    "dt": 1
   },
   "aj brown": {
-   "s": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 0%",
-   "t": "W12 0% \u00b7 W13 0% \u00b7 W14 0% \u00b7 W15 0%",
+   "s": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
+   "t": "W13 0% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 0%",
    "d": 0,
    "dt": 0
   },
   "brian thomas": {
-   "s": "W12 69% \u00b7 W13 56% \u00b7 W14 61% \u00b7 W15 42%",
-   "t": "W12 7% \u00b7 W13 8% \u00b7 W14 15% \u00b7 W15 9%",
-   "d": -11,
-   "dt": 5
+   "s": "W13 56% \u00b7 W14 61% \u00b7 W15 42% \u00b7 W16 59%",
+   "t": "W13 8% \u00b7 W14 15% \u00b7 W15 9% \u00b7 W16 17%",
+   "d": -8,
+   "dt": 1
   },
   "dylan laube": {
-   "s": "W11 0% \u00b7 W12 11% \u00b7 W14 20% \u00b7 W15 6%",
-   "t": "W11 0% \u00b7 W12 0% \u00b7 W14 2% \u00b7 W15 0%",
-   "d": 8,
-   "dt": 1
+   "s": "W12 11% \u00b7 W14 20% \u00b7 W15 6% \u00b7 W16 10%",
+   "t": "W12 0% \u00b7 W14 2% \u00b7 W15 0% \u00b7 W16 3%",
+   "d": -8,
+   "dt": 0
+  },
+  "calvin ridley": {
+   "s": "W13 34% \u00b7 W14 21% \u00b7 W15 69% \u00b7 W16 87%",
+   "t": "W13 0% \u00b7 W14 3% \u00b7 W15 6% \u00b7 W16 26%",
+   "d": 50,
+   "dt": 15
+  },
+  "demarcus robinson": {
+   "s": "W13 28% \u00b7 W14 29% \u00b7 W15 39% \u00b7 W16 73%",
+   "t": "W13 0% \u00b7 W14 4% \u00b7 W15 3% \u00b7 W16 29%",
+   "d": 28,
+   "dt": 14
   },
   "jonnu smith": {
    "s": "W13 12% \u00b7 W14 59% \u00b7 W15 59% \u00b7 W16 81%",
@@ -1690,29 +1672,17 @@
    "d": 34,
    "dt": 10
   },
+  "jahan dotson": {
+   "s": "W13 0% \u00b7 W14 93% \u00b7 W15 94% \u00b7 W16 98%",
+   "t": "W13 0% \u00b7 W14 10% \u00b7 W15 19% \u00b7 W16 23%",
+   "d": 50,
+   "dt": 16
+  },
   "aj dillon": {
    "s": "W13 15% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 63%",
    "t": "W13 8% \u00b7 W14 0% \u00b7 W15 0% \u00b7 W16 17%",
    "d": 24,
    "dt": 4
-  },
-  "ashton dulin": {
-   "s": "W12 38% \u00b7 W14 35% \u00b7 W15 49% \u00b7 W16 51%",
-   "t": "W12 4% \u00b7 W14 7% \u00b7 W15 10% \u00b7 W16 16%",
-   "d": 14,
-   "dt": 7
-  },
-  "evan engram": {
-   "s": "W13 40% \u00b7 W14 40% \u00b7 W15 59% \u00b7 W16 58%",
-   "t": "W13 0% \u00b7 W14 6% \u00b7 W15 8% \u00b7 W16 9%",
-   "d": 18,
-   "dt": 5
-  },
-  "anthony gould": {
-   "s": "W12 66% \u00b7 W14 56% \u00b7 W15 74% \u00b7 W16 69%",
-   "t": "W12 8% \u00b7 W14 17% \u00b7 W15 20% \u00b7 W16 22%",
-   "d": 10,
-   "dt": 8
   }
  }
 }
