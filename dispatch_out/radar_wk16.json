@@ -1,48 +1,48 @@
 {
  "week": 16,
- "built": "Mon Dec 28 9:21 PM PT",
- "built_utc": "2026-12-29T05:21:38.559419+00:00",
+ "built": "Mon Dec 28 11:52 PM PT",
+ "built_utc": "2026-12-29T07:52:40.354116+00:00",
  "sources": {
   "rotowire": {
    "label": "RotoWire news",
-   "pulled": "Mon Dec 28 9:16 PM PT",
-   "pulled_ago": "5 min ago",
-   "items": 7415,
-   "newest": "5 min ago",
+   "pulled": "Mon Dec 28 11:42 PM PT",
+   "pulled_ago": "10 min ago",
+   "items": 7419,
+   "newest": "2.2 h ago",
    "warn": null,
    "failed": null
   },
   "news_extra": {
    "label": "PFT + RotoBaller news",
-   "pulled": "Mon Dec 28 9:16 PM PT",
-   "pulled_ago": "5 min ago",
-   "items": 16049,
-   "newest": "33 min ago",
+   "pulled": "Mon Dec 28 11:42 PM PT",
+   "pulled_ago": "10 min ago",
+   "items": 16053,
+   "newest": "29 min ago",
    "warn": null,
    "failed": null
   },
   "espn_news": {
    "label": "ESPN news",
-   "pulled": "Mon Dec 28 9:16 PM PT",
-   "pulled_ago": "5 min ago",
-   "items": 3930,
-   "newest": "14 min ago",
+   "pulled": "Mon Dec 28 11:42 PM PT",
+   "pulled_ago": "10 min ago",
+   "items": 3931,
+   "newest": "16 min ago",
    "warn": null,
    "failed": null
   },
   "espn_inj": {
    "label": "ESPN injury report",
-   "pulled": "Mon Dec 28 9:16 PM PT",
-   "pulled_ago": "5 min ago",
+   "pulled": "Mon Dec 28 11:42 PM PT",
+   "pulled_ago": "10 min ago",
    "items": 409,
-   "newest": "19 min ago",
+   "newest": "2.3 h ago",
    "warn": null,
    "failed": null
   },
   "sleeper_trend": {
    "label": "Sleeper trending adds",
-   "pulled": "Mon Dec 28 9:16 PM PT",
-   "pulled_ago": "5 min ago",
+   "pulled": "Mon Dec 28 11:42 PM PT",
+   "pulled_ago": "10 min ago",
    "items": 50,
    "newest": null,
    "warn": null,
@@ -50,8 +50,8 @@
   },
   "yahoo_rosters": {
    "label": "Yahoo rosters, all 48 teams",
-   "pulled": "Mon Dec 28 9:18 PM PT",
-   "pulled_ago": "3 min ago",
+   "pulled": "Mon Dec 28 11:43 PM PT",
+   "pulled_ago": "9 min ago",
    "items": 751,
    "newest": null,
    "warn": null,
@@ -59,7 +59,7 @@
   },
   "gotham": {
    "label": "Gotham engine",
-   "pulled": "Mon Dec 28 2026 09:19 PM PT",
+   "pulled": "Mon Dec 28 2026 11:44 PM PT",
    "pulled_ago": null,
    "items": 294,
    "newest": null,
@@ -69,14 +69,16 @@
   "sleeper_proj": {
    "label": "Sleeper projections",
    "pulled": "Mon Dec 28 5:43 PM PT",
-   "pulled_ago": "3.6 h ago",
+   "pulled_ago": "6.2 h ago",
    "items": 397,
    "newest": null,
-   "warn": null,
+   "warn": "over 6 h old",
    "failed": null
   }
  },
- "alarms": [],
+ "alarms": [
+  "Sleeper projections: over 6 h old"
+ ],
  "leagues": {
   "DK I": {
    "key": "MOST",
@@ -652,7 +654,7 @@
      "pos": "WR",
      "team": "WAS",
      "why": [
-      "Sleeper adds #22 (17,327 in 24 h)",
+      "Sleeper adds #19 (21,711 in 24 h)",
       "snaps: snap share up 62 points (W13 0% \u00b7 W14 0% \u00b7 W15 44% \u00b7 W16 79%); target share up 27 points (W13 0% \u00b7 W14 0% \u00b7 W15 21% \u00b7 W16 33%) - taking work from Treylon Burks (snaps down 45 points, 0% last game)"
      ],
      "marker": {
@@ -885,6 +887,44 @@
      "snaps": null
     },
     {
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "team": "DET",
+     "why": [
+      "Sleeper adds #12 (29,988 in 24 h)"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 2,
+      "color": "gold",
+      "grades": [
+       "note"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sat Dec 26 1:00 PM PT",
+       "src": "rotoballer",
+       "title": "Sione Vaki Lacks Standalone Appeal in Week 16",
+       "text": "Detroit Lions running back Sione Vaki (concussion) missed his team's Week 15 win over the Minnesota Vikings with a concussion, [&#8230;]",
+       "grade": "note"
+      }
+     ],
+     "floor": {
+      "name": "Jaylen Warren",
+      "gotham": 7.3
+     },
+     "beats_floor": false,
+     "gotham": 6.5,
+     "gotham_ros": 5.2,
+     "sleeper": 3.9,
+     "workload": "5/3/8/4/6/1/13/7/8/4/13/13/12/11",
+     "trend": 0.51,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": "W12 25% \u00b7 W13 38% \u00b7 W14 42% \u00b7 W15 0%"
+    },
+    {
      "name": "Tyler Goodson",
      "pos": "RB",
      "team": "DAL",
@@ -921,44 +961,6 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
-    },
-    {
-     "name": "Sione Vaki",
-     "pos": "RB",
-     "team": "DET",
-     "why": [
-      "Sleeper adds #13 (24,647 in 24 h)"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 2,
-      "color": "gold",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Sat Dec 26 1:00 PM PT",
-       "src": "rotoballer",
-       "title": "Sione Vaki Lacks Standalone Appeal in Week 16",
-       "text": "Detroit Lions running back Sione Vaki (concussion) missed his team's Week 15 win over the Minnesota Vikings with a concussion, [&#8230;]",
-       "grade": "note"
-      }
-     ],
-     "floor": {
-      "name": "Jaylen Warren",
-      "gotham": 7.3
-     },
-     "beats_floor": false,
-     "gotham": 5.0,
-     "gotham_ros": 4.4,
-     "sleeper": 3.9,
-     "workload": "5/3/8/4/6/1/13/7/8/4/13/13/12",
-     "trend": 0.77,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W12 25% \u00b7 W13 38% \u00b7 W14 42% \u00b7 W15 0%"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1086,10 +1088,10 @@
      "pos": "WR",
      "team": "DET",
      "why": [
-      "Sleeper adds #2 (88,720 in 24 h)"
+      "Sleeper adds #5 (65,592 in 24 h)"
      ],
      "marker": {
-      "count": 3,
+      "count": 5,
       "recency": 0,
       "color": "gold",
       "grades": [
@@ -1099,10 +1101,10 @@
      },
      "news": [
       {
-       "t": "Mon Dec 28 4:20 PM PT",
+       "t": "Mon Dec 28 11:23 PM PT",
        "src": "rotoballer",
-       "title": "Isaac TeSlaa a Healthy Scratch on Monday Night",
-       "text": "Detroit Lions wide receiver Isaac TeSlaa is a healthy scratch for Monday night's game against the visiting New York Giants, [&#8230;]",
+       "title": "Isaac TeSlaa Docked Playing Time Due to Infraction",
+       "text": "Detroit Lions head coach Dan Campbell told PrideOfDetroit.com's Jeremy Reisman that wide receiver Isaac TeSlaa was inactive for Week 16 [&#8230;]",
        "grade": "note"
       }
      ],
@@ -1552,11 +1554,11 @@
        "grade": "good"
       }
      ],
-     "gotham": 5.0,
-     "gotham_ros": 4.4,
+     "gotham": 6.5,
+     "gotham_ros": 5.2,
      "sleeper": 3.9,
-     "workload": "5/3/8/4/6/1/13/7/8/4/13/13/12",
-     "trend": 0.77,
+     "workload": "5/3/8/4/6/1/13/7/8/4/13/13/12/11",
+     "trend": 0.51,
      "snaps": "W12 25% \u00b7 W13 38% \u00b7 W14 42% \u00b7 W15 0%"
     },
     {
@@ -1609,7 +1611,7 @@
      "pos": "WR",
      "team": "WAS",
      "why": [
-      "Sleeper adds #22 (17,327 in 24 h)"
+      "Sleeper adds #19 (21,711 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1679,44 +1681,6 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W13 0% \u00b7 W14 0% \u00b7 W15 27% \u00b7 W16 45%"
-    },
-    {
-     "name": "Tank Bigsby",
-     "pos": "RB",
-     "team": "PHI",
-     "why": [
-      "Sleeper adds #23 (15,603 in 24 h)"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Mon Dec 28 6:29 AM PT",
-       "src": "rotoballer",
-       "title": "Tank Bigsby Not a Priority Waiver Wire Addition Despite Strong Outing in Week 16",
-       "text": "Philadelphia Eagles running back Tank Bigsby delivered in Week 16, but his limited snaps make him a player to leave [&#8230;]",
-       "grade": "mention"
-      }
-     ],
-     "floor": {
-      "name": "Travis Etienne Jr.",
-      "gotham": 10.2
-     },
-     "beats_floor": true,
-     "gotham": 16.7,
-     "gotham_ros": 6.5,
-     "sleeper": 13.8,
-     "workload": "2/19/2/18/3/6/17",
-     "trend": 0.49,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W13 0% \u00b7 W14 24% \u00b7 W15 24% \u00b7 W16 34%"
     },
     {
      "name": "Calvin Ridley",
@@ -1876,7 +1840,7 @@
      "pos": "WR",
      "team": "NYG",
      "why": [
-      "Sleeper adds #12 (33,165 in 24 h)"
+      "Sleeper adds #14 (27,895 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -1900,11 +1864,11 @@
       "gotham": 10.2
      },
      "beats_floor": false,
-     "gotham": 7.2,
-     "gotham_ros": 7.4,
+     "gotham": 1.9,
+     "gotham_ros": 7.1,
      "sleeper": 8.8,
-     "workload": "4/6/2/4/2/9/5/6/4/5/9/8/4/2",
-     "trend": -0.46,
+     "workload": "4/6/2/4/2/9/5/6/4/5/9/8/4/2/4",
+     "trend": -0.35,
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W12 88% \u00b7 W13 83% \u00b7 W14 82% \u00b7 W15 81%"
@@ -2064,6 +2028,44 @@
      "sleeper": null,
      "workload": "2/3/3/2/7/2/3/4/5/5/1/6/1",
      "trend": -0.2,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
+    },
+    {
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "team": "NO",
+     "why": [
+      "good news"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 1,
+      "color": "green",
+      "grades": [
+       "good"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sun Dec 27 1:48 PM PT",
+       "src": "rotoballer",
+       "title": "Tyler Shough Will Play \"When Healthy Enough,\" HC Says",
+       "text": "New Orleans Saints quarterback Tyler Shough (shoulder) will play \"when healthy enough,\" head coach Kellen Moore told the press following [&#8230;]",
+       "grade": "good"
+      }
+     ],
+     "floor": {
+      "name": "Jayden Daniels",
+      "gotham": 16.4
+     },
+     "beats_floor": false,
+     "gotham": 0.0,
+     "gotham_ros": 21.8,
+     "sleeper": null,
+     "workload": "63/50/44/52/25/39/43/53/46/47/45",
+     "trend": -0.0,
      "yahoo": null,
      "acq": "unverified",
      "snaps": null
@@ -2536,11 +2538,11 @@
        "grade": "good"
       }
      ],
-     "gotham": 5.0,
-     "gotham_ros": 4.4,
+     "gotham": 6.5,
+     "gotham_ros": 5.2,
      "sleeper": 3.9,
-     "workload": "5/3/8/4/6/1/13/7/8/4/13/13/12",
-     "trend": 0.77,
+     "workload": "5/3/8/4/6/1/13/7/8/4/13/13/12/11",
+     "trend": 0.51,
      "snaps": "W12 25% \u00b7 W13 38% \u00b7 W14 42% \u00b7 W15 0%"
     },
     {
@@ -2763,7 +2765,7 @@
      "pos": "WR",
      "team": "LAC",
      "why": [
-      "Sleeper adds #19 (19,131 in 24 h)"
+      "Sleeper adds #23 (18,802 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3112,10 +3114,10 @@
      "pos": "WR",
      "team": "DET",
      "why": [
-      "Sleeper adds #2 (88,720 in 24 h)"
+      "Sleeper adds #5 (65,592 in 24 h)"
      ],
      "marker": {
-      "count": 3,
+      "count": 5,
       "recency": 0,
       "color": "gold",
       "grades": [
@@ -3125,10 +3127,10 @@
      },
      "news": [
       {
-       "t": "Mon Dec 28 4:20 PM PT",
+       "t": "Mon Dec 28 11:23 PM PT",
        "src": "rotoballer",
-       "title": "Isaac TeSlaa a Healthy Scratch on Monday Night",
-       "text": "Detroit Lions wide receiver Isaac TeSlaa is a healthy scratch for Monday night's game against the visiting New York Giants, [&#8230;]",
+       "title": "Isaac TeSlaa Docked Playing Time Due to Infraction",
+       "text": "Detroit Lions head coach Dan Campbell told PrideOfDetroit.com's Jeremy Reisman that wide receiver Isaac TeSlaa was inactive for Week 16 [&#8230;]",
        "grade": "note"
       }
      ],
@@ -3180,7 +3182,7 @@
      "gotham": 0.0,
      "gotham_ros": 23.0,
      "sleeper": null,
-     "workload": "24/28/25/18/36/27/37/34/37/33/26/44/29",
+     "workload": "24/28/25/18/36/27/37/34/37/34/26/44/29",
      "trend": 0.14,
      "snaps": "W13 80% \u00b7 W14 74% \u00b7 W15 0% \u00b7 W16 0%"
     },
@@ -3212,11 +3214,11 @@
        "grade": "note"
       }
      ],
-     "gotham": 7.2,
-     "gotham_ros": 7.4,
+     "gotham": 1.9,
+     "gotham_ros": 7.1,
      "sleeper": 8.8,
-     "workload": "4/6/2/4/2/9/5/6/4/5/9/8/4/2",
-     "trend": -0.46,
+     "workload": "4/6/2/4/2/9/5/6/4/5/9/8/4/2/4",
+     "trend": -0.35,
      "snaps": "W12 88% \u00b7 W13 83% \u00b7 W14 82% \u00b7 W15 81%"
     }
    ]
@@ -3266,7 +3268,7 @@
      "gotham": 0.0,
      "gotham_ros": 17.3,
      "sleeper": null,
-     "workload": "48/27/53/36/43/14/40/22/48/38/39/46/20/41",
+     "workload": "48/27/53/36/43/14/40/22/48/38/39/46/21/41",
      "trend": -0.1,
      "snaps": "W13 86% \u00b7 W14 72% \u00b7 W15 55% \u00b7 W16 0%"
     },
@@ -3351,7 +3353,7 @@
       }
      ],
      "gotham": 27.9,
-     "gotham_ros": 24.8,
+     "gotham_ros": 24.7,
      "sleeper": 24.3,
      "workload": "37/36/45/48/42/57/30/38/37/56/38/31/29/34/42",
      "trend": -0.02,
@@ -3372,7 +3374,7 @@
      },
      "news": [
       {
-       "t": "Mon Dec 28 9:16 PM PT",
+       "t": "Mon Dec 28 9:13 PM PT",
        "src": "RotoWire news",
        "title": "Jared Goff: Records one TD pass on MNF",
        "text": "Goff was 24-for-32 passing for 275 yards, one touchdown and no interceptions and fumbled twice (one lost) during Monday's 17-10 win against the Giants.",
@@ -3393,11 +3395,11 @@
        "grade": "caution"
       }
      ],
-     "gotham": 23.3,
-     "gotham_ros": 21.1,
+     "gotham": 15.0,
+     "gotham_ros": 20.7,
      "sleeper": 22.2,
-     "workload": "42/42/37/52/31/35/29/30/32/34/40/37/41/27",
-     "trend": -0.12,
+     "workload": "42/42/37/52/31/35/29/30/32/34/40/37/41/27/32",
+     "trend": -0.17,
      "snaps": null
     },
     {
@@ -3654,7 +3656,7 @@
      "gotham": 22.0,
      "gotham_ros": 16.7,
      "sleeper": 13.7,
-     "workload": "31/35/38/29/26/40/36/48/20/22/34/16/21/29",
+     "workload": "31/35/38/29/26/40/36/49/20/22/34/16/21/29",
      "trend": -0.14,
      "snaps": "W13 47% \u00b7 W14 0% \u00b7 W15 62% \u00b7 W16 57%"
     },
@@ -3708,7 +3710,7 @@
      "pos": "RB",
      "team": "CIN",
      "why": [
-      "Sleeper adds #11 (34,228 in 24 h)"
+      "Sleeper adds #11 (32,692 in 24 h)"
      ],
      "marker": {
       "count": 2,
@@ -3747,7 +3749,7 @@
      "pos": "WR",
      "team": "WAS",
      "why": [
-      "Sleeper adds #22 (17,327 in 24 h)",
+      "Sleeper adds #19 (21,711 in 24 h)",
       "snaps: snap share up 62 points (W13 0% \u00b7 W14 0% \u00b7 W15 44% \u00b7 W16 79%); target share up 27 points (W13 0% \u00b7 W14 0% \u00b7 W15 21% \u00b7 W16 33%) - taking work from Treylon Burks (snaps down 45 points, 0% last game)"
      ],
      "marker": {
@@ -3825,7 +3827,7 @@
      "pos": "WR",
      "team": "LAC",
      "why": [
-      "Sleeper adds #19 (19,131 in 24 h)"
+      "Sleeper adds #23 (18,802 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -3935,44 +3937,6 @@
      "snaps": "W13 0% \u00b7 W14 0% \u00b7 W15 27% \u00b7 W16 45%"
     },
     {
-     "name": "Tank Bigsby",
-     "pos": "RB",
-     "team": "PHI",
-     "why": [
-      "Sleeper adds #23 (15,603 in 24 h)"
-     ],
-     "marker": {
-      "count": 1,
-      "recency": 4,
-      "color": "grey",
-      "grades": [
-       "note"
-      ]
-     },
-     "news": [
-      {
-       "t": "Mon Dec 28 6:29 AM PT",
-       "src": "rotoballer",
-       "title": "Tank Bigsby Not a Priority Waiver Wire Addition Despite Strong Outing in Week 16",
-       "text": "Philadelphia Eagles running back Tank Bigsby delivered in Week 16, but his limited snaps make him a player to leave [&#8230;]",
-       "grade": "mention"
-      }
-     ],
-     "floor": {
-      "name": "Rhamondre Stevenson",
-      "gotham": 8.4
-     },
-     "beats_floor": true,
-     "gotham": null,
-     "gotham_ros": null,
-     "sleeper": 10.0,
-     "workload": null,
-     "trend": null,
-     "yahoo": null,
-     "acq": "unverified",
-     "snaps": "W13 0% \u00b7 W14 24% \u00b7 W15 24% \u00b7 W16 34%"
-    },
-    {
      "name": "Daniel Jones",
      "pos": "QB",
      "team": "IND",
@@ -3998,7 +3962,7 @@
      ],
      "floor": {
       "name": "Jared Goff",
-      "gotham": 23.3
+      "gotham": 15.0
      },
      "beats_floor": false,
      "gotham": 6.8,
@@ -4042,7 +4006,7 @@
      "gotham": 5.0,
      "gotham_ros": 11.2,
      "sleeper": 5.5,
-     "workload": "21/27/30/44/26/25/21/24/29/17/23/12",
+     "workload": "21/27/30/44/27/25/21/24/29/17/23/12",
      "trend": -0.38,
      "yahoo": null,
      "acq": "unverified",
@@ -4136,7 +4100,7 @@
      "pos": "RB",
      "team": "DET",
      "why": [
-      "Sleeper adds #13 (24,647 in 24 h)"
+      "Sleeper adds #12 (29,988 in 24 h)"
      ],
      "marker": {
       "count": 1,
@@ -4168,6 +4132,44 @@
      "yahoo": null,
      "acq": "unverified",
      "snaps": "W12 25% \u00b7 W13 38% \u00b7 W14 42% \u00b7 W15 0%"
+    },
+    {
+     "name": "Tyler Goodson",
+     "pos": "RB",
+     "team": "DAL",
+     "why": [
+      "good news"
+     ],
+     "marker": {
+      "count": 1,
+      "recency": 2,
+      "color": "green",
+      "grades": [
+       "good"
+      ]
+     },
+     "news": [
+      {
+       "t": "Sat Dec 26 2:54 PM PT",
+       "src": "RotoWire news",
+       "title": "Tyler Goodson: Activated from IR ahead of Week 16",
+       "text": "The Cowboys activated Goodson (knee) from injured reserve Saturday, and he remains questionable for Sunday's tilt against Jacksonville, Joe Hoyt of The Dallas Morning News reports.",
+       "grade": "good"
+      }
+     ],
+     "floor": {
+      "name": "Rhamondre Stevenson",
+      "gotham": 8.4
+     },
+     "beats_floor": false,
+     "gotham": null,
+     "gotham_ros": null,
+     "sleeper": 2.0,
+     "workload": null,
+     "trend": null,
+     "yahoo": null,
+     "acq": "unverified",
+     "snaps": null
     }
    ],
    "opp": []
