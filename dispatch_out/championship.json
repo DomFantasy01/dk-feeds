@@ -1,16 +1,16 @@
 {
- "built": "Thu Dec 31 2026 02:01 PM PT",
+ "built": "Thu Dec 31 2026 05:00 PM PT",
  "sims": 6000,
  "leagues": {
   "DK I": {
    "week": 15,
-   "built": "Thu Dec 31 2026 02:01 PM PT",
+   "built": "Thu Dec 31 2026 05:00 PM PT",
    "standings": "Thu Dec 24 6:27 PM PT",
    "base": {
     "wins": 0.0,
     "playoff": 1.0,
-    "title": 0.2028,
-    "final": 0.305,
+    "title": 0.3855,
+    "final": 0.587,
     "semis": 1.0,
     "seed": 2,
     "seeds": [
@@ -32,8 +32,8 @@
    "funnel": {
     "playoff": 1.0,
     "semis": 1.0,
-    "final": 0.305,
-    "title": 0.2028
+    "final": 0.587,
+    "title": 0.3855
    },
    "wins_hist": [
     6000,
@@ -64,7 +64,7 @@
     {
      "team": "World Of Pain",
      "playoff": 1.0,
-     "title": 0.0073,
+     "title": 0.003,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -72,7 +72,7 @@
     {
      "team": "Rolling With Romo",
      "playoff": 1.0,
-     "title": 0.004,
+     "title": 0.0027,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -80,7 +80,7 @@
     {
      "team": "DIKFORE",
      "playoff": 1.0,
-     "title": 0.4832,
+     "title": 0.2893,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -88,7 +88,7 @@
     {
      "team": "Dark Knight I",
      "playoff": 1.0,
-     "title": 0.2028,
+     "title": 0.3855,
      "me": true,
      "left": false,
      "rec": "0-0"
@@ -96,7 +96,7 @@
     {
      "team": "JD",
      "playoff": 1.0,
-     "title": 0.2988,
+     "title": 0.3157,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -197,11 +197,15 @@
     "final": [
      {
       "team": "JD",
-      "p": 0.3
+      "p": 0.574
      },
      {
       "team": "Punching Bag",
       "p": 0.005
+     },
+     {
+      "team": "Rolling With Romo",
+      "p": 0.004
      }
     ]
    },
@@ -213,6 +217,11 @@
      "pts": 150.2,
      "team": "DIKFORE",
      "me": false
+    },
+    {
+     "pts": 138.7,
+     "team": "Dark Knight I",
+     "me": true
     },
     {
      "pts": 131.3,
@@ -230,18 +239,13 @@
      "me": false
     },
     {
-     "pts": 126.6,
-     "team": "Dark Knight I",
-     "me": true
+     "pts": 126.3,
+     "team": "RoadDogg",
+     "me": false
     },
     {
      "pts": 126.1,
      "team": "Punching Bag",
-     "me": false
-    },
-    {
-     "pts": 122.9,
-     "team": "RoadDogg",
      "me": false
     },
     {
@@ -275,7 +279,7 @@
      "name": "George Pickens",
      "pos": "WR",
      "d_playoff": 0.0,
-     "d_title": -0.0245,
+     "d_title": -0.0448,
      "d_wins": 0.0,
      "role": "starts for you in Weeks 16, 17; would start for 9 rivals (JD, DIKFORE, Rolling With Romo)",
      "starts": [
@@ -300,10 +304,8 @@
      "d_playoff": 0.0,
      "d_title": 0.0,
      "d_wins": 0.0,
-     "role": "handcuff to Travis Etienne Jr.; starts for you in Week 16; would start for 5 rivals (DIKFORE, World Of Pain, Raider nation)",
-     "starts": [
-      16
-     ],
+     "role": "handcuff to Travis Etienne Jr.; doesn't start for you any week on current projections; would start for 5 rivals (DIKFORE, World Of Pain, Raider nation)",
+     "starts": [],
      "helps": [
       "DIKFORE",
       "World Of Pain",
@@ -368,8 +370,8 @@
      "before": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2028,
-      "final": 0.305,
+      "title": 0.3855,
+      "final": 0.587,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -391,8 +393,8 @@
      "after": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2375,
-      "final": 0.357,
+      "title": 0.4768,
+      "final": 0.727,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -413,7 +415,7 @@
      },
      "d_wins": 0.0,
      "d_playoff": 0.0,
-     "d_title": 0.0347,
+     "d_title": 0.0913,
      "pts_total": 12.5,
      "pts_per_game": 12.5,
      "games_used": 1,
@@ -446,16 +448,16 @@
      }
     },
     {
-     "add": "Jawhar Jordan",
-     "pos": "RB",
-     "nfl": "HOU",
+     "add": "Geno Smith",
+     "pos": "QB",
+     "nfl": "NYJ",
      "acq": "Waivers, clears Dec 16",
      "drop": "Jordan Addison",
      "before": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2028,
-      "final": 0.305,
+      "title": 0.3855,
+      "final": 0.587,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -477,8 +479,8 @@
      "after": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2285,
-      "final": 0.344,
+      "title": 0.4575,
+      "final": 0.7,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -499,7 +501,179 @@
      },
      "d_wins": 0.0,
      "d_playoff": 0.0,
-     "d_title": 0.0257,
+     "d_title": 0.072,
+     "pts_total": 9.3,
+     "pts_per_game": 9.3,
+     "games_used": 1,
+     "wins_hist": [
+      6000,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "this_week": 0,
+     "drop_helps": [],
+     "drop_role": "starts for you in Week 16",
+     "block": {
+      "rival": "Rolling With Romo",
+      "rival_pts": 26.4,
+      "rival_playoff": 0.0,
+      "my_playoff": 0.0,
+      "my_title": -0.0147
+     }
+    },
+    {
+     "add": "Treylon Burks",
+     "pos": "WR",
+     "nfl": "WAS",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jordan Addison",
+     "before": {
+      "wins": 0.0,
+      "playoff": 1.0,
+      "title": 0.3855,
+      "final": 0.587,
+      "semis": 1.0,
+      "seed": 2,
+      "seeds": [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "after": {
+      "wins": 0.0,
+      "playoff": 1.0,
+      "title": 0.4498,
+      "final": 0.688,
+      "semis": 1.0,
+      "seed": 2,
+      "seeds": [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "d_wins": 0.0,
+     "d_playoff": 0.0,
+     "d_title": 0.0643,
+     "pts_total": 8.5,
+     "pts_per_game": 8.5,
+     "games_used": 1,
+     "wins_hist": [
+      6000,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "this_week": 0,
+     "drop_helps": [],
+     "drop_role": "starts for you in Week 16",
+     "block": {
+      "rival": "Rolling With Romo",
+      "rival_pts": 8.5,
+      "rival_playoff": 0.0,
+      "my_playoff": 0.0,
+      "my_title": -0.0048
+     }
+    },
+    {
+     "add": "Jawhar Jordan",
+     "pos": "RB",
+     "nfl": "HOU",
+     "acq": "Waivers, clears Dec 16",
+     "drop": "Jordan Addison",
+     "before": {
+      "wins": 0.0,
+      "playoff": 1.0,
+      "title": 0.3855,
+      "final": 0.587,
+      "semis": 1.0,
+      "seed": 2,
+      "seeds": [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "after": {
+      "wins": 0.0,
+      "playoff": 1.0,
+      "title": 0.449,
+      "final": 0.685,
+      "semis": 1.0,
+      "seed": 2,
+      "seeds": [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "d_wins": 0.0,
+     "d_playoff": 0.0,
+     "d_title": 0.0635,
      "pts_total": 8.9,
      "pts_per_game": 8.9,
      "games_used": 1,
@@ -532,102 +706,16 @@
      }
     },
     {
-     "add": "Geno Smith",
-     "pos": "QB",
-     "nfl": "NYJ",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jordan Addison",
-     "before": {
-      "wins": 0.0,
-      "playoff": 1.0,
-      "title": 0.2028,
-      "final": 0.305,
-      "semis": 1.0,
-      "seed": 2,
-      "seeds": [
-       0.0,
-       1.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "after": {
-      "wins": 0.0,
-      "playoff": 1.0,
-      "title": 0.2233,
-      "final": 0.339,
-      "semis": 1.0,
-      "seed": 2,
-      "seeds": [
-       0.0,
-       1.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "d_wins": 0.0,
-     "d_playoff": 0.0,
-     "d_title": 0.0205,
-     "pts_total": 9.3,
-     "pts_per_game": 9.3,
-     "games_used": 1,
-     "wins_hist": [
-      6000,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ],
-     "this_week": 0,
-     "drop_helps": [],
-     "drop_role": "starts for you in Week 16",
-     "block": {
-      "rival": "Rolling With Romo",
-      "rival_pts": 26.4,
-      "rival_playoff": 0.0,
-      "my_playoff": 0.0,
-      "my_title": -0.0728
-     }
-    },
-    {
      "add": "Drew Stevens",
      "pos": "K",
      "nfl": "WAS",
      "acq": "Waivers, clears Dec 16",
-     "drop": "Jordan Addison",
+     "drop": "Will Reichard",
      "before": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2028,
-      "final": 0.305,
+      "title": 0.3855,
+      "final": 0.587,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -649,8 +737,8 @@
      "after": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2232,
-      "final": 0.337,
+      "title": 0.4485,
+      "final": 0.688,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -671,10 +759,10 @@
      },
      "d_wins": 0.0,
      "d_playoff": 0.0,
-     "d_title": 0.0203,
-     "pts_total": 8.8,
-     "pts_per_game": 8.8,
-     "games_used": 1,
+     "d_title": 0.063,
+     "pts_total": 7.5,
+     "pts_per_game": 2.5,
+     "games_used": 3,
      "wins_hist": [
       6000,
       0,
@@ -694,99 +782,13 @@
      ],
      "this_week": 0,
      "drop_helps": [],
-     "drop_role": "starts for you in Week 16",
+     "drop_role": "starts for you in Weeks 15, 16, 17",
      "block": {
       "rival": "Rolling With Romo",
       "rival_pts": 25.4,
       "rival_playoff": 0.0,
       "my_playoff": 0.0,
-      "my_title": -0.0192
-     }
-    },
-    {
-     "add": "Dominic Zvada",
-     "pos": "K",
-     "nfl": "NYG",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jordan Addison",
-     "before": {
-      "wins": 0.0,
-      "playoff": 1.0,
-      "title": 0.2028,
-      "final": 0.305,
-      "semis": 1.0,
-      "seed": 2,
-      "seeds": [
-       0.0,
-       1.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "after": {
-      "wins": 0.0,
-      "playoff": 1.0,
-      "title": 0.2203,
-      "final": 0.332,
-      "semis": 1.0,
-      "seed": 2,
-      "seeds": [
-       0.0,
-       1.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "d_wins": 0.0,
-     "d_playoff": 0.0,
-     "d_title": 0.0175,
-     "pts_total": 8.2,
-     "pts_per_game": 8.2,
-     "games_used": 1,
-     "wins_hist": [
-      6000,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ],
-     "this_week": 0,
-     "drop_helps": [],
-     "drop_role": "starts for you in Week 16",
-     "block": {
-      "rival": "Rolling With Romo",
-      "rival_pts": 24.4,
-      "rival_playoff": 0.0,
-      "my_playoff": 0.0,
-      "my_title": -0.018
+      "my_title": -0.007
      }
     }
    ],
@@ -841,12 +843,45 @@
     }
    ],
    "trades": [],
-   "trades_screened": 4,
-   "calls": [],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 386 players",
+   "trades_screened": 3,
+   "calls": [
+    {
+     "starter": "Drake London",
+     "status": "Q",
+     "locks": "Sun 10:00 am",
+     "if_out": {
+      "wins": 0.0,
+      "playoff": 1.0,
+      "title": 0.3855,
+      "final": 0.587,
+      "semis": 1.0,
+      "seed": 2,
+      "seeds": [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "week_if_out": 0,
+     "week_now": 0,
+     "options": [],
+     "tested": 0
+    }
+   ],
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 384 players",
    "plan": {
     "week": 15,
-    "built": "Thu Dec 31 2026 02:01 PM PT",
+    "built": "Thu Dec 31 2026 05:00 PM PT",
     "standings": "Thu Dec 24 6:27 PM PT",
     "playoff": 1.0,
     "wins": 0.0,
@@ -865,7 +900,7 @@
      {
       "team": "World Of Pain",
       "playoff": 1.0,
-      "title": 0.0073,
+      "title": 0.003,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -873,7 +908,7 @@
      {
       "team": "Rolling With Romo",
       "playoff": 1.0,
-      "title": 0.004,
+      "title": 0.0027,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -881,7 +916,7 @@
      {
       "team": "DIKFORE",
       "playoff": 1.0,
-      "title": 0.4832,
+      "title": 0.2893,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -889,7 +924,7 @@
      {
       "team": "Dark Knight I",
       "playoff": 1.0,
-      "title": 0.2028,
+      "title": 0.3855,
       "me": true,
       "left": false,
       "rec": "0-0"
@@ -897,7 +932,7 @@
      {
       "team": "JD",
       "playoff": 1.0,
-      "title": 0.2988,
+      "title": 0.3157,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -960,6 +995,11 @@
       "me": false
      },
      {
+      "pts": 138.7,
+      "team": "Dark Knight I",
+      "me": true
+     },
+     {
       "pts": 131.3,
       "team": "Mr. Rodgers\u2019 Neighborhood",
       "me": false
@@ -975,18 +1015,13 @@
       "me": false
      },
      {
-      "pts": 126.6,
-      "team": "Dark Knight I",
-      "me": true
+      "pts": 126.3,
+      "team": "RoadDogg",
+      "me": false
      },
      {
       "pts": 126.1,
       "team": "Punching Bag",
-      "me": false
-     },
-     {
-      "pts": 122.9,
-      "team": "RoadDogg",
       "me": false
      },
      {
@@ -1020,7 +1055,7 @@
       "name": "George Pickens",
       "pos": "WR",
       "d_playoff": 0.0,
-      "d_title": -0.0245,
+      "d_title": -0.0448,
       "d_wins": 0.0,
       "role": "starts for you in Weeks 16, 17; would start for 9 rivals (JD, DIKFORE, Rolling With Romo)",
       "starts": [
@@ -1046,10 +1081,8 @@
       "d_playoff": 0.0,
       "d_title": 0.0,
       "d_wins": 0.0,
-      "role": "handcuff to Travis Etienne Jr.; starts for you in Week 16; would start for 5 rivals (DIKFORE, World Of Pain, Raider nation)",
-      "starts": [
-       16
-      ],
+      "role": "handcuff to Travis Etienne Jr.; doesn't start for you any week on current projections; would start for 5 rivals (DIKFORE, World Of Pain, Raider nation)",
+      "starts": [],
       "helps": [
        "DIKFORE",
        "World Of Pain",
@@ -1120,16 +1153,6 @@
       "helps": []
      },
      {
-      "add": "Jawhar Jordan",
-      "pos": "RB",
-      "nfl": "HOU",
-      "acq": "Waivers, clears Dec 16",
-      "drop": "Jordan Addison",
-      "d_playoff": 0.0,
-      "d_week": 0,
-      "helps": []
-     },
-     {
       "add": "Geno Smith",
       "pos": "QB",
       "nfl": "NYJ",
@@ -1140,9 +1163,19 @@
       "helps": []
      },
      {
-      "add": "Drew Stevens",
-      "pos": "K",
+      "add": "Treylon Burks",
+      "pos": "WR",
       "nfl": "WAS",
+      "acq": "Waivers, clears Dec 16",
+      "drop": "Jordan Addison",
+      "d_playoff": 0.0,
+      "d_week": 0,
+      "helps": []
+     },
+     {
+      "add": "Jawhar Jordan",
+      "pos": "RB",
+      "nfl": "HOU",
       "acq": "Waivers, clears Dec 16",
       "drop": "Jordan Addison",
       "d_playoff": 0.0,
@@ -1150,12 +1183,12 @@
       "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 386 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 384 players"
    }
   },
   "DK II": {
    "week": 15,
-   "built": "Thu Dec 31 2026 02:01 PM PT",
+   "built": "Thu Dec 31 2026 05:00 PM PT",
    "standings": "Thu Dec 24 6:27 PM PT",
    "base": {
     "wins": 0.0,
@@ -1207,7 +1240,7 @@
     {
      "team": "Trophy Hunter \ud83c\udfc6",
      "playoff": 1.0,
-     "title": 0.0153,
+     "title": 0.015,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -1215,7 +1248,7 @@
     {
      "team": "How \u2018Bout Them Points",
      "playoff": 1.0,
-     "title": 0.0865,
+     "title": 0.0777,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -1231,7 +1264,7 @@
     {
      "team": "RFFR",
      "playoff": 1.0,
-     "title": 0.5,
+     "title": 0.2852,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -1239,7 +1272,7 @@
     {
      "team": "Diddys Booty Butter",
      "playoff": 1.0,
-     "title": 0.033,
+     "title": 0.1832,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -1247,7 +1280,7 @@
     {
      "team": "Daejon Love",
      "playoff": 1.0,
-     "title": 0.3652,
+     "title": 0.439,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -1364,6 +1397,11 @@
      "me": false
     },
     {
+     "pts": 140.8,
+     "team": "Diddys Booty Butter",
+     "me": false
+    },
+    {
      "pts": 139.4,
      "team": "Rams house",
      "me": false
@@ -1382,11 +1420,6 @@
      "pts": 130.4,
      "team": "Dark Knight II",
      "me": true
-    },
-    {
-     "pts": 128.7,
-     "team": "Diddys Booty Butter",
-     "me": false
     },
     {
      "pts": 104.6,
@@ -1528,11 +1561,44 @@
    ],
    "trades": [],
    "trades_screened": 111,
-   "calls": [],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 381 players",
+   "calls": [
+    {
+     "starter": "Drake London",
+     "status": "Q",
+     "locks": "Sun 10:00 am",
+     "if_out": {
+      "wins": 0.0,
+      "playoff": 0.0,
+      "title": 0.0,
+      "final": 0.0,
+      "semis": 0.0,
+      "seed": 7,
+      "seeds": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "week_if_out": 0,
+     "week_now": 0,
+     "options": [],
+     "tested": 0
+    }
+   ],
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 379 players",
    "plan": {
     "week": 15,
-    "built": "Thu Dec 31 2026 02:01 PM PT",
+    "built": "Thu Dec 31 2026 05:00 PM PT",
     "standings": "Thu Dec 24 6:27 PM PT",
     "playoff": 0.0,
     "wins": 0.0,
@@ -1543,7 +1609,7 @@
      {
       "team": "Trophy Hunter \ud83c\udfc6",
       "playoff": 1.0,
-      "title": 0.0153,
+      "title": 0.015,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -1551,7 +1617,7 @@
      {
       "team": "How \u2018Bout Them Points",
       "playoff": 1.0,
-      "title": 0.0865,
+      "title": 0.0777,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -1567,7 +1633,7 @@
      {
       "team": "RFFR",
       "playoff": 1.0,
-      "title": 0.5,
+      "title": 0.2852,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -1575,7 +1641,7 @@
      {
       "team": "Diddys Booty Butter",
       "playoff": 1.0,
-      "title": 0.033,
+      "title": 0.1832,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -1583,7 +1649,7 @@
      {
       "team": "Daejon Love",
       "playoff": 1.0,
-      "title": 0.3652,
+      "title": 0.439,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -1666,6 +1732,11 @@
       "me": false
      },
      {
+      "pts": 140.8,
+      "team": "Diddys Booty Butter",
+      "me": false
+     },
+     {
       "pts": 139.4,
       "team": "Rams house",
       "me": false
@@ -1684,11 +1755,6 @@
       "pts": 130.4,
       "team": "Dark Knight II",
       "me": true
-     },
-     {
-      "pts": 128.7,
-      "team": "Diddys Booty Butter",
-      "me": false
      },
      {
       "pts": 104.6,
@@ -1824,18 +1890,18 @@
       "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 381 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 379 players"
    }
   },
   "DK III": {
    "week": 15,
-   "built": "Thu Dec 31 2026 02:01 PM PT",
+   "built": "Thu Dec 31 2026 05:00 PM PT",
    "standings": "Thu Dec 24 6:27 PM PT",
    "base": {
     "wins": 0.0,
     "playoff": 1.0,
-    "title": 0.2718,
-    "final": 0.691,
+    "title": 0.2715,
+    "final": 0.667,
     "semis": 1.0,
     "seed": 2,
     "seeds": [
@@ -1857,8 +1923,8 @@
    "funnel": {
     "playoff": 1.0,
     "semis": 1.0,
-    "final": 0.691,
-    "title": 0.2718
+    "final": 0.667,
+    "title": 0.2715
    },
    "wins_hist": [
     6000,
@@ -1889,7 +1955,7 @@
     {
      "team": "Dawg Pound Eric",
      "playoff": 1.0,
-     "title": 0.3375,
+     "title": 0.3768,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -1913,7 +1979,7 @@
     {
      "team": "Dark Knight III",
      "playoff": 1.0,
-     "title": 0.2718,
+     "title": 0.2715,
      "me": true,
      "left": false,
      "rec": "0-0"
@@ -1921,7 +1987,7 @@
     {
      "team": "Benchdad's Beach",
      "playoff": 1.0,
-     "title": 0.2587,
+     "title": 0.2197,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -2038,7 +2104,7 @@
     "final": [
      {
       "team": "Dawg Pound Eric",
-      "p": 0.408
+      "p": 0.453
      },
      {
       "team": "Bad and Bougie 2.0",
@@ -2046,7 +2112,7 @@
      },
      {
       "team": "Benchdad's Beach",
-      "p": 0.071
+      "p": 0.002
      }
     ]
    },
@@ -2057,6 +2123,11 @@
     {
      "pts": 130.8,
      "team": "Mrs. Bobo",
+     "me": false
+    },
+    {
+     "pts": 126.7,
+     "team": "Dawg Pound Eric",
      "me": false
     },
     {
@@ -2082,11 +2153,6 @@
     {
      "pts": 114.5,
      "team": "Benchdad's Beach",
-     "me": false
-    },
-    {
-     "pts": 111.8,
-     "team": "Dawg Pound Eric",
      "me": false
     },
     {
@@ -2130,7 +2196,7 @@
      "name": "George Pickens",
      "pos": "WR",
      "d_playoff": 0.0,
-     "d_title": -0.0493,
+     "d_title": -0.05,
      "d_wins": 0.0,
      "role": "starts for you in Weeks 16, 17; would start for 13 rivals (Benchdad's Beach, Maly\u2019s Better Half, Bad and Bougie 2.0)",
      "starts": [
@@ -2157,7 +2223,7 @@
      "name": "Emanuel Wilson",
      "pos": "RB",
      "d_playoff": 0.0,
-     "d_title": -0.019,
+     "d_title": -0.0185,
      "d_wins": 0.0,
      "role": "starts for you in Weeks 16, 17; would start for 9 rivals (Bad and Bougie 2.0, Dawg Pound Eric, The Deer Hunter Part Deux)",
      "starts": [
@@ -2180,7 +2246,7 @@
      "name": "Harold Fannin Jr.",
      "pos": "TE",
      "d_playoff": 0.0,
-     "d_title": -0.0065,
+     "d_title": -0.008,
      "d_wins": 0.0,
      "role": "starts for you in Weeks 15, 16, 17; would start for 8 rivals (Benchdad's Beach, Maly\u2019s Better Half, Bad and Bougie 2.0)",
      "starts": [
@@ -2240,8 +2306,8 @@
      "before": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2718,
-      "final": 0.691,
+      "title": 0.2715,
+      "final": 0.667,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -2263,8 +2329,8 @@
      "after": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.3365,
-      "final": 0.945,
+      "title": 0.2888,
+      "final": 0.744,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -2285,7 +2351,7 @@
      },
      "d_wins": 0.0,
      "d_playoff": 0.0,
-     "d_title": 0.0647,
+     "d_title": 0.0173,
      "pts_total": 26.4,
      "pts_per_game": 26.4,
      "games_used": 1,
@@ -2316,183 +2382,7 @@
       "rival_pts": 26.4,
       "rival_playoff": 0.0,
       "my_playoff": 0.0,
-      "my_title": -0.0687
-     }
-    },
-    {
-     "add": "Mason Rudolph",
-     "pos": "QB",
-     "nfl": "PIT",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jordan Addison",
-     "before": {
-      "wins": 0.0,
-      "playoff": 1.0,
-      "title": 0.2718,
-      "final": 0.691,
-      "semis": 1.0,
-      "seed": 2,
-      "seeds": [
-       0.0,
-       1.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "after": {
-      "wins": 0.0,
-      "playoff": 1.0,
-      "title": 0.3182,
-      "final": 0.875,
-      "semis": 1.0,
-      "seed": 2,
-      "seeds": [
-       0.0,
-       1.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "d_wins": 0.0,
-     "d_playoff": 0.0,
-     "d_title": 0.0463,
-     "pts_total": 17.5,
-     "pts_per_game": 17.5,
-     "games_used": 1,
-     "wins_hist": [
-      6000,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ],
-     "this_week": 0,
-     "drop_helps": [
-      "Derek\u2019s Better Half"
-     ],
-     "drop_role": "starts for you in Week 16; would start for 1 rival (Derek\u2019s Better Half)",
-     "block": {
-      "rival": "Benchdad's Beach",
-      "rival_pts": 17.5,
-      "rival_playoff": 0.0,
-      "my_playoff": 0.0,
-      "my_title": -0.051
-     }
-    },
-    {
-     "add": "Jawhar Jordan",
-     "pos": "RB",
-     "nfl": "HOU",
-     "acq": "Waivers, clears Dec 16",
-     "drop": "Jordan Addison",
-     "before": {
-      "wins": 0.0,
-      "playoff": 1.0,
-      "title": 0.2718,
-      "final": 0.691,
-      "semis": 1.0,
-      "seed": 2,
-      "seeds": [
-       0.0,
-       1.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "after": {
-      "wins": 0.0,
-      "playoff": 1.0,
-      "title": 0.2992,
-      "final": 0.801,
-      "semis": 1.0,
-      "seed": 2,
-      "seeds": [
-       0.0,
-       1.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "first": 0.0
-     },
-     "d_wins": 0.0,
-     "d_playoff": 0.0,
-     "d_title": 0.0273,
-     "pts_total": 8.9,
-     "pts_per_game": 8.9,
-     "games_used": 1,
-     "wins_hist": [
-      6000,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ],
-     "this_week": 0,
-     "drop_helps": [
-      "Derek\u2019s Better Half"
-     ],
-     "drop_role": "starts for you in Week 16; would start for 1 rival (Derek\u2019s Better Half)",
-     "block": {
-      "rival": "Benchdad's Beach",
-      "rival_pts": 8.9,
-      "rival_playoff": 0.0,
-      "my_playoff": 0.0,
-      "my_title": -0.0293
+      "my_title": -0.033
      }
     },
     {
@@ -2504,8 +2394,8 @@
      "before": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2718,
-      "final": 0.691,
+      "title": 0.2715,
+      "final": 0.667,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -2527,8 +2417,8 @@
      "after": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2787,
-      "final": 0.691,
+      "title": 0.278,
+      "final": 0.667,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -2549,7 +2439,7 @@
      },
      "d_wins": 0.0,
      "d_playoff": 0.0,
-     "d_title": 0.0068,
+     "d_title": 0.0065,
      "pts_total": 0.6,
      "pts_per_game": 0.6,
      "games_used": 1,
@@ -2651,8 +2541,8 @@
      "me_before": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2718,
-      "final": 0.691,
+      "title": 0.2715,
+      "final": 0.667,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -2674,8 +2564,8 @@
      "me_after": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.2928,
-      "final": 0.692,
+      "title": 0.2927,
+      "final": 0.666,
       "semis": 1.0,
       "seed": 2,
       "seeds": [
@@ -2697,8 +2587,8 @@
      "them_before": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.3375,
-      "final": 0.612,
+      "title": 0.3768,
+      "final": 0.68,
       "semis": 0.68,
       "seed": 5,
       "seeds": [
@@ -2720,8 +2610,8 @@
      "them_after": {
       "wins": 0.0,
       "playoff": 1.0,
-      "title": 0.351,
-      "final": 0.661,
+      "title": 0.3882,
+      "final": 0.734,
       "semis": 0.734,
       "seed": 5,
       "seeds": [
@@ -2742,19 +2632,19 @@
      },
      "d_wins": 0.0,
      "d_playoff": 0.0,
-     "d_title": 0.021,
+     "d_title": 0.0212,
      "them_d_playoff": 0.0,
-     "them_d_title": 0.0135,
+     "them_d_title": 0.0113,
      "them_d_wins": 0.0,
-     "pitch": "Jayden Daniels and Harold Fannin Jr. for Chris Olave. On 6,000 simulated seasons your playoff odds go 100% to 100% and your title odds 33.8% to 35.1%, and you add about +0.0 wins - Jayden Daniels and Harold Fannin Jr. start for you the rest of the way."
+     "pitch": "Jayden Daniels and Harold Fannin Jr. for Chris Olave. On 6,000 simulated seasons your playoff odds go 100% to 100% and your title odds 37.7% to 38.8%, and you add about +0.0 wins - Jayden Daniels and Harold Fannin Jr. start for you the rest of the way."
     }
    ],
-   "trades_screened": 101,
+   "trades_screened": 105,
    "calls": [],
-   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 352 players",
+   "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 350 players",
    "plan": {
     "week": 15,
-    "built": "Thu Dec 31 2026 02:01 PM PT",
+    "built": "Thu Dec 31 2026 05:00 PM PT",
     "standings": "Thu Dec 24 6:27 PM PT",
     "playoff": 1.0,
     "wins": 0.0,
@@ -2773,7 +2663,7 @@
      {
       "team": "Dawg Pound Eric",
       "playoff": 1.0,
-      "title": 0.3375,
+      "title": 0.3768,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -2797,7 +2687,7 @@
      {
       "team": "Dark Knight III",
       "playoff": 1.0,
-      "title": 0.2718,
+      "title": 0.2715,
       "me": true,
       "left": false,
       "rec": "0-0"
@@ -2805,7 +2695,7 @@
      {
       "team": "Benchdad's Beach",
       "playoff": 1.0,
-      "title": 0.2587,
+      "title": 0.2197,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -2884,6 +2774,11 @@
       "me": false
      },
      {
+      "pts": 126.7,
+      "team": "Dawg Pound Eric",
+      "me": false
+     },
+     {
       "pts": 124.6,
       "team": "Maly\u2019s Better Half",
       "me": false
@@ -2906,11 +2801,6 @@
      {
       "pts": 114.5,
       "team": "Benchdad's Beach",
-      "me": false
-     },
-     {
-      "pts": 111.8,
-      "team": "Dawg Pound Eric",
       "me": false
      },
      {
@@ -2954,7 +2844,7 @@
       "name": "George Pickens",
       "pos": "WR",
       "d_playoff": 0.0,
-      "d_title": -0.0493,
+      "d_title": -0.05,
       "d_wins": 0.0,
       "role": "starts for you in Weeks 16, 17; would start for 13 rivals (Benchdad's Beach, Maly\u2019s Better Half, Bad and Bougie 2.0)",
       "starts": [
@@ -2982,7 +2872,7 @@
       "name": "Emanuel Wilson",
       "pos": "RB",
       "d_playoff": 0.0,
-      "d_title": -0.019,
+      "d_title": -0.0185,
       "d_wins": 0.0,
       "role": "starts for you in Weeks 16, 17; would start for 9 rivals (Bad and Bougie 2.0, Dawg Pound Eric, The Deer Hunter Part Deux)",
       "starts": [
@@ -3006,7 +2896,7 @@
       "name": "Harold Fannin Jr.",
       "pos": "TE",
       "d_playoff": 0.0,
-      "d_title": -0.0065,
+      "d_title": -0.008,
       "d_wins": 0.0,
       "role": "starts for you in Weeks 15, 16, 17; would start for 8 rivals (Benchdad's Beach, Maly\u2019s Better Half, Bad and Bougie 2.0)",
       "starts": [
@@ -3071,26 +2961,6 @@
       "helps": []
      },
      {
-      "add": "Mason Rudolph",
-      "pos": "QB",
-      "nfl": "PIT",
-      "acq": "Waivers, clears Dec 16",
-      "drop": "Jordan Addison",
-      "d_playoff": 0.0,
-      "d_week": 0,
-      "helps": []
-     },
-     {
-      "add": "Jawhar Jordan",
-      "pos": "RB",
-      "nfl": "HOU",
-      "acq": "Waivers, clears Dec 16",
-      "drop": "Jordan Addison",
-      "d_playoff": 0.0,
-      "d_week": 0,
-      "helps": []
-     },
-     {
       "add": "Brenton Strange",
       "pos": "TE",
       "nfl": "JAX",
@@ -3099,14 +2969,34 @@
       "d_playoff": 0.0,
       "d_week": 0,
       "helps": []
+     },
+     {
+      "add": "ATL defense",
+      "pos": "DEF",
+      "nfl": "ATL",
+      "acq": "Waivers, clears Dec 16",
+      "drop": "Jordan Addison",
+      "d_playoff": 0.0,
+      "d_week": 0,
+      "helps": []
+     },
+     {
+      "add": "IND defense",
+      "pos": "DEF",
+      "nfl": "IND",
+      "acq": "Waivers, clears Dec 16",
+      "drop": "Jordan Addison",
+      "d_playoff": 0.0,
+      "d_week": 0,
+      "helps": []
      }
     ],
-    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 352 players"
+    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test); future weeks shaped by Mike Clay (ESPN) for 350 players"
    }
   },
   "DK IV": {
    "week": 17,
-   "built": "Thu Dec 31 2026 02:01 PM PT",
+   "built": "Thu Dec 31 2026 05:00 PM PT",
    "standings": "Thu Dec 24 6:27 PM PT",
    "base": {
     "wins": 0.0,
@@ -3190,7 +3080,7 @@
     {
      "team": "Alan's Team",
      "playoff": 1.0,
-     "title": 0.4795,
+     "title": 0.5413,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -3198,7 +3088,7 @@
     {
      "team": "Brad's Ballers",
      "playoff": 1.0,
-     "title": 0.5205,
+     "title": 0.4587,
      "me": false,
      "left": false,
      "rec": "0-0"
@@ -3284,7 +3174,7 @@
      "me": true
     },
     {
-     "pts": 57.4,
+     "pts": 56.4,
      "team": "Brad's Ballers",
      "me": false
     },
@@ -3446,7 +3336,7 @@
      "d_playoff": 0.0
     },
     {
-     "add": "Carson Beck",
+     "add": "Kirk Cousins",
      "drop": "Chiefs",
      "d_wins": 0.0,
      "d_playoff": 0.0
@@ -3466,11 +3356,76 @@
    ],
    "trades": [],
    "trades_screened": 25,
-   "calls": [],
+   "calls": [
+    {
+     "starter": "Bijan Robinson",
+     "status": "Q",
+     "locks": "Sun 10:00 am",
+     "if_out": {
+      "wins": 0.0,
+      "playoff": 1.0,
+      "title": 0.0,
+      "final": 0.0,
+      "semis": 0.0,
+      "seed": 6,
+      "seeds": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "week_if_out": 0,
+     "week_now": 0,
+     "options": [],
+     "tested": 0
+    },
+    {
+     "starter": "Rhamondre Stevenson",
+     "status": "Q",
+     "locks": "Sun 10:00 am",
+     "if_out": {
+      "wins": 0.0,
+      "playoff": 1.0,
+      "title": 0.0,
+      "final": 0.0,
+      "semis": 0.0,
+      "seed": 6,
+      "seeds": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "first": 0.0
+     },
+     "week_if_out": 0,
+     "week_now": 0,
+     "options": [],
+     "tested": 0
+    }
+   ],
    "note": "6,000 seasons + the playoff bracket per test, paired draws (each man's luck is the same in every test)",
    "plan": {
     "week": 17,
-    "built": "Thu Dec 31 2026 02:01 PM PT",
+    "built": "Thu Dec 31 2026 05:00 PM PT",
     "standings": "Thu Dec 24 6:27 PM PT",
     "playoff": 1.0,
     "wins": 0.0,
@@ -3513,7 +3468,7 @@
      {
       "team": "Alan's Team",
       "playoff": 1.0,
-      "title": 0.4795,
+      "title": 0.5413,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -3521,7 +3476,7 @@
      {
       "team": "Brad's Ballers",
       "playoff": 1.0,
-      "title": 0.5205,
+      "title": 0.4587,
       "me": false,
       "left": false,
       "rec": "0-0"
@@ -3568,7 +3523,7 @@
       "me": true
      },
      {
-      "pts": 57.4,
+      "pts": 56.4,
       "team": "Brad's Ballers",
       "me": false
      },
