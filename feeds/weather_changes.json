@@ -1,5 +1,46 @@
 {
- "pulled_utc": "2027-01-02T00:56:39+00:00",
+ "pulled_utc": "2027-01-02T01:37:30+00:00",
  "rule": "passing hit moved 5+ points since the previous pull",
- "changes": []
+ "changes": [
+  {
+   "at": "2027-01-02T01:37:30+00:00",
+   "game_id": "2026_18_PIT_BAL",
+   "kickoff_utc": "2027-01-10T18:00+00:00",
+   "pass_before": 0.949,
+   "pass_now": 0.875,
+   "worse": true,
+   "before": {
+    "gust_mph_max": 26.8,
+    "rain_chance_max": 27,
+    "precip_in_total_mm": 2.4,
+    "source": null
+   },
+   "now": {
+    "gust_mph_max": 45.2,
+    "rain_chance_max": 27,
+    "precip_in_total_mm": 2.4,
+    "source": null
+   }
+  },
+  {
+   "at": "2027-01-02T01:37:30+00:00",
+   "game_id": "2026_18_DAL_WAS",
+   "kickoff_utc": "2027-01-10T18:00+00:00",
+   "pass_before": 0.879,
+   "pass_now": 0.822,
+   "worse": true,
+   "before": {
+    "gust_mph_max": 25.7,
+    "rain_chance_max": 30,
+    "precip_in_total_mm": 9.8,
+    "source": null
+   },
+   "now": {
+    "gust_mph_max": 40.0,
+    "rain_chance_max": 30,
+    "precip_in_total_mm": 9.8,
+    "source": null
+   }
+  }
+ ]
 }
